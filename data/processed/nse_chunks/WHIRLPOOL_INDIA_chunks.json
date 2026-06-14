@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9608.62\n  High: \u20b9657.18\n  Low: \u20b9564.48\n  Total Volume: 2,053,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 608.617372639974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9627.65\n  High: \u20b9684.91\n  Low: \u20b9581.73\n  Total Volume: 979,739",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 627.6543172200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.84\n  High: \u20b9759.53\n  Low: \u20b9673.56\n  Total Volume: 1,531,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 717.8370239257813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9759.73\n  High: \u20b9796.81\n  Low: \u20b9713.96\n  Total Volume: 1,008,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 759.7319905598958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9831.29\n  High: \u20b9868.17\n  Low: \u20b9804.37\n  Total Volume: 1,038,621",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 831.2919779459636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9916.13\n  High: \u20b9989.28\n  Low: \u20b9869.19\n  Total Volume: 1,781,306",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 916.1330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91060.98\n  High: \u20b91147.09\n  Low: \u20b9913.78\n  Total Volume: 2,530,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 1060.9799458821615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9882.15\n  High: \u20b9980.60\n  Low: \u20b9819.87\n  Total Volume: 2,187,757",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 882.1514302571615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9912.84\n  High: \u20b91040.65\n  Low: \u20b9847.60\n  Total Volume: 1,451,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 912.8399637858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91015.05\n  High: \u20b91104.84\n  Low: \u20b9939.57\n  Total Volume: 1,544,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 1015.051123046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91180.36\n  High: \u20b91203.04\n  Low: \u20b91128.77\n  Total Volume: 2,293,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 1180.3646484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91134.45\n  High: \u20b91198.61\n  Low: \u20b91084.22\n  Total Volume: 1,174,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 1134.4455729166666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91119.62\n  High: \u20b91154.94\n  Low: \u20b91080.61\n  Total Volume: 2,367,959",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 1119.6195882161458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91157.83\n  High: \u20b91205.61\n  Low: \u20b91121.11\n  Total Volume: 1,704,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 1157.8347615559896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91308.10\n  High: \u20b91397.24\n  Low: \u20b91205.22\n  Total Volume: 1,748,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 1308.096553548177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91410.83\n  High: \u20b91522.12\n  Low: \u20b91287.31\n  Total Volume: 1,632,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1410.830476888021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91498.07\n  High: \u20b91588.13\n  Low: \u20b91442.04\n  Total Volume: 1,144,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1498.069384765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91427.15\n  High: \u20b91525.30\n  Low: \u20b91332.21\n  Total Volume: 1,976,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1427.1496175130208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91510.01\n  High: \u20b91558.33\n  Low: \u20b91446.69\n  Total Volume: 1,679,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1510.0139038085938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91519.97\n  High: \u20b91548.75\n  Low: \u20b91491.00\n  Total Volume: 1,259,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1519.9650024414063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91494.06\n  High: \u20b91540.30\n  Low: \u20b91464.23\n  Total Volume: 741,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1494.0563680013022,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91687.87\n  High: \u20b91749.61\n  Low: \u20b91490.22\n  Total Volume: 1,822,952",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1687.8663045247397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91467.14\n  High: \u20b91665.72\n  Low: \u20b91294.37\n  Total Volume: 2,555,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1467.1442097981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91372.39\n  High: \u20b91472.45\n  Low: \u20b91298.33\n  Total Volume: 1,091,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1372.3862141927084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91359.76\n  High: \u20b91451.39\n  Low: \u20b91259.30\n  Total Volume: 1,646,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1359.7631876627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91389.38\n  High: \u20b91508.25\n  Low: \u20b91264.44\n  Total Volume: 1,932,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1389.3845092773438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91481.37\n  High: \u20b91568.25\n  Low: \u20b91371.36\n  Total Volume: 1,749,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1481.3683797200522,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91369.53\n  High: \u20b91439.83\n  Low: \u20b91307.54\n  Total Volume: 1,903,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1369.5341064453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91525.33\n  High: \u20b91617.81\n  Low: \u20b91476.17\n  Total Volume: 1,054,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1525.328487141927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91511.01\n  High: \u20b91562.91\n  Low: \u20b91449.43\n  Total Volume: 1,746,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1511.009256998698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91795.74\n  High: \u20b92097.46\n  Low: \u20b91520.69\n  Total Volume: 2,916,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1795.7363525390624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92153.77\n  High: \u20b92272.73\n  Low: \u20b91995.35\n  Total Volume: 3,158,104",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 2153.7708455403645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92256.15\n  High: \u20b92390.17\n  Low: \u20b92121.83\n  Total Volume: 3,088,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 2256.1475911458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92335.98\n  High: \u20b92485.79\n  Low: \u20b92163.55\n  Total Volume: 2,573,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 2335.9787109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91938.92\n  High: \u20b92192.10\n  Low: \u20b91638.13\n  Total Volume: 3,192,812",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1938.918058268229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91866.90\n  High: \u20b92023.70\n  Low: \u20b91740.38\n  Total Volume: 2,010,367",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1866.8980916341145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92042.28\n  High: \u20b92226.79\n  Low: \u20b91911.08\n  Total Volume: 1,995,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 2042.2758911132812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92094.78\n  High: \u20b92229.29\n  Low: \u20b91961.32\n  Total Volume: 1,502,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 2094.784102376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92125.74\n  High: \u20b92223.25\n  Low: \u20b92003.77\n  Total Volume: 2,157,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 2125.742077636719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92058.52\n  High: \u20b92172.27\n  Low: \u20b92008.21\n  Total Volume: 1,595,536",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2058.519494628906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92160.17\n  High: \u20b92542.13\n  Low: \u20b92053.52\n  Total Volume: 3,671,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2160.1660400390624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92490.71\n  High: \u20b92641.47\n  Low: \u20b92298.71\n  Total Volume: 5,323,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2490.708390299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92359.88\n  High: \u20b92444.31\n  Low: \u20b92124.00\n  Total Volume: 2,281,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2359.8849365234373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92135.22\n  High: \u20b92193.40\n  Low: \u20b92059.68\n  Total Volume: 3,204,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 2135.221915690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92139.06\n  High: \u20b92316.15\n  Low: \u20b92046.43\n  Total Volume: 5,776,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2139.062129720052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92172.49\n  High: \u20b92252.85\n  Low: \u20b92112.37\n  Total Volume: 2,762,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2172.4870361328126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92105.36\n  High: \u20b92275.97\n  Low: \u20b91952.81\n  Total Volume: 5,281,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 2105.362540690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92252.25\n  High: \u20b92486.18\n  Low: \u20b92036.04\n  Total Volume: 4,000,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 2252.254402669271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92072.75\n  High: \u20b92316.70\n  Low: \u20b91792.36\n  Total Volume: 11,192,618",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2072.7481892903647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91780.30\n  High: \u20b91853.28\n  Low: \u20b91712.78\n  Total Volume: 7,349,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1780.3007161458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91671.04\n  High: \u20b91815.62\n  Low: \u20b91534.86\n  Total Volume: 5,420,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1671.0438802083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91604.93\n  High: \u20b91676.74\n  Low: \u20b91549.57\n  Total Volume: 9,289,792",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1604.925028483073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91562.71\n  High: \u20b91642.33\n  Low: \u20b91476.90\n  Total Volume: 5,129,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1562.7135294596353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91572.37\n  High: \u20b91722.31\n  Low: \u20b91399.29\n  Total Volume: 3,444,671",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1572.36552734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91779.10\n  High: \u20b91821.37\n  Low: \u20b91715.58\n  Total Volume: 5,101,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1779.0955891927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91642.87\n  High: \u20b91753.96\n  Low: \u20b91541.43\n  Total Volume: 3,852,809",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1642.8666625976562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91516.14\n  High: \u20b91592.55\n  Low: \u20b91473.18\n  Total Volume: 3,811,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1516.1373168945313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91479.89\n  High: \u20b91508.94\n  Low: \u20b91427.27\n  Total Volume: 2,886,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1479.8855794270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91316.32\n  High: \u20b91426.83\n  Low: \u20b91242.03\n  Total Volume: 3,565,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1316.3151041666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91319.52\n  High: \u20b91350.80\n  Low: \u20b91282.00\n  Total Volume: 3,095,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1319.524568684896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91345.06\n  High: \u20b91422.96\n  Low: \u20b91299.44\n  Total Volume: 4,214,279",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1345.0566487630208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91441.39\n  High: \u20b91474.27\n  Low: \u20b91405.87\n  Total Volume: 1,259,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1441.3885050455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91492.96\n  High: \u20b91635.60\n  Low: \u20b91403.20\n  Total Volume: 2,010,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1492.9553141276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91642.13\n  High: \u20b91688.87\n  Low: \u20b91604.40\n  Total Volume: 2,650,621",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1642.13125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91608.96\n  High: \u20b91705.16\n  Low: \u20b91551.04\n  Total Volume: 2,461,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1608.9594360351562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91363.34\n  High: \u20b91561.37\n  Low: \u20b91304.10\n  Total Volume: 6,626,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1363.3383463541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91332.45\n  High: \u20b91372.12\n  Low: \u20b91250.89\n  Total Volume: 8,086,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1332.452079264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91264.73\n  High: \u20b91403.47\n  Low: \u20b91213.77\n  Total Volume: 7,682,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1264.7288452148437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91471.37\n  High: \u20b91558.64\n  Low: \u20b91405.61\n  Total Volume: 6,932,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1471.3748372395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91763.25\n  High: \u20b92020.37\n  Low: \u20b91454.45\n  Total Volume: 10,867,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1763.2516764322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92055.32\n  High: \u20b92143.04\n  Low: \u20b91974.66\n  Total Volume: 7,485,002",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 2055.3230916341145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92134.64\n  High: \u20b92353.52\n  Low: \u20b92001.03\n  Total Volume: 7,456,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2134.643379720052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92149.06\n  High: \u20b92398.40\n  Low: \u20b91772.71\n  Total Volume: 6,970,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2149.0627482096356,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91861.73\n  High: \u20b91945.05\n  Low: \u20b91729.18\n  Total Volume: 3,596,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1861.7340779622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91490.24\n  High: \u20b91866.85\n  Low: \u20b91030.53\n  Total Volume: 11,273,507",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1490.2383260091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9967.04\n  High: \u20b91018.72\n  Low: \u20b9918.16\n  Total Volume: 13,693,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 967.0392252604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91151.02\n  High: \u20b91286.54\n  Low: \u20b9986.10\n  Total Volume: 18,256,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1151.023075358073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91299.40\n  High: \u20b91402.19\n  Low: \u20b91219.60\n  Total Volume: 11,438,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1299.3959228515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91371.34\n  High: \u20b91439.85\n  Low: \u20b91289.73\n  Total Volume: 6,800,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1371.3351806640626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91314.02\n  High: \u20b91371.20\n  Low: \u20b91235.93\n  Total Volume: 4,443,067",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1314.0249837239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91281.75\n  High: \u20b91420.90\n  Low: \u20b91144.10\n  Total Volume: 24,897,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1281.7466674804687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91084.46\n  High: \u20b91340.00\n  Low: \u20b9911.20\n  Total Volume: 29,213,973",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1084.4600056966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WHIRLPOOL_INDIA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9852.46\n  High: \u20b9957.60\n  Low: \u20b9773.80\n  Total Volume: 10,629,299",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WHIRLPOOL_INDIA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 852.4589211600168,
+      "data_type": "market_data"
+    }
+  }
+]

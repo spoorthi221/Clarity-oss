@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92337.33\n  High: \u20b92434.32\n  Low: \u20b92123.28\n  Total Volume: 737,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 2337.3332682291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92184.90\n  High: \u20b92320.46\n  Low: \u20b92027.89\n  Total Volume: 934,211",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 2184.8980509440103,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92304.27\n  High: \u20b92361.42\n  Low: \u20b92221.47\n  Total Volume: 973,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 2304.267545572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92230.25\n  High: \u20b92278.82\n  Low: \u20b92168.46\n  Total Volume: 730,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 2230.2511311848957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92326.08\n  High: \u20b92417.45\n  Low: \u20b92245.71\n  Total Volume: 1,071,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 2326.0823486328127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92300.19\n  High: \u20b92411.73\n  Low: \u20b92198.96\n  Total Volume: 1,050,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 2300.194099934896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92160.33\n  High: \u20b92223.40\n  Low: \u20b92093.17\n  Total Volume: 2,004,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 2160.3327473958334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92054.17\n  High: \u20b92138.72\n  Low: \u20b91915.21\n  Total Volume: 1,699,157",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 2054.165592447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92190.01\n  High: \u20b92458.10\n  Low: \u20b92076.27\n  Total Volume: 1,635,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 2190.010986328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92507.46\n  High: \u20b92633.85\n  Low: \u20b92383.19\n  Total Volume: 1,142,849",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 2507.4629069010416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92538.05\n  High: \u20b92642.47\n  Low: \u20b92483.74\n  Total Volume: 1,037,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 2538.0491455078127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92561.66\n  High: \u20b92713.67\n  Low: \u20b92465.48\n  Total Volume: 868,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 2561.66337890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92541.33\n  High: \u20b92585.99\n  Low: \u20b92501.57\n  Total Volume: 779,825",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 2541.3272298177085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92447.90\n  High: \u20b92528.99\n  Low: \u20b92390.57\n  Total Volume: 619,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 2447.8976888020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92487.59\n  High: \u20b92542.28\n  Low: \u20b92433.45\n  Total Volume: 541,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 2487.5930419921874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92574.36\n  High: \u20b92705.70\n  Low: \u20b92464.29\n  Total Volume: 752,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 2574.3558675130207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92844.64\n  High: \u20b92998.76\n  Low: \u20b92699.65\n  Total Volume: 1,044,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 2844.639095052083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92819.28\n  High: \u20b92961.34\n  Low: \u20b92629.32\n  Total Volume: 1,595,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 2819.2822102864584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92776.98\n  High: \u20b93011.81\n  Low: \u20b92619.64\n  Total Volume: 935,385",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 2776.9779541015623,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92797.25\n  High: \u20b93020.45\n  Low: \u20b92603.65\n  Total Volume: 1,090,302",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 2797.246402994792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92787.13\n  High: \u20b92908.40\n  Low: \u20b92643.35\n  Total Volume: 675,739",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 2787.131453450521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92846.30\n  High: \u20b93016.73\n  Low: \u20b92697.66\n  Total Volume: 1,529,859",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 2846.2990885416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92923.80\n  High: \u20b93246.54\n  Low: \u20b92753.02\n  Total Volume: 4,019,358",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 2923.80078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92549.46\n  High: \u20b92719.93\n  Low: \u20b92455.68\n  Total Volume: 1,508,250",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 2549.4585856119793,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92620.65\n  High: \u20b92696.80\n  Low: \u20b92512.80\n  Total Volume: 774,011",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 2620.648583984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92654.58\n  High: \u20b92805.44\n  Low: \u20b92496.39\n  Total Volume: 1,005,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 2654.5767578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92503.57\n  High: \u20b92610.56\n  Low: \u20b92421.22\n  Total Volume: 1,180,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 2503.5653157552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92493.03\n  High: \u20b92562.80\n  Low: \u20b92453.58\n  Total Volume: 684,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 2493.0284342447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92347.18\n  High: \u20b92445.23\n  Low: \u20b92240.66\n  Total Volume: 877,761",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 2347.1750651041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92295.73\n  High: \u20b92454.66\n  Low: \u20b92061.00\n  Total Volume: 943,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 2295.7284423828123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92195.14\n  High: \u20b92294.71\n  Low: \u20b92081.65\n  Total Volume: 941,012",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 2195.1404703776043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92211.28\n  High: \u20b92294.68\n  Low: \u20b92104.46\n  Total Volume: 458,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 2211.283829752604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92065.56\n  High: \u20b92159.78\n  Low: \u20b91930.26\n  Total Volume: 588,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 2065.5630452473956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92106.99\n  High: \u20b92228.08\n  Low: \u20b92008.69\n  Total Volume: 578,157",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 2106.9875447591144,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91560.46\n  High: \u20b91982.73\n  Low: \u20b91139.37\n  Total Volume: 1,104,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1560.458846028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91713.60\n  High: \u20b91937.67\n  Low: \u20b91450.01\n  Total Volume: 2,258,809",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1713.6035563151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92099.86\n  High: \u20b92240.40\n  Low: \u20b91936.69\n  Total Volume: 1,543,405",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 2099.862276204427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92333.94\n  High: \u20b92480.40\n  Low: \u20b92143.32\n  Total Volume: 1,730,757",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 2333.9437337239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92336.67\n  High: \u20b92392.81\n  Low: \u20b92259.09\n  Total Volume: 2,311,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 2336.6718017578123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92440.09\n  High: \u20b92617.47\n  Low: \u20b92337.78\n  Total Volume: 2,868,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2440.0896728515627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92405.27\n  High: \u20b92502.67\n  Low: \u20b92343.26\n  Total Volume: 1,867,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2405.268619791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92577.40\n  High: \u20b92705.76\n  Low: \u20b92485.42\n  Total Volume: 1,980,625",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2577.402392578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92450.32\n  High: \u20b92531.86\n  Low: \u20b92309.84\n  Total Volume: 2,583,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2450.3153727213544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92644.33\n  High: \u20b92922.10\n  Low: \u20b92428.17\n  Total Volume: 4,094,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 2644.326912434896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92936.77\n  High: \u20b93080.88\n  Low: \u20b92853.89\n  Total Volume: 3,348,782",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2936.770857747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93281.14\n  High: \u20b93631.80\n  Low: \u20b92937.21\n  Total Volume: 5,895,354",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 3281.141845703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93839.84\n  High: \u20b93999.15\n  Low: \u20b93627.57\n  Total Volume: 5,169,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 3839.8358479817707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93795.07\n  High: \u20b94062.54\n  Low: \u20b93617.38\n  Total Volume: 6,412,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 3795.066300455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93522.09\n  High: \u20b93689.61\n  Low: \u20b93372.92\n  Total Volume: 2,496,373",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 3522.0923421223956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93211.37\n  High: \u20b93449.67\n  Low: \u20b92805.49\n  Total Volume: 3,703,998",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 3211.373111979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92900.20\n  High: \u20b93075.13\n  Low: \u20b92735.97\n  Total Volume: 2,721,545",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2900.203304036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92939.64\n  High: \u20b93048.22\n  Low: \u20b92861.49\n  Total Volume: 2,299,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2939.641357421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92816.71\n  High: \u20b92934.58\n  Low: \u20b92672.54\n  Total Volume: 2,691,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2816.7062174479165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92718.14\n  High: \u20b92831.50\n  Low: \u20b92597.16\n  Total Volume: 2,064,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2718.1436767578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92809.06\n  High: \u20b92961.40\n  Low: \u20b92650.47\n  Total Volume: 3,094,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 2809.0572591145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92607.09\n  High: \u20b92787.79\n  Low: \u20b92527.70\n  Total Volume: 2,539,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 2607.089461263021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92644.38\n  High: \u20b92796.74\n  Low: \u20b92513.58\n  Total Volume: 2,751,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 2644.3817789713544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92638.52\n  High: \u20b92720.02\n  Low: \u20b92595.21\n  Total Volume: 1,757,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 2638.5168212890626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92724.82\n  High: \u20b92814.43\n  Low: \u20b92628.96\n  Total Volume: 2,030,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2724.821012369792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92810.47\n  High: \u20b92878.16\n  Low: \u20b92734.75\n  Total Volume: 1,775,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2810.466259765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93199.80\n  High: \u20b93361.13\n  Low: \u20b92864.17\n  Total Volume: 3,165,677",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 3199.796630859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93502.59\n  High: \u20b93719.94\n  Low: \u20b93275.43\n  Total Volume: 2,759,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 3502.5890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93634.06\n  High: \u20b93791.68\n  Low: \u20b93505.34\n  Total Volume: 1,746,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 3634.05810546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93858.07\n  High: \u20b94066.87\n  Low: \u20b93704.22\n  Total Volume: 2,250,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 3858.074755859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93725.55\n  High: \u20b93880.43\n  Low: \u20b93586.88\n  Total Volume: 1,789,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3725.5543131510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93892.11\n  High: \u20b94131.62\n  Low: \u20b93710.23\n  Total Volume: 5,464,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3892.1137125651044,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96145.64\n  High: \u20b97323.79\n  Low: \u20b94002.62\n  Total Volume: 20,127,992",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 6145.64345703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97684.14\n  High: \u20b98278.55\n  Low: \u20b97075.75\n  Total Volume: 8,773,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 7684.136328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97217.53\n  High: \u20b97705.96\n  Low: \u20b96607.42\n  Total Volume: 7,994,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 7217.53115234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98715.89\n  High: \u20b99958.18\n  Low: \u20b96956.44\n  Total Volume: 10,890,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 8715.886865234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910246.64\n  High: \u20b910776.55\n  Low: \u20b99349.91\n  Total Volume: 10,355,403",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 10246.637076822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910780.57\n  High: \u20b911717.34\n  Low: \u20b910312.17\n  Total Volume: 12,363,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 10780.572493489582,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910805.05\n  High: \u20b911385.63\n  Low: \u20b910192.57\n  Total Volume: 4,225,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 10805.052506510418,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911660.87\n  High: \u20b912351.84\n  Low: \u20b910631.00\n  Total Volume: 4,366,367",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 11660.86875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99734.15\n  High: \u20b912068.37\n  Low: \u20b98485.46\n  Total Volume: 5,378,469",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 9734.152864583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97655.52\n  High: \u20b98629.58\n  Low: \u20b96961.64\n  Total Volume: 4,898,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 7655.521126302084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97843.40\n  High: \u20b98580.96\n  Low: \u20b96959.68\n  Total Volume: 5,311,871",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 7843.397639973959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98777.88\n  High: \u20b99583.91\n  Low: \u20b98167.37\n  Total Volume: 4,950,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 8777.875455729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98635.94\n  High: \u20b98969.93\n  Low: \u20b98250.58\n  Total Volume: 3,867,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 8635.942610677082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98541.56\n  High: \u20b99123.06\n  Low: \u20b98153.59\n  Total Volume: 6,144,436",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 8541.55595703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98648.29\n  High: \u20b99190.02\n  Low: \u20b98212.50\n  Total Volume: 4,119,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 8648.292415364584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98109.30\n  High: \u20b98394.00\n  Low: \u20b97662.50\n  Total Volume: 3,295,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 8109.3,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ORACLE_FINANCIAL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97759.89\n  High: \u20b98012.50\n  Low: \u20b97531.00\n  Total Volume: 3,504,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ORACLE_FINANCIAL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 7759.892857142857,
+      "data_type": "market_data"
+    }
+  }
+]

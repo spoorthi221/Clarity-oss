@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.56\n  High: \u20b9162.76\n  Low: \u20b9139.42\n  Total Volume: 15,877,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 152.5641611735026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.89\n  High: \u20b9159.75\n  Low: \u20b9134.93\n  Total Volume: 16,452,785",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 145.88776601155598,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.69\n  High: \u20b9156.33\n  Low: \u20b9138.26\n  Total Volume: 5,734,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 147.68557484944662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9153.44\n  High: \u20b9158.23\n  Low: \u20b9143.00\n  Total Volume: 12,081,795",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 153.4421819051107,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.52\n  High: \u20b9168.82\n  Low: \u20b9156.35\n  Total Volume: 13,415,405",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 162.51568756103515,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9163.38\n  High: \u20b9166.86\n  Low: \u20b9159.31\n  Total Volume: 9,706,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 163.37589314778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.37\n  High: \u20b9190.34\n  Low: \u20b9164.43\n  Total Volume: 12,335,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 174.37274373372395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.91\n  High: \u20b9184.92\n  Low: \u20b9158.56\n  Total Volume: 5,608,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 169.9065175374349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9167.02\n  High: \u20b9178.01\n  Low: \u20b9159.66\n  Total Volume: 7,450,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 167.02293446858724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.37\n  High: \u20b9166.42\n  Low: \u20b9158.26\n  Total Volume: 6,345,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 162.36663970947265,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.04\n  High: \u20b9165.95\n  Low: \u20b9155.52\n  Total Volume: 11,447,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 161.04204711914062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9180.51\n  High: \u20b9211.00\n  Low: \u20b9162.37\n  Total Volume: 19,834,155",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 180.5085642496745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.36\n  High: \u20b9203.34\n  Low: \u20b9189.34\n  Total Volume: 11,072,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 196.35799814860027,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.38\n  High: \u20b9231.26\n  Low: \u20b9181.57\n  Total Volume: 19,693,045",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 191.37554829915365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.24\n  High: \u20b9222.79\n  Low: \u20b9196.76\n  Total Volume: 11,762,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 211.2362075805664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9237.29\n  High: \u20b9251.24\n  Low: \u20b9227.24\n  Total Volume: 8,306,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 237.28549143473307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.89\n  High: \u20b9275.64\n  Low: \u20b9239.37\n  Total Volume: 12,913,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 261.8947275797526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9245.57\n  High: \u20b9270.90\n  Low: \u20b9224.27\n  Total Volume: 21,346,055",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 245.56784210205078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.95\n  High: \u20b9250.80\n  Low: \u20b9229.23\n  Total Volume: 11,796,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 239.95213114420574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9236.02\n  High: \u20b9252.96\n  Low: \u20b9228.00\n  Total Volume: 12,361,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 236.02271118164063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.58\n  High: \u20b9263.43\n  Low: \u20b9223.87\n  Total Volume: 17,300,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 239.58299916585287,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9286.09\n  High: \u20b9324.31\n  Low: \u20b9247.38\n  Total Volume: 27,222,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 286.086821492513,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.46\n  High: \u20b9325.81\n  Low: \u20b9268.55\n  Total Volume: 17,066,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 296.4628509521484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9288.21\n  High: \u20b9318.67\n  Low: \u20b9267.83\n  Total Volume: 35,329,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 288.2054484049479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9304.05\n  High: \u20b9328.52\n  Low: \u20b9279.63\n  Total Volume: 31,359,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 304.04501953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9331.65\n  High: \u20b9354.31\n  Low: \u20b9302.15\n  Total Volume: 37,678,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 331.6541717529297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9363.27\n  High: \u20b9379.53\n  Low: \u20b9334.14\n  Total Volume: 40,396,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 363.2743825276693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9382.77\n  High: \u20b9452.38\n  Low: \u20b9354.92\n  Total Volume: 35,219,245",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 382.7706247965495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9434.80\n  High: \u20b9453.25\n  Low: \u20b9393.90\n  Total Volume: 31,384,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 434.7972361246745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.91\n  High: \u20b9439.54\n  Low: \u20b9373.74\n  Total Volume: 23,803,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 420.9077128092448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.56\n  High: \u20b9468.87\n  Low: \u20b9364.92\n  Total Volume: 45,726,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 411.562212117513,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9491.84\n  High: \u20b9534.41\n  Low: \u20b9443.78\n  Total Volume: 89,635,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 491.8400919596354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9499.87\n  High: \u20b9518.33\n  Low: \u20b9479.45\n  Total Volume: 31,691,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 499.8739267985026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9545.77\n  High: \u20b9603.78\n  Low: \u20b9494.65\n  Total Volume: 41,068,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 545.7726664225261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.65\n  High: \u20b9547.68\n  Low: \u20b9332.13\n  Total Volume: 58,192,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 443.6532033284505,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9488.24\n  High: \u20b9529.83\n  Low: \u20b9456.15\n  Total Volume: 66,468,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 488.237260945638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9538.49\n  High: \u20b9580.26\n  Low: \u20b9490.98\n  Total Volume: 80,980,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 538.4876536051432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9626.78\n  High: \u20b9692.47\n  Low: \u20b9556.59\n  Total Volume: 59,716,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 626.7835103352865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.25\n  High: \u20b9713.80\n  Low: \u20b9636.05\n  Total Volume: 79,932,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 668.2535664876302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.14\n  High: \u20b9758.03\n  Low: \u20b9667.30\n  Total Volume: 88,950,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 699.1437622070313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9850.69\n  High: \u20b9923.64\n  Low: \u20b9752.98\n  Total Volume: 83,685,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 850.687666829427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9982.03\n  High: \u20b91079.01\n  Low: \u20b9857.02\n  Total Volume: 144,718,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 982.0259684244792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9968.38\n  High: \u20b91084.21\n  Low: \u20b9864.64\n  Total Volume: 109,556,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 968.382509358724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9918.71\n  High: \u20b9986.01\n  Low: \u20b9816.65\n  Total Volume: 108,185,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 918.7082112630209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9903.64\n  High: \u20b9981.67\n  Low: \u20b9835.91\n  Total Volume: 101,605,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 903.6401916503906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91028.89\n  High: \u20b91077.25\n  Low: \u20b9966.92\n  Total Volume: 95,686,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1028.8903299967449,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91187.11\n  High: \u20b91349.00\n  Low: \u20b91047.45\n  Total Volume: 81,618,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1187.1085123697917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91284.25\n  High: \u20b91380.73\n  Low: \u20b91171.48\n  Total Volume: 55,360,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1284.2458740234374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91166.68\n  High: \u20b91287.39\n  Low: \u20b91055.50\n  Total Volume: 56,609,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1166.6777384440104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91039.49\n  High: \u20b91120.45\n  Low: \u20b9865.54\n  Total Volume: 67,597,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1039.4915506998698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9906.81\n  High: \u20b91007.55\n  Low: \u20b9843.12\n  Total Volume: 65,071,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 906.8134216308594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9912.78\n  High: \u20b9961.85\n  Low: \u20b9865.23\n  Total Volume: 56,246,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 912.7821146647135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9736.80\n  High: \u20b9892.31\n  Low: \u20b9664.84\n  Total Volume: 99,075,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 736.7961242675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.77\n  High: \u20b9817.90\n  Low: \u20b9708.26\n  Total Volume: 55,141,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 757.7739929199219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9845.59\n  High: \u20b9887.98\n  Low: \u20b9762.01\n  Total Volume: 72,124,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 845.5918131510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9780.39\n  High: \u20b9861.06\n  Low: \u20b9730.78\n  Total Volume: 52,699,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 780.3946411132813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9781.92\n  High: \u20b9859.94\n  Low: \u20b9750.53\n  Total Volume: 65,991,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 781.9225423177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9776.48\n  High: \u20b9835.79\n  Low: \u20b9722.72\n  Total Volume: 49,301,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 776.4790344238281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.33\n  High: \u20b9756.09\n  Low: \u20b9684.81\n  Total Volume: 57,815,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 717.3324076334635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9707.46\n  High: \u20b9763.19\n  Low: \u20b9667.40\n  Total Volume: 34,415,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 707.45625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9765.25\n  High: \u20b9834.03\n  Low: \u20b9713.05\n  Total Volume: 52,009,905",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 765.2486063639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9864.48\n  High: \u20b9933.31\n  Low: \u20b9813.80\n  Total Volume: 49,491,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 864.4844401041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9891.67\n  High: \u20b9968.01\n  Low: \u20b9822.48\n  Total Volume: 42,944,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 891.6681579589844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9859.01\n  High: \u20b9894.54\n  Low: \u20b9803.98\n  Total Volume: 49,532,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 859.0062174479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9863.20\n  High: \u20b9953.89\n  Low: \u20b9802.04\n  Total Volume: 36,508,635",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 863.1988606770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9983.98\n  High: \u20b91041.40\n  Low: \u20b9902.75\n  Total Volume: 47,294,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 983.9834594726562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91033.47\n  High: \u20b91091.40\n  Low: \u20b9971.24\n  Total Volume: 43,222,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1033.4659606933594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91065.18\n  High: \u20b91236.69\n  Low: \u20b9997.02\n  Total Volume: 52,766,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1065.182969156901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91193.35\n  High: \u20b91279.28\n  Low: \u20b91133.90\n  Total Volume: 48,739,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1193.3472208658854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91262.61\n  High: \u20b91378.56\n  Low: \u20b91118.54\n  Total Volume: 49,778,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1262.6054768880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91400.50\n  High: \u20b91480.26\n  Low: \u20b91312.91\n  Total Volume: 44,068,875",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1400.5039510091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91545.40\n  High: \u20b91630.22\n  Low: \u20b91469.95\n  Total Volume: 34,958,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1545.4027099609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91567.66\n  High: \u20b91668.76\n  Low: \u20b91479.56\n  Total Volume: 33,643,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1567.6609171549478,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91686.30\n  High: \u20b91767.29\n  Low: \u20b91496.72\n  Total Volume: 45,050,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1686.3013631184897,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91550.25\n  High: \u20b91797.48\n  Low: \u20b91395.99\n  Total Volume: 51,615,835",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1550.2528076171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91405.16\n  High: \u20b91528.21\n  Low: \u20b91271.12\n  Total Volume: 49,081,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1405.15859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91380.07\n  High: \u20b91497.65\n  Low: \u20b91269.57\n  Total Volume: 37,278,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1380.0690063476563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91468.16\n  High: \u20b91528.42\n  Low: \u20b91404.64\n  Total Volume: 33,005,607",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1468.155692545573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91411.82\n  High: \u20b91501.73\n  Low: \u20b91320.08\n  Total Volume: 53,295,944",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1411.8245361328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91363.91\n  High: \u20b91415.21\n  Low: \u20b91318.28\n  Total Volume: 47,034,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1363.908378092448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91349.05\n  High: \u20b91391.45\n  Low: \u20b91307.00\n  Total Volume: 30,252,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1349.0478881835938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91352.45\n  High: \u20b91396.20\n  Low: \u20b91321.17\n  Total Volume: 27,342,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1352.447977701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFO_EDGE\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91329.50\n  High: \u20b91367.70\n  Low: \u20b91268.30\n  Total Volume: 23,546,785",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INFO_EDGE",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1329.4964425223213,
+      "data_type": "market_data"
+    }
+  }
+]

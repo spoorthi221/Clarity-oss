@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9802.59\n  High: \u20b9830.36\n  Low: \u20b9774.72\n  Total Volume: 38,234,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 802.5852600097656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9800.95\n  High: \u20b9829.16\n  Low: \u20b9770.06\n  Total Volume: 33,775,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 800.9472025553385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9819.53\n  High: \u20b9893.98\n  Low: \u20b9785.09\n  Total Volume: 28,853,345",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 819.5338602701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9916.33\n  High: \u20b9952.15\n  Low: \u20b9872.72\n  Total Volume: 30,393,383",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 916.3276346842448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9986.54\n  High: \u20b91064.38\n  Low: \u20b9913.07\n  Total Volume: 29,691,986",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 986.5375467936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91068.10\n  High: \u20b91116.10\n  Low: \u20b91025.03\n  Total Volume: 23,746,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 1068.096561686198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91047.30\n  High: \u20b91127.64\n  Low: \u20b9894.15\n  Total Volume: 33,772,346",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 1047.3017150878907,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9849.61\n  High: \u20b9901.21\n  Low: \u20b9804.25\n  Total Volume: 54,455,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 849.6087219238282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9876.14\n  High: \u20b9928.53\n  Low: \u20b9813.68\n  Total Volume: 36,435,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 876.1383199055989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9950.15\n  High: \u20b91010.53\n  Low: \u20b9892.76\n  Total Volume: 28,287,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 950.1474365234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91010.13\n  High: \u20b91084.68\n  Low: \u20b9966.76\n  Total Volume: 24,065,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 1010.1321451822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91064.02\n  High: \u20b91083.84\n  Low: \u20b91013.92\n  Total Volume: 28,463,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 1064.0211853027345,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91063.16\n  High: \u20b91087.45\n  Low: \u20b91031.70\n  Total Volume: 27,335,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 1063.1594604492188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91099.42\n  High: \u20b91175.19\n  Low: \u20b91056.49\n  Total Volume: 21,592,109",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 1099.4219278971354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91106.18\n  High: \u20b91174.82\n  Low: \u20b91057.01\n  Total Volume: 21,150,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 1106.1787353515624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91083.91\n  High: \u20b91120.88\n  Low: \u20b91035.33\n  Total Volume: 17,707,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1083.9082600911458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91088.32\n  High: \u20b91128.80\n  Low: \u20b91046.77\n  Total Volume: 21,497,397",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1088.3176391601562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91055.63\n  High: \u20b91080.94\n  Low: \u20b91032.75\n  Total Volume: 27,401,749",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1055.6346638997395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91073.37\n  High: \u20b91105.18\n  Low: \u20b91033.65\n  Total Volume: 19,974,023",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1073.370743815104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91185.68\n  High: \u20b91240.97\n  Low: \u20b91083.47\n  Total Volume: 30,917,328",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1185.677490234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91231.48\n  High: \u20b91321.53\n  Low: \u20b91180.24\n  Total Volume: 26,913,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1231.4786499023437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91329.80\n  High: \u20b91382.52\n  Low: \u20b91282.54\n  Total Volume: 35,462,933",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1329.7963500976562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91200.46\n  High: \u20b91256.45\n  Low: \u20b91131.64\n  Total Volume: 36,444,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1200.4608764648438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91201.58\n  High: \u20b91274.95\n  Low: \u20b91072.35\n  Total Volume: 47,862,041",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1201.5760498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91289.87\n  High: \u20b91346.23\n  Low: \u20b91203.09\n  Total Volume: 41,326,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1289.8665771484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91333.00\n  High: \u20b91390.28\n  Low: \u20b91295.58\n  Total Volume: 40,183,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1333.0005818684897,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91368.96\n  High: \u20b91434.52\n  Low: \u20b91305.21\n  Total Volume: 37,168,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1368.9649861653645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91311.70\n  High: \u20b91387.59\n  Low: \u20b91231.61\n  Total Volume: 41,145,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1311.6964111328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91305.88\n  High: \u20b91356.96\n  Low: \u20b91254.01\n  Total Volume: 32,744,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1305.884375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91454.04\n  High: \u20b91533.34\n  Low: \u20b91299.67\n  Total Volume: 51,839,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1454.0366455078124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91585.31\n  High: \u20b91711.66\n  Low: \u20b91442.68\n  Total Volume: 44,215,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1585.3107625325522,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91678.95\n  High: \u20b91737.51\n  Low: \u20b91600.37\n  Total Volume: 39,625,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1678.949881998698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91675.21\n  High: \u20b91723.53\n  Low: \u20b91623.58\n  Total Volume: 31,807,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1675.2086791992188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91748.37\n  High: \u20b91801.00\n  Low: \u20b91689.15\n  Total Volume: 36,721,317",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1748.3678792317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91629.10\n  High: \u20b91797.87\n  Low: \u20b91430.82\n  Total Volume: 80,902,036",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1629.0988606770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91583.15\n  High: \u20b91767.79\n  Low: \u20b91432.35\n  Total Volume: 93,771,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1583.1453653971355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91593.26\n  High: \u20b91668.39\n  Low: \u20b91523.39\n  Total Volume: 81,409,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1593.2574096679687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91676.64\n  High: \u20b91802.19\n  Low: \u20b91596.20\n  Total Volume: 64,197,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1676.6432657877604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91890.19\n  High: \u20b91965.47\n  Low: \u20b91814.99\n  Total Volume: 78,389,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1890.194962565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92041.14\n  High: \u20b92142.44\n  Low: \u20b91938.18\n  Total Volume: 72,159,054",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2041.1386962890624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92308.49\n  High: \u20b92581.30\n  Low: \u20b92062.03\n  Total Volume: 71,824,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2308.4944091796874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92501.84\n  High: \u20b92727.27\n  Low: \u20b92274.96\n  Total Volume: 85,291,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2501.844580078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92306.38\n  High: \u20b92398.19\n  Low: \u20b92179.67\n  Total Volume: 68,113,898",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2306.377506510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92462.72\n  High: \u20b92549.62\n  Low: \u20b92397.86\n  Total Volume: 46,604,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 2462.7185791015627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92812.85\n  High: \u20b92951.67\n  Low: \u20b92655.67\n  Total Volume: 50,694,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2812.8465250651043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92899.45\n  High: \u20b93038.72\n  Low: \u20b92845.76\n  Total Volume: 34,074,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2899.448942057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93050.58\n  High: \u20b93238.80\n  Low: \u20b92858.22\n  Total Volume: 32,572,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 3050.579353841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93089.40\n  High: \u20b93317.24\n  Low: \u20b92806.90\n  Total Volume: 43,808,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 3089.396793619792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93055.53\n  High: \u20b93179.93\n  Low: \u20b92918.36\n  Total Volume: 35,754,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 3055.5346923828124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93221.48\n  High: \u20b93444.14\n  Low: \u20b92995.89\n  Total Volume: 32,805,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 3221.4754313151043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92982.64\n  High: \u20b93145.16\n  Low: \u20b92608.36\n  Total Volume: 49,775,906",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2982.6385823567707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92990.55\n  High: \u20b93127.68\n  Low: \u20b92880.66\n  Total Volume: 32,891,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2990.545166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92839.23\n  High: \u20b93081.75\n  Low: \u20b92577.19\n  Total Volume: 44,466,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2839.2339436848956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92742.04\n  High: \u20b93007.44\n  Low: \u20b92499.17\n  Total Volume: 41,079,302",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2742.0415608723956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93286.62\n  High: \u20b93424.32\n  Low: \u20b93010.88\n  Total Volume: 34,227,101",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 3286.619807942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93227.32\n  High: \u20b93458.51\n  Low: \u20b92995.28\n  Total Volume: 34,568,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 3227.3159016927084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93016.90\n  High: \u20b93085.89\n  Low: \u20b92947.87\n  Total Volume: 28,552,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 3016.897265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92970.40\n  High: \u20b93130.12\n  Low: \u20b92821.86\n  Total Volume: 28,275,869",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 2970.4048665364585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92702.62\n  High: \u20b92856.87\n  Low: \u20b92624.46\n  Total Volume: 34,487,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2702.6237223307294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92730.98\n  High: \u20b92806.43\n  Low: \u20b92663.21\n  Total Volume: 30,433,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2730.9782877604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92950.37\n  High: \u20b93143.46\n  Low: \u20b92758.51\n  Total Volume: 28,351,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2950.374576822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93226.50\n  High: \u20b93348.99\n  Low: \u20b93103.74\n  Total Volume: 24,022,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 3226.5013346354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93249.40\n  High: \u20b93460.25\n  Low: \u20b93089.06\n  Total Volume: 24,086,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 3249.3981038411457,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93153.66\n  High: \u20b93245.00\n  Low: \u20b93077.29\n  Total Volume: 27,463,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 3153.6619140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93003.53\n  High: \u20b93099.68\n  Low: \u20b92865.45\n  Total Volume: 23,959,834",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3003.529012044271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93216.94\n  High: \u20b93330.09\n  Low: \u20b93051.75\n  Total Volume: 26,425,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3216.936979166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92980.72\n  High: \u20b93224.89\n  Low: \u20b92853.63\n  Total Volume: 40,831,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2980.723486328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92793.99\n  High: \u20b92920.73\n  Low: \u20b92733.31\n  Total Volume: 39,109,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2793.9883707682293,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92795.00\n  High: \u20b92910.41\n  Low: \u20b92650.90\n  Total Volume: 39,387,113",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2795.0007893880206,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92860.12\n  High: \u20b92899.56\n  Low: \u20b92795.23\n  Total Volume: 38,097,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 2860.1180338541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92985.36\n  High: \u20b93147.15\n  Low: \u20b92861.24\n  Total Volume: 50,284,197",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 2985.355330403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93203.35\n  High: \u20b93341.37\n  Low: \u20b93034.47\n  Total Volume: 34,342,053",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 3203.3496907552085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92869.76\n  High: \u20b93049.82\n  Low: \u20b92439.92\n  Total Volume: 39,382,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2869.760847981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92364.87\n  High: \u20b92478.23\n  Low: \u20b92238.22\n  Total Volume: 42,242,775",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2364.8729654947915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92254.66\n  High: \u20b92329.19\n  Low: \u20b92191.92\n  Total Volume: 42,130,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2254.658455403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92224.81\n  High: \u20b92313.12\n  Low: \u20b92109.32\n  Total Volume: 33,027,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2224.814168294271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92361.23\n  High: \u20b92441.53\n  Low: \u20b92257.91\n  Total Volume: 34,363,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2361.2306559244794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92259.35\n  High: \u20b92328.45\n  Low: \u20b92205.36\n  Total Volume: 37,202,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2259.35166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92407.58\n  High: \u20b92502.59\n  Low: \u20b92332.56\n  Total Volume: 32,792,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2407.5759033203126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92519.67\n  High: \u20b92583.37\n  Low: \u20b92471.74\n  Total Volume: 34,169,387",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2519.674267578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92427.23\n  High: \u20b92598.84\n  Low: \u20b92314.49\n  Total Volume: 28,070,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2427.228564453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92838.13\n  High: \u20b92968.50\n  Low: \u20b92609.73\n  Total Volume: 44,462,346",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2838.1341471354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASIAN_PAINTS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92741.46\n  High: \u20b92896.40\n  Low: \u20b92416.00\n  Total Volume: 42,180,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASIAN_PAINTS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 2741.4620740167024,
+      "data_type": "market_data"
+    }
+  }
+]

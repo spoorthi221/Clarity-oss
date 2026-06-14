@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.01\n  High: \u20b9107.75\n  Low: \u20b973.99\n  Total Volume: 412,397,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 89.01308085123698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.19\n  High: \u20b9111.96\n  Low: \u20b975.90\n  Total Volume: 357,724,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 93.18520431518554,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.95\n  High: \u20b9119.93\n  Low: \u20b9105.02\n  Total Volume: 280,238,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 113.95435307820638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.19\n  High: \u20b9133.03\n  Low: \u20b9111.13\n  Total Volume: 292,086,057",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 122.18876469930014,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.07\n  High: \u20b9154.98\n  Low: \u20b9138.87\n  Total Volume: 253,491,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 147.07257588704428,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.38\n  High: \u20b9155.35\n  Low: \u20b9133.77\n  Total Volume: 253,441,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 144.3776824951172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136.27\n  High: \u20b9147.15\n  Low: \u20b9107.84\n  Total Volume: 281,269,929",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 136.26983337402345,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.57\n  High: \u20b9108.77\n  Low: \u20b997.38\n  Total Volume: 280,507,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 104.56851654052734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.15\n  High: \u20b9134.56\n  Low: \u20b999.55\n  Total Volume: 284,996,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 119.15121637980143,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.05\n  High: \u20b9141.92\n  Low: \u20b9127.01\n  Total Volume: 228,209,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 135.05204111735026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.22\n  High: \u20b9184.75\n  Low: \u20b9136.00\n  Total Volume: 369,745,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 157.222433980306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.49\n  High: \u20b9199.15\n  Low: \u20b9161.46\n  Total Volume: 364,515,153",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 177.49127655029298,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.10\n  High: \u20b9189.20\n  Low: \u20b9173.64\n  Total Volume: 260,721,695",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 182.10161895751952,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9171.43\n  High: \u20b9181.93\n  Low: \u20b9144.05\n  Total Volume: 374,242,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 171.43006998697916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.02\n  High: \u20b9188.41\n  Low: \u20b9149.67\n  Total Volume: 246,276,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 165.02171173095704,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.34\n  High: \u20b9224.02\n  Low: \u20b9189.30\n  Total Volume: 322,526,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 207.34192708333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9236.81\n  High: \u20b9253.12\n  Low: \u20b9212.97\n  Total Volume: 246,891,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 236.81137440999348,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9213.88\n  High: \u20b9237.72\n  Low: \u20b9197.77\n  Total Volume: 209,307,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 213.87648213704426,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.95\n  High: \u20b9211.76\n  Low: \u20b9186.91\n  Total Volume: 202,047,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 198.94822387695314,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.67\n  High: \u20b9209.97\n  Low: \u20b9182.16\n  Total Volume: 178,648,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 195.66991221110027,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9180.38\n  High: \u20b9193.78\n  Low: \u20b9159.85\n  Total Volume: 134,325,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 180.3828592936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.58\n  High: \u20b9208.08\n  Low: \u20b9160.37\n  Total Volume: 213,428,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 187.5777806599935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9168.12\n  High: \u20b9201.46\n  Low: \u20b9136.40\n  Total Volume: 301,685,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 168.11510213216147,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9160.41\n  High: \u20b9172.73\n  Low: \u20b9144.39\n  Total Volume: 160,160,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 160.4094991048177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9168.94\n  High: \u20b9180.95\n  Low: \u20b9157.47\n  Total Volume: 191,999,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 168.94378153483072,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.21\n  High: \u20b9174.06\n  Low: \u20b9147.41\n  Total Volume: 217,858,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 157.2109120686849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.44\n  High: \u20b9190.97\n  Low: \u20b9158.04\n  Total Volume: 489,842,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 178.43873799641926,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9166.95\n  High: \u20b9186.15\n  Low: \u20b9152.56\n  Total Volume: 368,481,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 166.9484069824219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.75\n  High: \u20b9184.69\n  Low: \u20b9163.14\n  Total Volume: 267,388,976",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 174.7503677368164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9164.61\n  High: \u20b9180.20\n  Low: \u20b9138.03\n  Total Volume: 373,542,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 164.611252339681,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.90\n  High: \u20b9160.82\n  Low: \u20b9136.12\n  Total Volume: 386,343,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 149.8959981282552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.29\n  High: \u20b9210.55\n  Low: \u20b9156.57\n  Total Volume: 448,170,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 188.2865198771159,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9217.72\n  High: \u20b9241.56\n  Low: \u20b9207.16\n  Total Volume: 226,095,884",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 217.71723378499348,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.76\n  High: \u20b9251.16\n  Low: \u20b9204.10\n  Total Volume: 249,975,678",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 232.7583221435547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.71\n  High: \u20b9204.05\n  Low: \u20b9116.02\n  Total Volume: 309,601,473",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 152.71015446980795,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.24\n  High: \u20b9141.05\n  Low: \u20b9121.79\n  Total Volume: 289,819,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 130.24472401936848,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.40\n  High: \u20b9161.98\n  Low: \u20b9140.13\n  Total Volume: 346,586,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 147.40195058186848,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.21\n  High: \u20b9154.54\n  Low: \u20b9130.82\n  Total Volume: 334,108,530",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 138.20703837076823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9150.75\n  High: \u20b9168.95\n  Low: \u20b9141.19\n  Total Volume: 471,370,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 150.75128529866535,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.65\n  High: \u20b9178.27\n  Low: \u20b9147.81\n  Total Volume: 374,129,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 159.64703979492188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9200.08\n  High: \u20b9227.26\n  Low: \u20b9175.66\n  Total Volume: 512,347,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 200.08093973795573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9262.13\n  High: \u20b9302.23\n  Low: \u20b9224.80\n  Total Volume: 682,555,506",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 262.12764027913414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9295.29\n  High: \u20b9315.12\n  Low: \u20b9267.42\n  Total Volume: 371,975,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 295.29021911621095,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.83\n  High: \u20b9281.71\n  Low: \u20b9226.30\n  Total Volume: 271,781,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 250.83368988037108,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9278.81\n  High: \u20b9302.81\n  Low: \u20b9241.89\n  Total Volume: 283,617,463",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 278.81351674397786,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.63\n  High: \u20b9342.87\n  Low: \u20b9270.56\n  Total Volume: 350,748,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 306.6276102701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9319.22\n  High: \u20b9335.73\n  Low: \u20b9297.93\n  Total Volume: 228,272,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 319.2203084309896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9403.09\n  High: \u20b9429.26\n  Low: \u20b9358.61\n  Total Volume: 480,147,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 403.08620300292966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9394.86\n  High: \u20b9429.70\n  Low: \u20b9364.20\n  Total Volume: 173,324,931",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 394.85735371907555,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9381.94\n  High: \u20b9411.82\n  Low: \u20b9356.33\n  Total Volume: 164,600,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 381.94317423502605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.12\n  High: \u20b9393.35\n  Low: \u20b9304.73\n  Total Volume: 256,892,827",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 349.1249064127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.46\n  High: \u20b9391.80\n  Low: \u20b9343.89\n  Total Volume: 174,365,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 367.46128743489584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9319.86\n  High: \u20b9357.16\n  Low: \u20b9299.00\n  Total Volume: 208,683,331",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 319.85503946940105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9321.31\n  High: \u20b9350.40\n  Low: \u20b9290.06\n  Total Volume: 141,008,653",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 321.3126159667969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.81\n  High: \u20b9391.16\n  Low: \u20b9350.60\n  Total Volume: 148,826,207",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 370.81175028483074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.68\n  High: \u20b9402.52\n  Low: \u20b9340.67\n  Total Volume: 145,859,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 364.67735493977864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9386.99\n  High: \u20b9408.64\n  Low: \u20b9362.12\n  Total Volume: 120,752,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 386.99061787923176,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9374.70\n  High: \u20b9400.07\n  Low: \u20b9349.63\n  Total Volume: 91,428,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 374.70281982421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9350.79\n  High: \u20b9368.63\n  Low: \u20b9335.83\n  Total Volume: 101,772,399",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 350.7866516113281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.12\n  High: \u20b9415.11\n  Low: \u20b9335.63\n  Total Volume: 147,987,802",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 364.12074381510416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9437.42\n  High: \u20b9472.69\n  Low: \u20b9397.67\n  Total Volume: 186,144,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 437.42478942871094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9481.68\n  High: \u20b9503.00\n  Low: \u20b9467.31\n  Total Volume: 121,298,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 481.679150390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.45\n  High: \u20b9512.06\n  Low: \u20b9464.87\n  Total Volume: 128,823,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 482.4548828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9520.00\n  High: \u20b9558.01\n  Low: \u20b9487.63\n  Total Volume: 116,927,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 519.9980275472005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9578.28\n  High: \u20b9627.94\n  Low: \u20b9515.56\n  Total Volume: 122,222,249",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 578.2812154134115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9683.30\n  High: \u20b9779.41\n  Low: \u20b9617.77\n  Total Volume: 138,628,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 683.3017964680989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9798.89\n  High: \u20b9880.74\n  Low: \u20b9729.76\n  Total Volume: 171,373,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 798.8909159342448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9877.73\n  High: \u20b9936.02\n  Low: \u20b9812.43\n  Total Volume: 144,997,851",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 877.7271158854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9854.54\n  High: \u20b9899.39\n  Low: \u20b9815.00\n  Total Volume: 119,543,261",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 854.5418395996094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9826.43\n  High: \u20b9867.46\n  Low: \u20b9753.16\n  Total Volume: 131,911,489",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 826.4276611328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9832.05\n  High: \u20b9882.69\n  Low: \u20b9798.91\n  Total Volume: 116,739,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 832.0465962727865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9855.58\n  High: \u20b9917.29\n  Low: \u20b9808.34\n  Total Volume: 96,250,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 855.5802876790365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9813.68\n  High: \u20b9878.33\n  Low: \u20b9743.11\n  Total Volume: 100,659,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 813.6817545572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9834.21\n  High: \u20b9886.81\n  Low: \u20b9757.61\n  Total Volume: 91,933,645",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 834.2132446289063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9746.69\n  High: \u20b9829.33\n  Low: \u20b9690.20\n  Total Volume: 121,269,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 746.6851196289062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9667.18\n  High: \u20b9700.87\n  Low: \u20b9630.94\n  Total Volume: 110,600,947",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 667.1832926432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9660.94\n  High: \u20b9703.90\n  Low: \u20b9603.63\n  Total Volume: 107,727,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 660.9406168619792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9812.12\n  High: \u20b9873.96\n  Low: \u20b9710.70\n  Total Volume: 146,660,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 812.116532389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9815.90\n  High: \u20b9846.41\n  Low: \u20b9759.65\n  Total Volume: 78,052,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 815.899326578776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9762.91\n  High: \u20b9786.75\n  Low: \u20b9739.05\n  Total Volume: 64,019,525",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 762.9116658528645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9750.90\n  High: \u20b9779.50\n  Low: \u20b9713.00\n  Total Volume: 75,812,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 750.9000040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9723.08\n  High: \u20b9768.50\n  Low: \u20b9679.05\n  Total Volume: 63,138,556",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 723.0799987792968,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DLF\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9664.64\n  High: \u20b9711.35\n  Low: \u20b9588.45\n  Total Volume: 113,840,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DLF",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 664.6357182094029,
+      "data_type": "market_data"
+    }
+  }
+]

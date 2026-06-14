@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9755.93\n  High: \u20b9807.29\n  Low: \u20b9715.00\n  Total Volume: 86,928,962",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 755.9295511881511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9784.91\n  High: \u20b9816.08\n  Low: \u20b9734.60\n  Total Volume: 86,023,289",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 784.9076863606771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9749.61\n  High: \u20b9774.78\n  Low: \u20b9735.25\n  Total Volume: 72,631,173",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 749.6056050618489,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.19\n  High: \u20b9762.90\n  Low: \u20b9669.91\n  Total Volume: 122,738,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 703.1906555175781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.90\n  High: \u20b9784.73\n  Low: \u20b9705.70\n  Total Volume: 94,481,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 739.9045918782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.90\n  High: \u20b9748.23\n  Low: \u20b9698.44\n  Total Volume: 83,214,143",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 720.904530843099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.54\n  High: \u20b9708.18\n  Low: \u20b9588.36\n  Total Volume: 125,279,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 673.5402180989583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.92\n  High: \u20b9668.09\n  Low: \u20b9564.06\n  Total Volume: 147,540,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 624.9189270019531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.94\n  High: \u20b9625.17\n  Low: \u20b9569.20\n  Total Volume: 90,660,462",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 592.9358317057291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9629.22\n  High: \u20b9658.18\n  Low: \u20b9576.93\n  Total Volume: 110,983,622",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 629.2216064453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9614.71\n  High: \u20b9651.79\n  Low: \u20b9582.30\n  Total Volume: 78,027,738",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 614.7131673177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9527.06\n  High: \u20b9606.60\n  Low: \u20b9464.47\n  Total Volume: 208,914,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 527.0605702718099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9515.43\n  High: \u20b9545.54\n  Low: \u20b9484.79\n  Total Volume: 100,612,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 515.4272878011068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9449.43\n  High: \u20b9485.81\n  Low: \u20b9416.69\n  Total Volume: 183,772,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 449.42857259114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9489.88\n  High: \u20b9515.60\n  Low: \u20b9461.16\n  Total Volume: 140,260,606",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 489.8796742757161,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.65\n  High: \u20b9525.25\n  Low: \u20b9470.43\n  Total Volume: 132,962,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 495.64686381022136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.80\n  High: \u20b9551.49\n  Low: \u20b9479.52\n  Total Volume: 156,145,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 524.7950754801433,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9517.50\n  High: \u20b9551.81\n  Low: \u20b9472.44\n  Total Volume: 247,379,573",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 517.4959554036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9475.48\n  High: \u20b9487.82\n  Low: \u20b9461.53\n  Total Volume: 115,657,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 475.4772491455078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9455.57\n  High: \u20b9499.66\n  Low: \u20b9413.66\n  Total Volume: 171,354,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 455.57021179199216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9521.92\n  High: \u20b9540.02\n  Low: \u20b9492.43\n  Total Volume: 232,602,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 521.9161346435546,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9553.91\n  High: \u20b9611.71\n  Low: \u20b9516.44\n  Total Volume: 211,198,139",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 553.9075337727865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9586.35\n  High: \u20b9631.47\n  Low: \u20b9548.57\n  Total Volume: 202,587,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 586.3514770507812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.29\n  High: \u20b9567.46\n  Low: \u20b9414.11\n  Total Volume: 294,760,073",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 506.2889465332031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.88\n  High: \u20b9424.31\n  Low: \u20b9373.07\n  Total Volume: 391,667,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 401.87986551920574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9396.33\n  High: \u20b9416.22\n  Low: \u20b9365.35\n  Total Volume: 398,349,112",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 396.33372802734374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9434.45\n  High: \u20b9447.73\n  Low: \u20b9418.28\n  Total Volume: 162,890,501",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 434.4492645263672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9404.34\n  High: \u20b9438.85\n  Low: \u20b9372.23\n  Total Volume: 222,664,959",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 404.3358144124349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.83\n  High: \u20b9405.14\n  Low: \u20b9342.96\n  Total Volume: 215,981,349",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 368.82737935384114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9397.15\n  High: \u20b9411.36\n  Low: \u20b9383.68\n  Total Volume: 209,019,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 397.14585876464844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9385.28\n  High: \u20b9423.86\n  Low: \u20b9357.52\n  Total Volume: 214,668,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 385.2757120768229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9403.73\n  High: \u20b9431.91\n  Low: \u20b9377.84\n  Total Volume: 207,477,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 403.7256164550781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.24\n  High: \u20b9420.10\n  Low: \u20b9397.28\n  Total Volume: 146,240,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 409.23565368652345,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9405.26\n  High: \u20b9427.82\n  Low: \u20b9368.63\n  Total Volume: 136,448,816",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 405.2569142659505,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9357.51\n  High: \u20b9438.25\n  Low: \u20b9307.59\n  Total Volume: 425,445,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 357.5071105957031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9438.71\n  High: \u20b9464.36\n  Low: \u20b9417.73\n  Total Volume: 419,565,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 438.7084554036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9457.83\n  High: \u20b9474.65\n  Low: \u20b9441.14\n  Total Volume: 303,649,869",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 457.8349965413411,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.86\n  High: \u20b9515.50\n  Low: \u20b9449.58\n  Total Volume: 334,879,181",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 482.86194661458336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.65\n  High: \u20b9527.79\n  Low: \u20b9461.36\n  Total Volume: 322,932,536",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 487.6486104329427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9470.29\n  High: \u20b9497.73\n  Low: \u20b9433.39\n  Total Volume: 306,506,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 470.28685404459634,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9522.58\n  High: \u20b9560.88\n  Low: \u20b9477.93\n  Total Volume: 292,651,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 522.5778778076171,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9572.39\n  High: \u20b9602.81\n  Low: \u20b9535.95\n  Total Volume: 267,379,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 572.3929036458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9581.32\n  High: \u20b9616.61\n  Low: \u20b9550.41\n  Total Volume: 200,861,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 581.3186075846354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9614.91\n  High: \u20b9678.35\n  Low: \u20b9562.53\n  Total Volume: 266,678,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 614.9134928385416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.83\n  High: \u20b9674.23\n  Low: \u20b9636.87\n  Total Volume: 171,113,489",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 650.8314575195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9672.98\n  High: \u20b9761.41\n  Low: \u20b9638.88\n  Total Volume: 163,546,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 672.9768575032552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9746.40\n  High: \u20b9762.69\n  Low: \u20b9726.62\n  Total Volume: 97,238,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 746.3967569986979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9778.88\n  High: \u20b9809.28\n  Low: \u20b9732.91\n  Total Volume: 130,749,008",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 778.8816040039062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9744.08\n  High: \u20b9779.07\n  Low: \u20b9708.04\n  Total Volume: 99,319,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 744.0792134602865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9790.72\n  High: \u20b9831.32\n  Low: \u20b9733.78\n  Total Volume: 127,905,302",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 790.7166483561198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9835.54\n  High: \u20b9873.21\n  Low: \u20b9792.14\n  Total Volume: 115,934,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 835.5370666503907,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9888.96\n  High: \u20b9913.97\n  Low: \u20b9860.82\n  Total Volume: 69,273,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 888.9598185221354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9850.18\n  High: \u20b9893.93\n  Low: \u20b9803.03\n  Total Volume: 115,246,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 850.1799011230469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9815.62\n  High: \u20b9854.63\n  Low: \u20b9768.08\n  Total Volume: 75,638,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 815.6176045735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9871.52\n  High: \u20b9913.10\n  Low: \u20b9839.96\n  Total Volume: 85,415,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 871.5150634765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9903.04\n  High: \u20b9952.18\n  Low: \u20b9843.11\n  Total Volume: 94,110,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 903.0382486979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9993.94\n  High: \u20b91021.72\n  Low: \u20b9958.64\n  Total Volume: 68,629,109",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 993.9373026529948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9977.26\n  High: \u20b91005.70\n  Low: \u20b9952.62\n  Total Volume: 72,084,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 977.260673014323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9982.32\n  High: \u20b91021.48\n  Low: \u20b9936.09\n  Total Volume: 67,962,639",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 982.318369547526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9957.65\n  High: \u20b9994.90\n  Low: \u20b9931.00\n  Total Volume: 60,161,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 957.6471313476562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9941.06\n  High: \u20b9968.23\n  Low: \u20b9906.00\n  Total Volume: 82,397,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 941.0556783040364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9996.00\n  High: \u20b91055.62\n  Low: \u20b9962.85\n  Total Volume: 80,209,373",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 996.0049255371093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91103.54\n  High: \u20b91139.93\n  Low: \u20b91044.27\n  Total Volume: 71,889,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1103.5393025716146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91111.92\n  High: \u20b91137.82\n  Low: \u20b91088.96\n  Total Volume: 60,919,969",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1111.9163370768229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91133.26\n  High: \u20b91182.45\n  Low: \u20b91069.03\n  Total Volume: 52,624,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1133.2621297200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91228.26\n  High: \u20b91300.19\n  Low: \u20b91169.93\n  Total Volume: 61,362,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1228.2560221354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91409.80\n  High: \u20b91538.76\n  Low: \u20b91275.64\n  Total Volume: 76,185,804",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1409.8031290690103,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91566.06\n  High: \u20b91609.07\n  Low: \u20b91529.03\n  Total Volume: 72,236,117",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1566.0564127604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91501.60\n  High: \u20b91584.19\n  Low: \u20b91447.89\n  Total Volume: 92,432,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1501.5996826171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91485.58\n  High: \u20b91565.77\n  Low: \u20b91412.14\n  Total Volume: 73,949,522",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1485.5838134765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91667.03\n  High: \u20b91750.01\n  Low: \u20b91554.14\n  Total Volume: 65,307,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1667.0308959960937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91832.80\n  High: \u20b91930.67\n  Low: \u20b91756.05\n  Total Volume: 61,174,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1832.8029337565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91837.76\n  High: \u20b91912.99\n  Low: \u20b91731.58\n  Total Volume: 52,512,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1837.756681315104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91792.68\n  High: \u20b91872.46\n  Low: \u20b91718.20\n  Total Volume: 59,472,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1792.682596842448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91762.69\n  High: \u20b91860.62\n  Low: \u20b91689.72\n  Total Volume: 59,782,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1762.6869262695313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91672.50\n  High: \u20b91778.94\n  Low: \u20b91561.36\n  Total Volume: 63,582,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1672.4977010091145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91741.93\n  High: \u20b91835.56\n  Low: \u20b91646.78\n  Total Volume: 92,159,867",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1741.9324666341147,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91677.42\n  High: \u20b91729.21\n  Low: \u20b91642.19\n  Total Volume: 77,078,291",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1677.4248209635416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91676.31\n  High: \u20b91733.80\n  Low: \u20b91595.20\n  Total Volume: 67,659,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1676.312638346354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91612.24\n  High: \u20b91656.70\n  Low: \u20b91563.30\n  Total Volume: 73,476,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1612.2366577148437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91661.64\n  High: \u20b91715.90\n  Low: \u20b91586.70\n  Total Volume: 66,763,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1661.6366617838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91777.10\n  High: \u20b91831.60\n  Low: \u20b91691.40\n  Total Volume: 57,546,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1777.100008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SUN_PHARMA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91701.34\n  High: \u20b91782.60\n  Low: \u20b91589.30\n  Total Volume: 66,207,841",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SUN_PHARMA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1701.3428519112724,
+      "data_type": "market_data"
+    }
+  }
+]

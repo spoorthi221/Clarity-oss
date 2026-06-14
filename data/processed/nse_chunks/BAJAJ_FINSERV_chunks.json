@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.63\n  High: \u20b9199.06\n  Low: \u20b9168.83\n  Total Volume: 16,141,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 185.6310796101888,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.93\n  High: \u20b9174.00\n  Low: \u20b9159.25\n  Total Volume: 18,645,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 165.93200225830077,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.96\n  High: \u20b9194.03\n  Low: \u20b9174.21\n  Total Volume: 19,539,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 183.962646484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.13\n  High: \u20b9228.93\n  Low: \u20b9175.55\n  Total Volume: 44,609,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 191.13251037597655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9253.13\n  High: \u20b9281.79\n  Low: \u20b9229.72\n  Total Volume: 65,853,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 253.1293924967448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.25\n  High: \u20b9328.20\n  Low: \u20b9267.21\n  Total Volume: 48,630,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 293.2466094970703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9319.97\n  High: \u20b9344.56\n  Low: \u20b9301.02\n  Total Volume: 63,842,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 319.96547037760416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9285.64\n  High: \u20b9302.00\n  Low: \u20b9254.03\n  Total Volume: 105,991,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 285.63594614664714,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9309.47\n  High: \u20b9370.77\n  Low: \u20b9273.30\n  Total Volume: 32,361,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 309.4705841064453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9380.22\n  High: \u20b9413.26\n  Low: \u20b9356.33\n  Total Volume: 30,315,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 380.2200622558594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9432.67\n  High: \u20b9459.42\n  Low: \u20b9402.93\n  Total Volume: 29,584,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 432.66692708333335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.80\n  High: \u20b9455.00\n  Low: \u20b9393.88\n  Total Volume: 43,123,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 420.79998881022135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.94\n  High: \u20b9504.99\n  Low: \u20b9402.06\n  Total Volume: 53,833,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 443.94378051757815,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9539.08\n  High: \u20b9571.37\n  Low: \u20b9497.49\n  Total Volume: 58,610,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 539.0841908772786,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.55\n  High: \u20b9563.19\n  Low: \u20b9496.50\n  Total Volume: 53,192,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 524.5480590820313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.30\n  High: \u20b9528.75\n  Low: \u20b9488.59\n  Total Volume: 36,216,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 506.3031494140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9513.05\n  High: \u20b9540.96\n  Low: \u20b9490.58\n  Total Volume: 38,512,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 513.0541615804036,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9498.70\n  High: \u20b9521.75\n  Low: \u20b9479.59\n  Total Volume: 46,060,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 498.6972330729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9525.56\n  High: \u20b9554.23\n  Low: \u20b9494.65\n  Total Volume: 49,889,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 525.5600789388021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9561.85\n  High: \u20b9605.09\n  Low: \u20b9522.00\n  Total Volume: 48,091,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 561.8464213053386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9605.58\n  High: \u20b9634.58\n  Low: \u20b9575.85\n  Total Volume: 48,800,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 605.5837117513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9694.54\n  High: \u20b9709.43\n  Low: \u20b9663.21\n  Total Volume: 64,653,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 694.5378723144531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.50\n  High: \u20b9668.87\n  Low: \u20b9535.88\n  Total Volume: 83,942,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 601.5001444498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9560.49\n  High: \u20b9605.12\n  Low: \u20b9515.16\n  Total Volume: 75,040,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 560.4932434082032,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.08\n  High: \u20b9650.15\n  Low: \u20b9564.98\n  Total Volume: 57,156,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 624.0817464192709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9618.66\n  High: \u20b9647.28\n  Low: \u20b9586.67\n  Total Volume: 68,368,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 618.6644287109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.78\n  High: \u20b9755.52\n  Low: \u20b9642.04\n  Total Volume: 64,436,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 703.7791849772135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9776.03\n  High: \u20b9832.20\n  Low: \u20b9732.28\n  Total Volume: 68,828,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 776.0275146484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9817.39\n  High: \u20b9851.08\n  Low: \u20b9756.93\n  Total Volume: 70,363,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 817.3898620605469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.46\n  High: \u20b9783.25\n  Low: \u20b9674.84\n  Total Volume: 139,731,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 717.4558573404948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9777.69\n  High: \u20b9852.64\n  Low: \u20b9698.14\n  Total Volume: 106,599,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 777.6874755859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9866.77\n  High: \u20b9921.42\n  Low: \u20b9794.98\n  Total Volume: 95,658,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 866.7742655436198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9919.83\n  High: \u20b9947.89\n  Low: \u20b9882.83\n  Total Volume: 53,563,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 919.8339050292968,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9957.24\n  High: \u20b9986.65\n  Low: \u20b9906.07\n  Total Volume: 68,309,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 957.2415344238282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9656.41\n  High: \u20b9938.16\n  Low: \u20b9448.13\n  Total Volume: 207,773,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 656.4101806640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9463.51\n  High: \u20b9509.29\n  Low: \u20b9408.81\n  Total Volume: 308,620,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 463.5140452067057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9564.18\n  High: \u20b9657.48\n  Low: \u20b9439.50\n  Total Volume: 485,715,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 564.1832244873046,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.19\n  High: \u20b9660.53\n  Low: \u20b9608.95\n  Total Volume: 234,100,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 630.1923970540364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9610.17\n  High: \u20b9654.97\n  Low: \u20b9541.35\n  Total Volume: 179,036,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 610.1744201660156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.49\n  High: \u20b9724.48\n  Low: \u20b9556.10\n  Total Volume: 265,838,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 601.488134765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9875.72\n  High: \u20b9927.61\n  Low: \u20b9731.91\n  Total Volume: 340,502,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 875.7153625488281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9912.01\n  High: \u20b91020.50\n  Low: \u20b9833.58\n  Total Volume: 233,969,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 912.0070414225261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9987.41\n  High: \u20b91051.40\n  Low: \u20b9903.72\n  Total Volume: 124,381,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 987.405594889323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91016.88\n  High: \u20b91130.66\n  Low: \u20b9914.26\n  Total Volume: 158,646,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1016.8762593587239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91171.15\n  High: \u20b91230.56\n  Low: \u20b91094.69\n  Total Volume: 102,185,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1171.1510213216145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91301.46\n  High: \u20b91456.98\n  Low: \u20b91172.41\n  Total Volume: 92,304,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1301.4594767252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91595.99\n  High: \u20b91755.20\n  Low: \u20b91400.84\n  Total Volume: 105,584,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1595.9901977539062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91796.40\n  High: \u20b91903.83\n  Low: \u20b91714.34\n  Total Volume: 97,395,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1796.4038004557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91745.44\n  High: \u20b91828.94\n  Low: \u20b91617.17\n  Total Volume: 72,840,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1745.4356201171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91677.06\n  High: \u20b91833.38\n  Low: \u20b91516.83\n  Total Volume: 88,245,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1677.060986328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91579.99\n  High: \u20b91667.25\n  Low: \u20b91434.44\n  Total Volume: 97,669,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1579.985127766927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91614.96\n  High: \u20b91716.19\n  Low: \u20b91479.67\n  Total Volume: 76,566,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1614.9577718098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91286.46\n  High: \u20b91492.75\n  Low: \u20b91136.32\n  Total Volume: 94,295,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1286.460831705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91177.84\n  High: \u20b91273.33\n  Low: \u20b91091.38\n  Total Volume: 93,126,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1177.8445475260417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91591.57\n  High: \u20b91737.78\n  Low: \u20b91328.52\n  Total Volume: 159,117,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1591.5711018880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91712.17\n  High: \u20b91802.38\n  Low: \u20b91633.21\n  Total Volume: 79,806,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1712.1707682291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91674.01\n  High: \u20b91797.74\n  Low: \u20b91623.83\n  Total Volume: 59,093,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1674.0129028320312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91520.18\n  High: \u20b91620.38\n  Low: \u20b91370.64\n  Total Volume: 67,528,203",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1520.184444173177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91355.44\n  High: \u20b91425.85\n  Low: \u20b91266.22\n  Total Volume: 56,705,155",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1355.4406087239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91300.35\n  High: \u20b91378.53\n  Low: \u20b91221.14\n  Total Volume: 54,251,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1300.3463053385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91395.10\n  High: \u20b91463.44\n  Low: \u20b91315.73\n  Total Volume: 46,728,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1395.1003336588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91528.52\n  High: \u20b91627.68\n  Low: \u20b91454.86\n  Total Volume: 42,311,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1528.5241658528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91541.37\n  High: \u20b91655.65\n  Low: \u20b91458.52\n  Total Volume: 48,940,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1541.3677775065105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91547.52\n  High: \u20b91634.72\n  Low: \u20b91487.24\n  Total Volume: 46,821,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1547.5225626627605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91598.60\n  High: \u20b91655.80\n  Low: \u20b91534.43\n  Total Volume: 40,483,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1598.600447591146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91687.96\n  High: \u20b91731.21\n  Low: \u20b91643.46\n  Total Volume: 36,335,877",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1687.9605061848958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91604.24\n  High: \u20b91669.98\n  Low: \u20b91555.51\n  Total Volume: 43,253,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1604.2441284179688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91606.90\n  High: \u20b91708.49\n  Low: \u20b91548.77\n  Total Volume: 41,956,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1606.9028279622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91609.01\n  High: \u20b91702.20\n  Low: \u20b91562.85\n  Total Volume: 39,738,501",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1609.0104614257812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91571.79\n  High: \u20b91602.57\n  Low: \u20b91475.65\n  Total Volume: 55,432,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1571.7943237304687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91592.99\n  High: \u20b91650.85\n  Low: \u20b91528.41\n  Total Volume: 53,985,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1592.9888793945313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91857.75\n  High: \u20b92009.72\n  Low: \u20b91639.10\n  Total Volume: 77,010,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1857.7532267252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91765.02\n  High: \u20b91878.38\n  Low: \u20b91615.21\n  Total Volume: 35,861,727",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1765.0200520833334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91608.30\n  High: \u20b91685.68\n  Low: \u20b91558.54\n  Total Volume: 44,653,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1608.2964396158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91732.49\n  High: \u20b91812.37\n  Low: \u20b91670.84\n  Total Volume: 59,212,743",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1732.4892415364584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91862.47\n  High: \u20b92004.77\n  Low: \u20b91787.83\n  Total Volume: 65,658,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1862.4742716471353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91997.17\n  High: \u20b92103.97\n  Low: \u20b91851.75\n  Total Volume: 61,654,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1997.1736165364584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92009.12\n  High: \u20b92052.60\n  Low: \u20b91943.05\n  Total Volume: 54,399,355",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2009.124491373698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92001.14\n  High: \u20b92060.50\n  Low: \u20b91914.00\n  Total Volume: 38,287,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2001.1433390299478,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91989.18\n  High: \u20b92081.50\n  Low: \u20b91908.00\n  Total Volume: 32,920,653",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1989.176668294271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92071.36\n  High: \u20b92176.60\n  Low: \u20b92000.90\n  Total Volume: 25,551,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2071.360001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92062.49\n  High: \u20b92118.30\n  Low: \u20b91989.40\n  Total Volume: 32,572,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2062.4866739908853,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINSERV\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92005.87\n  High: \u20b92049.80\n  Low: \u20b91917.70\n  Total Volume: 36,588,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BAJAJ_FINSERV",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 2005.8678588867188,
+      "data_type": "market_data"
+    }
+  }
+]

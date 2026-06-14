@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.71\n  High: \u20b9207.87\n  Low: \u20b9177.23\n  Total Volume: 8,249,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 192.70711263020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.21\n  High: \u20b9199.93\n  Low: \u20b9182.36\n  Total Volume: 7,139,774",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 192.21294352213542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.06\n  High: \u20b9196.08\n  Low: \u20b9173.02\n  Total Volume: 16,203,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 185.0557876586914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.70\n  High: \u20b9201.96\n  Low: \u20b9183.26\n  Total Volume: 4,954,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 192.70375417073566,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.13\n  High: \u20b9215.09\n  Low: \u20b9198.65\n  Total Volume: 10,136,392",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 207.134641011556,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.72\n  High: \u20b9247.64\n  Low: \u20b9202.06\n  Total Volume: 10,846,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 228.72459106445314,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9260.20\n  High: \u20b9289.37\n  Low: \u20b9230.30\n  Total Volume: 11,921,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 260.19715118408203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9278.70\n  High: \u20b9313.22\n  Low: \u20b9255.83\n  Total Volume: 13,561,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 278.6997599283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.92\n  High: \u20b9300.23\n  Low: \u20b9258.23\n  Total Volume: 7,819,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 281.92372639973956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.72\n  High: \u20b9265.76\n  Low: \u20b9234.87\n  Total Volume: 11,215,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 250.72361704508464,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9257.21\n  High: \u20b9271.42\n  Low: \u20b9231.29\n  Total Volume: 7,048,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 257.2126942952474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.19\n  High: \u20b9243.79\n  Low: \u20b9219.04\n  Total Volume: 10,265,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 231.19298095703124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.86\n  High: \u20b9246.40\n  Low: \u20b9225.49\n  Total Volume: 8,292,504",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 234.86118876139324,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9226.34\n  High: \u20b9239.01\n  Low: \u20b9216.64\n  Total Volume: 5,137,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 226.3382146199544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.42\n  High: \u20b9252.92\n  Low: \u20b9234.78\n  Total Volume: 5,754,884",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 244.41986541748048,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9258.80\n  High: \u20b9277.46\n  Low: \u20b9245.22\n  Total Volume: 9,947,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 258.8033772786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.58\n  High: \u20b9325.63\n  Low: \u20b9264.25\n  Total Volume: 13,169,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 282.58482869466144,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.76\n  High: \u20b9312.64\n  Low: \u20b9283.42\n  Total Volume: 5,610,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 293.7633911132813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.70\n  High: \u20b9336.10\n  Low: \u20b9269.20\n  Total Volume: 7,847,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 296.70111694335935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9304.01\n  High: \u20b9318.95\n  Low: \u20b9289.58\n  Total Volume: 14,439,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 304.014931233724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9294.61\n  High: \u20b9302.35\n  Low: \u20b9286.19\n  Total Volume: 3,968,606",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 294.6103139241537,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9292.49\n  High: \u20b9297.53\n  Low: \u20b9282.78\n  Total Volume: 5,094,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 292.4923624674479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9300.25\n  High: \u20b9318.29\n  Low: \u20b9284.39\n  Total Volume: 7,347,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 300.2512196858724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.86\n  High: \u20b9296.31\n  Low: \u20b9267.78\n  Total Volume: 3,391,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 283.8619415283203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.79\n  High: \u20b9285.38\n  Low: \u20b9260.33\n  Total Volume: 4,764,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 273.78582967122395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9290.71\n  High: \u20b9304.76\n  Low: \u20b9277.45\n  Total Volume: 7,404,038",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 290.70961201985676,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9288.65\n  High: \u20b9296.98\n  Low: \u20b9279.06\n  Total Volume: 5,847,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 288.6534047444662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.06\n  High: \u20b9340.38\n  Low: \u20b9287.81\n  Total Volume: 13,821,676",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 306.0571563720703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9323.68\n  High: \u20b9349.00\n  Low: \u20b9309.64\n  Total Volume: 8,274,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 323.6834381103516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.92\n  High: \u20b9324.43\n  Low: \u20b9296.83\n  Total Volume: 4,650,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 306.9166778564453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9311.97\n  High: \u20b9326.02\n  Low: \u20b9302.84\n  Total Volume: 3,208,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 311.96559651692706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9323.73\n  High: \u20b9329.89\n  Low: \u20b9309.09\n  Total Volume: 4,763,937",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 323.73317464192706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9308.70\n  High: \u20b9334.06\n  Low: \u20b9294.00\n  Total Volume: 5,348,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 308.6989461263021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9307.69\n  High: \u20b9313.56\n  Low: \u20b9302.44\n  Total Volume: 7,424,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 307.69280395507815,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9263.41\n  High: \u20b9304.72\n  Low: \u20b9221.12\n  Total Volume: 9,235,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 263.40926564534504,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9319.89\n  High: \u20b9357.05\n  Low: \u20b9276.97\n  Total Volume: 13,644,325",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 319.89063924153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9387.58\n  High: \u20b9435.39\n  Low: \u20b9354.57\n  Total Volume: 16,918,091",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 387.5785827636719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9455.23\n  High: \u20b9493.18\n  Low: \u20b9400.64\n  Total Volume: 24,011,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 455.2317789713542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9511.85\n  High: \u20b9584.42\n  Low: \u20b9448.59\n  Total Volume: 38,229,547",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 511.853798421224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9546.49\n  High: \u20b9570.37\n  Low: \u20b9525.20\n  Total Volume: 18,342,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 546.4912760416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9585.15\n  High: \u20b9613.52\n  Low: \u20b9559.30\n  Total Volume: 20,113,513",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 585.1500040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9594.03\n  High: \u20b9635.06\n  Low: \u20b9557.66\n  Total Volume: 15,208,148",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 594.0315409342448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9546.89\n  High: \u20b9587.70\n  Low: \u20b9497.15\n  Total Volume: 13,388,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 546.8917510986328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9569.55\n  High: \u20b9604.28\n  Low: \u20b9530.61\n  Total Volume: 16,264,054",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 569.548183186849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.07\n  High: \u20b9599.52\n  Low: \u20b9562.43\n  Total Volume: 10,500,555",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 579.0651611328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9605.34\n  High: \u20b9665.25\n  Low: \u20b9576.43\n  Total Volume: 20,695,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 605.3440246582031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9625.90\n  High: \u20b9664.05\n  Low: \u20b9587.90\n  Total Volume: 20,767,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 625.900439453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.19\n  High: \u20b9657.70\n  Low: \u20b9535.72\n  Total Volume: 19,642,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 596.1861531575521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9581.97\n  High: \u20b9618.58\n  Low: \u20b9539.69\n  Total Volume: 23,363,233",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 581.974365234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9600.17\n  High: \u20b9628.91\n  Low: \u20b9550.86\n  Total Volume: 16,670,904",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 600.1710042317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9558.82\n  High: \u20b9593.71\n  Low: \u20b9526.24\n  Total Volume: 11,277,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 558.8231506347656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9608.64\n  High: \u20b9658.89\n  Low: \u20b9568.09\n  Total Volume: 17,256,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 608.6371765136719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9548.62\n  High: \u20b9615.75\n  Low: \u20b9522.91\n  Total Volume: 8,010,047",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 548.6227213541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9566.19\n  High: \u20b9620.83\n  Low: \u20b9532.25\n  Total Volume: 15,150,809",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 566.1875752766927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9580.12\n  High: \u20b9610.83\n  Low: \u20b9554.78\n  Total Volume: 21,840,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 580.1176086425781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9559.76\n  High: \u20b9586.11\n  Low: \u20b9535.33\n  Total Volume: 17,502,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 559.7632385253906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9607.84\n  High: \u20b9639.97\n  Low: \u20b9571.99\n  Total Volume: 14,443,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 607.8375447591146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9585.77\n  High: \u20b9617.49\n  Low: \u20b9570.45\n  Total Volume: 10,782,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 585.7706807454427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.17\n  High: \u20b9609.04\n  Low: \u20b9548.02\n  Total Volume: 20,139,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 571.173817952474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9585.87\n  High: \u20b9618.19\n  Low: \u20b9571.84\n  Total Volume: 12,448,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 585.873465983073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9683.51\n  High: \u20b9722.68\n  Low: \u20b9613.22\n  Total Volume: 24,699,939",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 683.5140686035156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9742.32\n  High: \u20b9777.57\n  Low: \u20b9716.66\n  Total Volume: 13,945,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 742.3188802083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9793.67\n  High: \u20b9834.41\n  Low: \u20b9759.49\n  Total Volume: 22,157,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 793.6690816243489,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9795.92\n  High: \u20b9840.44\n  Low: \u20b9765.67\n  Total Volume: 23,817,199",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 795.9240844726562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.05\n  High: \u20b9793.32\n  Low: \u20b9677.54\n  Total Volume: 29,538,797",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 717.0491760253906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9713.59\n  High: \u20b9749.43\n  Low: \u20b9680.08\n  Total Volume: 33,018,288",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 713.5869812011719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9729.09\n  High: \u20b9767.01\n  Low: \u20b9678.59\n  Total Volume: 33,335,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 729.0929504394531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9700.68\n  High: \u20b9741.76\n  Low: \u20b9667.98\n  Total Volume: 20,993,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 700.6813985188802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9688.77\n  High: \u20b9746.29\n  Low: \u20b9649.60\n  Total Volume: 31,749,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 688.7654744466146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.97\n  High: \u20b9730.53\n  Low: \u20b9659.66\n  Total Volume: 25,539,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 699.9702962239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9794.79\n  High: \u20b9848.70\n  Low: \u20b9734.53\n  Total Volume: 31,078,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 794.7900410970052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9885.82\n  High: \u20b9936.38\n  Low: \u20b9824.70\n  Total Volume: 30,389,614",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 885.8168192545573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9871.50\n  High: \u20b9911.73\n  Low: \u20b9835.23\n  Total Volume: 21,811,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 871.4962646484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9880.08\n  High: \u20b9945.97\n  Low: \u20b9840.97\n  Total Volume: 25,423,173",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 880.0796162923177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9798.55\n  High: \u20b9876.10\n  Low: \u20b9720.75\n  Total Volume: 23,444,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 798.5510803222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9690.66\n  High: \u20b9718.81\n  Low: \u20b9650.29\n  Total Volume: 22,167,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 690.65537109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.04\n  High: \u20b9747.70\n  Low: \u20b9609.52\n  Total Volume: 56,283,996",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 673.0395446777344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9644.90\n  High: \u20b9661.87\n  Low: \u20b9626.04\n  Total Volume: 23,891,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 644.9024434407552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9665.44\n  High: \u20b9722.05\n  Low: \u20b9626.15\n  Total Volume: 38,122,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 665.4383321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9655.07\n  High: \u20b9683.05\n  Low: \u20b9625.90\n  Total Volume: 19,177,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 655.0716715494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9639.99\n  High: \u20b9661.25\n  Low: \u20b9609.45\n  Total Volume: 17,535,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 639.9850016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9642.35\n  High: \u20b9663.85\n  Low: \u20b9616.30\n  Total Volume: 18,878,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 642.3499938964844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SYNGENE_INTERNATIONAL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9618.83\n  High: \u20b9659.00\n  Low: \u20b9472.70\n  Total Volume: 26,407,807",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SYNGENE_INTERNATIONAL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 618.8303593226841,
+      "data_type": "market_data"
+    }
+  }
+]

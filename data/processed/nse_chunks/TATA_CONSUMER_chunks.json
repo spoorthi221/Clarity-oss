@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.48\n  High: \u20b9132.71\n  Low: \u20b991.83\n  Total Volume: 41,430,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 112.48110885620117,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.53\n  High: \u20b9109.63\n  Low: \u20b992.63\n  Total Volume: 52,000,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 101.52687199910481,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.99\n  High: \u20b9109.50\n  Low: \u20b9104.09\n  Total Volume: 29,882,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 106.98684565226237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.01\n  High: \u20b9116.03\n  Low: \u20b9104.94\n  Total Volume: 48,678,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 110.01055399576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9121.33\n  High: \u20b9130.23\n  Low: \u20b9116.25\n  Total Volume: 69,243,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 121.33192596435546,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.02\n  High: \u20b9131.41\n  Low: \u20b9123.00\n  Total Volume: 56,935,497",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 127.01527353922526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.02\n  High: \u20b9140.55\n  Low: \u20b9107.87\n  Total Volume: 109,427,089",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 129.01987050374348,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.98\n  High: \u20b9113.14\n  Low: \u20b9104.64\n  Total Volume: 45,061,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 109.97545852661133,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.48\n  High: \u20b9129.78\n  Low: \u20b9108.73\n  Total Volume: 41,325,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 116.4816785176595,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.27\n  High: \u20b9137.82\n  Low: \u20b9124.64\n  Total Volume: 57,774,707",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 129.27139180501302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.14\n  High: \u20b9143.37\n  Low: \u20b9134.69\n  Total Volume: 58,671,556",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 138.13827565511068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.25\n  High: \u20b9144.64\n  Low: \u20b9128.82\n  Total Volume: 55,606,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 138.25342864990233,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9150.27\n  High: \u20b9163.39\n  Low: \u20b9133.96\n  Total Volume: 118,657,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 150.27309926350912,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.49\n  High: \u20b9198.51\n  Low: \u20b9146.04\n  Total Volume: 194,973,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 178.48857981363932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.89\n  High: \u20b9212.45\n  Low: \u20b9184.09\n  Total Volume: 122,719,389",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 195.88866526285807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9245.52\n  High: \u20b9279.29\n  Low: \u20b9210.16\n  Total Volume: 210,596,773",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 245.52353057861328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9287.67\n  High: \u20b9304.94\n  Low: \u20b9266.14\n  Total Volume: 125,364,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 287.66783752441404,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9259.93\n  High: \u20b9284.82\n  Low: \u20b9245.40\n  Total Volume: 123,304,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 259.9258021036784,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9256.29\n  High: \u20b9270.63\n  Low: \u20b9241.43\n  Total Volume: 87,872,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 256.2889638264974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9251.15\n  High: \u20b9278.54\n  Low: \u20b9225.70\n  Total Volume: 107,715,033",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 251.1543167114258,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.42\n  High: \u20b9265.51\n  Low: \u20b9220.25\n  Total Volume: 86,655,293",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 249.41889343261718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9225.01\n  High: \u20b9233.29\n  Low: \u20b9218.26\n  Total Volume: 87,493,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 225.00760650634766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9214.95\n  High: \u20b9223.55\n  Low: \u20b9197.66\n  Total Volume: 88,009,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 214.9495646158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.08\n  High: \u20b9214.77\n  Low: \u20b9197.95\n  Total Volume: 55,933,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 206.0836161295573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.24\n  High: \u20b9208.63\n  Low: \u20b9187.27\n  Total Volume: 57,781,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 201.2380574544271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.12\n  High: \u20b9206.12\n  Low: \u20b9169.84\n  Total Volume: 52,699,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 186.11713104248048,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.12\n  High: \u20b9204.70\n  Low: \u20b9182.55\n  Total Volume: 62,893,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 193.12170003255207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.35\n  High: \u20b9233.95\n  Low: \u20b9187.55\n  Total Volume: 131,821,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 206.34515228271485,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.58\n  High: \u20b9261.51\n  Low: \u20b9234.29\n  Total Volume: 86,592,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 247.57827504475912,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.90\n  High: \u20b9267.48\n  Low: \u20b9237.68\n  Total Volume: 62,803,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 249.8991694132487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9256.69\n  High: \u20b9269.29\n  Low: \u20b9243.03\n  Total Volume: 80,525,944",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 256.68676300048827,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.58\n  High: \u20b9308.64\n  Low: \u20b9266.33\n  Total Volume: 115,945,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 283.57923990885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.50\n  High: \u20b9337.10\n  Low: \u20b9298.09\n  Total Volume: 94,005,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 305.5020050048828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.14\n  High: \u20b9379.08\n  Low: \u20b9352.43\n  Total Volume: 240,359,250",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 368.14076029459636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9289.60\n  High: \u20b9349.23\n  Low: \u20b9216.33\n  Total Volume: 129,258,882",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 289.60433603922525,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.85\n  High: \u20b9355.25\n  Low: \u20b9298.37\n  Total Volume: 142,887,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 329.8523234049479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.63\n  High: \u20b9416.90\n  Low: \u20b9346.56\n  Total Volume: 158,632,448",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 368.63001302083336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.40\n  High: \u20b9528.40\n  Low: \u20b9389.05\n  Total Volume: 169,459,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 443.40093587239585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9513.83\n  High: \u20b9556.54\n  Low: \u20b9470.10\n  Total Volume: 138,448,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 513.8257212320964,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9471.09\n  High: \u20b9493.77\n  Low: \u20b9447.64\n  Total Volume: 137,163,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 471.08534444173176,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.60\n  High: \u20b9582.32\n  Low: \u20b9495.26\n  Total Volume: 125,842,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 534.6026550292969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.97\n  High: \u20b9605.13\n  Low: \u20b9538.55\n  Total Volume: 122,972,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 571.9748250325521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9595.78\n  High: \u20b9612.73\n  Low: \u20b9572.32\n  Total Volume: 118,681,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 595.7837992350261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9632.93\n  High: \u20b9654.29\n  Low: \u20b9604.45\n  Total Volume: 138,790,306",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 632.9330993652344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9665.64\n  High: \u20b9733.26\n  Low: \u20b9615.80\n  Total Volume: 83,256,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 665.6384806315104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.69\n  High: \u20b9756.00\n  Low: \u20b9726.82\n  Total Volume: 63,654,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 739.6904642740885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9817.28\n  High: \u20b9853.48\n  Low: \u20b9740.03\n  Total Volume: 65,153,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 817.2799214680989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9796.39\n  High: \u20b9826.43\n  Low: \u20b9763.35\n  Total Volume: 65,831,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 796.3937479654948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9767.20\n  High: \u20b9824.88\n  Low: \u20b9702.78\n  Total Volume: 46,338,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 767.2011494954427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.58\n  High: \u20b9740.27\n  Low: \u20b9669.01\n  Total Volume: 67,992,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 703.5814900716146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9686.16\n  High: \u20b9724.31\n  Low: \u20b9638.44\n  Total Volume: 76,519,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 686.1559122721354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9762.67\n  High: \u20b9797.02\n  Low: \u20b9709.55\n  Total Volume: 62,109,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 762.6665547688802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9726.05\n  High: \u20b9797.65\n  Low: \u20b9691.94\n  Total Volume: 54,288,581",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 726.0455932617188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9731.32\n  High: \u20b9798.04\n  Low: \u20b9688.87\n  Total Volume: 38,948,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 731.3199625651042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9783.60\n  High: \u20b9817.65\n  Low: \u20b9744.55\n  Total Volume: 71,129,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 783.6029622395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9769.34\n  High: \u20b9827.98\n  Low: \u20b9724.22\n  Total Volume: 50,090,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 769.3416015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9760.50\n  High: \u20b9797.80\n  Low: \u20b9742.50\n  Total Volume: 45,884,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 760.4961161295573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9761.90\n  High: \u20b9795.27\n  Low: \u20b9728.75\n  Total Volume: 31,200,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 761.895576985677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9710.47\n  High: \u20b9731.92\n  Low: \u20b9692.72\n  Total Volume: 31,267,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 710.4675496419271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9690.41\n  High: \u20b9712.42\n  Low: \u20b9670.53\n  Total Volume: 32,478,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 690.4050964355469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9755.12\n  High: \u20b9787.35\n  Low: \u20b9683.06\n  Total Volume: 38,277,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 755.1205912272136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9826.49\n  High: \u20b9852.76\n  Low: \u20b9780.89\n  Total Volume: 54,873,317",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 826.492441813151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9838.20\n  High: \u20b9861.53\n  Low: \u20b9820.77\n  Total Volume: 36,562,671",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 838.1977294921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9857.43\n  High: \u20b9887.85\n  Low: \u20b9822.54\n  Total Volume: 42,246,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 857.4266581217448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9896.96\n  High: \u20b9919.79\n  Low: \u20b9867.89\n  Total Volume: 46,482,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 896.962392171224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9986.39\n  High: \u20b91109.62\n  Low: \u20b9918.66\n  Total Volume: 50,275,157",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 986.3917928059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91127.19\n  High: \u20b91149.69\n  Low: \u20b91098.18\n  Total Volume: 48,880,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1127.19365234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91144.85\n  High: \u20b91243.69\n  Low: \u20b91071.52\n  Total Volume: 62,442,157",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1144.846875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91096.18\n  High: \u20b91156.74\n  Low: \u20b91053.77\n  Total Volume: 66,315,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1096.1845621744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91101.42\n  High: \u20b91142.33\n  Low: \u20b91052.45\n  Total Volume: 56,464,286",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1101.4169392903646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91176.44\n  High: \u20b91232.34\n  Low: \u20b91123.08\n  Total Volume: 49,334,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1176.4360677083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91190.90\n  High: \u20b91213.75\n  Low: \u20b91122.08\n  Total Volume: 52,622,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1190.9020833333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91020.12\n  High: \u20b91110.82\n  Low: \u20b9918.19\n  Total Volume: 50,560,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1020.1227945963542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9923.24\n  High: \u20b9967.28\n  Low: \u20b9882.91\n  Total Volume: 45,469,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 923.2391642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9974.39\n  High: \u20b91061.98\n  Low: \u20b9922.81\n  Total Volume: 55,618,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 974.3867533365885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9971.76\n  High: \u20b91022.17\n  Low: \u20b9933.53\n  Total Volume: 49,648,054",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 971.7562561035156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91106.59\n  High: \u20b91160.30\n  Low: \u20b9984.95\n  Total Volume: 58,461,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1106.586952718099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91112.92\n  High: \u20b91159.41\n  Low: \u20b91065.20\n  Total Volume: 32,399,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1112.917724609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91081.39\n  High: \u20b91124.30\n  Low: \u20b91052.80\n  Total Volume: 34,031,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1081.3933512369792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91086.59\n  High: \u20b91136.30\n  Low: \u20b91046.80\n  Total Volume: 31,044,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1086.5866739908854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91148.02\n  High: \u20b91197.50\n  Low: \u20b91114.20\n  Total Volume: 38,439,289",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1148.0233357747395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91162.39\n  High: \u20b91186.00\n  Low: \u20b91140.00\n  Total Volume: 39,478,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1162.3933349609374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_CONSUMER\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91178.32\n  High: \u20b91212.60\n  Low: \u20b91107.20\n  Total Volume: 35,471,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_CONSUMER",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1178.3214242117745,
+      "data_type": "market_data"
+    }
+  }
+]

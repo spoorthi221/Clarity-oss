@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.03\n  High: \u20b9284.82\n  Low: \u20b9251.84\n  Total Volume: 48,876,230",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 271.03074442545574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9270.31\n  High: \u20b9299.79\n  Low: \u20b9252.68\n  Total Volume: 34,976,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 270.3124008178711,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9317.34\n  High: \u20b9341.44\n  Low: \u20b9294.33\n  Total Volume: 58,700,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 317.3401631673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9338.80\n  High: \u20b9351.57\n  Low: \u20b9330.62\n  Total Volume: 61,873,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 338.80230407714845,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9355.05\n  High: \u20b9389.77\n  Low: \u20b9335.30\n  Total Volume: 50,498,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 355.04767354329425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.59\n  High: \u20b9406.19\n  Low: \u20b9375.00\n  Total Volume: 32,889,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 389.5937856038411,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.35\n  High: \u20b9425.52\n  Low: \u20b9333.75\n  Total Volume: 50,287,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 389.35230305989586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9310.83\n  High: \u20b9331.49\n  Low: \u20b9292.96\n  Total Volume: 37,400,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 310.8270568847656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.17\n  High: \u20b9412.26\n  Low: \u20b9301.20\n  Total Volume: 53,006,737",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 360.1719095865885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.36\n  High: \u20b9426.65\n  Low: \u20b9378.81\n  Total Volume: 46,477,207",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 402.36041564941405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9448.86\n  High: \u20b9464.42\n  Low: \u20b9419.97\n  Total Volume: 28,312,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 448.8562072753906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9460.17\n  High: \u20b9487.43\n  Low: \u20b9414.61\n  Total Volume: 40,343,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 460.17400817871095,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.59\n  High: \u20b9455.91\n  Low: \u20b9426.01\n  Total Volume: 34,514,085",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 443.59226989746094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9460.81\n  High: \u20b9480.36\n  Low: \u20b9434.64\n  Total Volume: 32,058,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 460.8093760172526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.58\n  High: \u20b9519.64\n  Low: \u20b9447.34\n  Total Volume: 53,182,502",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 482.581504313151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9484.41\n  High: \u20b9517.70\n  Low: \u20b9466.00\n  Total Volume: 41,019,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 484.41046142578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9525.85\n  High: \u20b9553.57\n  Low: \u20b9507.13\n  Total Volume: 34,963,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 525.8540944417317,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.98\n  High: \u20b9550.15\n  Low: \u20b9469.27\n  Total Volume: 39,906,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 487.9751820882162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.83\n  High: \u20b9522.96\n  Low: \u20b9462.31\n  Total Volume: 37,160,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 494.82664184570314,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9514.22\n  High: \u20b9533.57\n  Low: \u20b9495.85\n  Total Volume: 39,779,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 514.2217814127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9522.01\n  High: \u20b9547.93\n  Low: \u20b9495.52\n  Total Volume: 31,712,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 522.005448404948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9636.22\n  High: \u20b9692.37\n  Low: \u20b9535.00\n  Total Volume: 55,820,959",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 636.2225341796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9594.60\n  High: \u20b9648.22\n  Low: \u20b9538.29\n  Total Volume: 49,644,641",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 594.603662109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9622.74\n  High: \u20b9667.60\n  Low: \u20b9562.63\n  Total Volume: 37,705,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 622.7377950032552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9657.65\n  High: \u20b9679.20\n  Low: \u20b9635.86\n  Total Volume: 28,344,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 657.6453389485677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.77\n  High: \u20b9714.24\n  Low: \u20b9645.50\n  Total Volume: 44,634,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 673.7712829589843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9716.52\n  High: \u20b9740.49\n  Low: \u20b9675.48\n  Total Volume: 35,318,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 716.5230122884115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9714.19\n  High: \u20b9739.54\n  Low: \u20b9687.74\n  Total Volume: 46,340,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 714.1856587727865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9736.11\n  High: \u20b9758.39\n  Low: \u20b9678.25\n  Total Volume: 38,739,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 736.1112854003907,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9642.18\n  High: \u20b9696.77\n  Low: \u20b9609.64\n  Total Volume: 48,367,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 642.1836100260417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9653.29\n  High: \u20b9727.17\n  Low: \u20b9610.94\n  Total Volume: 36,995,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 653.2912455240886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.58\n  High: \u20b9682.02\n  Low: \u20b9613.39\n  Total Volume: 41,473,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 650.5839782714844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9625.27\n  High: \u20b9646.29\n  Low: \u20b9604.65\n  Total Volume: 28,575,786",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 625.2659810384115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9595.85\n  High: \u20b9625.11\n  Low: \u20b9570.93\n  Total Volume: 70,627,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 595.8526245117188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9537.64\n  High: \u20b9621.31\n  Low: \u20b9451.94\n  Total Volume: 55,724,898",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 537.6385386149088,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9488.87\n  High: \u20b9544.92\n  Low: \u20b9444.21\n  Total Volume: 84,310,547",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 488.8665517171224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9545.76\n  High: \u20b9578.04\n  Low: \u20b9479.89\n  Total Volume: 78,649,474",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 545.7572143554687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9577.49\n  High: \u20b9617.35\n  Low: \u20b9551.64\n  Total Volume: 64,924,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 577.4920572916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9633.40\n  High: \u20b9661.93\n  Low: \u20b9595.26\n  Total Volume: 48,593,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 633.402744547526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.42\n  High: \u20b9813.90\n  Low: \u20b9647.53\n  Total Volume: 81,989,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 717.4187194824219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9820.73\n  High: \u20b9889.04\n  Low: \u20b9774.98\n  Total Volume: 73,674,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 820.7254130045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91007.82\n  High: \u20b91145.87\n  Low: \u20b9874.83\n  Total Volume: 117,861,649",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1007.8168497721355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91081.59\n  High: \u20b91179.23\n  Low: \u20b9992.96\n  Total Volume: 65,379,809",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1081.5875732421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9989.47\n  High: \u20b91030.00\n  Low: \u20b9956.02\n  Total Volume: 34,900,877",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 989.465234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9993.73\n  High: \u20b91041.49\n  Low: \u20b9956.43\n  Total Volume: 51,992,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 993.7320719401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91059.84\n  High: \u20b91200.47\n  Low: \u20b9952.39\n  Total Volume: 63,700,209",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1059.839373779297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91292.31\n  High: \u20b91432.19\n  Low: \u20b91171.76\n  Total Volume: 59,164,069",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1292.3123982747395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91325.53\n  High: \u20b91434.33\n  Low: \u20b91231.75\n  Total Volume: 38,931,048",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1325.529736328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91331.52\n  High: \u20b91382.93\n  Low: \u20b91262.48\n  Total Volume: 36,924,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1331.5237955729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91291.51\n  High: \u20b91371.42\n  Low: \u20b91114.04\n  Total Volume: 29,790,718",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1291.5137858072917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91133.19\n  High: \u20b91193.67\n  Low: \u20b91045.57\n  Total Volume: 32,384,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1133.1934733072917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91197.32\n  High: \u20b91293.20\n  Low: \u20b91097.16\n  Total Volume: 31,048,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1197.3161661783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91171.44\n  High: \u20b91257.99\n  Low: \u20b91065.56\n  Total Volume: 28,667,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1171.4430908203126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91140.96\n  High: \u20b91236.21\n  Low: \u20b91047.54\n  Total Volume: 29,387,573",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1140.9618204752603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91287.15\n  High: \u20b91362.74\n  Low: \u20b91185.53\n  Total Volume: 22,071,458",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1287.15498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91278.86\n  High: \u20b91354.96\n  Low: \u20b91141.85\n  Total Volume: 22,991,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1278.855126953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91198.55\n  High: \u20b91227.64\n  Low: \u20b91151.45\n  Total Volume: 19,044,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1198.5547607421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91131.51\n  High: \u20b91187.39\n  Low: \u20b91077.22\n  Total Volume: 24,891,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1131.5096150716147,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91176.93\n  High: \u20b91212.28\n  Low: \u20b91129.76\n  Total Volume: 23,249,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1176.929825846354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91170.93\n  High: \u20b91202.71\n  Low: \u20b91123.18\n  Total Volume: 16,485,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1170.9283854166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91237.60\n  High: \u20b91307.66\n  Low: \u20b91180.03\n  Total Volume: 20,812,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1237.604093424479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91297.00\n  High: \u20b91340.71\n  Low: \u20b91253.38\n  Total Volume: 25,495,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1296.9997721354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91292.36\n  High: \u20b91343.72\n  Low: \u20b91250.97\n  Total Volume: 29,634,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1292.3614624023437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91372.97\n  High: \u20b91428.68\n  Low: \u20b91318.99\n  Total Volume: 25,526,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1372.971297200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91273.19\n  High: \u20b91393.22\n  Low: \u20b91222.30\n  Total Volume: 25,085,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1273.189208984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91327.23\n  High: \u20b91384.60\n  Low: \u20b91262.20\n  Total Volume: 18,735,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1327.226806640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91349.68\n  High: \u20b91419.13\n  Low: \u20b91271.16\n  Total Volume: 28,577,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1349.6800984700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91487.15\n  High: \u20b91534.40\n  Low: \u20b91406.13\n  Total Volume: 37,537,497",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1487.146533203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91646.21\n  High: \u20b91866.07\n  Low: \u20b91463.35\n  Total Volume: 45,093,053",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1646.2145711263022,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91840.54\n  High: \u20b91903.02\n  Low: \u20b91756.36\n  Total Volume: 47,225,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1840.5430704752605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91823.84\n  High: \u20b91911.34\n  Low: \u20b91745.61\n  Total Volume: 29,210,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1823.8425821940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91941.24\n  High: \u20b92062.85\n  Low: \u20b91854.77\n  Total Volume: 27,615,168",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1941.2367553710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91734.87\n  High: \u20b91930.16\n  Low: \u20b91588.35\n  Total Volume: 29,495,429",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1734.8674682617188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91688.36\n  High: \u20b91752.20\n  Low: \u20b91617.37\n  Total Volume: 24,275,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1688.3631673177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91576.36\n  High: \u20b91685.43\n  Low: \u20b91482.50\n  Total Volume: 30,533,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1576.35986328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91476.57\n  High: \u20b91547.25\n  Low: \u20b91397.44\n  Total Volume: 34,431,162",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1476.5720987955729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91555.69\n  High: \u20b91653.27\n  Low: \u20b91446.10\n  Total Volume: 31,814,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1555.6916015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91543.40\n  High: \u20b91574.28\n  Low: \u20b91483.46\n  Total Volume: 26,931,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1543.3984090169272,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91526.69\n  High: \u20b91573.79\n  Low: \u20b91478.08\n  Total Volume: 32,735,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1526.687150065104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91550.25\n  High: \u20b91609.88\n  Low: \u20b91460.33\n  Total Volume: 26,419,182",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1550.2451131184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91490.53\n  High: \u20b91567.51\n  Low: \u20b91437.90\n  Total Volume: 24,029,143",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1490.5344075520834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91428.36\n  High: \u20b91475.89\n  Low: \u20b91385.66\n  Total Volume: 18,594,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1428.3612467447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HAVELLS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91398.16\n  High: \u20b91497.12\n  Low: \u20b91273.90\n  Total Volume: 26,188,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HAVELLS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1398.1629554485453,
+      "data_type": "market_data"
+    }
+  }
+]

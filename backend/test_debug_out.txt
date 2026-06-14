@@ -1,0 +1,283 @@
+INFO:services.kite_market_service:Market data service initialized (Dhan + Yahoo)
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+INFO:services.historical_db:✓ Loaded NIFTY history: 2740 rows
+INFO:services.historical_db:✓ Loaded BankNIFTY history: 2463 rows
+INFO:agent.tools.web_search:✅ Primary search: Tavily (fast, no quota conflict)
+INFO:agent.tools.web_search:✅ Secondary search: Claude native web search
+INFO:agent.tools.web_search:✅ Emergency fallback: DuckDuckGo
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/google/auth/__init__.py:54: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.9"), FutureWarning)
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/google/oauth2/__init__.py:40: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.9"), FutureWarning)
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/google/api_core/_python_version_support.py:246: FutureWarning: You are using a non-supported Python version (3.9.6). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.10, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+INFO:firebase_admin_setup:✅ Firebase initialized successfully - Project: clarity-c6def
+INFO:agent.react_agent:Model routing: complex=claude-sonnet-4-6, simple=claude-haiku-4-5-20251001
+INFO:agent.react_agent:Anti-hallucination enforcement: Classification=True, Enforcement=True, Validation=True
+INFO:agent.react_agent:Using Clarity v10 prompt with prompt caching enabled
+INFO:agent.tools.web_search:✅ Primary search: Tavily (fast, no quota conflict)
+INFO:agent.tools.web_search:✅ Secondary search: Claude native web search
+INFO:agent.tools.web_search:✅ Emergency fallback: DuckDuckGo
+INFO:services.redis_cache:✅ RedisCache connected
+INFO:services.live_event_monitor:LiveEventMonitor initialized
+INFO:agent.tools.web_search:✅ Primary search: Tavily (fast, no quota conflict)
+INFO:agent.tools.web_search:✅ Secondary search: Claude native web search
+INFO:agent.tools.web_search:✅ Emergency fallback: DuckDuckGo
+DEBUG:asyncio:Using selector: KqueueSelector
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): www.moneycontrol.com:443
+DEBUG:urllib3.connectionpool:https://www.moneycontrol.com:443 "GET /stocks/marketstats/fii_dii_activity/index.php HTTP/1.1" 200 132606
+DEBUG:yfinance:Entering download()
+DEBUG:yfinance:Disabling multithreading because DEBUG logging enabled
+DEBUG:yfinance: Entering history()
+DEBUG:peewee:('CREATE TABLE IF NOT EXISTS "_tz_kv" ("key" VARCHAR(255) NOT NULL PRIMARY KEY, "value" VARCHAR(255)) WITHOUT ROWID', [])
+DEBUG:peewee:('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['^NSEBANK', 1, 0])
+DEBUG:yfinance:  Entering history()
+DEBUG:yfinance:^NSEBANK: Yahoo GET parameters: {'range': '2d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:   Entering get()
+DEBUG:yfinance:    Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/^NSEBANK
+DEBUG:yfinance:params={'range': '2d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:     Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:      Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:       Entering _get_cookie_basic()
+DEBUG:yfinance:        Entering _load_cookie_curlCffi()
+DEBUG:peewee:('CREATE TABLE IF NOT EXISTS "_cookieschema" ("strategy" VARCHAR(255) NOT NULL PRIMARY KEY, "fetch_date" DATETIME NOT NULL, "cookie_bytes" BLOB NOT NULL) WITHOUT ROWID', [])
+DEBUG:peewee:('SELECT "t1"."strategy", "t1"."fetch_date", "t1"."cookie_bytes" FROM "_cookieschema" AS "t1" WHERE ("t1"."strategy" = ?) LIMIT ? OFFSET ?', ['curlCffi', 1, 0])
+DEBUG:yfinance:        Exiting _load_cookie_curlCffi()
+DEBUG:yfinance:reusing persistent cookie
+DEBUG:yfinance:       Exiting _get_cookie_basic()
+DEBUG:yfinance:       Entering _get_crumb_basic()
+DEBUG:yfinance:        Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:        Exiting _get_cookie_basic()
+DEBUG:yfinance:crumb = 'WcFM8e2u/wN'
+DEBUG:yfinance:       Exiting _get_crumb_basic()
+DEBUG:yfinance:      Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:     Exiting _get_cookie_and_crumb()
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:    Exiting _make_request()
+DEBUG:yfinance:   Exiting get()
+DEBUG:yfinance:^NSEBANK: yfinance received OHLC data: 2026-02-24 03:45:00 -> 2026-02-25 10:01:06
+DEBUG:yfinance:^NSEBANK: OHLC after cleaning: 2026-02-24 09:15:00+05:30 -> 2026-02-25 15:31:06+05:30
+DEBUG:yfinance:^NSEBANK: OHLC after combining events: 2026-02-24 00:00:00+05:30 -> 2026-02-25 00:00:00+05:30
+DEBUG:yfinance:^NSEBANK: yfinance returning OHLC: 2026-02-24 00:00:00+05:30 -> 2026-02-25 00:00:00+05:30
+DEBUG:yfinance:  Exiting history()
+DEBUG:yfinance: Exiting history()
+DEBUG:yfinance: Entering history()
+DEBUG:peewee:('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['^NSEI', 1, 0])
+DEBUG:yfinance:  Entering history()
+DEBUG:yfinance:^NSEI: Yahoo GET parameters: {'range': '2d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:   Entering get()
+DEBUG:yfinance:    Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/^NSEI
+DEBUG:yfinance:params={'range': '2d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:     Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:      Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:       Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:       Exiting _get_cookie_basic()
+DEBUG:yfinance:       Entering _get_crumb_basic()
+DEBUG:yfinance:reusing crumb
+DEBUG:yfinance:       Exiting _get_crumb_basic()
+DEBUG:yfinance:      Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:     Exiting _get_cookie_and_crumb()
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:    Exiting _make_request()
+DEBUG:yfinance:   Exiting get()
+DEBUG:yfinance:^NSEI: yfinance received OHLC data: 2026-02-24 03:45:00 -> 2026-02-25 10:01:06
+DEBUG:yfinance:^NSEI: OHLC after cleaning: 2026-02-24 09:15:00+05:30 -> 2026-02-25 15:31:06+05:30
+DEBUG:yfinance:^NSEI: OHLC after combining events: 2026-02-24 00:00:00+05:30 -> 2026-02-25 00:00:00+05:30
+DEBUG:yfinance:^NSEI: yfinance returning OHLC: 2026-02-24 00:00:00+05:30 -> 2026-02-25 00:00:00+05:30
+DEBUG:yfinance:  Exiting history()
+DEBUG:yfinance: Exiting history()
+DEBUG:yfinance: Entering history()
+DEBUG:peewee:('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['^BSESN', 1, 0])
+DEBUG:yfinance:  Entering history()
+DEBUG:yfinance:^BSESN: Yahoo GET parameters: {'range': '2d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:   Entering get()
+DEBUG:yfinance:    Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/^BSESN
+DEBUG:yfinance:params={'range': '2d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:     Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:      Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:       Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:       Exiting _get_cookie_basic()
+DEBUG:yfinance:       Entering _get_crumb_basic()
+DEBUG:yfinance:reusing crumb
+DEBUG:yfinance:       Exiting _get_crumb_basic()
+DEBUG:yfinance:      Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:     Exiting _get_cookie_and_crumb()
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:    Exiting _make_request()
+DEBUG:yfinance:   Exiting get()
+DEBUG:yfinance:^BSESN: yfinance received OHLC data: 2026-02-24 03:45:00 -> 2026-02-25 10:00:48
+DEBUG:yfinance:^BSESN: OHLC after cleaning: 2026-02-24 09:15:00+05:30 -> 2026-02-25 15:30:48+05:30
+DEBUG:yfinance:^BSESN: OHLC after combining events: 2026-02-24 00:00:00+05:30 -> 2026-02-25 00:00:00+05:30
+DEBUG:yfinance:^BSESN: yfinance returning OHLC: 2026-02-24 00:00:00+05:30 -> 2026-02-25 00:00:00+05:30
+DEBUG:yfinance:  Exiting history()
+DEBUG:yfinance: Exiting history()
+DEBUG:yfinance:Exiting download()
+DEBUG:yfinance:Entering history()
+DEBUG:peewee:('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['^INDIAVIX', 1, 0])
+DEBUG:yfinance: Entering history()
+DEBUG:yfinance:^INDIAVIX: Yahoo GET parameters: {'range': '1y', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:  Entering get()
+DEBUG:yfinance:   Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/^INDIAVIX
+DEBUG:yfinance:params={'range': '1y', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:    Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:     Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:      Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:      Exiting _get_cookie_basic()
+DEBUG:yfinance:      Entering _get_crumb_basic()
+DEBUG:yfinance:reusing crumb
+DEBUG:yfinance:      Exiting _get_crumb_basic()
+DEBUG:yfinance:     Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:    Exiting _get_cookie_and_crumb()
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): api.tavily.com:443
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:   Exiting _make_request()
+DEBUG:yfinance:  Exiting get()
+DEBUG:yfinance:^INDIAVIX: yfinance received OHLC data: 2025-02-25 03:45:00 -> 2026-02-25 10:02:53
+DEBUG:yfinance:^INDIAVIX: OHLC after cleaning: 2025-02-25 09:15:00+05:30 -> 2026-02-25 15:32:53+05:30
+DEBUG:yfinance:^INDIAVIX: OHLC after combining events: 2025-02-25 00:00:00+05:30 -> 2026-02-25 00:00:00+05:30
+DEBUG:yfinance:^INDIAVIX: yfinance returning OHLC: 2025-02-25 00:00:00+05:30 -> 2026-02-25 00:00:00+05:30
+DEBUG:yfinance: Exiting history()
+DEBUG:yfinance:Exiting history()
+DEBUG:yfinance:Entering history()
+DEBUG:yfinance:^INDIAVIX: Yahoo GET parameters: {'range': '5d', 'interval': '1h', 'includePrePost': True, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance: Entering get()
+DEBUG:yfinance:  Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/^INDIAVIX
+DEBUG:yfinance:params={'range': '5d', 'interval': '1h', 'includePrePost': True, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:   Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:    Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:     Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:     Exiting _get_cookie_basic()
+DEBUG:yfinance:     Entering _get_crumb_basic()
+DEBUG:yfinance:reusing crumb
+DEBUG:yfinance:     Exiting _get_crumb_basic()
+DEBUG:yfinance:    Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:   Exiting _get_cookie_and_crumb()
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:  Exiting _make_request()
+DEBUG:yfinance: Exiting get()
+DEBUG:yfinance:^INDIAVIX: yfinance received OHLC data: 2026-02-19 03:45:00 -> 2026-02-25 09:45:00
+DEBUG:yfinance:^INDIAVIX: OHLC after cleaning: 2026-02-19 09:15:00+05:30 -> 2026-02-25 15:15:00+05:30
+DEBUG:yfinance:^INDIAVIX: OHLC after combining events: 2026-02-19 09:15:00+05:30 -> 2026-02-25 15:15:00+05:30
+DEBUG:yfinance:^INDIAVIX: yfinance returning OHLC: 2026-02-19 09:15:00+05:30 -> 2026-02-25 15:15:00+05:30
+DEBUG:yfinance:Exiting history()
+DEBUG:yfinance:Entering history()
+DEBUG:yfinance: Entering history()
+DEBUG:yfinance:^INDIAVIX: Yahoo GET parameters: {'range': '5d', 'interval': '1h', 'includePrePost': True, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:  Entering get()
+DEBUG:yfinance:   Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/^INDIAVIX
+DEBUG:yfinance:params={'range': '5d', 'interval': '1h', 'includePrePost': True, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:    Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:     Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:      Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:      Exiting _get_cookie_basic()
+DEBUG:yfinance:      Entering _get_crumb_basic()
+DEBUG:yfinance:reusing crumb
+DEBUG:yfinance:      Exiting _get_crumb_basic()
+DEBUG:yfinance:     Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:    Exiting _get_cookie_and_crumb()
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:   Exiting _make_request()
+DEBUG:yfinance:  Exiting get()
+DEBUG:yfinance:^INDIAVIX: yfinance received OHLC data: 2026-02-19 03:45:00 -> 2026-02-25 09:45:00
+DEBUG:yfinance:^INDIAVIX: OHLC after cleaning: 2026-02-19 09:15:00+05:30 -> 2026-02-25 15:15:00+05:30
+DEBUG:yfinance:^INDIAVIX: OHLC after combining events: 2026-02-19 09:15:00+05:30 -> 2026-02-25 15:15:00+05:30
+DEBUG:yfinance:^INDIAVIX: yfinance returning OHLC: 2026-02-19 09:15:00+05:30 -> 2026-02-25 15:15:00+05:30
+DEBUG:yfinance: Exiting history()
+DEBUG:yfinance:Exiting history()
+DEBUG:urllib3.connectionpool:https://api.tavily.com:443 "POST /search HTTP/1.1" 432 127
+WARNING:agent.tools.web_search:⚠️ tavily circuit breaker OPEN: rate_limit error, cooldown=300s, failures=0
+WARNING:agent.tools.web_search:Tavily search failed (rate_limit): This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com
+DEBUG:anthropic._base_client:Request options: {'method': 'post', 'url': '/v1/messages', 'timeout': Timeout(connect=5.0, read=600, write=600, pool=600), 'files': None, 'idempotency_key': 'stainless-python-retry-0a72246a-9bb3-4e71-a2d8-57fc34bcd7dd', 'content': None, 'json_data': {'max_tokens': 2048, 'messages': [{'role': 'user', 'content': 'Search the web for: US futures Dow Nasdaq S&P 500 today pre-market current price live today NSE BSE\nReturn the key facts, headlines, and data points you find. Include source URLs.'}], 'model': 'claude-haiku-4-5-20251001', 'tools': [{'type': 'web_search_20250305', 'name': 'web_search'}]}}
+DEBUG:anthropic._base_client:Sending HTTP Request: POST https://api.anthropic.com/v1/messages
+DEBUG:httpcore.connection:connect_tcp.started host='api.anthropic.com' port=443 local_address=None timeout=5.0 socket_options=[(65535, 8, True), (6, 257, 60), (6, 258, 5)]
+DEBUG:httpcore.connection:connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11f8d8910>
+DEBUG:httpcore.connection:start_tls.started ssl_context=<ssl.SSLContext object at 0x11f8a74a0> server_hostname='api.anthropic.com' timeout=5.0
+DEBUG:httpcore.connection:start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11f8e9be0>
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Wed, 25 Feb 2026 15:22:35 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'anthropic-ratelimit-input-tokens-limit', b'50000'), (b'anthropic-ratelimit-input-tokens-remaining', b'27000'), (b'anthropic-ratelimit-input-tokens-reset', b'2026-02-25T15:22:56Z'), (b'anthropic-ratelimit-output-tokens-limit', b'10000'), (b'anthropic-ratelimit-output-tokens-remaining', b'9000'), (b'anthropic-ratelimit-output-tokens-reset', b'2026-02-25T15:22:38Z'), (b'anthropic-ratelimit-requests-limit', b'50'), (b'anthropic-ratelimit-requests-remaining', b'49'), (b'anthropic-ratelimit-requests-reset', b'2026-02-25T15:22:28Z'), (b'anthropic-ratelimit-tokens-limit', b'60000'), (b'anthropic-ratelimit-tokens-remaining', b'36000'), (b'anthropic-ratelimit-tokens-reset', b'2026-02-25T15:22:38Z'), (b'request-id', b'req_011CYV1tN4t1i9HQiC93e36Y'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'anthropic-organization-id', b'2ce73506-6b60-482a-bcf5-bd1227c0b50b'), (b'Server', b'cloudflare'), (b'x-envoy-upstream-service-time', b'8298'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Robots-Tag', b'none'), (b'Content-Security-Policy', b"default-src 'none'; frame-ancestors 'none'"), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'9d3832bcf9f1c1b8-BLR')])
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+DEBUG:anthropic._base_client:HTTP Response: POST https://api.anthropic.com/v1/messages "200 OK" Headers({'date': 'Wed, 25 Feb 2026 15:22:35 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'anthropic-ratelimit-input-tokens-limit': '50000', 'anthropic-ratelimit-input-tokens-remaining': '27000', 'anthropic-ratelimit-input-tokens-reset': '2026-02-25T15:22:56Z', 'anthropic-ratelimit-output-tokens-limit': '10000', 'anthropic-ratelimit-output-tokens-remaining': '9000', 'anthropic-ratelimit-output-tokens-reset': '2026-02-25T15:22:38Z', 'anthropic-ratelimit-requests-limit': '50', 'anthropic-ratelimit-requests-remaining': '49', 'anthropic-ratelimit-requests-reset': '2026-02-25T15:22:28Z', 'anthropic-ratelimit-tokens-limit': '60000', 'anthropic-ratelimit-tokens-remaining': '36000', 'anthropic-ratelimit-tokens-reset': '2026-02-25T15:22:38Z', 'request-id': 'req_011CYV1tN4t1i9HQiC93e36Y', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'anthropic-organization-id': '2ce73506-6b60-482a-bcf5-bd1227c0b50b', 'server': 'cloudflare', 'x-envoy-upstream-service-time': '8298', 'cf-cache-status': 'DYNAMIC', 'x-robots-tag': 'none', 'content-security-policy': "default-src 'none'; frame-ancestors 'none'", 'content-encoding': 'gzip', 'cf-ray': '9d3832bcf9f1c1b8-BLR'})
+DEBUG:anthropic._base_client:request_id: req_011CYV1tN4t1i9HQiC93e36Y
+DEBUG:agent.tools.web_search:tavily circuit still open, 291s remaining
+DEBUG:anthropic._base_client:Request options: {'method': 'post', 'url': '/v1/messages', 'timeout': Timeout(connect=5.0, read=600, write=600, pool=600), 'files': None, 'idempotency_key': 'stainless-python-retry-23a13956-7839-4a05-988e-9431e97f4c69', 'content': None, 'json_data': {'max_tokens': 2048, 'messages': [{'role': 'user', 'content': 'Search the web for: GIFT Nifty SGX Nifty today live current price live today NSE BSE\nReturn the key facts, headlines, and data points you find. Include source URLs.'}], 'model': 'claude-haiku-4-5-20251001', 'tools': [{'type': 'web_search_20250305', 'name': 'web_search'}]}}
+DEBUG:anthropic._base_client:Sending HTTP Request: POST https://api.anthropic.com/v1/messages
+DEBUG:httpcore.connection:connect_tcp.started host='api.anthropic.com' port=443 local_address=None timeout=5.0 socket_options=[(65535, 8, True), (6, 257, 60), (6, 258, 5)]
+DEBUG:httpcore.connection:connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11f989970>
+DEBUG:httpcore.connection:start_tls.started ssl_context=<ssl.SSLContext object at 0x11f926820> server_hostname='api.anthropic.com' timeout=5.0
+DEBUG:httpcore.connection:start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11f989700>
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Wed, 25 Feb 2026 15:22:43 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'anthropic-ratelimit-input-tokens-limit', b'50000'), (b'anthropic-ratelimit-input-tokens-remaining', b'20000'), (b'anthropic-ratelimit-input-tokens-reset', b'2026-02-25T15:23:13Z'), (b'anthropic-ratelimit-output-tokens-limit', b'10000'), (b'anthropic-ratelimit-output-tokens-remaining', b'9000'), (b'anthropic-ratelimit-output-tokens-reset', b'2026-02-25T15:22:47Z'), (b'anthropic-ratelimit-requests-limit', b'50'), (b'anthropic-ratelimit-requests-remaining', b'49'), (b'anthropic-ratelimit-requests-reset', b'2026-02-25T15:22:36Z'), (b'anthropic-ratelimit-tokens-limit', b'60000'), (b'anthropic-ratelimit-tokens-remaining', b'29000'), (b'anthropic-ratelimit-tokens-reset', b'2026-02-25T15:22:47Z'), (b'request-id', b'req_011CYV1u1KywVReR5jp4NnCS'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'anthropic-organization-id', b'2ce73506-6b60-482a-bcf5-bd1227c0b50b'), (b'Server', b'cloudflare'), (b'x-envoy-upstream-service-time', b'7930'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Robots-Tag', b'none'), (b'Content-Security-Policy', b"default-src 'none'; frame-ancestors 'none'"), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'9d3832f37e6e0989-BLR')])
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+DEBUG:anthropic._base_client:HTTP Response: POST https://api.anthropic.com/v1/messages "200 OK" Headers({'date': 'Wed, 25 Feb 2026 15:22:43 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'anthropic-ratelimit-input-tokens-limit': '50000', 'anthropic-ratelimit-input-tokens-remaining': '20000', 'anthropic-ratelimit-input-tokens-reset': '2026-02-25T15:23:13Z', 'anthropic-ratelimit-output-tokens-limit': '10000', 'anthropic-ratelimit-output-tokens-remaining': '9000', 'anthropic-ratelimit-output-tokens-reset': '2026-02-25T15:22:47Z', 'anthropic-ratelimit-requests-limit': '50', 'anthropic-ratelimit-requests-remaining': '49', 'anthropic-ratelimit-requests-reset': '2026-02-25T15:22:36Z', 'anthropic-ratelimit-tokens-limit': '60000', 'anthropic-ratelimit-tokens-remaining': '29000', 'anthropic-ratelimit-tokens-reset': '2026-02-25T15:22:47Z', 'request-id': 'req_011CYV1u1KywVReR5jp4NnCS', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'anthropic-organization-id': '2ce73506-6b60-482a-bcf5-bd1227c0b50b', 'server': 'cloudflare', 'x-envoy-upstream-service-time': '7930', 'cf-cache-status': 'DYNAMIC', 'x-robots-tag': 'none', 'content-security-policy': "default-src 'none'; frame-ancestors 'none'", 'content-encoding': 'gzip', 'cf-ray': '9d3832f37e6e0989-BLR'})
+DEBUG:anthropic._base_client:request_id: req_011CYV1u1KywVReR5jp4NnCS
+INFO:agent.tools.web_search:Anti-noise: removed 1 noise + 0 clickbait, kept 7
+DEBUG:agent.tools.web_search:tavily circuit still open, 283s remaining
+DEBUG:anthropic._base_client:Request options: {'method': 'post', 'url': '/v1/messages', 'timeout': Timeout(connect=5.0, read=600, write=600, pool=600), 'files': None, 'idempotency_key': 'stainless-python-retry-55f7bf17-c8b6-4bd6-b706-72cd12f960b0', 'content': None, 'json_data': {'max_tokens': 2048, 'messages': [{'role': 'user', 'content': 'Search the web for: Asian markets today Japan Nikkei China Hong Kong current price live today NSE BSE\nReturn the key facts, headlines, and data points you find. Include source URLs.'}], 'model': 'claude-haiku-4-5-20251001', 'tools': [{'type': 'web_search_20250305', 'name': 'web_search'}]}}
+DEBUG:anthropic._base_client:Sending HTTP Request: POST https://api.anthropic.com/v1/messages
+DEBUG:httpcore.connection:connect_tcp.started host='api.anthropic.com' port=443 local_address=None timeout=5.0 socket_options=[(65535, 8, True), (6, 257, 60), (6, 258, 5)]
+DEBUG:httpcore.connection:connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11f960730>
+DEBUG:httpcore.connection:start_tls.started ssl_context=<ssl.SSLContext object at 0x11f926e40> server_hostname='api.anthropic.com' timeout=5.0
+DEBUG:httpcore.connection:start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11f9604c0>
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Wed, 25 Feb 2026 15:22:52 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'anthropic-ratelimit-input-tokens-limit', b'50000'), (b'anthropic-ratelimit-input-tokens-remaining', b'17000'), (b'anthropic-ratelimit-input-tokens-reset', b'2026-02-25T15:23:25Z'), (b'anthropic-ratelimit-output-tokens-limit', b'10000'), (b'anthropic-ratelimit-output-tokens-remaining', b'9000'), (b'anthropic-ratelimit-output-tokens-reset', b'2026-02-25T15:22:55Z'), (b'anthropic-ratelimit-requests-limit', b'50'), (b'anthropic-ratelimit-requests-remaining', b'49'), (b'anthropic-ratelimit-requests-reset', b'2026-02-25T15:22:45Z'), (b'anthropic-ratelimit-tokens-limit', b'60000'), (b'anthropic-ratelimit-tokens-remaining', b'26000'), (b'anthropic-ratelimit-tokens-reset', b'2026-02-25T15:22:55Z'), (b'request-id', b'req_011CYV1ucv8He37dyjoVDr5f'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'anthropic-organization-id', b'2ce73506-6b60-482a-bcf5-bd1227c0b50b'), (b'Server', b'cloudflare'), (b'x-envoy-upstream-service-time', b'8673'), (b'cf-cache-status', b'DYNAMIC'), (b'X-Robots-Tag', b'none'), (b'Content-Security-Policy', b"default-src 'none'; frame-ancestors 'none'"), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'9d3833277cdbf424-BLR')])
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'POST']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+DEBUG:anthropic._base_client:HTTP Response: POST https://api.anthropic.com/v1/messages "200 OK" Headers({'date': 'Wed, 25 Feb 2026 15:22:52 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'anthropic-ratelimit-input-tokens-limit': '50000', 'anthropic-ratelimit-input-tokens-remaining': '17000', 'anthropic-ratelimit-input-tokens-reset': '2026-02-25T15:23:25Z', 'anthropic-ratelimit-output-tokens-limit': '10000', 'anthropic-ratelimit-output-tokens-remaining': '9000', 'anthropic-ratelimit-output-tokens-reset': '2026-02-25T15:22:55Z', 'anthropic-ratelimit-requests-limit': '50', 'anthropic-ratelimit-requests-remaining': '49', 'anthropic-ratelimit-requests-reset': '2026-02-25T15:22:45Z', 'anthropic-ratelimit-tokens-limit': '60000', 'anthropic-ratelimit-tokens-remaining': '26000', 'anthropic-ratelimit-tokens-reset': '2026-02-25T15:22:55Z', 'request-id': 'req_011CYV1ucv8He37dyjoVDr5f', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'anthropic-organization-id': '2ce73506-6b60-482a-bcf5-bd1227c0b50b', 'server': 'cloudflare', 'x-envoy-upstream-service-time': '8673', 'cf-cache-status': 'DYNAMIC', 'x-robots-tag': 'none', 'content-security-policy': "default-src 'none'; frame-ancestors 'none'", 'content-encoding': 'gzip', 'cf-ray': '9d3833277cdbf424-BLR'})
+DEBUG:anthropic._base_client:request_id: req_011CYV1ucv8He37dyjoVDr5f
+DEBUG:httpcore.connection:close.started
+DEBUG:httpcore.connection:close.complete
+INFO:services.morning_brief_service:Global cues: returning from cache
+INFO:services.comprehensive_brief_service:Brief generated for: public
+Generating comprehensive brief...
+
+Hero Narrative (Market Story):
+Institutional Action: FIIs Bought ₹4,361.57 Cr | DIIs Bought ₹21,098.73 Cr. Overnight US firm (S&P +0.4%) — supportive of Indian IT and risk appetite. Crude at $66 (-0.8%) — tailwind for India's import bill.
+
+FII/DII Data:
+FIIs Bought ₹4,361.57 Cr | DIIs Bought ₹21,098.73 Cr (Month till date)
+DEBUG:httpcore.connection:close.started
+DEBUG:httpcore.connection:close.complete
+DEBUG:httpcore.connection:close.started
+DEBUG:httpcore.connection:close.complete

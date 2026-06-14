@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91644.83\n  High: \u20b91862.70\n  Low: \u20b91495.60\n  Total Volume: 19,625,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 1644.8300008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91787.30\n  High: \u20b91948.60\n  Low: \u20b91609.80\n  Total Volume: 22,071,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 1787.3033447265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91978.99\n  High: \u20b92082.40\n  Low: \u20b91861.65\n  Total Volume: 20,660,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 1978.9883382161458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92057.30\n  High: \u20b92168.15\n  Low: \u20b91899.15\n  Total Volume: 16,716,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 2057.3033365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92387.47\n  High: \u20b92531.75\n  Low: \u20b92182.10\n  Total Volume: 21,479,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 2387.4716634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92558.66\n  High: \u20b92660.25\n  Low: \u20b92450.90\n  Total Volume: 17,155,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 2558.660017903646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92673.05\n  High: \u20b92870.05\n  Low: \u20b92488.60\n  Total Volume: 19,543,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 2673.048347981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92723.25\n  High: \u20b92868.80\n  Low: \u20b92536.20\n  Total Volume: 16,537,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 2723.250008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92923.02\n  High: \u20b93147.45\n  Low: \u20b92605.65\n  Total Volume: 19,028,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 2923.021687825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93101.89\n  High: \u20b93189.40\n  Low: \u20b93011.25\n  Total Volume: 23,898,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 3101.8916585286456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92999.72\n  High: \u20b93146.15\n  Low: \u20b92854.35\n  Total Volume: 21,455,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 2999.7183430989585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92945.71\n  High: \u20b93030.65\n  Low: \u20b92848.10\n  Total Volume: 20,326,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 2945.710001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93117.83\n  High: \u20b93290.75\n  Low: \u20b92885.00\n  Total Volume: 16,521,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 3117.834993489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93462.95\n  High: \u20b93711.05\n  Low: \u20b93216.60\n  Total Volume: 19,326,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 3462.9549886067707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93715.70\n  High: \u20b93951.95\n  Low: \u20b93450.10\n  Total Volume: 19,613,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 3715.6950113932294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93755.22\n  High: \u20b93951.75\n  Low: \u20b93530.75\n  Total Volume: 20,829,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 3755.216650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93970.47\n  High: \u20b94195.75\n  Low: \u20b93563.30\n  Total Volume: 25,119,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 3970.4716634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93953.27\n  High: \u20b94140.85\n  Low: \u20b93688.15\n  Total Volume: 26,770,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 3953.2683268229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93663.19\n  High: \u20b93920.15\n  Low: \u20b93447.55\n  Total Volume: 27,936,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 3663.1866861979165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93636.61\n  High: \u20b93774.85\n  Low: \u20b93458.35\n  Total Volume: 21,900,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 3636.6066650390626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93396.11\n  High: \u20b93658.55\n  Low: \u20b93104.60\n  Total Volume: 23,987,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 3396.1083414713544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93410.34\n  High: \u20b93665.30\n  Low: \u20b93092.20\n  Total Volume: 26,329,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 3410.340022786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93551.62\n  High: \u20b93713.70\n  Low: \u20b93306.50\n  Total Volume: 28,452,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 3551.6216715494793,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93317.01\n  High: \u20b93463.85\n  Low: \u20b93117.40\n  Total Volume: 22,875,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 3317.013330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93071.36\n  High: \u20b93211.15\n  Low: \u20b92939.35\n  Total Volume: 22,340,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 3071.363346354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92823.67\n  High: \u20b92963.05\n  Low: \u20b92652.00\n  Total Volume: 28,140,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 2823.6666666666665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93037.52\n  High: \u20b93149.90\n  Low: \u20b92922.70\n  Total Volume: 29,879,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 3037.5200032552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92945.57\n  High: \u20b93109.85\n  Low: \u20b92778.40\n  Total Volume: 27,220,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 2945.5683349609376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92909.05\n  High: \u20b93022.95\n  Low: \u20b92756.45\n  Total Volume: 24,881,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 2909.049983723958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92483.64\n  High: \u20b92848.80\n  Low: \u20b92203.60\n  Total Volume: 32,778,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 2483.635001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92378.80\n  High: \u20b92526.20\n  Low: \u20b92218.95\n  Total Volume: 39,898,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 2378.8016764322915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92542.78\n  High: \u20b92659.05\n  Low: \u20b92410.85\n  Total Volume: 39,311,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 2542.7766682942706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92704.87\n  High: \u20b92900.65\n  Low: \u20b92509.55\n  Total Volume: 39,085,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 2704.8650065104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92664.83\n  High: \u20b92921.45\n  Low: \u20b92430.00\n  Total Volume: 32,860,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 2664.8300048828123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91809.91\n  High: \u20b92410.05\n  Low: \u20b91496.45\n  Total Volume: 52,736,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 1809.908329264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91728.99\n  High: \u20b91879.85\n  Low: \u20b91645.20\n  Total Volume: 47,770,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 1728.9850056966145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92008.91\n  High: \u20b92094.30\n  Low: \u20b91928.55\n  Total Volume: 53,123,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 2008.9149983723958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92240.70\n  High: \u20b92538.90\n  Low: \u20b92052.45\n  Total Volume: 43,690,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 2240.701652018229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92373.58\n  High: \u20b92541.35\n  Low: \u20b92111.85\n  Total Volume: 37,630,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 2373.580037434896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92402.09\n  High: \u20b92761.35\n  Low: \u20b92240.85\n  Total Volume: 36,048,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-17",
+      "rows": 30,
+      "avg_close": 2402.0900065104165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2020-11-18 00:00:00+05:30 to 2020-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93066.39\n  High: \u20b93271.75\n  Low: \u20b92752.65\n  Total Volume: 51,321,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2020-11-18",
+      "end_date": "2020-12-31",
+      "rows": 30,
+      "avg_close": 3066.385009765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2021-01-04 00:00:00+05:30 to 2021-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93413.33\n  High: \u20b93623.05\n  Low: \u20b93077.45\n  Total Volume: 62,232,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2021-01-04",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 3413.333317057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2021-02-19 00:00:00+05:30 to 2021-04-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93876.58\n  High: \u20b94286.95\n  Low: \u20b93552.10\n  Total Volume: 59,369,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-06",
+      "rows": 30,
+      "avg_close": 3876.5833414713543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2021-04-07 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94800.31\n  High: \u20b95503.35\n  Low: \u20b94196.00\n  Total Volume: 83,789,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2021-04-07",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 4800.305013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95213.71\n  High: \u20b95406.80\n  Low: \u20b95048.65\n  Total Volume: 58,704,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 5213.713313802084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95566.80\n  High: \u20b95884.90\n  Low: \u20b95193.65\n  Total Volume: 3,578,624,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 5566.798291015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95647.16\n  High: \u20b95859.05\n  Low: \u20b95309.00\n  Total Volume: 53,406,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 5647.161702473958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95735.44\n  High: \u20b96253.10\n  Low: \u20b95421.60\n  Total Volume: 56,286,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 5735.443359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95492.67\n  High: \u20b95666.80\n  Low: \u20b95201.70\n  Total Volume: 40,504,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 5492.665006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95743.98\n  High: \u20b96059.45\n  Low: \u20b95420.45\n  Total Volume: 41,915,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 5743.9783203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96098.67\n  High: \u20b96571.85\n  Low: \u20b95313.65\n  Total Volume: 49,797,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 6098.668375651042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96242.36\n  High: \u20b96774.90\n  Low: \u20b95313.05\n  Total Volume: 33,698,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 6242.358333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95060.33\n  High: \u20b95706.35\n  Low: \u20b94490.75\n  Total Volume: 39,282,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 5060.326643880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95127.78\n  High: \u20b95759.60\n  Low: \u20b94649.95\n  Total Volume: 43,399,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 5127.781673177084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95980.77\n  High: \u20b96263.90\n  Low: \u20b95708.10\n  Total Volume: 43,112,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 5980.773356119792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95894.02\n  High: \u20b96423.85\n  Low: \u20b95593.95\n  Total Volume: 36,745,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 5894.015022786459,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96593.78\n  High: \u20b96819.75\n  Low: \u20b96381.35\n  Total Volume: 32,643,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 6593.776692708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96603.62\n  High: \u20b96905.80\n  Low: \u20b95772.40\n  Total Volume: 3,109,350,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-06",
+      "rows": 30,
+      "avg_close": 6603.623307291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2023-02-07 00:00:00+05:30 to 2023-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95636.84\n  High: \u20b95975.15\n  Low: \u20b95269.10\n  Total Volume: 36,522,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2023-02-07",
+      "end_date": "2023-03-21",
+      "rows": 30,
+      "avg_close": 5636.838362630208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2023-03-22 00:00:00+05:30 to 2023-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95655.57\n  High: \u20b95895.05\n  Low: \u20b95330.30\n  Total Volume: 24,404,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2023-03-22",
+      "end_date": "2023-05-09",
+      "rows": 30,
+      "avg_close": 5655.566650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2023-05-10 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95934.20\n  High: \u20b96246.65\n  Low: \u20b95601.65\n  Total Volume: 28,331,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2023-05-10",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 5934.196647135416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96392.62\n  High: \u20b96770.15\n  Low: \u20b96037.20\n  Total Volume: 30,986,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-02",
+      "rows": 30,
+      "avg_close": 6392.6216796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2023-08-03 00:00:00+05:30 to 2023-09-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96726.11\n  High: \u20b97104.40\n  Low: \u20b96480.50\n  Total Volume: 2,797,053,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2023-08-03",
+      "end_date": "2023-09-14",
+      "rows": 30,
+      "avg_close": 6726.114973958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2023-09-15 00:00:00+05:30 to 2023-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96736.71\n  High: \u20b97035.80\n  Low: \u20b96398.05\n  Total Volume: 29,949,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2023-09-15",
+      "end_date": "2023-10-31",
+      "rows": 30,
+      "avg_close": 6736.713264973959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2023-11-01 00:00:00+05:30 to 2023-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96947.97\n  High: \u20b97574.25\n  Low: \u20b96359.90\n  Total Volume: 36,170,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2023-11-01",
+      "end_date": "2023-12-14",
+      "rows": 30,
+      "avg_close": 6947.970003255208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2023-12-15 00:00:00+05:30 to 2024-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97787.91\n  High: \u20b98023.90\n  Low: \u20b97421.55\n  Total Volume: 59,250,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2023-12-15",
+      "end_date": "2024-01-31",
+      "rows": 30,
+      "avg_close": 7787.906624348959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2024-02-01 00:00:00+05:30 to 2024-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98039.09\n  High: \u20b98371.30\n  Low: \u20b97647.40\n  Total Volume: 64,290,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2024-02-01",
+      "end_date": "2024-03-15",
+      "rows": 30,
+      "avg_close": 8039.086653645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2024-03-18 00:00:00+05:30 to 2024-05-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98714.28\n  High: \u20b99279.55\n  Low: \u20b97860.90\n  Total Volume: 65,643,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2024-03-18",
+      "end_date": "2024-05-03",
+      "rows": 30,
+      "avg_close": 8714.275016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2024-05-06 00:00:00+05:30 to 2024-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99583.35\n  High: \u20b910048.55\n  Low: \u20b98841.25\n  Total Volume: 54,125,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2024-05-06",
+      "end_date": "2024-06-18",
+      "rows": 30,
+      "avg_close": 9583.351692708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2024-06-19 00:00:00+05:30 to 2024-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99685.80\n  High: \u20b99990.90\n  Low: \u20b99148.00\n  Total Volume: 38,388,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2024-06-19",
+      "end_date": "2024-07-31",
+      "rows": 30,
+      "avg_close": 9685.803287760416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2024-08-01 00:00:00+05:30 to 2024-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99191.12\n  High: \u20b99573.20\n  Low: \u20b98844.30\n  Total Volume: 39,465,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2024-08-01",
+      "end_date": "2024-09-12",
+      "rows": 30,
+      "avg_close": 9191.121712239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2024-09-13 00:00:00+05:30 to 2024-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99680.77\n  High: \u20b910222.95\n  Low: \u20b99048.95\n  Total Volume: 45,610,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2024-09-13",
+      "end_date": "2024-10-25",
+      "rows": 30,
+      "avg_close": 9680.770052083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2024-10-28 00:00:00+05:30 to 2024-12-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99174.35\n  High: \u20b99656.45\n  Low: \u20b98717.40\n  Total Volume: 36,587,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2024-10-28",
+      "end_date": "2024-12-10",
+      "rows": 30,
+      "avg_close": 9174.3466796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2024-12-11 00:00:00+05:30 to 2025-01-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98717.92\n  High: \u20b99507.75\n  Low: \u20b97951.35\n  Total Volume: 32,296,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2024-12-11",
+      "end_date": "2025-01-23",
+      "rows": 30,
+      "avg_close": 8717.918343098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2025-01-24 00:00:00+05:30 to 2025-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98380.84\n  High: \u20b98926.90\n  Low: \u20b98155.15\n  Total Volume: 34,765,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2025-01-24",
+      "end_date": "2025-03-07",
+      "rows": 30,
+      "avg_close": 8380.838362630207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2025-03-10 00:00:00+05:30 to 2025-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98756.63\n  High: \u20b99262.85\n  Low: \u20b97846.35\n  Total Volume: 42,376,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2025-03-10",
+      "end_date": "2025-04-25",
+      "rows": 30,
+      "avg_close": 8756.631608072918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2025-04-28 00:00:00+05:30 to 2025-06-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99005.17\n  High: \u20b99477.00\n  Low: \u20b98420.55\n  Total Volume: 34,704,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2025-04-28",
+      "end_date": "2025-06-09",
+      "rows": 30,
+      "avg_close": 9005.173404947916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2025-06-10 00:00:00+05:30 to 2025-07-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99410.83\n  High: \u20b99699.20\n  Low: \u20b99040.45\n  Total Volume: 31,297,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2025-06-10",
+      "end_date": "2025-07-21",
+      "rows": 30,
+      "avg_close": 9410.828352864582,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2025-07-22 00:00:00+05:30 to 2025-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99356.68\n  High: \u20b99676.40\n  Low: \u20b99102.35\n  Total Volume: 24,993,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2025-07-22",
+      "end_date": "2025-09-03",
+      "rows": 30,
+      "avg_close": 9356.6849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2025-09-04 00:00:00+05:30 to 2025-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910012.50\n  High: \u20b910356.20\n  Low: \u20b99616.35\n  Total Volume: 33,325,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2025-09-04",
+      "end_date": "2025-10-16",
+      "rows": 30,
+      "avg_close": 10012.5,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2025-10-17 00:00:00+05:30 to 2025-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910400.33\n  High: \u20b910777.50\n  Low: \u20b910017.90\n  Total Volume: 33,713,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2025-10-17",
+      "end_date": "2025-12-01",
+      "rows": 30,
+      "avg_close": 10400.325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2025-12-02 00:00:00+05:30 to 2026-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910779.46\n  High: \u20b911661.40\n  Low: \u20b910112.65\n  Total Volume: 50,592,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2025-12-02",
+      "end_date": "2026-01-14",
+      "rows": 30,
+      "avg_close": 10779.456673177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_METAL\nPeriod: 2026-01-16 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911729.97\n  High: \u20b912478.05\n  Low: \u20b911374.45\n  Total Volume: 24,678,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_METAL",
+      "start_date": "2026-01-16",
+      "end_date": "2026-01-30",
+      "rows": 10,
+      "avg_close": 11729.97001953125,
+      "data_type": "market_data"
+    }
+  }
+]

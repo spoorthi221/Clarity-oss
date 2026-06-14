@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.08\n  High: \u20b952.17\n  Low: \u20b946.12\n  Total Volume: 351,119,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 49.0835521697998,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.84\n  High: \u20b950.23\n  Low: \u20b943.16\n  Total Volume: 155,035,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 46.83566296895345,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.14\n  High: \u20b952.15\n  Low: \u20b947.60\n  Total Volume: 154,306,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 50.13730761210124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.87\n  High: \u20b955.27\n  Low: \u20b949.26\n  Total Volume: 191,419,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 51.86853129069011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.72\n  High: \u20b960.67\n  Low: \u20b952.69\n  Total Volume: 164,071,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 55.718291982014975,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.49\n  High: \u20b970.66\n  Low: \u20b959.54\n  Total Volume: 303,027,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 66.48766403198242,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.07\n  High: \u20b978.62\n  Low: \u20b968.35\n  Total Volume: 256,782,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 75.07334518432617,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.00\n  High: \u20b981.53\n  Low: \u20b972.61\n  Total Volume: 212,062,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 75.9967643737793,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.54\n  High: \u20b991.10\n  Low: \u20b979.23\n  Total Volume: 191,904,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 83.54354782104492,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.19\n  High: \u20b994.01\n  Low: \u20b989.29\n  Total Volume: 194,442,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 92.19153391520182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.27\n  High: \u20b995.36\n  Low: \u20b988.62\n  Total Volume: 120,966,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 92.27470194498697,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.28\n  High: \u20b999.69\n  Low: \u20b987.61\n  Total Volume: 102,329,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 93.28447341918945,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.12\n  High: \u20b9106.29\n  Low: \u20b992.50\n  Total Volume: 108,663,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 99.122154490153,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114.71\n  High: \u20b9128.52\n  Low: \u20b9105.36\n  Total Volume: 157,389,550",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 114.70894063313803,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.03\n  High: \u20b9144.57\n  Low: \u20b9126.26\n  Total Volume: 153,481,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 135.0293047587077,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.66\n  High: \u20b9149.15\n  Low: \u20b9134.19\n  Total Volume: 146,305,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 141.66369120279947,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.24\n  High: \u20b9152.17\n  Low: \u20b9136.81\n  Total Volume: 105,483,192",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 145.23834635416668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9134.59\n  High: \u20b9139.21\n  Low: \u20b9129.51\n  Total Volume: 165,416,192",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 134.5881332397461,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.67\n  High: \u20b9135.98\n  Low: \u20b9124.54\n  Total Volume: 126,312,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 130.66680959065755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.11\n  High: \u20b9132.29\n  Low: \u20b9113.30\n  Total Volume: 180,617,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 120.1099110921224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.93\n  High: \u20b9124.96\n  Low: \u20b9108.53\n  Total Volume: 136,154,698",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 116.92611872355143,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.62\n  High: \u20b9141.54\n  Low: \u20b9123.62\n  Total Volume: 161,862,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 130.61604919433594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.90\n  High: \u20b9126.53\n  Low: \u20b999.70\n  Total Volume: 127,343,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 113.90220642089844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.46\n  High: \u20b9128.15\n  Low: \u20b9107.62\n  Total Volume: 133,916,104",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 119.46325988769532,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.07\n  High: \u20b9125.47\n  Low: \u20b9112.04\n  Total Volume: 82,336,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 119.06541315714519,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.42\n  High: \u20b9137.88\n  Low: \u20b9121.52\n  Total Volume: 169,876,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 128.41514155069987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136.60\n  High: \u20b9145.55\n  Low: \u20b9130.54\n  Total Volume: 119,719,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 136.6021733601888,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.67\n  High: \u20b9152.75\n  Low: \u20b9133.66\n  Total Volume: 98,129,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 141.66585845947264,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.81\n  High: \u20b9157.46\n  Low: \u20b9134.06\n  Total Volume: 122,629,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 144.80725657145183,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.85\n  High: \u20b9150.29\n  Low: \u20b9135.35\n  Total Volume: 108,461,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 142.84961547851563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9156.90\n  High: \u20b9171.07\n  Low: \u20b9146.30\n  Total Volume: 110,404,464",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 156.90121256510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.23\n  High: \u20b9194.00\n  Low: \u20b9166.05\n  Total Volume: 130,383,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 181.22804361979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.83\n  High: \u20b9196.97\n  Low: \u20b9183.04\n  Total Volume: 98,517,836",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 190.83202260335287,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9221.78\n  High: \u20b9237.38\n  Low: \u20b9193.06\n  Total Volume: 217,196,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 221.7838155110677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.62\n  High: \u20b9209.04\n  Low: \u20b9138.59\n  Total Volume: 207,190,556",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 181.6181391398112,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9209.93\n  High: \u20b9225.40\n  Low: \u20b9198.72\n  Total Volume: 176,563,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 209.931662495931,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.62\n  High: \u20b9229.40\n  Low: \u20b9186.52\n  Total Volume: 324,366,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 207.61758321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.99\n  High: \u20b9189.79\n  Low: \u20b9176.29\n  Total Volume: 237,156,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 181.98702850341797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.42\n  High: \u20b9192.19\n  Low: \u20b9176.48\n  Total Volume: 229,904,306",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 184.4150594075521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.49\n  High: \u20b9205.13\n  Low: \u20b9167.22\n  Total Volume: 161,735,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 182.48660888671876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9216.70\n  High: \u20b9233.87\n  Low: \u20b9199.16\n  Total Volume: 244,632,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 216.70089213053384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.02\n  High: \u20b9259.88\n  Low: \u20b9229.87\n  Total Volume: 189,038,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 247.0173309326172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9238.28\n  High: \u20b9260.39\n  Low: \u20b9222.84\n  Total Volume: 228,563,274",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 238.27671966552734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.73\n  High: \u20b9248.24\n  Low: \u20b9227.92\n  Total Volume: 102,641,298",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 234.7266408284505,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.16\n  High: \u20b9246.59\n  Low: \u20b9229.89\n  Total Volume: 157,759,606",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 239.1575714111328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9252.93\n  High: \u20b9264.87\n  Low: \u20b9234.53\n  Total Volume: 203,705,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 252.9346466064453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.13\n  High: \u20b9270.64\n  Low: \u20b9238.81\n  Total Volume: 130,143,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 250.1298563639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.51\n  High: \u20b9247.54\n  Low: \u20b9213.13\n  Total Volume: 161,638,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 232.5075225830078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9227.67\n  High: \u20b9235.20\n  Low: \u20b9218.37\n  Total Volume: 126,199,998",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 227.66627095540363,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9209.99\n  High: \u20b9229.98\n  Low: \u20b9180.85\n  Total Volume: 156,962,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 209.9925104777018,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9172.37\n  High: \u20b9187.60\n  Low: \u20b9152.74\n  Total Volume: 239,974,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 172.36978047688802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.24\n  High: \u20b9181.24\n  Low: \u20b9162.25\n  Total Volume: 174,213,358",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 174.23983205159504,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9167.27\n  High: \u20b9179.22\n  Low: \u20b9159.28\n  Total Volume: 173,681,812",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 167.26993408203126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9166.73\n  High: \u20b9172.72\n  Low: \u20b9156.49\n  Total Volume: 94,893,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 166.7266423543294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.20\n  High: \u20b9201.78\n  Low: \u20b9159.07\n  Total Volume: 198,429,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 182.19885711669923,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.56\n  High: \u20b9203.04\n  Low: \u20b9171.16\n  Total Volume: 157,676,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 186.5624526977539,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.46\n  High: \u20b9206.86\n  Low: \u20b9178.79\n  Total Volume: 161,075,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 197.46007893880207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.02\n  High: \u20b9206.47\n  Low: \u20b9187.23\n  Total Volume: 69,712,588",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 198.01586049397787,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.08\n  High: \u20b9207.66\n  Low: \u20b9192.69\n  Total Volume: 85,290,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 201.07601725260417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.77\n  High: \u20b9237.92\n  Low: \u20b9197.80\n  Total Volume: 149,827,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 211.77370045979816,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.56\n  High: \u20b9243.47\n  Low: \u20b9226.72\n  Total Volume: 111,627,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 233.55524393717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.29\n  High: \u20b9238.09\n  Low: \u20b9220.76\n  Total Volume: 72,806,152",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 228.29485880533855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.19\n  High: \u20b9238.93\n  Low: \u20b9206.31\n  Total Volume: 80,007,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 220.19357452392578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9222.43\n  High: \u20b9231.57\n  Low: \u20b9216.22\n  Total Volume: 92,115,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 222.43280334472655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.79\n  High: \u20b9234.31\n  Low: \u20b9183.22\n  Total Volume: 189,232,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 196.78900604248048,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.94\n  High: \u20b9209.24\n  Low: \u20b9188.96\n  Total Volume: 141,083,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 197.94355163574218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.26\n  High: \u20b9220.41\n  Low: \u20b9196.76\n  Total Volume: 143,645,542",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 211.2550470987956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9208.92\n  High: \u20b9231.07\n  Low: \u20b9195.84\n  Total Volume: 167,662,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 208.92395884195963,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9218.92\n  High: \u20b9231.68\n  Low: \u20b9211.11\n  Total Volume: 212,204,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 218.92012786865234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.17\n  High: \u20b9254.96\n  Low: \u20b9214.63\n  Total Volume: 302,441,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 234.17419942220053,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9262.17\n  High: \u20b9268.78\n  Low: \u20b9255.21\n  Total Volume: 109,455,874",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 262.16589508056643,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9264.66\n  High: \u20b9273.87\n  Low: \u20b9253.57\n  Total Volume: 152,573,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 264.6639205932617,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9222.69\n  High: \u20b9265.82\n  Low: \u20b9161.39\n  Total Volume: 263,943,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 222.68609212239582,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.45\n  High: \u20b9206.37\n  Low: \u20b9154.61\n  Total Volume: 387,974,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 183.448198445638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.31\n  High: \u20b9219.13\n  Low: \u20b9187.43\n  Total Volume: 248,289,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 199.3060089111328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.43\n  High: \u20b9202.19\n  Low: \u20b9179.33\n  Total Volume: 117,007,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 190.43340606689452,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.17\n  High: \u20b9206.39\n  Low: \u20b9173.54\n  Total Volume: 171,762,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 191.16724548339843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.44\n  High: \u20b9212.97\n  Low: \u20b9197.49\n  Total Volume: 140,247,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 206.43950907389322,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.13\n  High: \u20b9226.39\n  Low: \u20b9199.62\n  Total Volume: 115,434,457",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 212.13280487060547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9209.16\n  High: \u20b9217.59\n  Low: \u20b9200.76\n  Total Volume: 56,891,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 209.16192932128905,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.35\n  High: \u20b9220.12\n  Low: \u20b9202.26\n  Total Volume: 80,880,313",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 211.34833272298178,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.23\n  High: \u20b9215.02\n  Low: \u20b9183.42\n  Total Volume: 113,396,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 198.23133392333983,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDRAPRASTHA_GAS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.66\n  High: \u20b9195.84\n  Low: \u20b9174.14\n  Total Volume: 43,121,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDRAPRASTHA_GAS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 185.6634495176118,
+      "data_type": "market_data"
+    }
+  }
+]

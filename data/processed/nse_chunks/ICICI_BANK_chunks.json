@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.87\n  High: \u20b9217.92\n  Low: \u20b9164.31\n  Total Volume: 687,720,812",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 189.8673517862956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.19\n  High: \u20b9202.30\n  Low: \u20b9155.36\n  Total Volume: 675,590,016",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 182.19014841715494,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.28\n  High: \u20b9215.67\n  Low: \u20b9182.05\n  Total Volume: 785,420,679",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 196.27965393066407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9204.86\n  High: \u20b9218.73\n  Low: \u20b9186.85\n  Total Volume: 496,053,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 204.86125640869142,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.21\n  High: \u20b9235.66\n  Low: \u20b9207.37\n  Total Volume: 466,853,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 220.21332499186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9226.45\n  High: \u20b9240.99\n  Low: \u20b9212.53\n  Total Volume: 472,084,889",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 226.44568379720053,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.90\n  High: \u20b9253.51\n  Low: \u20b9208.93\n  Total Volume: 725,753,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 231.8953852335612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9225.37\n  High: \u20b9233.71\n  Low: \u20b9215.00\n  Total Volume: 494,717,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 225.37422841389974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9229.80\n  High: \u20b9251.52\n  Low: \u20b9217.55\n  Total Volume: 562,487,773",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 229.80012919108074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9241.89\n  High: \u20b9248.88\n  Low: \u20b9229.60\n  Total Volume: 520,173,250",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 241.89228261311848,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9243.38\n  High: \u20b9262.48\n  Low: \u20b9232.76\n  Total Volume: 652,252,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 243.378173828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.91\n  High: \u20b9282.84\n  Low: \u20b9256.93\n  Total Volume: 633,239,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 271.9053151448568,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.96\n  High: \u20b9298.10\n  Low: \u20b9276.54\n  Total Volume: 406,283,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 284.9565022786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.09\n  High: \u20b9289.03\n  Low: \u20b9275.63\n  Total Volume: 320,310,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 283.09466451009115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9268.40\n  High: \u20b9293.64\n  Low: \u20b9247.67\n  Total Volume: 640,085,569",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 268.3968221028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9300.78\n  High: \u20b9312.27\n  Low: \u20b9287.68\n  Total Volume: 406,166,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 300.78138122558596,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9308.74\n  High: \u20b9348.00\n  Low: \u20b9291.00\n  Total Volume: 437,163,209",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 308.7378336588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9310.40\n  High: \u20b9346.56\n  Low: \u20b9275.39\n  Total Volume: 505,519,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 310.39796346028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9274.11\n  High: \u20b9293.97\n  Low: \u20b9251.52\n  Total Volume: 704,563,491",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 274.1056193033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9280.92\n  High: \u20b9298.68\n  Low: \u20b9265.97\n  Total Volume: 574,161,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 280.9190358479818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9267.97\n  High: \u20b9288.79\n  Low: \u20b9249.02\n  Total Volume: 631,563,981",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 267.9725860595703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9304.80\n  High: \u20b9332.24\n  Low: \u20b9255.31\n  Total Volume: 702,898,977",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 304.7993937174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.63\n  High: \u20b9323.31\n  Low: \u20b9293.02\n  Total Volume: 634,747,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 306.6279032389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9338.61\n  High: \u20b9356.99\n  Low: \u20b9304.55\n  Total Volume: 743,085,959",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 338.61041463216145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9348.85\n  High: \u20b9368.81\n  Low: \u20b9330.74\n  Total Volume: 466,534,593",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 348.8456502278646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9342.29\n  High: \u20b9361.43\n  Low: \u20b9326.84\n  Total Volume: 557,523,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 342.2864135742187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9374.74\n  High: \u20b9392.69\n  Low: \u20b9341.79\n  Total Volume: 489,823,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 374.7449055989583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.12\n  High: \u20b9420.18\n  Low: \u20b9363.07\n  Total Volume: 625,814,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 388.1222808837891,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.99\n  High: \u20b9425.44\n  Low: \u20b9397.08\n  Total Volume: 385,589,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 411.99058430989584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9400.13\n  High: \u20b9415.26\n  Low: \u20b9382.43\n  Total Volume: 603,420,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 400.12693583170574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9403.81\n  High: \u20b9437.12\n  Low: \u20b9373.91\n  Total Volume: 735,343,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 403.80564371744794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9465.80\n  High: \u20b9502.12\n  Low: \u20b9423.43\n  Total Volume: 1,007,823,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 465.8023610432943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9517.15\n  High: \u20b9531.37\n  Low: \u20b9492.64\n  Total Volume: 431,839,977",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 517.153574625651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9517.49\n  High: \u20b9531.28\n  Low: \u20b9498.63\n  Total Volume: 472,173,857",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 517.4872487386068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9379.88\n  High: \u20b9506.52\n  Low: \u20b9274.68\n  Total Volume: 1,402,178,997",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 379.8758158365885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9321.52\n  High: \u20b9367.68\n  Low: \u20b9281.50\n  Total Volume: 1,561,894,051",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 321.5157145182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9342.12\n  High: \u20b9363.81\n  Low: \u20b9320.24\n  Total Volume: 1,347,577,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 342.1151997884115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9348.72\n  High: \u20b9379.38\n  Low: \u20b9331.99\n  Total Volume: 1,214,197,592",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 348.7162577311198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.60\n  High: \u20b9396.26\n  Low: \u20b9324.68\n  Total Volume: 987,140,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 359.6019521077474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9405.55\n  High: \u20b9470.59\n  Low: \u20b9360.86\n  Total Volume: 1,012,594,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 405.55303344726565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9481.81\n  High: \u20b9511.45\n  Low: \u20b9452.89\n  Total Volume: 777,635,089",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 481.8077087402344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9543.54\n  High: \u20b9612.57\n  Low: \u20b9505.21\n  Total Volume: 746,290,473",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 543.5400573730469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9594.32\n  High: \u20b9651.84\n  Low: \u20b9548.88\n  Total Volume: 741,016,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 594.3190307617188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9566.48\n  High: \u20b9601.06\n  Low: \u20b9520.88\n  Total Volume: 730,114,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 566.4785298665364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9617.32\n  High: \u20b9641.00\n  Low: \u20b9577.70\n  Total Volume: 431,063,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 617.3171407063802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9642.14\n  High: \u20b9693.22\n  Low: \u20b9610.15\n  Total Volume: 396,015,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 642.1390462239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9686.22\n  High: \u20b9705.40\n  Low: \u20b9660.29\n  Total Volume: 295,346,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 686.2160725911458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.92\n  High: \u20b9816.47\n  Low: \u20b9668.83\n  Total Volume: 443,108,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 720.915283203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9728.18\n  High: \u20b9762.97\n  Low: \u20b9688.28\n  Total Volume: 496,449,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 728.1839619954427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9754.32\n  High: \u20b9799.98\n  Low: \u20b9688.67\n  Total Volume: 393,583,746",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 754.3211405436198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.24\n  High: \u20b9789.35\n  Low: \u20b9634.15\n  Total Volume: 552,510,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 720.2394958496094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9715.98\n  High: \u20b9743.33\n  Low: \u20b9678.29\n  Total Volume: 490,676,882",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 715.9778828938802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.18\n  High: \u20b9730.28\n  Low: \u20b9657.04\n  Total Volume: 360,252,208",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 699.1787536621093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9709.18\n  High: \u20b9776.89\n  Low: \u20b9658.16\n  Total Volume: 324,602,094",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 709.1796651204427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9833.11\n  High: \u20b9877.09\n  Low: \u20b9772.43\n  Total Volume: 350,209,447",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 833.1069864908854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9863.54\n  High: \u20b9895.92\n  Low: \u20b9823.51\n  Total Volume: 333,207,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 863.5424784342448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9898.78\n  High: \u20b9929.88\n  Low: \u20b9873.33\n  Total Volume: 358,520,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 898.7817077636719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9873.93\n  High: \u20b9910.41\n  Low: \u20b9839.86\n  Total Volume: 321,528,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 873.9319417317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9833.94\n  High: \u20b9850.64\n  Low: \u20b9797.46\n  Total Volume: 439,742,887",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 833.940352376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9841.41\n  High: \u20b9879.53\n  Low: \u20b9804.00\n  Total Volume: 624,452,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 841.4136759440104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9910.29\n  High: \u20b9931.24\n  Low: \u20b9864.25\n  Total Volume: 617,330,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 910.2901387532552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9916.84\n  High: \u20b9936.86\n  Low: \u20b9900.85\n  Total Volume: 445,988,851",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 916.8363972981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9954.55\n  High: \u20b9974.18\n  Low: \u20b9935.32\n  Total Volume: 578,059,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 954.5485717773438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9946.20\n  High: \u20b9976.44\n  Low: \u20b9915.05\n  Total Volume: 460,922,850",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 946.1956217447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9916.97\n  High: \u20b9938.86\n  Low: \u20b9894.00\n  Total Volume: 333,684,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 916.968027750651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9978.38\n  High: \u20b91020.67\n  Low: \u20b9910.57\n  Total Volume: 488,858,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 978.3846720377604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9999.63\n  High: \u20b91045.56\n  Low: \u20b9965.92\n  Total Volume: 519,951,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 999.6281209309896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91063.47\n  High: \u20b91089.20\n  Low: \u20b91029.33\n  Total Volume: 509,511,663",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1063.4650756835938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91097.54\n  High: \u20b91141.44\n  Low: \u20b91038.43\n  Total Volume: 418,186,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1097.541552734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91139.73\n  High: \u20b91228.12\n  Low: \u20b91054.17\n  Total Volume: 607,439,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1139.734912109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91186.01\n  High: \u20b91230.14\n  Low: \u20b91145.82\n  Total Volume: 420,150,357",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1186.0104125976563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91249.71\n  High: \u20b91328.20\n  Low: \u20b91194.28\n  Total Volume: 446,477,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1249.7104614257812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91254.73\n  High: \u20b91321.65\n  Low: \u20b91213.64\n  Total Volume: 381,771,919",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1254.7300618489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91294.93\n  High: \u20b91335.79\n  Low: \u20b91239.54\n  Total Volume: 377,961,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1294.9315592447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91237.86\n  High: \u20b91280.72\n  Low: \u20b91186.99\n  Total Volume: 284,382,064",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1237.860245768229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91249.63\n  High: \u20b91347.75\n  Low: \u20b91194.88\n  Total Volume: 353,529,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1249.626131184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91376.94\n  High: \u20b91439.69\n  Low: \u20b91277.69\n  Total Volume: 366,853,168",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1376.9387736002604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91426.16\n  High: \u20b91449.42\n  Low: \u20b91400.49\n  Total Volume: 274,664,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1426.1623006184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91439.12\n  High: \u20b91477.20\n  Low: \u20b91407.84\n  Total Volume: 268,962,298",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1439.122314453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91415.90\n  High: \u20b91446.00\n  Low: \u20b91394.20\n  Total Volume: 234,544,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1415.8968383789063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91372.13\n  High: \u20b91436.60\n  Low: \u20b91320.40\n  Total Volume: 436,538,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1372.1266723632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91372.20\n  High: \u20b91392.50\n  Low: \u20b91343.00\n  Total Volume: 285,520,018",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1372.1966674804687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_BANK\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91376.80\n  High: \u20b91437.00\n  Low: \u20b91338.00\n  Total Volume: 383,752,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_BANK",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1376.8034541689117,
+      "data_type": "market_data"
+    }
+  }
+]

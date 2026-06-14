@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92381.37\n  High: \u20b92593.75\n  Low: \u20b92167.25\n  Total Volume: 4,263,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 2381.365022786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92280.77\n  High: \u20b92343.00\n  Low: \u20b92165.95\n  Total Volume: 2,679,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 2280.773331705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92408.55\n  High: \u20b92577.60\n  Low: \u20b92281.65\n  Total Volume: 4,237,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 2408.546663411458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92551.52\n  High: \u20b92603.90\n  Low: \u20b92467.75\n  Total Volume: 4,283,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 2551.52333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92719.37\n  High: \u20b92860.70\n  Low: \u20b92625.20\n  Total Volume: 5,480,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 2719.3716715494793,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92899.71\n  High: \u20b92972.35\n  Low: \u20b92811.30\n  Total Volume: 4,983,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 2899.713330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92945.75\n  High: \u20b93127.80\n  Low: \u20b92737.55\n  Total Volume: 6,620,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 2945.74833984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92584.57\n  High: \u20b92702.05\n  Low: \u20b92493.80\n  Total Volume: 4,462,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 2584.574991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92739.12\n  High: \u20b92934.20\n  Low: \u20b92522.70\n  Total Volume: 4,184,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 2739.118343098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93028.01\n  High: \u20b93113.80\n  Low: \u20b92958.55\n  Total Volume: 5,416,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 3028.008333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93190.95\n  High: \u20b93271.90\n  Low: \u20b93089.30\n  Total Volume: 6,165,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 3190.9466552734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93117.01\n  High: \u20b93279.10\n  Low: \u20b93022.60\n  Total Volume: 5,566,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 3117.011653645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93060.91\n  High: \u20b93158.20\n  Low: \u20b92933.95\n  Total Volume: 5,156,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 3060.9116780598956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93006.49\n  High: \u20b93099.55\n  Low: \u20b92872.80\n  Total Volume: 4,712,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 3006.4916829427084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93041.39\n  High: \u20b93162.35\n  Low: \u20b92943.40\n  Total Volume: 4,950,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 3041.3916585286456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93227.55\n  High: \u20b93360.80\n  Low: \u20b93119.40\n  Total Volume: 8,571,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 3227.5516438802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93482.95\n  High: \u20b93642.70\n  Low: \u20b93301.75\n  Total Volume: 10,729,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 3482.950016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93347.32\n  High: \u20b93530.80\n  Low: \u20b93232.30\n  Total Volume: 6,202,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 3347.3216959635415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93329.43\n  High: \u20b93410.10\n  Low: \u20b93216.35\n  Total Volume: 8,127,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 3329.4300048828127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93251.48\n  High: \u20b93373.55\n  Low: \u20b93098.55\n  Total Volume: 4,658,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 3251.478336588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93047.26\n  High: \u20b93235.25\n  Low: \u20b92792.85\n  Total Volume: 7,029,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 3047.256656901042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92859.53\n  High: \u20b92927.55\n  Low: \u20b92813.75\n  Total Volume: 5,549,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 2859.533349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92571.67\n  High: \u20b92768.75\n  Low: \u20b92348.30\n  Total Volume: 7,558,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 2571.671663411458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92461.18\n  High: \u20b92549.85\n  Low: \u20b92359.10\n  Total Volume: 6,126,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 2461.176692708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92508.72\n  High: \u20b92596.05\n  Low: \u20b92414.30\n  Total Volume: 5,579,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 2508.718326822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92288.28\n  High: \u20b92465.65\n  Low: \u20b91981.60\n  Total Volume: 19,817,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 2288.281660970052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92457.70\n  High: \u20b92566.30\n  Low: \u20b92343.35\n  Total Volume: 10,051,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 2457.700016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92247.51\n  High: \u20b92408.75\n  Low: \u20b92068.70\n  Total Volume: 13,385,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 2247.5066813151043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92070.83\n  High: \u20b92165.95\n  Low: \u20b91980.45\n  Total Volume: 15,341,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 2070.834989420573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91931.05\n  High: \u20b92133.35\n  Low: \u20b91782.40\n  Total Volume: 14,006,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1931.0466796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91823.93\n  High: \u20b91922.45\n  Low: \u20b91707.25\n  Total Volume: 17,487,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1823.92666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91827.19\n  High: \u20b91978.55\n  Low: \u20b91724.15\n  Total Volume: 31,395,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 1827.1916585286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91779.59\n  High: \u20b91850.65\n  Low: \u20b91717.35\n  Total Volume: 24,890,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 1779.5916666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91839.02\n  High: \u20b91909.00\n  Low: \u20b91764.70\n  Total Volume: 12,631,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 1839.0249877929687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91242.17\n  High: \u20b91760.55\n  Low: \u20b9987.20\n  Total Volume: 9,278,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 1242.1733337402343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91130.16\n  High: \u20b91178.35\n  Low: \u20b91060.35\n  Total Volume: 13,468,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 1130.163330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91350.61\n  High: \u20b91449.20\n  Low: \u20b91219.35\n  Total Volume: 16,509,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 1350.606669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91375.53\n  High: \u20b91598.65\n  Low: \u20b91271.95\n  Total Volume: 20,425,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 1375.5283284505208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91596.42\n  High: \u20b91670.25\n  Low: \u20b91435.45\n  Total Volume: 20,424,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 1596.416658528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91472.28\n  High: \u20b91617.30\n  Low: \u20b91398.55\n  Total Volume: 10,812,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-17",
+      "rows": 30,
+      "avg_close": 1472.2783365885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2020-11-18 00:00:00+05:30 to 2020-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91595.07\n  High: \u20b91727.35\n  Low: \u20b91465.05\n  Total Volume: 17,759,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2020-11-18",
+      "end_date": "2020-12-31",
+      "rows": 30,
+      "avg_close": 1595.069999186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2021-01-04 00:00:00+05:30 to 2021-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91715.75\n  High: \u20b91801.25\n  Low: \u20b91650.10\n  Total Volume: 14,420,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2021-01-04",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 1715.7549967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2021-02-19 00:00:00+05:30 to 2021-04-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91645.93\n  High: \u20b91749.70\n  Low: \u20b91527.15\n  Total Volume: 11,839,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-06",
+      "rows": 30,
+      "avg_close": 1645.9283325195313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2021-04-07 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91563.64\n  High: \u20b91791.05\n  Low: \u20b91430.85\n  Total Volume: 19,431,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2021-04-07",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 1563.6350056966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91833.99\n  High: \u20b91907.30\n  Low: \u20b91767.00\n  Total Volume: 18,433,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 1833.9933308919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91728.04\n  High: \u20b91814.25\n  Low: \u20b91576.90\n  Total Volume: 888,252,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 1728.0383341471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91915.32\n  High: \u20b92234.40\n  Low: \u20b91578.05\n  Total Volume: 21,224,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 1915.321659342448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92305.33\n  High: \u20b92372.55\n  Low: \u20b92184.45\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 2305.3333414713543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92277.75\n  High: \u20b92473.05\n  Low: \u20b92171.10\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 2277.7483154296874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92244.31\n  High: \u20b92328.30\n  Low: \u20b92126.05\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 2244.308341471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92153.86\n  High: \u20b92420.60\n  Low: \u20b91907.60\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 2153.8566691080728,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92204.51\n  High: \u20b92454.65\n  Low: \u20b91924.50\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 2204.5099853515626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91936.79\n  High: \u20b92060.10\n  Low: \u20b91786.35\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 1936.7866780598958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91995.87\n  High: \u20b92126.90\n  Low: \u20b91897.55\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 1995.87333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92105.23\n  High: \u20b92217.80\n  Low: \u20b92022.40\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 2105.2316731770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92081.96\n  High: \u20b92160.80\n  Low: \u20b92009.10\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 2081.955008951823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92090.73\n  High: \u20b92191.50\n  Low: \u20b91991.15\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 2090.733321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91927.92\n  High: \u20b92015.35\n  Low: \u20b91847.30\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-06",
+      "rows": 30,
+      "avg_close": 1927.9233317057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2023-02-07 00:00:00+05:30 to 2023-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91768.27\n  High: \u20b91882.25\n  Low: \u20b91663.85\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2023-02-07",
+      "end_date": "2023-03-21",
+      "rows": 30,
+      "avg_close": 1768.2666585286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2023-03-22 00:00:00+05:30 to 2023-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91707.09\n  High: \u20b91745.40\n  Low: \u20b91649.10\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2023-03-22",
+      "end_date": "2023-05-09",
+      "rows": 30,
+      "avg_close": 1707.0883341471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2023-05-10 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91745.18\n  High: \u20b91815.25\n  Low: \u20b91662.90\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2023-05-10",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 1745.1849975585938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91895.28\n  High: \u20b92061.50\n  Low: \u20b91740.85\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-02",
+      "rows": 30,
+      "avg_close": 1895.2816650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2023-08-03 00:00:00+05:30 to 2023-09-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92261.65\n  High: \u20b92438.25\n  Low: \u20b92043.35\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2023-08-03",
+      "end_date": "2023-09-14",
+      "rows": 30,
+      "avg_close": 2261.6466756184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2023-09-15 00:00:00+05:30 to 2023-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92264.99\n  High: \u20b92347.50\n  Low: \u20b92125.70\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2023-09-15",
+      "end_date": "2023-10-31",
+      "rows": 30,
+      "avg_close": 2264.993343098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2023-11-01 00:00:00+05:30 to 2023-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92308.69\n  High: \u20b92450.80\n  Low: \u20b92218.45\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2023-11-01",
+      "end_date": "2023-12-14",
+      "rows": 30,
+      "avg_close": 2308.686661783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2023-12-15 00:00:00+05:30 to 2024-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92358.99\n  High: \u20b92470.65\n  Low: \u20b92067.30\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2023-12-15",
+      "end_date": "2024-01-31",
+      "rows": 30,
+      "avg_close": 2358.991650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2024-02-01 00:00:00+05:30 to 2024-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92065.47\n  High: \u20b92223.00\n  Low: \u20b91788.35\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2024-02-01",
+      "end_date": "2024-03-15",
+      "rows": 30,
+      "avg_close": 2065.466670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2024-03-18 00:00:00+05:30 to 2024-05-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91870.53\n  High: \u20b91925.85\n  Low: \u20b91794.85\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2024-03-18",
+      "end_date": "2024-05-03",
+      "rows": 30,
+      "avg_close": 1870.5349975585937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2024-05-06 00:00:00+05:30 to 2024-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91886.54\n  High: \u20b92081.20\n  Low: \u20b91768.40\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2024-05-06",
+      "end_date": "2024-06-18",
+      "rows": 30,
+      "avg_close": 1886.5416748046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2024-06-19 00:00:00+05:30 to 2024-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92038.71\n  High: \u20b92149.70\n  Low: \u20b91953.70\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2024-06-19",
+      "end_date": "2024-07-31",
+      "rows": 30,
+      "avg_close": 2038.7116658528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2024-08-01 00:00:00+05:30 to 2024-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92075.86\n  High: \u20b92148.85\n  Low: \u20b92004.20\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2024-08-01",
+      "end_date": "2024-09-12",
+      "rows": 30,
+      "avg_close": 2075.8566691080728,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2024-09-13 00:00:00+05:30 to 2024-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92062.20\n  High: \u20b92172.75\n  Low: \u20b91894.35\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2024-09-13",
+      "end_date": "2024-10-25",
+      "rows": 30,
+      "avg_close": 2062.2016642252606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2024-10-28 00:00:00+05:30 to 2024-12-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91977.20\n  High: \u20b92083.95\n  Low: \u20b91881.95\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2024-10-28",
+      "end_date": "2024-12-10",
+      "rows": 30,
+      "avg_close": 1977.2016642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2024-12-11 00:00:00+05:30 to 2025-01-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91822.65\n  High: \u20b92010.85\n  Low: \u20b91663.25\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2024-12-11",
+      "end_date": "2025-01-23",
+      "rows": 30,
+      "avg_close": 1822.6450032552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2025-01-24 00:00:00+05:30 to 2025-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91524.70\n  High: \u20b91650.75\n  Low: \u20b91371.55\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2025-01-24",
+      "end_date": "2025-03-07",
+      "rows": 30,
+      "avg_close": 1524.7016682942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2025-03-10 00:00:00+05:30 to 2025-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91516.09\n  High: \u20b91599.50\n  Low: \u20b91428.50\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2025-03-10",
+      "end_date": "2025-04-25",
+      "rows": 30,
+      "avg_close": 1516.089998372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2025-04-28 00:00:00+05:30 to 2025-06-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91637.44\n  High: \u20b91729.30\n  Low: \u20b91508.00\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2025-04-28",
+      "end_date": "2025-06-09",
+      "rows": 30,
+      "avg_close": 1637.4433430989584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2025-06-10 00:00:00+05:30 to 2025-07-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91734.94\n  High: \u20b91773.90\n  Low: \u20b91668.95\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2025-06-10",
+      "end_date": "2025-07-21",
+      "rows": 30,
+      "avg_close": 1734.943339029948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2025-07-22 00:00:00+05:30 to 2025-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91643.37\n  High: \u20b91733.60\n  Low: \u20b91606.35\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2025-07-22",
+      "end_date": "2025-09-03",
+      "rows": 30,
+      "avg_close": 1643.3683308919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2025-09-04 00:00:00+05:30 to 2025-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91594.21\n  High: \u20b91632.50\n  Low: \u20b91539.25\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2025-09-04",
+      "end_date": "2025-10-16",
+      "rows": 30,
+      "avg_close": 1594.2133219401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2025-10-17 00:00:00+05:30 to 2025-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91497.16\n  High: \u20b91563.50\n  Low: \u20b91424.95\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2025-10-17",
+      "end_date": "2025-12-01",
+      "rows": 30,
+      "avg_close": 1497.1616617838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2025-12-02 00:00:00+05:30 to 2026-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91426.08\n  High: \u20b91472.00\n  Low: \u20b91393.20\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2025-12-02",
+      "end_date": "2026-01-14",
+      "rows": 30,
+      "avg_close": 1426.083341471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MEDIA\nPeriod: 2026-01-16 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91368.52\n  High: \u20b91410.55\n  Low: \u20b91332.05\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MEDIA",
+      "start_date": "2026-01-16",
+      "end_date": "2026-01-30",
+      "rows": 10,
+      "avg_close": 1368.5200073242188,
+      "data_type": "market_data"
+    }
+  }
+]

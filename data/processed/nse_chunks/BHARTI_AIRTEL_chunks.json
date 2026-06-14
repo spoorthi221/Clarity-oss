@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9263.75\n  High: \u20b9277.06\n  Low: \u20b9247.48\n  Total Volume: 130,991,046",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 263.7470514933268,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9286.29\n  High: \u20b9305.79\n  Low: \u20b9269.33\n  Total Volume: 126,908,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 286.28834431966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9303.13\n  High: \u20b9318.46\n  Low: \u20b9282.14\n  Total Volume: 109,832,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 303.1284922281901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9301.53\n  High: \u20b9312.62\n  Low: \u20b9291.91\n  Total Volume: 110,971,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 301.5349619547526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9310.32\n  High: \u20b9323.46\n  Low: \u20b9295.76\n  Total Volume: 88,449,055",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 310.3225443522135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.24\n  High: \u20b9303.18\n  Low: \u20b9266.41\n  Total Volume: 141,039,103",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 284.2355509440104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9267.45\n  High: \u20b9277.68\n  Low: \u20b9257.97\n  Total Volume: 103,006,199",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 267.4461649576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9267.91\n  High: \u20b9284.92\n  Low: \u20b9250.47\n  Total Volume: 93,437,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 267.90895487467446,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.97\n  High: \u20b9304.46\n  Low: \u20b9256.68\n  Total Volume: 130,209,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 276.969287109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9307.70\n  High: \u20b9321.69\n  Low: \u20b9289.85\n  Total Volume: 178,577,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 307.69842936197915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.60\n  High: \u20b9306.73\n  Low: \u20b9290.28\n  Total Volume: 110,824,966",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 296.5983357747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.60\n  High: \u20b9322.20\n  Low: \u20b9311.28\n  Total Volume: 167,102,939",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 316.59734903971355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9341.78\n  High: \u20b9367.57\n  Low: \u20b9313.85\n  Total Volume: 132,506,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 341.78400166829425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9356.84\n  High: \u20b9373.24\n  Low: \u20b9340.24\n  Total Volume: 86,112,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 356.84405314127605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9366.45\n  High: \u20b9443.13\n  Low: \u20b9324.05\n  Total Volume: 276,099,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 366.4542287190755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9433.87\n  High: \u20b9466.72\n  Low: \u20b9415.38\n  Total Volume: 313,431,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 433.8701446533203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.72\n  High: \u20b9466.50\n  Low: \u20b9394.80\n  Total Volume: 229,146,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 442.71705932617186,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.98\n  High: \u20b9388.96\n  Low: \u20b9347.03\n  Total Volume: 271,417,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 367.983925374349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9346.36\n  High: \u20b9368.65\n  Low: \u20b9325.72\n  Total Volume: 221,580,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 346.36473795572914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9332.02\n  High: \u20b9356.37\n  Low: \u20b9308.55\n  Total Volume: 227,899,427",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 332.0238474527995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9318.27\n  High: \u20b9336.23\n  Low: \u20b9291.26\n  Total Volume: 138,878,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 318.27100931803386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9323.51\n  High: \u20b9337.78\n  Low: \u20b9298.69\n  Total Volume: 155,107,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 323.5072998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9295.34\n  High: \u20b9339.12\n  Low: \u20b9248.38\n  Total Volume: 183,601,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 295.3361521402995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9270.70\n  High: \u20b9295.65\n  Low: \u20b9248.73\n  Total Volume: 242,540,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 270.7045145670573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9278.58\n  High: \u20b9296.44\n  Low: \u20b9254.75\n  Total Volume: 221,719,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 278.57641042073567,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.91\n  High: \u20b9291.44\n  Low: \u20b9264.01\n  Total Volume: 197,478,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 271.9073506673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9294.82\n  High: \u20b9313.16\n  Low: \u20b9270.02\n  Total Volume: 315,781,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 294.8167989095052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9317.14\n  High: \u20b9337.63\n  Low: \u20b9301.54\n  Total Volume: 259,941,318",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 317.13843892415366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9337.83\n  High: \u20b9348.72\n  Low: \u20b9326.06\n  Total Volume: 168,263,994",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 337.83326110839846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9334.71\n  High: \u20b9355.74\n  Low: \u20b9309.62\n  Total Volume: 272,153,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 334.70741475423176,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9337.73\n  High: \u20b9376.20\n  Low: \u20b9320.81\n  Total Volume: 254,127,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 337.73448282877604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9375.95\n  High: \u20b9431.50\n  Low: \u20b9344.03\n  Total Volume: 658,617,564",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 375.9456064860026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.51\n  High: \u20b9448.23\n  Low: \u20b9403.25\n  Total Volume: 414,041,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 430.5060791015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9497.38\n  High: \u20b9540.09\n  Low: \u20b9447.23\n  Total Volume: 618,181,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 497.37872823079425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9452.55\n  High: \u20b9512.32\n  Low: \u20b9386.24\n  Total Volume: 483,870,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 452.5463114420573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.83\n  High: \u20b9572.40\n  Low: \u20b9464.24\n  Total Volume: 670,856,758",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 509.82794698079425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9539.77\n  High: \u20b9559.35\n  Low: \u20b9520.88\n  Total Volume: 639,546,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 539.7719930013021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9532.27\n  High: \u20b9563.37\n  Low: \u20b9500.20\n  Total Volume: 456,804,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 532.2713999430339,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9469.50\n  High: \u20b9528.17\n  Low: \u20b9402.25\n  Total Volume: 1,065,661,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 469.49537760416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9419.01\n  High: \u20b9460.34\n  Low: \u20b9381.53\n  Total Volume: 647,720,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 419.0096740722656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9473.72\n  High: \u20b9500.40\n  Low: \u20b9444.42\n  Total Volume: 466,477,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 473.72130126953124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9544.35\n  High: \u20b9584.10\n  Low: \u20b9488.98\n  Total Volume: 724,088,298",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 544.3469187418619,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9527.35\n  High: \u20b9573.79\n  Low: \u20b9487.11\n  Total Volume: 756,651,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 527.3520660400391,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9518.24\n  High: \u20b9549.27\n  Low: \u20b9496.27\n  Total Volume: 296,188,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 518.2446563720703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9513.07\n  High: \u20b9537.62\n  Low: \u20b9498.67\n  Total Volume: 323,424,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 513.0705718994141,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9522.17\n  High: \u20b9583.19\n  Low: \u20b9501.40\n  Total Volume: 414,344,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 522.171587117513,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9626.87\n  High: \u20b9698.55\n  Low: \u20b9563.04\n  Total Volume: 630,543,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 626.874843343099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9680.68\n  High: \u20b9709.34\n  Low: \u20b9660.60\n  Total Volume: 438,022,209",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 680.6818318684896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.75\n  High: \u20b9747.83\n  Low: \u20b9650.97\n  Total Volume: 318,858,834",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 703.7479715983073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9683.10\n  High: \u20b9715.23\n  Low: \u20b9643.35\n  Total Volume: 229,586,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 683.1045043945312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9684.87\n  High: \u20b9708.63\n  Low: \u20b9638.90\n  Total Volume: 198,324,588",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 684.8735412597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9723.58\n  High: \u20b9758.09\n  Low: \u20b9688.99\n  Total Volume: 189,982,501",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 723.5786092122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9679.59\n  High: \u20b9724.57\n  Low: \u20b9648.28\n  Total Volume: 233,545,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 679.5909098307292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9654.43\n  High: \u20b9679.41\n  Low: \u20b9626.39\n  Total Volume: 185,585,643",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 654.4304117838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.99\n  High: \u20b9755.72\n  Low: \u20b9651.75\n  Total Volume: 358,797,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 703.9942016601562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9766.36\n  High: \u20b9793.90\n  Low: \u20b9741.24\n  Total Volume: 200,469,802",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 766.355790201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9816.81\n  High: \u20b9835.63\n  Low: \u20b9787.42\n  Total Volume: 159,353,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 816.8088256835938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9794.56\n  High: \u20b9825.02\n  Low: \u20b9743.05\n  Total Volume: 168,982,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 794.5634155273438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9758.13\n  High: \u20b9778.39\n  Low: \u20b9728.67\n  Total Volume: 145,549,264",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 758.1258402506511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9747.24\n  High: \u20b9759.99\n  Low: \u20b9726.56\n  Total Volume: 130,662,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 747.2420145670573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9781.52\n  High: \u20b9834.35\n  Low: \u20b9746.34\n  Total Volume: 203,873,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 781.5214803059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9838.83\n  High: \u20b9875.58\n  Low: \u20b9812.80\n  Total Volume: 146,189,758",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 838.8317260742188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9863.42\n  High: \u20b9878.77\n  Low: \u20b9844.45\n  Total Volume: 114,556,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 863.4173563639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9892.33\n  High: \u20b9942.43\n  Low: \u20b9843.41\n  Total Volume: 166,477,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 892.3259216308594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9928.72\n  High: \u20b9963.19\n  Low: \u20b9893.02\n  Total Volume: 116,051,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 928.7188395182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9998.63\n  High: \u20b91049.82\n  Low: \u20b9958.16\n  Total Volume: 164,874,027",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 998.633144124349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91111.08\n  High: \u20b91173.54\n  Low: \u20b91048.05\n  Total Volume: 174,207,689",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1111.0845011393228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91173.31\n  High: \u20b91219.06\n  Low: \u20b91094.75\n  Total Volume: 206,637,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1173.3063395182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91287.71\n  High: \u20b91369.36\n  Low: \u20b91199.68\n  Total Volume: 209,208,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1287.7136800130208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91391.29\n  High: \u20b91455.45\n  Low: \u20b91281.78\n  Total Volume: 309,310,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1391.2890991210938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91448.32\n  High: \u20b91493.52\n  Low: \u20b91413.49\n  Total Volume: 159,446,174",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1448.317578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91614.46\n  High: \u20b91756.42\n  Low: \u20b91494.26\n  Total Volume: 225,045,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1614.4582926432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91625.25\n  High: \u20b91719.57\n  Low: \u20b91524.26\n  Total Volume: 129,005,004",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1625.2497436523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91582.13\n  High: \u20b91667.81\n  Low: \u20b91512.51\n  Total Volume: 197,088,403",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1582.131884765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91613.99\n  High: \u20b91682.68\n  Low: \u20b91575.28\n  Total Volume: 152,996,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1613.9921915690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91644.72\n  High: \u20b91724.14\n  Low: \u20b91557.18\n  Total Volume: 197,605,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1644.7236206054688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91801.92\n  High: \u20b91885.24\n  Low: \u20b91672.67\n  Total Volume: 193,990,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1801.9194783528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91852.06\n  High: \u20b91997.60\n  Low: \u20b91793.90\n  Total Volume: 293,515,633",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1852.0569864908855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91944.79\n  High: \u20b92017.04\n  Low: \u20b91884.40\n  Total Volume: 147,166,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1944.78984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91902.91\n  High: \u20b91962.40\n  Low: \u20b91850.30\n  Total Volume: 231,170,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1902.906669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91986.00\n  High: \u20b92113.30\n  Low: \u20b91867.60\n  Total Volume: 156,194,704",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1985.9966674804687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92099.10\n  High: \u20b92162.70\n  Low: \u20b92001.20\n  Total Volume: 284,529,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2099.1000081380207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BHARTI_AIRTEL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92050.96\n  High: \u20b92147.60\n  Low: \u20b91957.70\n  Total Volume: 156,639,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BHARTI_AIRTEL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 2050.9620655980602,
+      "data_type": "market_data"
+    }
+  }
+]

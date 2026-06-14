@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.30\n  High: \u20b9392.05\n  Low: \u20b9334.40\n  Total Volume: 68,046,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 368.29554951985676,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9357.65\n  High: \u20b9369.40\n  Low: \u20b9341.78\n  Total Volume: 59,403,643",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 357.65309041341146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9379.63\n  High: \u20b9414.00\n  Low: \u20b9354.51\n  Total Volume: 61,211,229",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 379.63132832845054,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9414.28\n  High: \u20b9427.74\n  Low: \u20b9400.67\n  Total Volume: 48,196,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 414.2842631022135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9440.06\n  High: \u20b9477.34\n  Low: \u20b9413.08\n  Total Volume: 50,471,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 440.0615570068359,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9483.96\n  High: \u20b9500.04\n  Low: \u20b9461.58\n  Total Volume: 54,393,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 483.95868530273435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.74\n  High: \u20b9536.52\n  Low: \u20b9446.89\n  Total Volume: 80,590,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 487.7371856689453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9415.00\n  High: \u20b9440.54\n  Low: \u20b9400.22\n  Total Volume: 76,522,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 415.00136413574216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9441.56\n  High: \u20b9470.29\n  Low: \u20b9404.39\n  Total Volume: 56,765,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 441.5638071695964,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9479.00\n  High: \u20b9489.94\n  Low: \u20b9464.96\n  Total Volume: 47,952,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 478.99839375813804,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9489.03\n  High: \u20b9512.97\n  Low: \u20b9459.40\n  Total Volume: 40,767,148",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 489.0301747639974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9479.95\n  High: \u20b9504.91\n  Low: \u20b9467.51\n  Total Volume: 60,821,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 479.94688517252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.09\n  High: \u20b9518.02\n  Low: \u20b9449.11\n  Total Volume: 66,396,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 482.08567301432294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.71\n  High: \u20b9504.79\n  Low: \u20b9470.37\n  Total Volume: 57,747,933",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 487.7128102620443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.26\n  High: \u20b9511.54\n  Low: \u20b9455.88\n  Total Volume: 86,963,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 487.2609873453776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9515.47\n  High: \u20b9546.53\n  Low: \u20b9493.05\n  Total Volume: 64,174,436",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 515.471576944987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9545.71\n  High: \u20b9571.45\n  Low: \u20b9528.27\n  Total Volume: 78,461,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 545.7130452473958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9537.28\n  High: \u20b9567.25\n  Low: \u20b9514.11\n  Total Volume: 45,863,685",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 537.2773559570312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9538.67\n  High: \u20b9554.54\n  Low: \u20b9520.95\n  Total Volume: 42,883,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 538.6716654459635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9533.14\n  High: \u20b9558.82\n  Low: \u20b9507.12\n  Total Volume: 47,264,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 533.1394541422526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9508.90\n  High: \u20b9528.36\n  Low: \u20b9475.84\n  Total Volume: 55,655,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 508.9010467529297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.35\n  High: \u20b9497.05\n  Low: \u20b9467.92\n  Total Volume: 44,535,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 482.3466461181641,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9427.70\n  High: \u20b9461.88\n  Low: \u20b9387.80\n  Total Volume: 109,041,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 427.69647827148435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9421.24\n  High: \u20b9457.62\n  Low: \u20b9394.96\n  Total Volume: 105,358,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 421.2386810302734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9436.48\n  High: \u20b9470.03\n  Low: \u20b9409.06\n  Total Volume: 147,102,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 436.47547403971356,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.06\n  High: \u20b9439.45\n  Low: \u20b9298.21\n  Total Volume: 525,860,689",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 389.05579833984376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.03\n  High: \u20b9455.51\n  Low: \u20b9378.90\n  Total Volume: 213,212,148",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 409.0301940917969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9351.40\n  High: \u20b9405.17\n  Low: \u20b9301.91\n  Total Volume: 473,305,053",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 351.39698384602866,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9323.43\n  High: \u20b9338.02\n  Low: \u20b9310.71\n  Total Volume: 269,118,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 323.42640787760416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9334.56\n  High: \u20b9382.10\n  Low: \u20b9295.59\n  Total Volume: 296,693,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 334.5585611979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.66\n  High: \u20b9352.97\n  Low: \u20b9220.57\n  Total Volume: 559,772,345",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 282.6575637817383,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9269.59\n  High: \u20b9338.77\n  Low: \u20b9222.46\n  Total Volume: 851,062,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 269.59283854166665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9267.25\n  High: \u20b9286.46\n  Low: \u20b9247.39\n  Total Volume: 555,507,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 267.2482543945313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.69\n  High: \u20b9284.14\n  Low: \u20b9214.42\n  Total Volume: 501,736,657",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 244.69322814941407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.32\n  High: \u20b9238.16\n  Low: \u20b9112.72\n  Total Volume: 436,419,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 162.32048797607422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.76\n  High: \u20b9170.95\n  Low: \u20b9122.27\n  Total Volume: 759,976,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 144.7620979309082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.90\n  High: \u20b9195.07\n  Low: \u20b9155.05\n  Total Volume: 761,311,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 169.8982137044271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.19\n  High: \u20b9188.69\n  Low: \u20b9127.67\n  Total Volume: 1,130,797,919",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 149.19426727294922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.18\n  High: \u20b9211.86\n  Low: \u20b9180.32\n  Total Volume: 1,341,015,236",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 199.17814025878906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.16\n  High: \u20b9205.47\n  Low: \u20b9165.02\n  Total Volume: 715,154,875",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 179.1565144856771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.65\n  High: \u20b9219.78\n  Low: \u20b9175.73\n  Total Volume: 588,509,171",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 195.64613545735676,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.99\n  High: \u20b9236.31\n  Low: \u20b9203.96\n  Total Volume: 625,278,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 212.99308319091796,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.04\n  High: \u20b9213.86\n  Low: \u20b9185.77\n  Total Volume: 470,191,383",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 201.04110768636068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.08\n  High: \u20b9198.23\n  Low: \u20b9171.56\n  Total Volume: 339,206,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 182.07740783691406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9200.05\n  High: \u20b9218.26\n  Low: \u20b9178.28\n  Total Volume: 681,161,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 200.05116170247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.57\n  High: \u20b9208.08\n  Low: \u20b9186.20\n  Total Volume: 200,662,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 198.5701919555664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.98\n  High: \u20b9251.39\n  Low: \u20b9159.20\n  Total Volume: 831,249,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 183.97933451334634,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.01\n  High: \u20b9323.71\n  Low: \u20b9281.33\n  Total Volume: 1,072,078,653",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 297.01405843098956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9323.58\n  High: \u20b9356.58\n  Low: \u20b9287.33\n  Total Volume: 609,510,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 323.5815104166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9304.41\n  High: \u20b9335.20\n  Low: \u20b9257.68\n  Total Volume: 456,828,289",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 304.41161092122394,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.82\n  High: \u20b9281.18\n  Low: \u20b9212.60\n  Total Volume: 402,546,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 244.81785583496094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9264.76\n  High: \u20b9290.98\n  Low: \u20b9238.51\n  Total Volume: 512,116,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 264.7646784464518,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.61\n  High: \u20b9245.47\n  Low: \u20b9217.89\n  Total Volume: 267,297,355",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 231.60541636149088,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9213.03\n  High: \u20b9226.54\n  Low: \u20b9200.54\n  Total Volume: 198,587,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 213.03142598470052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9240.66\n  High: \u20b9253.64\n  Low: \u20b9226.06\n  Total Volume: 355,747,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 240.6561294555664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9259.83\n  High: \u20b9273.80\n  Low: \u20b9243.97\n  Total Volume: 456,679,121",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 259.8315897623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9253.80\n  High: \u20b9263.35\n  Low: \u20b9240.08\n  Total Volume: 177,427,178",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 253.7970764160156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9236.97\n  High: \u20b9255.19\n  Low: \u20b9220.89\n  Total Volume: 144,081,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 236.96729838053386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9209.56\n  High: \u20b9223.52\n  Low: \u20b9177.75\n  Total Volume: 273,408,755",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 209.56326293945312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.53\n  High: \u20b9209.91\n  Low: \u20b9182.95\n  Total Volume: 221,704,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 199.52984568277995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.89\n  High: \u20b9191.21\n  Low: \u20b9173.77\n  Total Volume: 305,150,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 184.88942108154296,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.93\n  High: \u20b9209.87\n  Low: \u20b9168.38\n  Total Volume: 470,505,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 184.9299077351888,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9241.42\n  High: \u20b9274.33\n  Low: \u20b9214.38\n  Total Volume: 563,039,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 241.41562143961588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9258.93\n  High: \u20b9275.30\n  Low: \u20b9246.84\n  Total Volume: 262,390,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 258.9255071004232,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.04\n  High: \u20b9267.48\n  Low: \u20b9231.87\n  Total Volume: 252,858,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 248.04356587727864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9263.41\n  High: \u20b9282.35\n  Low: \u20b9242.61\n  Total Volume: 869,810,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 263.4094487508138,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.27\n  High: \u20b9252.42\n  Low: \u20b9151.52\n  Total Volume: 1,404,251,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 191.2679880777995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.32\n  High: \u20b9168.52\n  Low: \u20b9134.62\n  Total Volume: 660,753,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 147.31594492594402,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9137.57\n  High: \u20b9147.34\n  Low: \u20b9126.11\n  Total Volume: 418,012,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 137.57239532470703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.71\n  High: \u20b9162.06\n  Low: \u20b9134.91\n  Total Volume: 579,017,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 149.7132115681966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136.86\n  High: \u20b9155.59\n  Low: \u20b9130.11\n  Total Volume: 494,678,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 136.86280314127603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9131.95\n  High: \u20b9146.55\n  Low: \u20b9122.55\n  Total Volume: 632,870,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 131.9529711405436,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.40\n  High: \u20b9128.70\n  Low: \u20b9112.54\n  Total Volume: 317,527,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 120.39691594441732,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9126.71\n  High: \u20b9140.64\n  Low: \u20b9114.76\n  Total Volume: 394,245,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 126.70797704060872,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.78\n  High: \u20b9131.02\n  Low: \u20b998.18\n  Total Volume: 337,158,159",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 113.77834599812826,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b997.79\n  High: \u20b9105.28\n  Low: \u20b988.32\n  Total Volume: 393,491,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 97.78501408894857,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.86\n  High: \u20b9124.32\n  Low: \u20b995.05\n  Total Volume: 420,131,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 107.85695826212564,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.24\n  High: \u20b9146.58\n  Low: \u20b9120.38\n  Total Volume: 572,586,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 129.23526916503906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.58\n  High: \u20b9144.35\n  Low: \u20b9110.02\n  Total Volume: 442,660,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 130.58298034667968,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.32\n  High: \u20b9121.04\n  Low: \u20b9110.47\n  Total Volume: 256,555,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 115.3237424214681,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.28\n  High: \u20b9118.14\n  Low: \u20b999.81\n  Total Volume: 204,043,259",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 108.27799962361654,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b997.24\n  High: \u20b9103.41\n  Low: \u20b990.48\n  Total Volume: 191,451,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 97.24366683959961,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ZEEL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.46\n  High: \u20b992.12\n  Low: \u20b979.29\n  Total Volume: 209,904,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ZEEL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 88.45758609114021,
+      "data_type": "market_data"
+    }
+  }
+]

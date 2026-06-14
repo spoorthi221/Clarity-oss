@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.09\n  High: \u20b996.63\n  Low: \u20b977.21\n  Total Volume: 189,167,591",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 87.09139404296874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.36\n  High: \u20b987.38\n  Low: \u20b976.51\n  Total Volume: 288,166,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 83.3646141052246,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.46\n  High: \u20b988.94\n  Low: \u20b981.24\n  Total Volume: 180,840,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 84.45685272216797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.43\n  High: \u20b988.48\n  Low: \u20b982.86\n  Total Volume: 155,695,431",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 85.4259147644043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b990.17\n  High: \u20b993.89\n  Low: \u20b986.73\n  Total Volume: 230,366,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 90.17298075358073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.96\n  High: \u20b9105.90\n  Low: \u20b993.67\n  Total Volume: 225,376,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 98.95597025553386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.74\n  High: \u20b9118.83\n  Low: \u20b9101.68\n  Total Volume: 293,269,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 111.74250310262045,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.34\n  High: \u20b9128.91\n  Low: \u20b9112.55\n  Total Volume: 221,532,988",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 120.33681360880534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.73\n  High: \u20b9126.99\n  Low: \u20b9117.69\n  Total Volume: 234,388,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 122.72924677530925,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9121.25\n  High: \u20b9123.11\n  Low: \u20b9118.88\n  Total Volume: 203,437,005",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 121.25328420003255,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.08\n  High: \u20b9120.60\n  Low: \u20b9112.27\n  Total Volume: 206,100,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 116.07983220418295,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.99\n  High: \u20b9117.81\n  Low: \u20b9104.09\n  Total Volume: 196,553,773",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 109.99016901652018,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.50\n  High: \u20b9106.19\n  Low: \u20b998.60\n  Total Volume: 241,726,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 101.49973373413086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.29\n  High: \u20b9104.52\n  Low: \u20b998.38\n  Total Volume: 227,732,156",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 101.28870417277018,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.47\n  High: \u20b9120.36\n  Low: \u20b9103.55\n  Total Volume: 237,258,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 108.46559473673503,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9117.34\n  High: \u20b9127.53\n  Low: \u20b9112.55\n  Total Volume: 195,426,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 117.3403928120931,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.41\n  High: \u20b9134.95\n  Low: \u20b9117.13\n  Total Volume: 254,078,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 124.4075703938802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9121.47\n  High: \u20b9133.45\n  Low: \u20b9115.14\n  Total Volume: 191,273,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 121.46547063191731,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.35\n  High: \u20b9119.20\n  Low: \u20b9112.81\n  Total Volume: 135,843,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 116.35237350463868,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.55\n  High: \u20b9122.47\n  Low: \u20b9108.67\n  Total Volume: 227,302,639",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 116.55324859619141,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.03\n  High: \u20b9112.55\n  Low: \u20b999.46\n  Total Volume: 202,999,183",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 104.03103764851888,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.86\n  High: \u20b9116.67\n  Low: \u20b9101.44\n  Total Volume: 184,158,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 108.86172536214193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.75\n  High: \u20b9119.05\n  Low: \u20b995.77\n  Total Volume: 252,370,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 109.74972152709961,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.67\n  High: \u20b9105.14\n  Low: \u20b991.62\n  Total Volume: 281,891,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 99.6728037516276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.98\n  High: \u20b998.28\n  Low: \u20b989.53\n  Total Volume: 378,182,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 94.97955373128255,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.54\n  High: \u20b9100.65\n  Low: \u20b986.30\n  Total Volume: 349,610,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 93.54321365356445,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.56\n  High: \u20b9109.32\n  Low: \u20b9100.95\n  Total Volume: 421,549,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 105.56157506306967,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.32\n  High: \u20b9120.60\n  Low: \u20b9107.59\n  Total Volume: 458,562,199",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 115.32280400594075,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.59\n  High: \u20b9117.19\n  Low: \u20b9102.00\n  Total Volume: 296,069,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 111.59348754882812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b990.73\n  High: \u20b9102.14\n  Low: \u20b980.18\n  Total Volume: 380,314,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 90.7270871480306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.57\n  High: \u20b997.12\n  Low: \u20b980.32\n  Total Volume: 413,090,174",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 88.56984074910481,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.89\n  High: \u20b9101.06\n  Low: \u20b989.30\n  Total Volume: 263,007,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 94.88997294108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.76\n  High: \u20b989.16\n  Low: \u20b984.64\n  Total Volume: 257,319,849",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 86.76327489217122,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.20\n  High: \u20b985.97\n  Low: \u20b966.88\n  Total Volume: 606,442,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 76.20381698608398,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.10\n  High: \u20b965.68\n  Low: \u20b941.14\n  Total Volume: 1,372,841,828",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 52.10081100463867,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.05\n  High: \u20b958.85\n  Low: \u20b948.13\n  Total Volume: 747,966,534",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 55.053623072306316,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.02\n  High: \u20b966.98\n  Low: \u20b959.07\n  Total Volume: 747,936,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 62.01725985209147,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.22\n  High: \u20b960.87\n  Low: \u20b955.90\n  Total Volume: 426,420,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 58.21690432230631,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.11\n  High: \u20b960.36\n  Low: \u20b949.09\n  Total Volume: 649,148,747",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 55.114997482299806,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.30\n  High: \u20b953.29\n  Low: \u20b947.43\n  Total Volume: 569,012,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 50.29581209818522,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.21\n  High: \u20b975.79\n  Low: \u20b952.51\n  Total Volume: 1,240,302,383",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 64.20713233947754,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.16\n  High: \u20b977.52\n  Low: \u20b965.03\n  Total Volume: 910,976,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 71.16217981974283,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.20\n  High: \u20b989.19\n  Low: \u20b971.44\n  Total Volume: 1,158,942,349",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 82.2012118021647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.29\n  High: \u20b988.47\n  Low: \u20b973.45\n  Total Volume: 789,114,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 79.2864158630371,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.32\n  High: \u20b994.92\n  Low: \u20b983.75\n  Total Volume: 856,537,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 89.32113596598307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.05\n  High: \u20b991.66\n  Low: \u20b984.35\n  Total Volume: 467,210,639",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 88.04510498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.97\n  High: \u20b9102.87\n  Low: \u20b982.56\n  Total Volume: 523,352,704",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 89.9717903137207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.69\n  High: \u20b9127.90\n  Low: \u20b9101.69\n  Total Volume: 972,528,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 116.69023818969727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.30\n  High: \u20b9122.37\n  Low: \u20b9109.99\n  Total Volume: 462,078,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 116.29787979125976,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9121.27\n  High: \u20b9136.18\n  Low: \u20b9105.73\n  Total Volume: 453,947,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 121.27427749633789,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9133.55\n  High: \u20b9149.06\n  Low: \u20b9124.90\n  Total Volume: 926,109,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 133.54972076416016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136.23\n  High: \u20b9141.48\n  Low: \u20b9127.93\n  Total Volume: 664,969,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 136.2267812093099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9125.23\n  High: \u20b9133.11\n  Low: \u20b9114.65\n  Total Volume: 716,213,383",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 125.233224995931,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.19\n  High: \u20b9124.34\n  Low: \u20b996.43\n  Total Volume: 1,197,867,947",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 107.19147186279297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.74\n  High: \u20b9113.14\n  Low: \u20b9102.21\n  Total Volume: 659,783,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 108.73836161295573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.29\n  High: \u20b9109.43\n  Low: \u20b9100.04\n  Total Volume: 445,505,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 106.29254480997722,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.23\n  High: \u20b9123.21\n  Low: \u20b9106.73\n  Total Volume: 424,341,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 115.23279393513998,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.70\n  High: \u20b9128.95\n  Low: \u20b9119.83\n  Total Volume: 388,138,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 124.69683939615885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.89\n  High: \u20b9136.60\n  Low: \u20b9122.95\n  Total Volume: 373,411,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 128.8891616821289,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.78\n  High: \u20b9140.91\n  Low: \u20b9129.52\n  Total Volume: 314,673,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 135.7770731608073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.17\n  High: \u20b9147.82\n  Low: \u20b9135.19\n  Total Volume: 392,425,542",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 143.16658528645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9140.30\n  High: \u20b9148.92\n  Low: \u20b9135.19\n  Total Volume: 307,171,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 140.30258280436198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.98\n  High: \u20b9157.54\n  Low: \u20b9146.41\n  Total Volume: 198,551,595",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 152.9818868001302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.10\n  High: \u20b9169.28\n  Low: \u20b9153.66\n  Total Volume: 346,015,152",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 162.10149637858072,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9168.25\n  High: \u20b9178.06\n  Low: \u20b9159.62\n  Total Volume: 275,561,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 168.2530075073242,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.22\n  High: \u20b9198.07\n  Low: \u20b9174.48\n  Total Volume: 503,054,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 184.2202341715495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9229.79\n  High: \u20b9255.05\n  Low: \u20b9192.52\n  Total Volume: 846,078,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 229.79376220703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.60\n  High: \u20b9261.64\n  Low: \u20b9235.45\n  Total Volume: 466,146,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 247.59501139322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.78\n  High: \u20b9263.81\n  Low: \u20b9244.58\n  Total Volume: 580,320,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 255.77533721923828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.11\n  High: \u20b9275.84\n  Low: \u20b9217.89\n  Total Volume: 662,141,909",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 250.11226806640624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.75\n  High: \u20b9315.12\n  Low: \u20b9274.92\n  Total Volume: 877,479,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 299.74591369628905,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.61\n  High: \u20b9307.34\n  Low: \u20b9265.06\n  Total Volume: 569,416,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 282.6098388671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9252.41\n  High: \u20b9272.68\n  Low: \u20b9232.91\n  Total Volume: 380,430,363",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 252.41279093424478,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9237.43\n  High: \u20b9249.76\n  Low: \u20b9221.49\n  Total Volume: 340,766,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 237.4301493326823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9245.52\n  High: \u20b9258.31\n  Low: \u20b9232.02\n  Total Volume: 449,639,173",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 245.51502482096353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9226.59\n  High: \u20b9236.75\n  Low: \u20b9216.71\n  Total Volume: 301,583,522",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 226.5902898152669,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.73\n  High: \u20b9244.85\n  Low: \u20b9213.46\n  Total Volume: 437,959,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 233.72633158365886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9238.34\n  High: \u20b9249.34\n  Low: \u20b9230.38\n  Total Volume: 426,989,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 238.33588460286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.81\n  High: \u20b9239.26\n  Low: \u20b9226.99\n  Total Volume: 263,526,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 234.8096176147461,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9229.30\n  High: \u20b9232.54\n  Low: \u20b9225.80\n  Total Volume: 248,753,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 229.30457000732423,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9241.07\n  High: \u20b9251.39\n  Low: \u20b9231.00\n  Total Volume: 270,784,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 241.06572825113932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.62\n  High: \u20b9249.00\n  Low: \u20b9232.00\n  Total Volume: 241,617,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 242.6238764444987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ONGC\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.90\n  High: \u20b9275.39\n  Low: \u20b9231.42\n  Total Volume: 408,819,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ONGC",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 242.89793027680497,
+      "data_type": "market_data"
+    }
+  }
+]

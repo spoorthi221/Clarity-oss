@@ -1,0 +1,55 @@
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+INFO:services.historical_db:✓ Loaded NIFTY history: 2740 rows
+INFO:services.historical_db:✓ Loaded BankNIFTY history: 2463 rows
+INFO:agent.tools.web_search:✅ Primary search: Tavily (fast, no quota conflict)
+INFO:agent.tools.web_search:✅ Secondary search: Claude native web search
+INFO:agent.tools.web_search:✅ Emergency fallback: DuckDuckGo
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/google/auth/__init__.py:54: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.9"), FutureWarning)
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/google/oauth2/__init__.py:40: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.9"), FutureWarning)
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/google/api_core/_python_version_support.py:246: FutureWarning: You are using a non-supported Python version (3.9.6). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.10, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+INFO:firebase_admin_setup:✅ Firebase initialized successfully - Project: clarity-c6def
+INFO:agent.react_agent:Model routing: complex=claude-sonnet-4-6, simple=claude-haiku-4-5-20251001
+INFO:agent.react_agent:Anti-hallucination enforcement: Classification=True, Enforcement=True, Validation=True
+INFO:agent.react_agent:Using Clarity v10 prompt with prompt caching enabled
+INFO:agent.tools.web_search:✅ Primary search: Tavily (fast, no quota conflict)
+INFO:agent.tools.web_search:✅ Secondary search: Claude native web search
+INFO:agent.tools.web_search:✅ Emergency fallback: DuckDuckGo
+INFO:services.redis_cache:✅ RedisCache connected
+INFO:services.live_event_monitor:LiveEventMonitor initialized
+INFO:agent.tools.web_search:✅ Primary search: Tavily (fast, no quota conflict)
+INFO:agent.tools.web_search:✅ Secondary search: Claude native web search
+INFO:agent.tools.web_search:✅ Emergency fallback: DuckDuckGo
+WARNING:agent.tools.web_search:⚠️ tavily circuit breaker OPEN: rate_limit error, cooldown=300s, failures=0
+WARNING:agent.tools.web_search:Tavily search failed (rate_limit): This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:agent.tools.web_search:Anti-noise: removed 1 noise + 0 clickbait, kept 7
+INFO:httpx:HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO:agent.tools.web_search:Anti-noise: removed 1 noise + 0 clickbait, kept 7
+INFO:services.comprehensive_brief_service:Brief generated for: public
+Generating comprehensive brief...
+
+Hero Narrative (Market Story):
+Institutional Action: FIIs Bought ₹4,361.57 Cr | DIIs Bought ₹21,098.73 Cr. Overnight US firm (S&P +0.5%) — supportive of Indian IT and risk appetite. Crude at $66 (-0.7%) — tailwind for India's import bill.
+
+Market Bias:
+{
+  "direction": "Bullish",
+  "reasoning": "Us positive (s&p +0.5%), fii net buyers."
+}
+
+Key Drivers:
+- US: S&P +0.5%, Nasdaq +1.1% — positive for Nifty IT (TCS, Infosys, HCL Tech) and risk appetite.
+- Crude $66 (-0.7%) — positive for India. Lower import bill supports OMCs and fiscal deficit narrative.
+- Sector rotation: Banking (-0.0%) leading, Banking (-0.0%) lagging — institutional preference shift.
+
+FII/DII Data:
+FIIs Bought ₹4,361.57 Cr | DIIs Bought ₹21,098.73 Cr (Month till date)
+
+Global Cues Data:
+US Futures: | GIFT Nifty: | Asian Markets:
+GIFT Nifty: None

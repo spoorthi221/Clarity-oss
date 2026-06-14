@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.81\n  High: \u20b9167.20\n  Low: \u20b9136.99\n  Total Volume: 5,358,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 152.8120890299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.40\n  High: \u20b9157.18\n  Low: \u20b9138.25\n  Total Volume: 5,828,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 145.40274963378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.08\n  High: \u20b9176.55\n  Low: \u20b9155.48\n  Total Volume: 5,477,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 165.07872823079427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9168.64\n  High: \u20b9177.85\n  Low: \u20b9160.67\n  Total Volume: 5,662,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 168.63735605875652,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.07\n  High: \u20b9185.17\n  Low: \u20b9172.07\n  Total Volume: 4,750,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 177.07109527587892,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9210.26\n  High: \u20b9237.33\n  Low: \u20b9186.54\n  Total Volume: 4,958,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 210.26282348632813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9203.42\n  High: \u20b9219.25\n  Low: \u20b9188.58\n  Total Volume: 2,501,809",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 203.41901092529298,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.40\n  High: \u20b9200.23\n  Low: \u20b9174.87\n  Total Volume: 4,638,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 188.40111134847004,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9214.55\n  High: \u20b9253.01\n  Low: \u20b9193.59\n  Total Volume: 10,974,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 214.55423227945963,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.56\n  High: \u20b9257.14\n  Low: \u20b9234.09\n  Total Volume: 15,555,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 242.56350758870443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9254.79\n  High: \u20b9267.27\n  Low: \u20b9236.15\n  Total Volume: 4,564,053",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 254.79144999186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.64\n  High: \u20b9252.72\n  Low: \u20b9235.27\n  Total Volume: 2,617,458",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 244.6440851847331,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9246.99\n  High: \u20b9272.47\n  Low: \u20b9230.90\n  Total Volume: 8,089,525",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 246.98770904541016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.39\n  High: \u20b9296.89\n  Low: \u20b9262.80\n  Total Volume: 7,705,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 281.39044494628905,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.16\n  High: \u20b9319.15\n  Low: \u20b9281.40\n  Total Volume: 6,873,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 299.15858154296876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9318.64\n  High: \u20b9346.63\n  Low: \u20b9290.82\n  Total Volume: 5,402,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 318.6355885823568,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.49\n  High: \u20b9345.64\n  Low: \u20b9321.96\n  Total Volume: 5,766,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 329.4925303141276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9313.37\n  High: \u20b9329.26\n  Low: \u20b9300.89\n  Total Volume: 3,241,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 313.3740681966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9344.11\n  High: \u20b9362.57\n  Low: \u20b9335.33\n  Total Volume: 4,071,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 344.10768229166666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.76\n  High: \u20b9347.12\n  Low: \u20b9317.71\n  Total Volume: 1,593,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 330.7573232014974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.60\n  High: \u20b9346.04\n  Low: \u20b9296.20\n  Total Volume: 7,350,896",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 316.6010477701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9354.80\n  High: \u20b9373.43\n  Low: \u20b9321.37\n  Total Volume: 3,624,181",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 354.8013651529948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9341.53\n  High: \u20b9359.18\n  Low: \u20b9316.55\n  Total Volume: 3,153,427",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 341.53066101074216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9324.83\n  High: \u20b9338.23\n  Low: \u20b9316.80\n  Total Volume: 3,475,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 324.82855733235675,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9344.58\n  High: \u20b9358.73\n  Low: \u20b9317.09\n  Total Volume: 3,826,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 344.5819559733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9341.25\n  High: \u20b9362.34\n  Low: \u20b9319.02\n  Total Volume: 3,166,593",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 341.25010986328124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.69\n  High: \u20b9384.18\n  Low: \u20b9330.16\n  Total Volume: 4,653,068",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 353.6912811279297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.52\n  High: \u20b9407.94\n  Low: \u20b9351.60\n  Total Volume: 5,644,785",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 367.5203094482422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9421.41\n  High: \u20b9454.08\n  Low: \u20b9387.69\n  Total Volume: 6,087,463",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 421.4056396484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9440.36\n  High: \u20b9472.38\n  Low: \u20b9394.87\n  Total Volume: 8,035,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 440.36171569824216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9478.48\n  High: \u20b9514.23\n  Low: \u20b9443.28\n  Total Volume: 5,886,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 478.4784454345703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9516.68\n  High: \u20b9545.06\n  Low: \u20b9489.51\n  Total Volume: 4,355,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 516.6796681722005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9519.07\n  High: \u20b9546.70\n  Low: \u20b9493.38\n  Total Volume: 5,023,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 519.071176147461,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9642.13\n  High: \u20b9790.39\n  Low: \u20b9557.23\n  Total Volume: 15,747,288",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 642.1336547851563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.32\n  High: \u20b9732.84\n  Low: \u20b9401.38\n  Total Volume: 17,698,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 554.3181803385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9460.34\n  High: \u20b9501.47\n  Low: \u20b9400.58\n  Total Volume: 15,461,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 460.33775329589844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9578.91\n  High: \u20b9682.60\n  Low: \u20b9465.57\n  Total Volume: 18,195,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 578.9134592692058,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.74\n  High: \u20b9625.35\n  Low: \u20b9545.69\n  Total Volume: 11,494,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 579.7405354817708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9656.51\n  High: \u20b9751.40\n  Low: \u20b9602.84\n  Total Volume: 27,207,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 656.5104715983073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9670.35\n  High: \u20b9747.47\n  Low: \u20b9631.44\n  Total Volume: 28,619,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 670.3450805664063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9706.34\n  High: \u20b9782.53\n  Low: \u20b9668.49\n  Total Volume: 54,807,317",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 706.3399719238281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.20\n  High: \u20b9691.71\n  Low: \u20b9618.26\n  Total Volume: 18,009,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 668.1965393066406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9812.96\n  High: \u20b9922.14\n  Low: \u20b9682.02\n  Total Volume: 29,578,754",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 812.9602233886719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9749.35\n  High: \u20b9791.83\n  Low: \u20b9699.92\n  Total Volume: 25,667,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 749.3524780273438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9836.89\n  High: \u20b9872.25\n  Low: \u20b9768.51\n  Total Volume: 24,131,041",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 836.894374593099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9897.46\n  High: \u20b9952.15\n  Low: \u20b9845.35\n  Total Volume: 22,854,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 897.4588521321615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9952.77\n  High: \u20b91029.04\n  Low: \u20b9870.63\n  Total Volume: 28,702,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 952.774092610677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91053.93\n  High: \u20b91168.74\n  Low: \u20b9979.12\n  Total Volume: 31,467,905",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1053.9297098795573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91069.94\n  High: \u20b91184.81\n  Low: \u20b9993.36\n  Total Volume: 23,544,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1069.9365600585938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91078.41\n  High: \u20b91177.40\n  Low: \u20b91003.21\n  Total Volume: 21,053,997",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1078.411952718099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91078.87\n  High: \u20b91164.04\n  Low: \u20b91016.49\n  Total Volume: 17,076,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1078.8683471679688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91261.00\n  High: \u20b91322.89\n  Low: \u20b91166.48\n  Total Volume: 26,176,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1261.0045532226563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91090.22\n  High: \u20b91215.23\n  Low: \u20b91006.73\n  Total Volume: 19,112,786",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1090.2163228352865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91128.92\n  High: \u20b91240.00\n  Low: \u20b91017.72\n  Total Volume: 19,167,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1128.9243469238281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91349.01\n  High: \u20b91470.25\n  Low: \u20b91227.79\n  Total Volume: 27,669,952",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1349.008439127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91417.87\n  High: \u20b91482.27\n  Low: \u20b91374.09\n  Total Volume: 19,003,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1417.8651407877603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91451.63\n  High: \u20b91552.85\n  Low: \u20b91374.49\n  Total Volume: 20,991,765",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1451.6296549479166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91333.17\n  High: \u20b91458.99\n  Low: \u20b91189.50\n  Total Volume: 16,366,313",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1333.1697347005208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91262.09\n  High: \u20b91358.99\n  Low: \u20b91172.75\n  Total Volume: 22,617,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1262.0914306640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91336.02\n  High: \u20b91370.80\n  Low: \u20b91281.07\n  Total Volume: 12,845,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1336.0161051432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91456.07\n  High: \u20b91559.98\n  Low: \u20b91363.62\n  Total Volume: 15,710,969",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1456.0735677083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91686.14\n  High: \u20b91766.56\n  Low: \u20b91586.14\n  Total Volume: 12,969,627",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1686.1380493164063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91817.64\n  High: \u20b92065.84\n  Low: \u20b91684.83\n  Total Volume: 22,619,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1817.637158203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92068.04\n  High: \u20b92153.71\n  Low: \u20b92019.16\n  Total Volume: 20,684,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2068.0416259765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92295.45\n  High: \u20b92650.93\n  Low: \u20b91988.86\n  Total Volume: 21,911,336",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2295.4467814127606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92933.59\n  High: \u20b93110.62\n  Low: \u20b92667.61\n  Total Volume: 18,931,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2933.589078776042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93441.69\n  High: \u20b94040.87\n  Low: \u20b93022.46\n  Total Volume: 33,681,988",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3441.68662109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93933.66\n  High: \u20b94074.77\n  Low: \u20b93838.64\n  Total Volume: 23,790,997",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3933.6609619140627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94390.77\n  High: \u20b94711.32\n  Low: \u20b93963.05\n  Total Volume: 29,588,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 4390.771297200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95155.35\n  High: \u20b95615.04\n  Low: \u20b94534.22\n  Total Volume: 22,198,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 5155.345442708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95805.75\n  High: \u20b96983.75\n  Low: \u20b95161.88\n  Total Volume: 31,382,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 5805.750341796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97300.40\n  High: \u20b97838.61\n  Low: \u20b96863.95\n  Total Volume: 32,417,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 7300.403792317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97305.75\n  High: \u20b98227.82\n  Low: \u20b96293.50\n  Total Volume: 29,651,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 7305.752506510416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96893.02\n  High: \u20b97117.18\n  Low: \u20b96418.29\n  Total Volume: 23,672,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 6893.015022786459,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96028.05\n  High: \u20b97314.66\n  Low: \u20b95192.25\n  Total Volume: 43,059,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 6028.051090494791,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95075.21\n  High: \u20b95417.61\n  Low: \u20b94795.55\n  Total Volume: 33,064,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 5075.208203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95230.68\n  High: \u20b95677.58\n  Low: \u20b94616.20\n  Total Volume: 45,577,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 5230.683512369792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95687.71\n  High: \u20b96124.50\n  Low: \u20b95337.38\n  Total Volume: 36,615,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 5687.712418619792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95434.25\n  High: \u20b96222.50\n  Low: \u20b94994.00\n  Total Volume: 39,644,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 5434.25,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95320.80\n  High: \u20b95529.00\n  Low: \u20b95010.50\n  Total Volume: 25,031,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 5320.8,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94743.03\n  High: \u20b94897.00\n  Low: \u20b94616.60\n  Total Volume: 27,213,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 4743.030013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94240.30\n  High: \u20b94627.30\n  Low: \u20b94018.30\n  Total Volume: 29,138,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 4240.296647135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TRENT\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94036.92\n  High: \u20b94429.80\n  Low: \u20b93755.90\n  Total Volume: 29,264,327",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TRENT",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 4036.924114358836,
+      "data_type": "market_data"
+    }
+  }
+]

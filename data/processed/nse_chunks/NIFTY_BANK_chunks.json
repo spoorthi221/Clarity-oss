@@ -1,0 +1,914 @@
+[
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2016-01-14 00:00:00+05:30 to 2017-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917557.90\n  High: \u20b920200.02\n  Low: \u20b913555.54\n  Total Volume: 65,050,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2016-01-14",
+      "end_date": "2017-01-09",
+      "rows": 30,
+      "avg_close": 17557.901009114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-01-10 00:00:00+05:30 to 2017-02-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919701.45\n  High: \u20b920860.71\n  Low: \u20b918409.38\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-01-10",
+      "end_date": "2017-02-21",
+      "rows": 30,
+      "avg_close": 19701.454361979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-02-22 00:00:00+05:30 to 2017-04-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921027.37\n  High: \u20b921652.45\n  Low: \u20b920495.36\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-02-22",
+      "end_date": "2017-04-07",
+      "rows": 30,
+      "avg_close": 21027.370638020835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-04-10 00:00:00+05:30 to 2017-05-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922283.97\n  High: \u20b922935.68\n  Low: \u20b921491.15\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-04-10",
+      "end_date": "2017-05-23",
+      "rows": 30,
+      "avg_close": 22283.967643229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-05-24 00:00:00+05:30 to 2017-07-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923395.07\n  High: \u20b923741.88\n  Low: \u20b922536.04\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-05-24",
+      "end_date": "2017-07-05",
+      "rows": 30,
+      "avg_close": 23395.066536458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-07-06 00:00:00+05:30 to 2017-08-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924311.78\n  High: \u20b925122.51\n  Low: \u20b923448.88\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-07-06",
+      "end_date": "2017-08-17",
+      "rows": 30,
+      "avg_close": 24311.77578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-08-18 00:00:00+05:30 to 2017-10-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924400.89\n  High: \u20b925046.61\n  Low: \u20b923812.67\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-08-18",
+      "end_date": "2017-10-03",
+      "rows": 30,
+      "avg_close": 24400.893098958335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-10-04 00:00:00+05:30 to 2017-11-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924809.18\n  High: \u20b925650.40\n  Low: \u20b924009.47\n  Total Volume: 94,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-10-04",
+      "end_date": "2017-11-15",
+      "rows": 30,
+      "avg_close": 24809.183333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-11-16 00:00:00+05:30 to 2017-12-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925478.97\n  High: \u20b925891.65\n  Low: \u20b924851.51\n  Total Volume: 76,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-11-16",
+      "end_date": "2017-12-28",
+      "rows": 30,
+      "avg_close": 25478.968815104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2017-12-29 00:00:00+05:30 to 2018-02-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926239.99\n  High: \u20b927498.13\n  Low: \u20b925318.30\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2017-12-29",
+      "end_date": "2018-02-12",
+      "rows": 30,
+      "avg_close": 26239.986653645832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2018-02-14 00:00:00+05:30 to 2018-03-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924708.79\n  High: \u20b925687.60\n  Low: \u20b923670.12\n  Total Volume: 399,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2018-02-14",
+      "end_date": "2018-03-28",
+      "rows": 30,
+      "avg_close": 24708.786002604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2018-04-02 00:00:00+05:30 to 2018-05-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925297.48\n  High: \u20b926474.84\n  Low: \u20b924129.22\n  Total Volume: 306,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2018-04-02",
+      "end_date": "2018-05-14",
+      "rows": 30,
+      "avg_close": 25297.479296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2018-05-15 00:00:00+05:30 to 2018-06-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926352.69\n  High: \u20b926955.89\n  Low: \u20b925684.65\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2018-05-15",
+      "end_date": "2018-06-25",
+      "rows": 30,
+      "avg_close": 26352.688997395835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2018-06-26 00:00:00+05:30 to 2018-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926947.87\n  High: \u20b927898.18\n  Low: \u20b926203.79\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2018-06-26",
+      "end_date": "2018-08-06",
+      "rows": 30,
+      "avg_close": 26947.871744791668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2018-08-07 00:00:00+05:30 to 2018-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927605.55\n  High: \u20b928319.67\n  Low: \u20b925596.60\n  Total Volume: 764,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2018-08-07",
+      "end_date": "2018-09-21",
+      "rows": 30,
+      "avg_close": 27605.554036458332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2018-09-24 00:00:00+05:30 to 2018-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925101.98\n  High: \u20b925731.90\n  Low: \u20b924420.77\n  Total Volume: 253,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2018-09-24",
+      "end_date": "2018-11-06",
+      "rows": 30,
+      "avg_close": 25101.9814453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2018-11-07 00:00:00+05:30 to 2018-12-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926435.42\n  High: \u20b927298.08\n  Low: \u20b925539.45\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2018-11-07",
+      "end_date": "2018-12-20",
+      "rows": 30,
+      "avg_close": 26435.42109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2018-12-21 00:00:00+05:30 to 2019-02-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927198.62\n  High: \u20b927720.08\n  Low: \u20b926573.09\n  Total Volume: 377,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2018-12-21",
+      "end_date": "2019-02-04",
+      "rows": 30,
+      "avg_close": 27198.618880208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2019-02-05 00:00:00+05:30 to 2019-03-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927660.36\n  High: \u20b929831.85\n  Low: \u20b926653.94\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2019-02-05",
+      "end_date": "2019-03-20",
+      "rows": 30,
+      "avg_close": 27660.355338541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2019-03-22 00:00:00+05:30 to 2019-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929836.74\n  High: \u20b930530.99\n  Low: \u20b928884.26\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2019-03-22",
+      "end_date": "2019-05-09",
+      "rows": 30,
+      "avg_close": 29836.739908854168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2019-05-10 00:00:00+05:30 to 2019-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930550.97\n  High: \u20b931653.28\n  Low: \u20b928616.12\n  Total Volume: 506,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2019-05-10",
+      "end_date": "2019-06-21",
+      "rows": 30,
+      "avg_close": 30550.969856770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2019-06-24 00:00:00+05:30 to 2019-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930206.56\n  High: \u20b931475.44\n  Low: \u20b928204.62\n  Total Volume: 243,636,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2019-06-24",
+      "end_date": "2019-08-02",
+      "rows": 30,
+      "avg_close": 30206.557291666668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2019-08-05 00:00:00+05:30 to 2019-09-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927619.88\n  High: \u20b928431.57\n  Low: \u20b926757.34\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2019-08-05",
+      "end_date": "2019-09-19",
+      "rows": 30,
+      "avg_close": 27619.875651041668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2019-09-20 00:00:00+05:30 to 2019-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929265.00\n  High: \u20b930609.24\n  Low: \u20b927731.53\n  Total Volume: 1,187,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2019-09-20",
+      "end_date": "2019-11-06",
+      "rows": 30,
+      "avg_close": 29264.999739583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2019-11-07 00:00:00+05:30 to 2019-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931486.07\n  High: \u20b932243.88\n  Low: \u20b930541.20\n  Total Volume: 6,255,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2019-11-07",
+      "end_date": "2019-12-19",
+      "rows": 30,
+      "avg_close": 31486.073828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2019-12-20 00:00:00+05:30 to 2020-02-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931570.27\n  High: \u20b932443.47\n  Low: \u20b930022.90\n  Total Volume: 9,394,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2019-12-20",
+      "end_date": "2020-02-03",
+      "rows": 30,
+      "avg_close": 31570.269791666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2020-02-04 00:00:00+05:30 to 2020-03-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928829.83\n  High: \u20b931492.54\n  Low: \u20b920579.96\n  Total Volume: 14,134,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2020-02-04",
+      "end_date": "2020-03-18",
+      "rows": 30,
+      "avg_close": 28829.826497395832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2020-03-19 00:00:00+05:30 to 2020-05-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919466.39\n  High: \u20b921534.25\n  Low: \u20b916917.45\n  Total Volume: 11,562,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2020-03-19",
+      "end_date": "2020-05-06",
+      "rows": 30,
+      "avg_close": 19466.391927083332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2020-05-07 00:00:00+05:30 to 2020-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919504.52\n  High: \u20b921187.10\n  Low: \u20b917278.70\n  Total Volume: 12,326,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2020-05-07",
+      "end_date": "2020-06-18",
+      "rows": 30,
+      "avg_close": 19504.523177083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2020-06-19 00:00:00+05:30 to 2020-07-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922028.47\n  High: \u20b923083.63\n  Low: \u20b921337.85\n  Total Volume: 11,612,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2020-06-19",
+      "end_date": "2020-07-30",
+      "rows": 30,
+      "avg_close": 22028.473958333332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2020-07-31 00:00:00+05:30 to 2020-09-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922523.14\n  High: \u20b924523.52\n  Low: \u20b921071.86\n  Total Volume: 4,196,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2020-07-31",
+      "end_date": "2020-09-10",
+      "rows": 30,
+      "avg_close": 22523.144856770832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2020-09-11 00:00:00+05:30 to 2020-10-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922698.37\n  High: \u20b924634.76\n  Low: \u20b920456.61\n  Total Volume: 0",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2020-09-11",
+      "end_date": "2020-10-23",
+      "rows": 30,
+      "avg_close": 22698.367903645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2020-10-26 00:00:00+05:30 to 2020-12-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927856.39\n  High: \u20b930261.55\n  Low: \u20b923900.62\n  Total Volume: 369,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2020-10-26",
+      "end_date": "2020-12-08",
+      "rows": 30,
+      "avg_close": 27856.3880859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2020-12-09 00:00:00+05:30 to 2021-01-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931302.28\n  High: \u20b932574.27\n  Low: \u20b929456.11\n  Total Volume: 1,300,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2020-12-09",
+      "end_date": "2021-01-21",
+      "rows": 30,
+      "avg_close": 31302.276106770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2021-01-22 00:00:00+05:30 to 2021-03-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934879.95\n  High: \u20b937305.82\n  Low: \u20b930284.20\n  Total Volume: 2,006,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2021-01-22",
+      "end_date": "2021-03-05",
+      "rows": 30,
+      "avg_close": 34879.9482421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2021-03-08 00:00:00+05:30 to 2021-04-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933304.15\n  High: \u20b935937.88\n  Low: \u20b930791.64\n  Total Volume: 742,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2021-03-08",
+      "end_date": "2021-04-23",
+      "rows": 30,
+      "avg_close": 33304.14921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2021-04-26 00:00:00+05:30 to 2021-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933842.09\n  High: \u20b935648.59\n  Low: \u20b932169.18\n  Total Volume: 1,137,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2021-04-26",
+      "end_date": "2021-06-07",
+      "rows": 30,
+      "avg_close": 33842.0947265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2021-06-08 00:00:00+05:30 to 2021-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935120.76\n  High: \u20b935907.23\n  Low: \u20b934557.60\n  Total Volume: 329,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2021-06-08",
+      "end_date": "2021-07-19",
+      "rows": 30,
+      "avg_close": 35120.76328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2021-07-20 00:00:00+05:30 to 2021-09-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935493.37\n  High: \u20b936573.88\n  Low: \u20b934415.05\n  Total Volume: 2,468,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2021-07-20",
+      "end_date": "2021-09-01",
+      "rows": 30,
+      "avg_close": 35493.36575520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2021-09-02 00:00:00+05:30 to 2021-10-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937470.35\n  High: \u20b939340.44\n  Low: \u20b936468.38\n  Total Volume: 5,164,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2021-09-02",
+      "end_date": "2021-10-14",
+      "rows": 30,
+      "avg_close": 37470.354166666664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2021-10-18 00:00:00+05:30 to 2021-11-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938824.93\n  High: \u20b941237.82\n  Low: \u20b935694.89\n  Total Volume: 7,407,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2021-10-18",
+      "end_date": "2021-11-30",
+      "rows": 30,
+      "avg_close": 38824.933984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2021-12-01 00:00:00+05:30 to 2022-01-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936286.55\n  High: \u20b938441.75\n  Low: \u20b934439.45\n  Total Volume: 5,154,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2021-12-01",
+      "end_date": "2022-01-11",
+      "rows": 30,
+      "avg_close": 36286.549479166664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2022-01-12 00:00:00+05:30 to 2022-02-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938071.97\n  High: \u20b939330.04\n  Low: \u20b936908.12\n  Total Volume: 5,582,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2022-01-12",
+      "end_date": "2022-02-23",
+      "rows": 30,
+      "avg_close": 38071.96588541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2022-02-24 00:00:00+05:30 to 2022-04-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935815.53\n  High: \u20b938634.75\n  Low: \u20b932870.87\n  Total Volume: 6,819,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2022-02-24",
+      "end_date": "2022-04-08",
+      "rows": 30,
+      "avg_close": 35815.53411458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2022-04-11 00:00:00+05:30 to 2022-05-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935332.48\n  High: \u20b937746.96\n  Low: \u20b933120.96\n  Total Volume: 5,202,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2022-04-11",
+      "end_date": "2022-05-25",
+      "rows": 30,
+      "avg_close": 35332.48424479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2022-05-26 00:00:00+05:30 to 2022-07-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934133.72\n  High: \u20b935826.53\n  Low: \u20b932616.72\n  Total Volume: 4,007,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2022-05-26",
+      "end_date": "2022-07-06",
+      "rows": 30,
+      "avg_close": 34133.71959635417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2022-07-07 00:00:00+05:30 to 2022-08-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937031.92\n  High: \u20b939655.69\n  Low: \u20b934650.80\n  Total Volume: 4,713,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2022-07-07",
+      "end_date": "2022-08-19",
+      "rows": 30,
+      "avg_close": 37031.92434895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2022-08-22 00:00:00+05:30 to 2022-10-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939589.42\n  High: \u20b941467.82\n  Low: \u20b937647.31\n  Total Volume: 5,971,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2022-08-22",
+      "end_date": "2022-10-03",
+      "rows": 30,
+      "avg_close": 39589.41953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2022-10-04 00:00:00+05:30 to 2022-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940719.29\n  High: \u20b942534.80\n  Low: \u20b938623.55\n  Total Volume: 6,808,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2022-10-04",
+      "end_date": "2022-11-17",
+      "rows": 30,
+      "avg_close": 40719.288802083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2022-11-18 00:00:00+05:30 to 2022-12-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943076.68\n  High: \u20b944048.59\n  Low: \u20b941667.57\n  Total Volume: 8,530,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2022-11-18",
+      "end_date": "2022-12-30",
+      "rows": 30,
+      "avg_close": 43076.680989583336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-01-02 00:00:00+05:30 to 2023-02-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941914.53\n  High: \u20b943425.25\n  Low: \u20b940345.30\n  Total Volume: 1,804,439,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-01-02",
+      "end_date": "2023-02-13",
+      "rows": 30,
+      "avg_close": 41914.529947916664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-02-14 00:00:00+05:30 to 2023-03-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940301.18\n  High: \u20b941731.05\n  Low: \u20b939051.50\n  Total Volume: 4,943,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-02-14",
+      "end_date": "2023-03-28",
+      "rows": 30,
+      "avg_close": 40301.175130208336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-03-29 00:00:00+05:30 to 2023-05-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942426.04\n  High: \u20b944072.10\n  Low: \u20b939910.15\n  Total Volume: 6,001,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-03-29",
+      "end_date": "2023-05-16",
+      "rows": 30,
+      "avg_close": 42426.036458333336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-05-17 00:00:00+05:30 to 2023-06-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943917.70\n  High: \u20b944436.35\n  Low: \u20b943443.60\n  Total Volume: 5,117,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-05-17",
+      "end_date": "2023-06-27",
+      "rows": 30,
+      "avg_close": 43917.69830729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-06-28 00:00:00+05:30 to 2023-08-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945225.53\n  High: \u20b946186.90\n  Low: \u20b944327.80\n  Total Volume: 7,542,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-06-28",
+      "end_date": "2023-08-09",
+      "rows": 30,
+      "avg_close": 45225.526953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-08-10 00:00:00+05:30 to 2023-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944691.63\n  High: \u20b946231.50\n  Low: \u20b943851.05\n  Total Volume: 6,863,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-08-10",
+      "end_date": "2023-09-22",
+      "rows": 30,
+      "avg_close": 44691.628645833334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-09-25 00:00:00+05:30 to 2023-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943825.92\n  High: \u20b944766.10\n  Low: \u20b942280.15\n  Total Volume: 5,766,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-09-25",
+      "end_date": "2023-11-07",
+      "rows": 30,
+      "avg_close": 43825.92135416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-11-08 00:00:00+05:30 to 2023-12-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945520.00\n  High: \u20b948143.55\n  Low: \u20b943449.60\n  Total Volume: 5,689,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-11-08",
+      "end_date": "2023-12-21",
+      "rows": 30,
+      "avg_close": 45519.99986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2023-12-22 00:00:00+05:30 to 2024-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946811.69\n  High: \u20b948508.55\n  Low: \u20b944866.15\n  Total Volume: 7,623,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2023-12-22",
+      "end_date": "2024-02-07",
+      "rows": 30,
+      "avg_close": 46811.68515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2024-02-08 00:00:00+05:30 to 2024-03-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946618.61\n  High: \u20b947965.40\n  Low: \u20b944882.25\n  Total Volume: 6,833,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2024-02-08",
+      "end_date": "2024-03-22",
+      "rows": 30,
+      "avg_close": 46618.61145833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2024-03-26 00:00:00+05:30 to 2024-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948081.47\n  High: \u20b949424.05\n  Low: \u20b946600.20\n  Total Volume: 141,070,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2024-03-26",
+      "end_date": "2024-05-10",
+      "rows": 30,
+      "avg_close": 48081.47018229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2024-05-13 00:00:00+05:30 to 2024-06-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949414.60\n  High: \u20b952606.00\n  Low: \u20b946928.60\n  Total Volume: 7,057,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2024-05-13",
+      "end_date": "2024-06-25",
+      "rows": 30,
+      "avg_close": 49414.599869791666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2024-06-26 00:00:00+05:30 to 2024-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951932.85\n  High: \u20b953103.70\n  Low: \u20b949748.30\n  Total Volume: 5,572,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2024-06-26",
+      "end_date": "2024-08-07",
+      "rows": 30,
+      "avg_close": 51932.85169270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2024-08-08 00:00:00+05:30 to 2024-09-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951165.50\n  High: \u20b953037.60\n  Low: \u20b949727.30\n  Total Volume: 4,493,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2024-08-08",
+      "end_date": "2024-09-19",
+      "rows": 30,
+      "avg_close": 51165.50013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2024-09-20 00:00:00+05:30 to 2024-11-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952093.94\n  High: \u20b954375.35\n  Low: \u20b950478.90\n  Total Volume: 6,185,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2024-09-20",
+      "end_date": "2024-11-01",
+      "rows": 30,
+      "avg_close": 52093.93658854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2024-11-04 00:00:00+05:30 to 2024-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952148.66\n  High: \u20b953603.55\n  Low: \u20b950088.35\n  Total Volume: 5,211,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2024-11-04",
+      "end_date": "2024-12-17",
+      "rows": 30,
+      "avg_close": 52148.66015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2024-12-18 00:00:00+05:30 to 2025-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949815.50\n  High: \u20b952139.55\n  Low: \u20b948041.25\n  Total Volume: 4,641,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2024-12-18",
+      "end_date": "2025-01-30",
+      "rows": 30,
+      "avg_close": 49815.496484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2025-01-31 00:00:00+05:30 to 2025-03-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949008.68\n  High: \u20b950382.10\n  Low: \u20b947853.95\n  Total Volume: 4,356,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2025-01-31",
+      "end_date": "2025-03-17",
+      "rows": 30,
+      "avg_close": 49008.6765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2025-03-18 00:00:00+05:30 to 2025-05-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952538.20\n  High: \u20b955647.20\n  Low: \u20b949314.50\n  Total Volume: 5,744,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2025-03-18",
+      "end_date": "2025-05-05",
+      "rows": 30,
+      "avg_close": 52538.20026041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2025-05-06 00:00:00+05:30 to 2025-06-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955434.39\n  High: \u20b956839.60\n  Low: \u20b953595.25\n  Total Volume: 5,165,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2025-05-06",
+      "end_date": "2025-06-16",
+      "rows": 30,
+      "avg_close": 55434.38854166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2025-06-17 00:00:00+05:30 to 2025-07-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956751.43\n  High: \u20b957459.45\n  Low: \u20b955577.45\n  Total Volume: 4,152,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2025-06-17",
+      "end_date": "2025-07-28",
+      "rows": 30,
+      "avg_close": 56751.432942708336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2025-07-29 00:00:00+05:30 to 2025-09-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955002.53\n  High: \u20b956222.00\n  Low: \u20b953655.65\n  Total Volume: 3,039,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2025-07-29",
+      "end_date": "2025-09-10",
+      "rows": 30,
+      "avg_close": 55002.53138020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2025-09-11 00:00:00+05:30 to 2025-10-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955984.97\n  High: \u20b958078.05\n  Low: \u20b954389.35\n  Total Volume: 4,538,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2025-09-11",
+      "end_date": "2025-10-24",
+      "rows": 30,
+      "avg_close": 55984.970442708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2025-10-27 00:00:00+05:30 to 2025-12-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958723.51\n  High: \u20b959777.20\n  Low: \u20b957554.25\n  Total Volume: 4,485,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2025-10-27",
+      "end_date": "2025-12-08",
+      "rows": 30,
+      "avg_close": 58723.51354166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2025-12-09 00:00:00+05:30 to 2026-01-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959397.16\n  High: \u20b960150.95\n  Low: \u20b958800.30\n  Total Volume: 6,646,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2025-12-09",
+      "end_date": "2026-01-22",
+      "rows": 30,
+      "avg_close": 59397.15703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BANK\nPeriod: 2026-01-23 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959369.13\n  High: \u20b959957.85\n  Low: \u20b958473.10\n  Total Volume: 1,936,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BANK",
+      "start_date": "2026-01-23",
+      "end_date": "2026-01-30",
+      "rows": 5,
+      "avg_close": 59369.13046875,
+      "data_type": "market_data"
+    }
+  }
+]

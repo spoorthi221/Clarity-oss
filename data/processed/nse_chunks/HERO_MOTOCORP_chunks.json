@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91832.06\n  High: \u20b91908.88\n  Low: \u20b91770.94\n  Total Volume: 8,064,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 1832.05732421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92027.06\n  High: \u20b92183.51\n  Low: \u20b91823.57\n  Total Volume: 14,587,683",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 2027.0570678710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92185.74\n  High: \u20b92329.28\n  Low: \u20b92129.80\n  Total Volume: 13,338,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 2185.7441650390624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92251.65\n  High: \u20b92345.59\n  Low: \u20b92136.53\n  Total Volume: 10,834,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 2251.6455322265624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92403.41\n  High: \u20b92558.13\n  Low: \u20b92295.72\n  Total Volume: 11,010,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 2403.4111165364584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92573.69\n  High: \u20b92740.44\n  Low: \u20b92435.27\n  Total Volume: 12,264,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 2573.6891520182294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92523.00\n  High: \u20b92638.62\n  Low: \u20b92221.25\n  Total Volume: 12,401,377",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 2523.003702799479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92309.74\n  High: \u20b92475.80\n  Low: \u20b92146.71\n  Total Volume: 12,289,577",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 2309.7362386067707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92323.49\n  High: \u20b92453.92\n  Low: \u20b92229.65\n  Total Volume: 10,774,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 2323.486669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92430.26\n  High: \u20b92555.30\n  Low: \u20b92304.80\n  Total Volume: 12,424,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 2430.257421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92481.23\n  High: \u20b92580.99\n  Low: \u20b92426.80\n  Total Volume: 10,592,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 2481.226212565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92795.22\n  High: \u20b92921.33\n  Low: \u20b92522.26\n  Total Volume: 9,532,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 2795.2199869791666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92842.14\n  High: \u20b92909.03\n  Low: \u20b92777.22\n  Total Volume: 10,036,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 2842.1373616536457,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93013.71\n  High: \u20b93097.49\n  Low: \u20b92936.38\n  Total Volume: 9,858,621",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 3013.706306966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92893.05\n  High: \u20b93021.72\n  Low: \u20b92812.49\n  Total Volume: 11,166,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 2893.046134440104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92775.71\n  High: \u20b92921.85\n  Low: \u20b92632.94\n  Total Volume: 8,827,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 2775.708561197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92812.96\n  High: \u20b92917.60\n  Low: \u20b92615.92\n  Total Volume: 10,676,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 2812.9646240234374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92760.01\n  High: \u20b92870.24\n  Low: \u20b92692.48\n  Total Volume: 10,120,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 2760.0130533854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92837.10\n  High: \u20b92954.64\n  Low: \u20b92652.12\n  Total Volume: 9,515,502",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 2837.0963785807294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92807.49\n  High: \u20b92922.56\n  Low: \u20b92705.88\n  Total Volume: 9,548,349",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 2807.491520182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92777.35\n  High: \u20b92872.02\n  Low: \u20b92653.40\n  Total Volume: 9,610,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 2777.347265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92554.32\n  High: \u20b92653.15\n  Low: \u20b92442.04\n  Total Volume: 15,665,287",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 2554.3225260416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92374.98\n  High: \u20b92615.75\n  Low: \u20b92131.31\n  Total Volume: 17,742,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 2374.975138346354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92265.80\n  High: \u20b92416.70\n  Low: \u20b92117.44\n  Total Volume: 12,498,048",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 2265.795418294271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92433.36\n  High: \u20b92640.89\n  Low: \u20b92252.50\n  Total Volume: 16,775,447",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 2433.35517578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92177.32\n  High: \u20b92313.11\n  Low: \u20b92041.63\n  Total Volume: 22,449,178",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 2177.318631998698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92129.40\n  High: \u20b92253.62\n  Low: \u20b92022.24\n  Total Volume: 25,239,889",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 2129.397294108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92107.15\n  High: \u20b92274.04\n  Low: \u20b91996.33\n  Total Volume: 19,910,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 2107.1472981770835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92092.11\n  High: \u20b92232.81\n  Low: \u20b91905.66\n  Total Volume: 20,625,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 2092.113659667969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92037.00\n  High: \u20b92200.82\n  Low: \u20b91831.53\n  Total Volume: 39,031,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 2036.999617513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92164.22\n  High: \u20b92321.36\n  Low: \u20b92053.25\n  Total Volume: 29,270,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 2164.224609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92103.31\n  High: \u20b92199.73\n  Low: \u20b91973.22\n  Total Volume: 24,276,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 2103.3060913085938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91931.38\n  High: \u20b92010.11\n  Low: \u20b91861.93\n  Total Volume: 23,222,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1931.3808553059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91948.62\n  High: \u20b92028.60\n  Low: \u20b91821.23\n  Total Volume: 26,487,737",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1948.6150390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91538.35\n  High: \u20b91786.55\n  Low: \u20b91295.37\n  Total Volume: 40,112,358",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1538.3488403320312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91682.83\n  High: \u20b91916.25\n  Low: \u20b91486.45\n  Total Volume: 61,143,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1682.8312215169271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92055.24\n  High: \u20b92310.53\n  Low: \u20b91911.37\n  Total Volume: 62,043,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 2055.244030761719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92314.01\n  High: \u20b92487.24\n  Low: \u20b92177.87\n  Total Volume: 41,129,912",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 2314.0057861328123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92539.39\n  High: \u20b92671.43\n  Low: \u20b92406.55\n  Total Volume: 49,100,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 2539.3915771484376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92601.87\n  High: \u20b92815.73\n  Low: \u20b92355.77\n  Total Volume: 57,515,727",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2601.8661214192707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92601.82\n  High: \u20b92687.71\n  Low: \u20b92509.92\n  Total Volume: 38,398,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2601.818408203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92751.31\n  High: \u20b92977.70\n  Low: \u20b92561.12\n  Total Volume: 43,303,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2751.31123046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92865.96\n  High: \u20b93076.87\n  Low: \u20b92525.41\n  Total Volume: 30,763,243",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2865.9591715494794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92463.46\n  High: \u20b92544.47\n  Low: \u20b92383.84\n  Total Volume: 27,337,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 2463.45732421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92535.03\n  High: \u20b92623.53\n  Low: \u20b92414.40\n  Total Volume: 26,110,616",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2535.0276692708335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92472.05\n  High: \u20b92527.12\n  Low: \u20b92386.61\n  Total Volume: 14,676,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2472.045027669271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92415.58\n  High: \u20b92548.63\n  Low: \u20b92301.29\n  Total Volume: 18,154,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 2415.575821940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92441.03\n  High: \u20b92544.89\n  Low: \u20b92295.99\n  Total Volume: 16,713,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 2441.026432291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92237.17\n  High: \u20b92391.13\n  Low: \u20b92103.50\n  Total Volume: 18,208,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2237.166227213542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92216.54\n  High: \u20b92418.20\n  Low: \u20b92040.40\n  Total Volume: 16,585,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 2216.536800130208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92259.47\n  High: \u20b92428.11\n  Low: \u20b91953.40\n  Total Volume: 24,370,676",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2259.4668986002603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92086.37\n  High: \u20b92236.45\n  Low: \u20b91964.01\n  Total Volume: 29,641,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2086.370955403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92285.25\n  High: \u20b92464.42\n  Low: \u20b92133.30\n  Total Volume: 23,902,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2285.2539306640624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92428.97\n  High: \u20b92554.69\n  Low: \u20b92178.93\n  Total Volume: 18,574,242",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2428.9713053385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92533.51\n  High: \u20b92621.16\n  Low: \u20b92463.36\n  Total Volume: 20,103,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 2533.5142822265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92389.63\n  High: \u20b92582.07\n  Low: \u20b92272.18\n  Total Volume: 18,574,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 2389.6322347005207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92432.78\n  High: \u20b92583.69\n  Low: \u20b92322.87\n  Total Volume: 16,598,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 2432.7806070963543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92459.90\n  High: \u20b92501.64\n  Low: \u20b92372.31\n  Total Volume: 7,405,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 2459.899837239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92373.17\n  High: \u20b92505.60\n  Low: \u20b92233.18\n  Total Volume: 12,126,863",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2373.1662109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92217.27\n  High: \u20b92289.12\n  Low: \u20b92076.61\n  Total Volume: 11,172,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2217.27236328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92423.85\n  High: \u20b92585.17\n  Low: \u20b92260.37\n  Total Volume: 19,122,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2423.849015299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92718.47\n  High: \u20b92928.31\n  Low: \u20b92563.02\n  Total Volume: 28,064,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 2718.4707763671877,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92824.81\n  High: \u20b92990.75\n  Low: \u20b92717.42\n  Total Volume: 23,663,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2824.808976236979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92801.72\n  High: \u20b92907.62\n  Low: \u20b92722.13\n  Total Volume: 14,763,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2801.7180908203127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92986.41\n  High: \u20b93330.84\n  Low: \u20b92849.23\n  Total Volume: 19,118,461",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2986.4063802083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93637.97\n  High: \u20b93895.86\n  Low: \u20b93381.25\n  Total Volume: 25,642,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3637.9693929036457,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94292.82\n  High: \u20b94582.57\n  Low: \u20b93863.00\n  Total Volume: 23,222,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 4292.816243489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94359.31\n  High: \u20b94505.02\n  Low: \u20b94173.75\n  Total Volume: 21,814,611",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 4359.313313802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94455.66\n  High: \u20b94908.46\n  Low: \u20b94019.82\n  Total Volume: 24,354,530",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 4455.659879557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95266.56\n  High: \u20b95548.40\n  Low: \u20b94884.04\n  Total Volume: 24,664,852",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 5266.564615885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95129.99\n  High: \u20b95348.39\n  Low: \u20b94874.59\n  Total Volume: 18,499,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 5129.993196614583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95511.81\n  High: \u20b95949.07\n  Low: \u20b95104.21\n  Total Volume: 24,324,354",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 5511.805826822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94873.49\n  High: \u20b95338.65\n  Low: \u20b94343.30\n  Total Volume: 20,544,542",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 4873.488997395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94370.63\n  High: \u20b94681.23\n  Low: \u20b93998.31\n  Total Volume: 19,819,415",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 4370.6257731119795,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93994.23\n  High: \u20b94230.43\n  Low: \u20b93859.30\n  Total Volume: 17,236,033",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 3994.2321207682294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93650.68\n  High: \u20b93955.93\n  Low: \u20b93441.07\n  Total Volume: 19,544,206",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 3650.678645833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93772.64\n  High: \u20b94260.58\n  Low: \u20b93474.36\n  Total Volume: 22,987,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 3772.642724609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94249.53\n  High: \u20b94344.61\n  Low: \u20b94116.65\n  Total Volume: 17,433,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 4249.526839192708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94307.12\n  High: \u20b94660.70\n  Low: \u20b94155.86\n  Total Volume: 19,073,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 4307.122200520834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95151.18\n  High: \u20b95443.00\n  Low: \u20b94562.20\n  Total Volume: 27,857,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 5151.176692708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95503.47\n  High: \u20b95646.50\n  Low: \u20b95277.00\n  Total Volume: 26,962,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 5503.466666666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95921.62\n  High: \u20b96350.50\n  Low: \u20b95296.00\n  Total Volume: 22,908,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 5921.616666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HERO_MOTOCORP\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95696.48\n  High: \u20b96000.00\n  Low: \u20b95380.00\n  Total Volume: 16,760,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HERO_MOTOCORP",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 5696.482758620689,
+      "data_type": "market_data"
+    }
+  }
+]

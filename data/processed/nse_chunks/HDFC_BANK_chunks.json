@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9237.77\n  High: \u20b9245.32\n  Low: \u20b9223.32\n  Total Volume: 188,408,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 237.76675974527996,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.24\n  High: \u20b9246.25\n  Low: \u20b9216.71\n  Total Volume: 188,215,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 233.23521982828777,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9254.81\n  High: \u20b9267.32\n  Low: \u20b9242.65\n  Total Volume: 156,594,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 254.81206512451172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9268.09\n  High: \u20b9273.59\n  Low: \u20b9261.33\n  Total Volume: 148,798,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 268.09434305826824,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.74\n  High: \u20b9289.63\n  Low: \u20b9270.16\n  Total Volume: 174,242,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 282.74290568033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9295.25\n  High: \u20b9304.26\n  Low: \u20b9284.46\n  Total Volume: 153,937,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 295.2515838623047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.11\n  High: \u20b9300.21\n  Low: \u20b9286.87\n  Total Volume: 168,889,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 293.1088033040365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.39\n  High: \u20b9290.82\n  Low: \u20b9270.14\n  Total Volume: 158,055,804",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 276.3929504394531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9287.80\n  High: \u20b9304.58\n  Low: \u20b9274.70\n  Total Volume: 187,597,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 287.80030721028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9320.38\n  High: \u20b9333.98\n  Low: \u20b9300.77\n  Total Volume: 570,180,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 320.38486735026044,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9342.59\n  High: \u20b9363.57\n  Low: \u20b9326.77\n  Total Volume: 225,398,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 342.58729248046876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9374.79\n  High: \u20b9392.38\n  Low: \u20b9358.42\n  Total Volume: 133,038,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 374.78517049153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9396.58\n  High: \u20b9419.32\n  Low: \u20b9384.68\n  Total Volume: 180,543,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 396.58253479003906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9414.70\n  High: \u20b9431.39\n  Low: \u20b9406.72\n  Total Volume: 152,334,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 414.6990122477213,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9424.76\n  High: \u20b9435.96\n  Low: \u20b9414.49\n  Total Volume: 225,235,236",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 424.7558064778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9427.42\n  High: \u20b9437.08\n  Low: \u20b9420.03\n  Total Volume: 138,424,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 427.4214691162109,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9439.12\n  High: \u20b9458.09\n  Low: \u20b9424.95\n  Total Volume: 195,022,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 439.11695251464846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.33\n  High: \u20b9467.97\n  Low: \u20b9427.58\n  Total Volume: 174,791,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 442.32741088867186,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9444.01\n  High: \u20b9456.35\n  Low: \u20b9429.19\n  Total Volume: 166,370,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 444.0084655761719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9469.76\n  High: \u20b9502.36\n  Low: \u20b9448.76\n  Total Volume: 323,708,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 469.75832214355466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9492.90\n  High: \u20b9513.32\n  Low: \u20b9474.11\n  Total Volume: 312,365,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 492.9040842692057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9497.61\n  High: \u20b9517.08\n  Low: \u20b9483.99\n  Total Volume: 300,327,264",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 497.6123860677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9467.55\n  High: \u20b9482.99\n  Low: \u20b9452.17\n  Total Volume: 387,828,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 467.55296427408854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9468.23\n  High: \u20b9500.39\n  Low: \u20b9448.90\n  Total Volume: 451,224,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 468.22686157226565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.72\n  High: \u20b9504.39\n  Low: \u20b9483.60\n  Total Volume: 257,194,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 495.722173055013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.31\n  High: \u20b9504.40\n  Low: \u20b9477.77\n  Total Volume: 297,175,264",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 494.30547993977865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.53\n  High: \u20b9542.83\n  Low: \u20b9489.19\n  Total Volume: 486,937,068",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 526.5345520019531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9549.95\n  High: \u20b9576.95\n  Low: \u20b9527.22\n  Total Volume: 390,474,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 549.9508463541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9573.92\n  High: \u20b9589.49\n  Low: \u20b9562.12\n  Total Volume: 314,530,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 573.9183410644531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9532.34\n  High: \u20b9569.85\n  Low: \u20b9512.11\n  Total Volume: 503,734,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 532.3421956380208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9557.42\n  High: \u20b9595.42\n  Low: \u20b9518.05\n  Total Volume: 524,746,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 557.4227416992187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9594.20\n  High: \u20b9607.78\n  Low: \u20b9577.78\n  Total Volume: 345,647,622",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 594.2035237630208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9600.88\n  High: \u20b9616.80\n  Low: \u20b9587.70\n  Total Volume: 317,859,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 600.8779581705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9585.96\n  High: \u20b9610.69\n  Low: \u20b9564.90\n  Total Volume: 385,837,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 585.9623189290364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9465.05\n  High: \u20b9568.04\n  Low: \u20b9363.57\n  Total Volume: 1,264,381,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 465.0466674804687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.45\n  High: \u20b9474.44\n  Low: \u20b9393.39\n  Total Volume: 1,249,498,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 430.4487050374349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9488.41\n  High: \u20b9532.76\n  Low: \u20b9449.84\n  Total Volume: 1,198,469,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 488.40874633789065,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.19\n  High: \u20b9539.20\n  Low: \u20b9474.54\n  Total Volume: 864,205,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 506.1880289713542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9515.50\n  High: \u20b9537.12\n  Low: \u20b9487.98\n  Total Volume: 654,580,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 515.5042846679687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9586.59\n  High: \u20b9660.02\n  Low: \u20b9527.74\n  Total Volume: 774,139,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 586.5858764648438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9662.73\n  High: \u20b9682.82\n  Low: \u20b9648.67\n  Total Volume: 638,497,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 662.7269368489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9700.32\n  High: \u20b9763.35\n  Low: \u20b9649.50\n  Total Volume: 641,006,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 700.3235209147135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9731.28\n  High: \u20b9770.36\n  Low: \u20b9693.02\n  Total Volume: 494,398,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 731.2772277832031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9677.75\n  High: \u20b9735.81\n  Low: \u20b9647.42\n  Total Volume: 661,205,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 677.7459920247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9702.37\n  High: \u20b9720.11\n  Low: \u20b9656.80\n  Total Volume: 373,440,288",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 702.3662658691406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.04\n  High: \u20b9732.24\n  Low: \u20b9674.12\n  Total Volume: 420,676,902",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 703.0353800455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9736.12\n  High: \u20b9755.79\n  Low: \u20b9711.05\n  Total Volume: 340,645,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 736.1243509928386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9770.99\n  High: \u20b9803.21\n  Low: \u20b9729.49\n  Total Volume: 388,475,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 770.9885823567708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9726.48\n  High: \u20b9761.14\n  Low: \u20b9700.64\n  Total Volume: 368,400,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 726.4800048828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9712.80\n  High: \u20b9744.80\n  Low: \u20b9678.09\n  Total Volume: 398,362,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 712.799873860677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9692.72\n  High: \u20b9728.30\n  Low: \u20b9630.12\n  Total Volume: 507,236,534",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 692.7216369628907,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9691.10\n  High: \u20b9788.04\n  Low: \u20b9638.40\n  Total Volume: 857,624,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 691.0957600911458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9646.24\n  High: \u20b9674.38\n  Low: \u20b9619.29\n  Total Volume: 481,585,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 646.2364440917969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.67\n  High: \u20b9676.59\n  Low: \u20b9616.52\n  Total Volume: 382,112,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 650.6679219563802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9704.44\n  High: \u20b9727.38\n  Low: \u20b9670.63\n  Total Volume: 371,611,046",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 704.438417561849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.03\n  High: \u20b9735.54\n  Low: \u20b9665.14\n  Total Volume: 390,562,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 699.0308980305989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9752.19\n  High: \u20b9785.70\n  Low: \u20b9698.13\n  Total Volume: 411,911,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 752.1854797363281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9779.09\n  High: \u20b9799.82\n  Low: \u20b9754.62\n  Total Volume: 337,587,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 779.0932006835938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9788.42\n  High: \u20b9815.82\n  Low: \u20b9764.55\n  Total Volume: 443,891,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 788.419834391276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9774.43\n  High: \u20b9814.35\n  Low: \u20b9741.91\n  Total Volume: 899,635,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 774.4298807779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9799.35\n  High: \u20b9831.36\n  Low: \u20b9780.64\n  Total Volume: 1,064,176,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 799.3485616048177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9796.77\n  High: \u20b9841.09\n  Low: \u20b9769.96\n  Total Volume: 978,021,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 796.7743082682292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9796.74\n  High: \u20b9825.71\n  Low: \u20b9759.96\n  Total Volume: 1,189,585,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 796.736181640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9764.60\n  High: \u20b9808.75\n  Low: \u20b9733.95\n  Total Volume: 1,432,274,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 764.5987121582032,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9731.52\n  High: \u20b9754.29\n  Low: \u20b9712.22\n  Total Volume: 839,701,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 731.5178548177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9802.22\n  High: \u20b9831.87\n  Low: \u20b9743.97\n  Total Volume: 1,062,374,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 802.224375406901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.74\n  High: \u20b9817.22\n  Low: \u20b9673.60\n  Total Volume: 1,804,188,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 717.7422322591145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9708.27\n  High: \u20b9754.14\n  Low: \u20b9683.01\n  Total Volume: 1,392,316,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 708.273769124349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9731.50\n  High: \u20b9753.66\n  Low: \u20b9704.48\n  Total Volume: 992,574,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 731.5047566731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9799.54\n  High: \u20b9872.53\n  Low: \u20b9731.68\n  Total Volume: 1,492,624,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 799.5393107096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9801.36\n  High: \u20b9818.98\n  Low: \u20b9789.92\n  Total Volume: 1,180,893,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 801.3613566080729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9828.83\n  High: \u20b9879.83\n  Low: \u20b9801.69\n  Total Volume: 1,348,706,588",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 828.8349873860677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9843.60\n  High: \u20b9871.37\n  Low: \u20b9798.11\n  Total Volume: 889,327,048",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 843.5979410807291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9893.63\n  High: \u20b9923.39\n  Low: \u20b9858.99\n  Total Volume: 1,113,135,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 893.6266927083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9831.40\n  High: \u20b9884.91\n  Low: \u20b9804.03\n  Total Volume: 673,616,008",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 831.4044250488281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9849.67\n  High: \u20b9900.50\n  Low: \u20b9827.37\n  Total Volume: 660,971,236",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 849.6683837890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9927.90\n  High: \u20b9967.77\n  Low: \u20b9867.13\n  Total Volume: 780,924,074",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 927.8976236979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9959.09\n  High: \u20b9997.42\n  Low: \u20b9944.68\n  Total Volume: 585,991,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 959.0860453287761,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9998.13\n  High: \u20b91012.90\n  Low: \u20b9976.27\n  Total Volume: 478,954,704",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 998.1339965820313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9973.48\n  High: \u20b91001.80\n  Low: \u20b9944.50\n  Total Volume: 478,908,627",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 973.4783325195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9981.11\n  High: \u20b91008.80\n  Low: \u20b9945.05\n  Total Volume: 653,674,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 981.1116678873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9995.45\n  High: \u20b91009.50\n  Low: \u20b9979.70\n  Total Volume: 521,687,146",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 995.4499938964843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_BANK\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9954.98\n  High: \u20b91001.60\n  Low: \u20b9916.10\n  Total Volume: 786,625,233",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_BANK",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 954.9827607253502,
+      "data_type": "market_data"
+    }
+  }
+]

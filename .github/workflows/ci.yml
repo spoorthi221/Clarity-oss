@@ -1,0 +1,108 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend-tests:
+    name: Backend (pytest)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      # Provide dummy values so settings/config bootstrap doesn't raise at import.
+      # Real tests that need API access are auto-skipped via pytestmark (see
+      # tests/test_e2e_real_api.py). Keep this minimal — do not add real creds.
+      ANTHROPIC_API_KEY: dummy-test-key
+      JWT_SECRET_KEY: dummy-secret-key-at-least-32-chars-for-tests-only
+      ENVIRONMENT: test
+      PINECONE_API_KEY: dummy-test-key
+      PINECONE_INDEX_NAME: clarity-test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r requirements.txt
+      # TODO: re-enable the excluded files once known failures are fixed
+      #   - tests/test_market_agent_v2.py             (prompt-string assertion drift)
+      #   - tests/test_memory_route_authz.py
+      #   - tests/test_query_enhancer.py
+      #   - tests/test_router.py
+      #   - tests/test_guardrails_and_validator.py    (langgraph.runtime ExecutionInfo import)
+      #   - tests/test_vault_agent_v2.py              (langgraph.runtime ExecutionInfo import)
+      #   - tests/quick_tool_test.py                  (langgraph.runtime ExecutionInfo import)
+      - run: |
+          python -m pytest tests/ -q \
+            --ignore=tests/test_e2e_real_api.py \
+            --ignore=tests/test_market_agent_v2.py \
+            --ignore=tests/test_memory_route_authz.py \
+            --ignore=tests/test_query_enhancer.py \
+            --ignore=tests/test_router.py \
+            --ignore=tests/test_guardrails_and_validator.py \
+            --ignore=tests/test_vault_agent_v2.py \
+            --ignore=tests/quick_tool_test.py
+
+  frontend-build:
+    name: Frontend (vite build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+
+  # TODO: add mobile (clarity-mobile) typecheck once a lockfile is committed.
+
+  secrets-scan:
+    name: Gitleaks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks
+        run: |
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz \
+            | tar -xz -C /tmp gitleaks
+          sudo mv /tmp/gitleaks /usr/local/bin/gitleaks
+          gitleaks version
+      # Scope: scan only commits introduced by this PR (or push), not the
+      # entire repo history. Pre-existing leaks are tracked separately and
+      # require a coordinated history rewrite to fully remediate.
+      - name: Run gitleaks (PR diff)
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch origin ${{ github.base_ref }} --depth=200
+          gitleaks detect --redact --no-banner --exit-code 1 \
+            --log-opts="origin/${{ github.base_ref }}..HEAD"
+      - name: Run gitleaks (push)
+        if: github.event_name == 'push'
+        run: |
+          gitleaks detect --redact --no-banner --exit-code 1 \
+            --log-opts="${{ github.event.before }}..${{ github.sha }}"

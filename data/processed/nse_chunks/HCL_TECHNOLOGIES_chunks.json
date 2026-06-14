@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.27\n  High: \u20b9333.63\n  Low: \u20b9302.53\n  Total Volume: 92,845,226",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 316.27305603027344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9312.56\n  High: \u20b9325.67\n  Low: \u20b9305.77\n  Total Volume: 116,381,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 312.563520304362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.04\n  High: \u20b9323.39\n  Low: \u20b9270.81\n  Total Volume: 156,406,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 299.04087117513023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.25\n  High: \u20b9294.47\n  Low: \u20b9272.51\n  Total Volume: 161,197,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 284.252934773763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9289.30\n  High: \u20b9317.39\n  Low: \u20b9273.89\n  Total Volume: 122,753,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 289.29930013020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9302.31\n  High: \u20b9313.41\n  Low: \u20b9290.66\n  Total Volume: 105,259,012",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 302.3135538736979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9308.68\n  High: \u20b9321.34\n  Low: \u20b9295.98\n  Total Volume: 111,302,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 308.6773986816406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9308.27\n  High: \u20b9322.77\n  Low: \u20b9294.14\n  Total Volume: 85,841,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 308.2687255859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9323.57\n  High: \u20b9332.52\n  Low: \u20b9312.18\n  Total Volume: 103,732,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 323.57142944335936,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.46\n  High: \u20b9342.56\n  Low: \u20b9315.93\n  Total Volume: 84,743,828",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 330.4622568766276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9326.34\n  High: \u20b9342.93\n  Low: \u20b9312.71\n  Total Volume: 69,273,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 326.3357757568359,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9336.21\n  High: \u20b9349.99\n  Low: \u20b9327.73\n  Total Volume: 119,033,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 336.21189575195314,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9340.46\n  High: \u20b9357.05\n  Low: \u20b9327.35\n  Total Volume: 75,600,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 340.4615549723307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9343.02\n  High: \u20b9351.26\n  Low: \u20b9334.91\n  Total Volume: 60,109,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 343.0199279785156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9352.30\n  High: \u20b9369.64\n  Low: \u20b9329.84\n  Total Volume: 101,294,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 352.3037801106771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9338.62\n  High: \u20b9347.87\n  Low: \u20b9328.11\n  Total Volume: 83,421,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 338.616542561849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.76\n  High: \u20b9402.60\n  Low: \u20b9342.48\n  Total Volume: 106,724,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 359.7629903157552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9378.22\n  High: \u20b9400.87\n  Low: \u20b9359.44\n  Total Volume: 112,117,284",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 378.2168884277344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.78\n  High: \u20b9430.95\n  Low: \u20b9366.98\n  Total Volume: 117,341,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 388.77874348958335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.93\n  High: \u20b9426.71\n  Low: \u20b9351.33\n  Total Volume: 124,305,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 368.9267232259115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9373.47\n  High: \u20b9399.36\n  Low: \u20b9358.27\n  Total Volume: 142,168,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 373.46751200358074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9394.26\n  High: \u20b9417.32\n  Low: \u20b9375.98\n  Total Volume: 124,302,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 394.2598103841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9424.20\n  High: \u20b9444.05\n  Low: \u20b9381.26\n  Total Volume: 141,821,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 424.19557189941406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.32\n  High: \u20b9420.74\n  Low: \u20b9378.50\n  Total Volume: 120,135,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 402.31898091634116,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9381.65\n  High: \u20b9418.93\n  Low: \u20b9371.62\n  Total Volume: 123,283,718",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 381.6527791341146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.34\n  High: \u20b9432.19\n  Low: \u20b9374.96\n  Total Volume: 121,349,966",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 409.34129333496094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9423.11\n  High: \u20b9447.50\n  Low: \u20b9401.10\n  Total Volume: 122,266,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 423.1085154215495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9439.78\n  High: \u20b9472.56\n  Low: \u20b9422.54\n  Total Volume: 134,378,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 439.7812459309896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.47\n  High: \u20b9443.34\n  Low: \u20b9406.65\n  Total Volume: 86,811,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 425.47242431640626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.40\n  High: \u20b9450.52\n  Low: \u20b9400.67\n  Total Volume: 106,082,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 420.39759826660156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9429.60\n  High: \u20b9451.21\n  Low: \u20b9414.03\n  Total Volume: 119,424,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 429.59630025227864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9454.18\n  High: \u20b9466.89\n  Low: \u20b9426.67\n  Total Volume: 106,351,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 454.1820393880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9454.26\n  High: \u20b9471.01\n  Low: \u20b9430.73\n  Total Volume: 83,940,287",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 454.25994567871095,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9483.33\n  High: \u20b9500.91\n  Low: \u20b9466.62\n  Total Volume: 117,200,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 483.3293741861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.93\n  High: \u20b9470.25\n  Low: \u20b9326.98\n  Total Volume: 202,453,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 388.92894694010414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.43\n  High: \u20b9437.98\n  Low: \u20b9366.83\n  Total Volume: 170,598,243",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 406.4330139160156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.75\n  High: \u20b9477.06\n  Low: \u20b9443.22\n  Total Volume: 139,510,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 459.75234069824216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9546.37\n  High: \u20b9585.66\n  Low: \u20b9469.16\n  Total Volume: 230,731,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 546.3747375488281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9611.32\n  High: \u20b9676.97\n  Low: \u20b9557.38\n  Total Volume: 298,350,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 611.3216491699219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9686.36\n  High: \u20b9729.78\n  Low: \u20b9659.29\n  Total Volume: 319,867,452",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 686.3634012858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9702.06\n  High: \u20b9762.05\n  Low: \u20b9655.10\n  Total Volume: 207,212,673",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 702.0604634602864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9795.22\n  High: \u20b9864.81\n  Low: \u20b9747.21\n  Total Volume: 232,111,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 795.2164021809896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9782.18\n  High: \u20b9823.44\n  Low: \u20b9743.49\n  Total Volume: 175,237,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 782.1783040364584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9790.82\n  High: \u20b9854.63\n  Low: \u20b9747.86\n  Total Volume: 188,181,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 790.8221069335938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9794.37\n  High: \u20b9823.36\n  Low: \u20b9757.34\n  Total Volume: 130,318,291",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 794.3710754394531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9832.48\n  High: \u20b9888.13\n  Low: \u20b9805.26\n  Total Volume: 137,930,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 832.4848754882812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9981.07\n  High: \u20b91087.61\n  Low: \u20b9879.25\n  Total Volume: 143,880,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 981.0678080240885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91045.81\n  High: \u20b91136.74\n  Low: \u20b9965.08\n  Total Volume: 179,909,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1045.8083658854166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9973.16\n  High: \u20b9999.64\n  Low: \u20b9936.65\n  Total Volume: 93,413,429",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 973.1566813151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91050.63\n  High: \u20b91140.93\n  Low: \u20b9917.04\n  Total Volume: 162,315,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1050.626639811198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9986.55\n  High: \u20b91023.49\n  Low: \u20b9934.74\n  Total Volume: 110,030,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 986.5473551432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9974.41\n  High: \u20b91020.64\n  Low: \u20b9910.66\n  Total Volume: 104,157,352",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 974.407421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9895.99\n  High: \u20b9936.81\n  Low: \u20b9842.99\n  Total Volume: 88,190,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 895.9864217122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9828.28\n  High: \u20b9866.78\n  Low: \u20b9764.01\n  Total Volume: 111,087,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 828.2758178710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9828.75\n  High: \u20b9857.84\n  Low: \u20b9799.14\n  Total Volume: 88,363,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 828.7516255696614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9828.96\n  High: \u20b9907.60\n  Low: \u20b9783.70\n  Total Volume: 100,770,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 828.9638264973959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9958.88\n  High: \u20b91004.09\n  Low: \u20b9906.98\n  Total Volume: 77,488,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 958.8783162434896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9928.66\n  High: \u20b9981.69\n  Low: \u20b9907.87\n  Total Volume: 93,970,669",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 928.6587280273437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9997.42\n  High: \u20b91024.94\n  Low: \u20b9960.75\n  Total Volume: 99,212,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 997.4207336425782,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9967.94\n  High: \u20b91004.53\n  Low: \u20b9926.07\n  Total Volume: 87,430,262",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 967.9426005045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9983.51\n  High: \u20b91038.38\n  Low: \u20b9925.00\n  Total Volume: 65,813,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 983.5060872395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91042.34\n  High: \u20b91083.45\n  Low: \u20b91005.46\n  Total Volume: 77,214,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1042.3371520996093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91048.81\n  High: \u20b91081.54\n  Low: \u20b91009.34\n  Total Volume: 75,828,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1048.8072570800782,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91141.90\n  High: \u20b91193.59\n  Low: \u20b91058.72\n  Total Volume: 71,926,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1141.896464029948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91174.79\n  High: \u20b91227.80\n  Low: \u20b91119.27\n  Total Volume: 63,960,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1174.792012532552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91304.08\n  High: \u20b91389.02\n  Low: \u20b91215.75\n  Total Volume: 79,953,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1304.0797119140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91484.61\n  High: \u20b91569.18\n  Low: \u20b91371.02\n  Total Volume: 100,792,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1484.6070353190105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91492.73\n  High: \u20b91562.53\n  Low: \u20b91422.07\n  Total Volume: 83,254,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1492.7337280273437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91305.96\n  High: \u20b91432.17\n  Low: \u20b91238.04\n  Total Volume: 122,720,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1305.9557576497396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91347.77\n  High: \u20b91445.97\n  Low: \u20b91229.23\n  Total Volume: 122,595,159",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1347.7717041015626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91521.32\n  High: \u20b91602.77\n  Low: \u20b91423.86\n  Total Volume: 89,455,088",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1521.321484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91682.53\n  High: \u20b91726.06\n  Low: \u20b91578.73\n  Total Volume: 85,155,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1682.5272786458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91749.27\n  High: \u20b91791.27\n  Low: \u20b91680.85\n  Total Volume: 73,111,967",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1749.26533203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91822.89\n  High: \u20b91883.04\n  Low: \u20b91741.24\n  Total Volume: 75,885,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1822.8850626627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91738.24\n  High: \u20b91908.19\n  Low: \u20b91634.71\n  Total Volume: 105,665,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1738.2389811197916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91559.51\n  High: \u20b91667.08\n  Low: \u20b91482.79\n  Total Volume: 80,123,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1559.5081380208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91484.31\n  High: \u20b91657.48\n  Low: \u20b91327.58\n  Total Volume: 108,527,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1484.3104166666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91635.87\n  High: \u20b91700.38\n  Low: \u20b91589.17\n  Total Volume: 68,763,403",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1635.8736328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91548.88\n  High: \u20b91689.34\n  Low: \u20b91430.24\n  Total Volume: 100,853,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1548.882987467448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91447.73\n  High: \u20b91481.55\n  Low: \u20b91381.88\n  Total Volume: 91,855,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1447.7299235026042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91461.35\n  High: \u20b91546.10\n  Low: \u20b91364.25\n  Total Volume: 72,137,804",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1461.3461873372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91617.50\n  High: \u20b91676.46\n  Low: \u20b91501.52\n  Total Volume: 73,014,406",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1617.502510579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HCL_TECHNOLOGIES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91659.37\n  High: \u20b91729.60\n  Low: \u20b91596.04\n  Total Volume: 65,796,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HCL_TECHNOLOGIES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1659.3690447126116,
+      "data_type": "market_data"
+    }
+  }
+]

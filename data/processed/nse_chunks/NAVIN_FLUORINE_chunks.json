@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9315.95\n  High: \u20b9353.93\n  Low: \u20b9278.98\n  Total Volume: 3,452,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 315.9496775309245,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9275.83\n  High: \u20b9327.68\n  Low: \u20b9240.25\n  Total Volume: 2,816,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 275.8285466512044,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9344.60\n  High: \u20b9408.33\n  Low: \u20b9298.56\n  Total Volume: 3,102,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 344.596283976237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9380.83\n  High: \u20b9396.04\n  Low: \u20b9361.97\n  Total Volume: 840,555",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 380.8284200032552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.95\n  High: \u20b9464.77\n  Low: \u20b9373.00\n  Total Volume: 2,852,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 411.94920145670574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9439.72\n  High: \u20b9451.92\n  Low: \u20b9426.86\n  Total Volume: 1,128,325",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 439.7234120686849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.96\n  High: \u20b9527.95\n  Low: \u20b9414.32\n  Total Volume: 2,838,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 459.9599609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9444.80\n  High: \u20b9474.50\n  Low: \u20b9419.16\n  Total Volume: 1,167,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 444.8033955891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9507.57\n  High: \u20b9542.60\n  Low: \u20b9456.02\n  Total Volume: 1,691,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 507.5713419596354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9493.53\n  High: \u20b9547.92\n  Low: \u20b9470.40\n  Total Volume: 1,047,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 493.5330383300781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9584.89\n  High: \u20b9607.43\n  Low: \u20b9559.55\n  Total Volume: 2,091,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 584.8949361165364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9575.24\n  High: \u20b9607.61\n  Low: \u20b9545.80\n  Total Volume: 1,090,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 575.2425476074219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9610.41\n  High: \u20b9717.89\n  Low: \u20b9564.77\n  Total Volume: 2,905,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 610.4134562174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9643.06\n  High: \u20b9701.48\n  Low: \u20b9618.06\n  Total Volume: 1,673,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 643.0635152180989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9664.73\n  High: \u20b9716.94\n  Low: \u20b9609.85\n  Total Volume: 1,711,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 664.7325317382813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9667.20\n  High: \u20b9697.12\n  Low: \u20b9648.34\n  Total Volume: 1,060,746",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 667.1997090657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9761.51\n  High: \u20b9828.66\n  Low: \u20b9660.06\n  Total Volume: 1,405,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 761.5130126953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9758.26\n  High: \u20b9787.87\n  Low: \u20b9708.95\n  Total Volume: 3,894,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 758.2566223144531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9737.53\n  High: \u20b9768.38\n  Low: \u20b9706.67\n  Total Volume: 1,164,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 737.5269694010417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9690.43\n  High: \u20b9735.78\n  Low: \u20b9639.67\n  Total Volume: 1,148,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 690.4301005045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9622.81\n  High: \u20b9654.58\n  Low: \u20b9596.96\n  Total Volume: 1,342,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 622.8135335286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9640.64\n  High: \u20b9669.94\n  Low: \u20b9577.17\n  Total Volume: 3,166,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 640.6381713867188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9659.99\n  High: \u20b9734.31\n  Low: \u20b9592.19\n  Total Volume: 1,391,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 659.9944681803386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9649.63\n  High: \u20b9697.66\n  Low: \u20b9603.51\n  Total Volume: 1,542,651",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 649.6305236816406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9677.28\n  High: \u20b9722.16\n  Low: \u20b9647.35\n  Total Volume: 1,438,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 677.2764506022136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9600.02\n  High: \u20b9645.99\n  Low: \u20b9566.00\n  Total Volume: 787,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 600.0213216145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9677.50\n  High: \u20b9741.67\n  Low: \u20b9581.35\n  Total Volume: 1,162,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 677.5007954915365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.91\n  High: \u20b9716.30\n  Low: \u20b9642.75\n  Total Volume: 992,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 668.9124064127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9685.05\n  High: \u20b9726.55\n  Low: \u20b9616.69\n  Total Volume: 838,447",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 685.0454305013021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9628.46\n  High: \u20b9717.20\n  Low: \u20b9562.59\n  Total Volume: 1,361,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 628.4628824869792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9712.56\n  High: \u20b9778.31\n  Low: \u20b9675.32\n  Total Volume: 2,089,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 712.5599772135416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9848.00\n  High: \u20b9899.66\n  Low: \u20b9729.42\n  Total Volume: 2,911,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 847.997021484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9947.63\n  High: \u20b91066.31\n  Low: \u20b9834.85\n  Total Volume: 2,943,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 947.6348693847656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91133.45\n  High: \u20b91422.76\n  Low: \u20b91018.38\n  Total Volume: 4,829,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1133.4461975097656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91297.16\n  High: \u20b91508.61\n  Low: \u20b91058.89\n  Total Volume: 10,294,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1297.1553181966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91457.68\n  High: \u20b91596.52\n  Low: \u20b91372.03\n  Total Volume: 5,096,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1457.6784261067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91585.89\n  High: \u20b91702.49\n  Low: \u20b91491.98\n  Total Volume: 5,584,737",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1585.8854939778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91811.34\n  High: \u20b92086.07\n  Low: \u20b91638.52\n  Total Volume: 4,080,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1811.338155110677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92017.90\n  High: \u20b92164.40\n  Low: \u20b91890.85\n  Total Volume: 3,976,828",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 2017.8956176757813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92156.99\n  High: \u20b92480.78\n  Low: \u20b91943.18\n  Total Volume: 4,100,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2156.9880208333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92543.05\n  High: \u20b92688.96\n  Low: \u20b92460.89\n  Total Volume: 3,606,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2543.0532389322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92517.86\n  High: \u20b92767.10\n  Low: \u20b92257.19\n  Total Volume: 4,209,867",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2517.8595458984373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92555.43\n  High: \u20b92788.62\n  Low: \u20b92410.12\n  Total Volume: 5,148,005",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2555.4318603515626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93075.72\n  High: \u20b93565.11\n  Low: \u20b92399.93\n  Total Volume: 12,952,464",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 3075.7165283203126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93225.18\n  High: \u20b93359.69\n  Low: \u20b93098.87\n  Total Volume: 7,408,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 3225.1798828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93710.67\n  High: \u20b93886.16\n  Low: \u20b93467.72\n  Total Volume: 9,919,036",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 3710.671565755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93809.37\n  High: \u20b94083.42\n  Low: \u20b93552.78\n  Total Volume: 8,341,129",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 3809.3709228515627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93646.32\n  High: \u20b93961.21\n  Low: \u20b93292.69\n  Total Volume: 8,557,765",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 3646.319197591146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93638.61\n  High: \u20b93961.87\n  Low: \u20b93247.31\n  Total Volume: 6,363,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 3638.6083089192707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93992.26\n  High: \u20b94192.12\n  Low: \u20b93654.37\n  Total Volume: 4,621,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 3992.2564208984377,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93828.67\n  High: \u20b94204.82\n  Low: \u20b93486.00\n  Total Volume: 6,907,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 3828.6671061197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93970.51\n  High: \u20b94083.22\n  Low: \u20b93851.78\n  Total Volume: 4,136,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 3970.506941731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93727.39\n  High: \u20b93898.46\n  Low: \u20b93496.57\n  Total Volume: 4,906,786",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 3727.3907389322917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93656.04\n  High: \u20b94163.43\n  Low: \u20b93407.87\n  Total Volume: 6,029,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 3656.043937174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94271.52\n  High: \u20b94428.63\n  Low: \u20b94172.68\n  Total Volume: 6,871,507",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 4271.522786458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94509.82\n  High: \u20b94756.15\n  Low: \u20b94241.19\n  Total Volume: 7,079,882",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 4509.82197265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94381.81\n  High: \u20b94505.55\n  Low: \u20b94246.55\n  Total Volume: 3,637,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 4381.814957682292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94085.96\n  High: \u20b94347.08\n  Low: \u20b93826.01\n  Total Volume: 4,194,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 4085.956160481771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94069.47\n  High: \u20b94304.64\n  Low: \u20b93780.05\n  Total Volume: 4,675,038",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 4069.475,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94233.32\n  High: \u20b94597.57\n  Low: \u20b94079.27\n  Total Volume: 3,706,977",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 4233.323453776042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94651.98\n  High: \u20b94803.88\n  Low: \u20b94512.54\n  Total Volume: 4,752,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 4651.984830729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94487.62\n  High: \u20b94660.86\n  Low: \u20b94234.70\n  Total Volume: 4,076,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 4487.615738932292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94403.52\n  High: \u20b94551.43\n  Low: \u20b94230.43\n  Total Volume: 6,350,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 4403.517578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94299.06\n  High: \u20b94648.64\n  Low: \u20b93665.86\n  Total Volume: 10,598,759",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 4299.0631103515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93568.69\n  High: \u20b93710.97\n  Low: \u20b93396.60\n  Total Volume: 6,052,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3568.6921142578126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93760.93\n  High: \u20b93859.15\n  Low: \u20b93480.42\n  Total Volume: 5,814,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3760.9267578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93269.97\n  High: \u20b93515.57\n  Low: \u20b93010.73\n  Total Volume: 8,236,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3269.9651123046874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93050.04\n  High: \u20b93132.51\n  Low: \u20b92907.19\n  Total Volume: 5,477,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3050.0409586588544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93309.22\n  High: \u20b93420.82\n  Low: \u20b93203.40\n  Total Volume: 10,226,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3309.2163899739585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93484.12\n  High: \u20b93748.25\n  Low: \u20b93030.66\n  Total Volume: 8,054,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3484.1205891927084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93513.02\n  High: \u20b93786.01\n  Low: \u20b93224.88\n  Total Volume: 7,506,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3513.0150797526044,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93323.32\n  High: \u20b93588.24\n  Low: \u20b93200.67\n  Total Volume: 5,169,622",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 3323.316796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93350.34\n  High: \u20b93534.48\n  Low: \u20b93208.34\n  Total Volume: 5,549,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 3350.3436686197915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93435.43\n  High: \u20b93638.37\n  Low: \u20b93209.45\n  Total Volume: 3,516,453",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 3435.429158528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93794.99\n  High: \u20b94241.81\n  Low: \u20b93293.44\n  Total Volume: 12,317,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 3794.988484700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94049.74\n  High: \u20b94236.07\n  Low: \u20b93752.83\n  Total Volume: 4,670,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 4049.7376383463543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94303.27\n  High: \u20b94655.82\n  Low: \u20b93838.97\n  Total Volume: 6,913,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 4303.269759114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94438.02\n  High: \u20b94728.14\n  Low: \u20b94231.48\n  Total Volume: 4,339,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 4438.016536458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94996.00\n  High: \u20b95184.05\n  Low: \u20b94808.04\n  Total Volume: 4,548,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 4995.995166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94836.22\n  High: \u20b95037.11\n  Low: \u20b94658.42\n  Total Volume: 2,544,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 4836.215071614583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94965.11\n  High: \u20b96074.50\n  Low: \u20b94547.33\n  Total Volume: 11,184,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 4965.110498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95905.95\n  High: \u20b96144.00\n  Low: \u20b95563.00\n  Total Volume: 4,359,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 5905.95,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NAVIN_FLUORINE\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95917.52\n  High: \u20b96156.50\n  Low: \u20b95698.50\n  Total Volume: 4,371,209",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NAVIN_FLUORINE",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 27,
+      "avg_close": 5917.518518518518,
+      "data_type": "market_data"
+    }
+  }
+]

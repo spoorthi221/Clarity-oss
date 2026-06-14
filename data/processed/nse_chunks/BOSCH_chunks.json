@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915618.51\n  High: \u20b916876.04\n  Low: \u20b914376.01\n  Total Volume: 658,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 15618.505533854166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916310.16\n  High: \u20b918735.43\n  Low: \u20b914549.58\n  Total Volume: 618,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 16310.163639322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917985.86\n  High: \u20b919473.51\n  Low: \u20b917051.27\n  Total Volume: 456,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 17985.86171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919700.52\n  High: \u20b920528.09\n  Low: \u20b918918.95\n  Total Volume: 575,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 19700.518880208332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921776.86\n  High: \u20b923022.05\n  Low: \u20b920132.47\n  Total Volume: 477,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 21776.859244791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921494.93\n  High: \u20b922381.31\n  Low: \u20b920583.78\n  Total Volume: 474,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 21494.9318359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920156.88\n  High: \u20b920983.46\n  Low: \u20b918118.23\n  Total Volume: 435,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 20156.879036458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917897.50\n  High: \u20b918932.26\n  Low: \u20b916656.78\n  Total Volume: 469,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 17897.4962890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919457.70\n  High: \u20b921083.23\n  Low: \u20b918060.14\n  Total Volume: 447,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 19457.699088541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920151.06\n  High: \u20b920871.29\n  Low: \u20b919211.33\n  Total Volume: 554,274",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 20151.05546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920771.62\n  High: \u20b921294.58\n  Low: \u20b920343.82\n  Total Volume: 417,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 20771.624088541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921634.28\n  High: \u20b922835.99\n  Low: \u20b920724.85\n  Total Volume: 487,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 21634.2796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921863.61\n  High: \u20b922811.75\n  Low: \u20b921187.44\n  Total Volume: 378,367",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 21863.607161458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920495.34\n  High: \u20b922647.52\n  Low: \u20b919742.34\n  Total Volume: 444,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 20495.341927083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919413.22\n  High: \u20b920232.12\n  Low: \u20b918590.26\n  Total Volume: 305,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 19413.2216796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918113.19\n  High: \u20b919254.11\n  Low: \u20b917252.12\n  Total Volume: 747,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 18113.188541666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918121.54\n  High: \u20b918492.65\n  Low: \u20b917911.14\n  Total Volume: 454,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 18121.5427734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917425.19\n  High: \u20b918183.55\n  Low: \u20b916266.64\n  Total Volume: 496,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 17425.18896484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917187.52\n  High: \u20b918391.03\n  Low: \u20b915759.32\n  Total Volume: 722,704",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 17187.516569010415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916925.29\n  High: \u20b917905.85\n  Low: \u20b916059.93\n  Total Volume: 408,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 16925.292805989582,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916283.90\n  High: \u20b916904.46\n  Low: \u20b915782.14\n  Total Volume: 396,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 16283.900651041668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917549.27\n  High: \u20b920161.39\n  Low: \u20b916118.94\n  Total Volume: 579,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 17549.26650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918144.66\n  High: \u20b919610.01\n  Low: \u20b916751.82\n  Total Volume: 635,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 18144.6576171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917415.07\n  High: \u20b918183.45\n  Low: \u20b916250.60\n  Total Volume: 854,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 17415.071321614585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917720.50\n  High: \u20b918231.09\n  Low: \u20b916815.30\n  Total Volume: 642,427",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 17720.498111979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917113.23\n  High: \u20b917697.81\n  Low: \u20b916232.69\n  Total Volume: 474,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 17113.230859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916755.97\n  High: \u20b917500.05\n  Low: \u20b916298.29\n  Total Volume: 448,169",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 16755.96962890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915997.52\n  High: \u20b916650.89\n  Low: \u20b915379.41\n  Total Volume: 524,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 15997.5169921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915168.37\n  High: \u20b915943.39\n  Low: \u20b914582.03\n  Total Volume: 287,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 15168.365266927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913218.58\n  High: \u20b914659.08\n  Low: \u20b912346.66\n  Total Volume: 559,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 13218.582942708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912748.51\n  High: \u20b913672.74\n  Low: \u20b912053.86\n  Total Volume: 584,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 12748.5146484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914169.08\n  High: \u20b915342.21\n  Low: \u20b912922.26\n  Total Volume: 767,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 14169.07509765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914037.91\n  High: \u20b914665.56\n  Low: \u20b913414.37\n  Total Volume: 456,852",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 14037.911165364583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913402.93\n  High: \u20b914208.25\n  Low: \u20b912576.03\n  Total Volume: 539,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 13402.93076171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99963.57\n  High: \u20b912438.82\n  Low: \u20b97717.14\n  Total Volume: 931,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 9963.566064453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99148.75\n  High: \u20b99917.10\n  Low: \u20b98375.42\n  Total Volume: 1,116,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 9148.748860677084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910432.92\n  High: \u20b912491.63\n  Low: \u20b98976.36\n  Total Volume: 2,096,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 10432.920670572918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912374.44\n  High: \u20b913401.60\n  Low: \u20b911829.84\n  Total Volume: 1,739,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 12374.441731770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912303.92\n  High: \u20b913307.12\n  Low: \u20b911533.83\n  Total Volume: 2,143,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 12303.9244140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911271.27\n  High: \u20b912473.63\n  Low: \u20b910769.88\n  Total Volume: 1,478,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 11271.265494791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911907.62\n  High: \u20b912575.28\n  Low: \u20b910706.49\n  Total Volume: 4,864,048",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 11907.621061197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913960.77\n  High: \u20b915526.10\n  Low: \u20b911901.38\n  Total Volume: 2,516,564",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 13960.7748046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913975.11\n  High: \u20b915100.93\n  Low: \u20b912741.58\n  Total Volume: 1,580,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 13975.106705729168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912877.17\n  High: \u20b913693.10\n  Low: \u20b912401.95\n  Total Volume: 944,199",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 12877.17001953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914212.29\n  High: \u20b914818.55\n  Low: \u20b912819.81\n  Total Volume: 1,950,479",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 14212.286067708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914204.48\n  High: \u20b914629.68\n  Low: \u20b913953.06\n  Total Volume: 1,375,971",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 14204.48193359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913396.33\n  High: \u20b914330.85\n  Low: \u20b912795.64\n  Total Volume: 1,165,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 13396.334212239582,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915710.17\n  High: \u20b916970.08\n  Low: \u20b914308.06\n  Total Volume: 2,033,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 15710.17080078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916121.92\n  High: \u20b917719.18\n  Low: \u20b915101.44\n  Total Volume: 1,732,747",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 16121.9169921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915808.29\n  High: \u20b916593.74\n  Low: \u20b914682.05\n  Total Volume: 952,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 15808.29296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914585.04\n  High: \u20b915779.40\n  Low: \u20b913057.03\n  Total Volume: 948,707",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 14585.03974609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913577.56\n  High: \u20b914102.85\n  Low: \u20b913154.90\n  Total Volume: 821,257",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 13577.5564453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913122.50\n  High: \u20b913848.11\n  Low: \u20b912285.37\n  Total Volume: 674,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 13122.501236979168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914417.56\n  High: \u20b915988.53\n  Low: \u20b912461.23\n  Total Volume: 979,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 14417.56103515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916466.81\n  High: \u20b917143.80\n  Low: \u20b915547.92\n  Total Volume: 1,615,947",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 16466.812467447915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915369.64\n  High: \u20b916645.14\n  Low: \u20b914696.06\n  Total Volume: 805,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 15369.637923177082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915803.04\n  High: \u20b916423.62\n  Low: \u20b914843.52\n  Total Volume: 898,489",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 15803.0390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916421.89\n  High: \u20b916782.76\n  Low: \u20b916008.62\n  Total Volume: 644,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 16421.892805989584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916673.99\n  High: \u20b917589.25\n  Low: \u20b915762.78\n  Total Volume: 614,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 16673.993391927084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917791.59\n  High: \u20b918666.49\n  Low: \u20b917256.34\n  Total Volume: 994,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 17791.5873046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918245.65\n  High: \u20b919016.16\n  Low: \u20b917573.21\n  Total Volume: 720,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 18245.653515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918269.45\n  High: \u20b918960.88\n  Low: \u20b917838.88\n  Total Volume: 703,914",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 18269.4544921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918095.57\n  High: \u20b918699.09\n  Low: \u20b917642.79\n  Total Volume: 755,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 18095.573111979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918700.94\n  High: \u20b919220.10\n  Low: \u20b918105.07\n  Total Volume: 662,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 18700.943619791666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919543.62\n  High: \u20b920672.05\n  Low: \u20b918869.82\n  Total Volume: 820,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 19543.6181640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921403.73\n  High: \u20b922180.30\n  Low: \u20b920736.68\n  Total Volume: 740,790",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 21403.732161458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924224.97\n  High: \u20b928412.73\n  Low: \u20b921877.69\n  Total Volume: 1,171,874",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 24224.9677734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929206.68\n  High: \u20b930522.72\n  Low: \u20b927766.26\n  Total Volume: 1,268,613",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 29206.675325520835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929598.49\n  High: \u20b931302.94\n  Low: \u20b928333.87\n  Total Volume: 1,486,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 29598.4873046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931998.97\n  High: \u20b934965.64\n  Low: \u20b929011.58\n  Total Volume: 2,242,743",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 31998.968619791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933067.25\n  High: \u20b934964.46\n  Low: \u20b930578.12\n  Total Volume: 823,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 33067.2505859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933979.01\n  High: \u20b937467.57\n  Low: \u20b931306.93\n  Total Volume: 1,334,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 33979.009505208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935719.34\n  High: \u20b938276.09\n  Low: \u20b932767.26\n  Total Volume: 870,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 35719.344140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934623.98\n  High: \u20b936010.25\n  Low: \u20b933345.22\n  Total Volume: 614,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 34623.97903645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930039.28\n  High: \u20b933967.62\n  Low: \u20b926858.90\n  Total Volume: 778,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 30039.2806640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926762.23\n  High: \u20b927975.79\n  Low: \u20b925908.06\n  Total Volume: 711,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 26762.229231770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928292.20\n  High: \u20b931305.11\n  Low: \u20b925832.09\n  Total Volume: 613,757",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 28292.204752604168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931354.60\n  High: \u20b932050.00\n  Low: \u20b930811.80\n  Total Volume: 727,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 31354.601432291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936941.06\n  High: \u20b941115.00\n  Low: \u20b931828.01\n  Total Volume: 1,819,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 36941.063216145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939874.33\n  High: \u20b941495.00\n  Low: \u20b938325.00\n  Total Volume: 826,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 39874.333333333336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938355.33\n  High: \u20b939390.00\n  Low: \u20b937020.00\n  Total Volume: 687,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 38355.333333333336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936640.00\n  High: \u20b937450.00\n  Low: \u20b935720.00\n  Total Volume: 554,068",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 36640.0,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BOSCH\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936791.07\n  High: \u20b939420.00\n  Low: \u20b935130.00\n  Total Volume: 896,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BOSCH",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 36791.07142857143,
+      "data_type": "market_data"
+    }
+  }
+]

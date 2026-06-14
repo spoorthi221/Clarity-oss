@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91637.61\n  High: \u20b91800.52\n  Low: \u20b91561.62\n  Total Volume: 33,990,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 1637.6078857421876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91600.42\n  High: \u20b91766.08\n  Low: \u20b91324.23\n  Total Volume: 78,350,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 1600.4162068684896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91481.56\n  High: \u20b91547.77\n  Low: \u20b91380.54\n  Total Volume: 35,134,637",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 1481.5550089518229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91391.93\n  High: \u20b91564.12\n  Low: \u20b91341.04\n  Total Volume: 47,608,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 1391.9347290039063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91570.24\n  High: \u20b91651.14\n  Low: \u20b91454.75\n  Total Volume: 39,901,171",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 1570.2395467122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91459.11\n  High: \u20b91513.20\n  Low: \u20b91404.40\n  Total Volume: 29,350,147",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 1459.1104085286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91416.40\n  High: \u20b91451.66\n  Low: \u20b91348.45\n  Total Volume: 32,837,008",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 1416.4047607421876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91398.26\n  High: \u20b91457.54\n  Low: \u20b91326.96\n  Total Volume: 25,889,793",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 1398.262784830729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91413.74\n  High: \u20b91444.16\n  Low: \u20b91372.37\n  Total Volume: 20,740,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 1413.7443929036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91385.88\n  High: \u20b91415.31\n  Low: \u20b91358.47\n  Total Volume: 31,729,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 1385.8797403971355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91318.79\n  High: \u20b91411.94\n  Low: \u20b91186.41\n  Total Volume: 27,868,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 1318.7907836914062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91134.19\n  High: \u20b91250.99\n  Low: \u20b91053.60\n  Total Volume: 52,969,898",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 1134.1933268229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91045.24\n  High: \u20b91112.53\n  Low: \u20b9972.38\n  Total Volume: 64,739,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 1045.23916015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9930.81\n  High: \u20b9964.41\n  Low: \u20b9882.11\n  Total Volume: 53,804,081",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 930.8083068847657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9981.41\n  High: \u20b91022.44\n  Low: \u20b9947.35\n  Total Volume: 48,057,718",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 981.4096211751302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9818.98\n  High: \u20b91013.84\n  Low: \u20b9772.78\n  Total Volume: 86,697,871",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 818.9765563964844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9855.96\n  High: \u20b9916.16\n  Low: \u20b9807.45\n  Total Volume: 55,659,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 855.9603047688802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9787.02\n  High: \u20b9907.18\n  Low: \u20b9727.69\n  Total Volume: 51,260,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 787.0175720214844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9745.57\n  High: \u20b9783.09\n  Low: \u20b9701.66\n  Total Volume: 44,897,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 745.5694539388021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9733.82\n  High: \u20b9775.26\n  Low: \u20b9702.04\n  Total Volume: 47,402,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 733.8226725260416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9842.36\n  High: \u20b9892.42\n  Low: \u20b9759.02\n  Total Volume: 109,674,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 842.3634582519531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9822.23\n  High: \u20b9899.76\n  Low: \u20b9761.31\n  Total Volume: 110,518,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 822.2257670084635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9862.78\n  High: \u20b9931.14\n  Low: \u20b9804.07\n  Total Volume: 98,676,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 862.775478108724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9828.15\n  High: \u20b9866.31\n  Low: \u20b9807.63\n  Total Volume: 54,404,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 828.1490498860677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9807.40\n  High: \u20b9829.69\n  Low: \u20b9781.20\n  Total Volume: 49,920,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 807.4020263671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9792.90\n  High: \u20b9848.82\n  Low: \u20b9733.04\n  Total Volume: 55,240,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 792.9042643229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9748.61\n  High: \u20b9800.61\n  Low: \u20b9695.60\n  Total Volume: 65,491,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 748.606787109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9775.07\n  High: \u20b9843.15\n  Low: \u20b9704.11\n  Total Volume: 60,630,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 775.0680135091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9712.33\n  High: \u20b9749.29\n  Low: \u20b9676.48\n  Total Volume: 42,864,602",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 712.3319580078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9725.46\n  High: \u20b9756.41\n  Low: \u20b9705.53\n  Total Volume: 40,534,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 725.4619974772136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9708.08\n  High: \u20b9747.80\n  Low: \u20b9645.84\n  Total Volume: 42,192,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 708.0806844075521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9728.57\n  High: \u20b9778.13\n  Low: \u20b9695.32\n  Total Volume: 55,186,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 728.5702412923177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.89\n  High: \u20b9770.10\n  Low: \u20b9719.94\n  Total Volume: 29,511,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 739.8904418945312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.37\n  High: \u20b9741.66\n  Low: \u20b9647.34\n  Total Volume: 54,633,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 699.3725036621094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9616.41\n  High: \u20b9799.12\n  Low: \u20b9530.23\n  Total Volume: 108,862,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 616.4146789550781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9820.60\n  High: \u20b9876.42\n  Low: \u20b9780.31\n  Total Volume: 121,646,602",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 820.6038879394531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9875.46\n  High: \u20b9913.18\n  Low: \u20b9822.00\n  Total Volume: 92,588,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 875.4571228027344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9881.52\n  High: \u20b9991.43\n  Low: \u20b9813.78\n  Total Volume: 141,665,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 881.5247762044271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9959.49\n  High: \u20b91057.35\n  Low: \u20b9895.37\n  Total Volume: 125,464,733",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 959.4945902506511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9947.19\n  High: \u20b91027.45\n  Low: \u20b9836.12\n  Total Volume: 115,889,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 947.1869445800781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9905.68\n  High: \u20b9957.88\n  Low: \u20b9855.60\n  Total Volume: 96,954,827",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 905.6778767903646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91021.30\n  High: \u20b91076.72\n  Low: \u20b9951.16\n  Total Volume: 96,614,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1021.2956807454427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91007.70\n  High: \u20b91067.96\n  Low: \u20b9966.16\n  Total Volume: 63,034,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1007.6995137532552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91051.98\n  High: \u20b91190.40\n  Low: \u20b9953.21\n  Total Volume: 107,989,021",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1051.9836669921874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91167.51\n  High: \u20b91214.45\n  Low: \u20b91109.73\n  Total Volume: 57,661,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1167.5057250976563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91122.08\n  High: \u20b91155.45\n  Low: \u20b91063.25\n  Total Volume: 30,515,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1122.0783772786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9955.20\n  High: \u20b91110.05\n  Low: \u20b9906.29\n  Total Volume: 68,808,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 955.2007242838541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9921.23\n  High: \u20b9946.24\n  Low: \u20b9863.35\n  Total Volume: 46,956,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 921.2328186035156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9883.91\n  High: \u20b9928.47\n  Low: \u20b9840.34\n  Total Volume: 39,633,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 883.9064778645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9905.18\n  High: \u20b9939.43\n  Low: \u20b9856.89\n  Total Volume: 33,051,707",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 905.1798685709635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9756.27\n  High: \u20b9894.49\n  Low: \u20b9686.18\n  Total Volume: 55,754,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 756.2742899576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9747.14\n  High: \u20b9774.06\n  Low: \u20b9710.27\n  Total Volume: 37,125,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 747.1422037760417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9638.49\n  High: \u20b9726.37\n  Low: \u20b9577.94\n  Total Volume: 43,043,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 638.4905863444011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9617.41\n  High: \u20b9647.79\n  Low: \u20b9585.13\n  Total Volume: 25,408,206",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 617.4066345214844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9653.73\n  High: \u20b9685.18\n  Low: \u20b9618.33\n  Total Volume: 44,263,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 653.733544921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.72\n  High: \u20b9731.29\n  Low: \u20b9622.81\n  Total Volume: 44,979,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 668.7188680013021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9716.51\n  High: \u20b9764.54\n  Low: \u20b9670.69\n  Total Volume: 43,542,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 716.5090148925781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.51\n  High: \u20b9758.53\n  Low: \u20b9715.23\n  Total Volume: 27,838,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 735.5074930826823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.34\n  High: \u20b9763.85\n  Low: \u20b9644.93\n  Total Volume: 29,442,467",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 703.3381429036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.11\n  High: \u20b9688.23\n  Low: \u20b9630.55\n  Total Volume: 29,637,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 650.1128295898437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.73\n  High: \u20b9800.15\n  Low: \u20b9674.14\n  Total Volume: 32,478,448",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 739.7275675455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9850.98\n  High: \u20b9926.61\n  Low: \u20b9794.49\n  Total Volume: 35,308,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 850.9752360026042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91017.47\n  High: \u20b91101.14\n  Low: \u20b9922.94\n  Total Volume: 40,559,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1017.4748779296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91121.21\n  High: \u20b91161.85\n  Low: \u20b91082.34\n  Total Volume: 27,322,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1121.2071166992187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91169.83\n  High: \u20b91230.12\n  Low: \u20b91116.28\n  Total Volume: 39,461,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1169.828564453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91277.70\n  High: \u20b91391.61\n  Low: \u20b91214.69\n  Total Volume: 41,983,344",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1277.700105794271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91499.41\n  High: \u20b91605.04\n  Low: \u20b91373.05\n  Total Volume: 40,422,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1499.4130859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91604.37\n  High: \u20b91661.09\n  Low: \u20b91546.46\n  Total Volume: 29,509,151",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1604.3739013671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91609.23\n  High: \u20b91697.75\n  Low: \u20b91531.27\n  Total Volume: 42,160,499",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1609.2256673177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91604.05\n  High: \u20b91795.66\n  Low: \u20b91539.34\n  Total Volume: 44,870,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1604.0539835611978,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91923.64\n  High: \u20b92104.41\n  Low: \u20b91775.61\n  Total Volume: 47,260,766",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1923.6373494466145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92197.32\n  High: \u20b92276.04\n  Low: \u20b92080.61\n  Total Volume: 36,711,192",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2197.3186279296874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92144.05\n  High: \u20b92271.92\n  Low: \u20b92003.39\n  Total Volume: 32,037,755",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2144.0499471028647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92111.64\n  High: \u20b92350.28\n  Low: \u20b91986.05\n  Total Volume: 28,880,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2111.6431599934895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92147.01\n  High: \u20b92381.29\n  Low: \u20b92009.85\n  Total Volume: 23,448,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2147.011507161458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91985.89\n  High: \u20b92106.85\n  Low: \u20b91879.36\n  Total Volume: 27,693,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1985.8935953776042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92015.51\n  High: \u20b92092.39\n  Low: \u20b91907.83\n  Total Volume: 39,211,836",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2015.5060953776042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91962.75\n  High: \u20b92055.61\n  Low: \u20b91915.29\n  Total Volume: 29,124,008",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1962.7525431315105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91923.46\n  High: \u20b91984.60\n  Low: \u20b91851.80\n  Total Volume: 37,038,867",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1923.4648356119792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91967.79\n  High: \u20b92055.60\n  Low: \u20b91889.70\n  Total Volume: 21,017,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1967.7900065104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91950.23\n  High: \u20b92007.00\n  Low: \u20b91905.60\n  Total Volume: 27,631,287",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1950.226680501302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92058.56\n  High: \u20b92119.10\n  Low: \u20b91971.80\n  Total Volume: 34,540,525",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2058.556681315104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LUPIN\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92143.94\n  High: \u20b92214.30\n  Low: \u20b92080.40\n  Total Volume: 22,649,407",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LUPIN",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 2143.944815800108,
+      "data_type": "market_data"
+    }
+  }
+]

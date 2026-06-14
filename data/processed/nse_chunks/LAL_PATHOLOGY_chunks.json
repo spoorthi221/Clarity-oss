@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.92\n  High: \u20b9394.60\n  Low: \u20b9338.17\n  Total Volume: 19,397,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 369.92059529622395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9413.42\n  High: \u20b9442.44\n  Low: \u20b9388.10\n  Total Volume: 7,330,828",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 413.421479288737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9460.70\n  High: \u20b9480.23\n  Low: \u20b9447.32\n  Total Volume: 3,337,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 460.70386657714846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9438.62\n  High: \u20b9467.70\n  Low: \u20b9385.21\n  Total Volume: 3,516,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 438.618935139974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9445.32\n  High: \u20b9467.07\n  Low: \u20b9393.50\n  Total Volume: 3,097,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 445.3161610921224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9501.76\n  High: \u20b9587.33\n  Low: \u20b9431.62\n  Total Volume: 10,867,268",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 501.7578928629557,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.63\n  High: \u20b9564.85\n  Low: \u20b9475.74\n  Total Volume: 7,078,528",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 524.6275655110677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.40\n  High: \u20b9581.61\n  Low: \u20b9477.69\n  Total Volume: 3,329,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 526.3955942789713,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9514.48\n  High: \u20b9526.76\n  Low: \u20b9485.48\n  Total Volume: 3,130,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 514.4806854248047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9461.10\n  High: \u20b9511.46\n  Low: \u20b9439.94\n  Total Volume: 13,481,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 461.0981465657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9450.71\n  High: \u20b9460.04\n  Low: \u20b9438.24\n  Total Volume: 6,512,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 450.7067840576172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.08\n  High: \u20b9454.24\n  Low: \u20b9401.54\n  Total Volume: 6,346,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 425.0780019124349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9392.10\n  High: \u20b9408.06\n  Low: \u20b9365.40\n  Total Volume: 10,647,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 392.0959838867187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9383.21\n  High: \u20b9392.67\n  Low: \u20b9376.78\n  Total Volume: 4,076,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 383.21393432617185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9365.59\n  High: \u20b9381.55\n  Low: \u20b9348.15\n  Total Volume: 4,758,254",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 365.5874786376953,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.55\n  High: \u20b9425.63\n  Low: \u20b9369.87\n  Total Volume: 5,409,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 411.547450764974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9422.44\n  High: \u20b9434.19\n  Low: \u20b9410.85\n  Total Volume: 5,282,884",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 422.4414560953776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.76\n  High: \u20b9433.57\n  Low: \u20b9411.27\n  Total Volume: 3,958,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 425.7646840413411,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.66\n  High: \u20b9429.58\n  Low: \u20b9398.69\n  Total Volume: 2,485,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 411.65826924641925,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9405.86\n  High: \u20b9421.04\n  Low: \u20b9381.72\n  Total Volume: 7,298,046",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 405.8599517822266,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9427.82\n  High: \u20b9452.94\n  Low: \u20b9406.05\n  Total Volume: 5,995,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 427.82358805338544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9461.45\n  High: \u20b9511.94\n  Low: \u20b9416.69\n  Total Volume: 5,073,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 461.4450215657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.17\n  High: \u20b9492.21\n  Low: \u20b9432.78\n  Total Volume: 2,700,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 459.16640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9416.06\n  High: \u20b9449.67\n  Low: \u20b9394.98\n  Total Volume: 6,911,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 416.0649058024089,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9453.29\n  High: \u20b9486.07\n  Low: \u20b9432.37\n  Total Volume: 6,350,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 453.2918253580729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.68\n  High: \u20b9517.34\n  Low: \u20b9476.89\n  Total Volume: 4,745,832",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 494.6804443359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9496.93\n  High: \u20b9518.51\n  Low: \u20b9481.48\n  Total Volume: 2,993,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 496.93231811523435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.29\n  High: \u20b9518.75\n  Low: \u20b9464.61\n  Total Volume: 4,668,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 495.29120381673175,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9518.20\n  High: \u20b9557.58\n  Low: \u20b9491.14\n  Total Volume: 6,371,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 518.196908569336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9535.19\n  High: \u20b9573.84\n  Low: \u20b9506.32\n  Total Volume: 4,245,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 535.1888092041015,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9632.69\n  High: \u20b9670.10\n  Low: \u20b9565.10\n  Total Volume: 6,034,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 632.6899271647136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9732.82\n  High: \u20b9787.04\n  Low: \u20b9662.82\n  Total Volume: 8,522,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 732.8151306152344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9740.69\n  High: \u20b9803.24\n  Low: \u20b9696.44\n  Total Volume: 6,628,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 740.6865275065104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9797.79\n  High: \u20b9848.83\n  Low: \u20b9764.49\n  Total Volume: 7,399,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 797.7850402832031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9725.26\n  High: \u20b9820.99\n  Low: \u20b9602.08\n  Total Volume: 14,807,442",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 725.2619812011719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9743.04\n  High: \u20b9769.73\n  Low: \u20b9714.32\n  Total Volume: 8,876,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 743.0364786783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9768.29\n  High: \u20b9873.27\n  Low: \u20b9729.45\n  Total Volume: 8,539,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 768.2868143717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9907.65\n  High: \u20b9952.11\n  Low: \u20b9857.11\n  Total Volume: 9,774,436",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 907.6530192057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9892.27\n  High: \u20b9955.17\n  Low: \u20b9853.09\n  Total Volume: 8,013,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 892.2718343098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91052.19\n  High: \u20b91116.99\n  Low: \u20b9927.03\n  Total Volume: 15,897,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 1052.1899108886719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91068.40\n  High: \u20b91114.39\n  Low: \u20b91024.66\n  Total Volume: 8,984,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1068.4012044270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91133.10\n  High: \u20b91195.00\n  Low: \u20b91077.81\n  Total Volume: 11,673,346",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1133.1008463541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91163.01\n  High: \u20b91254.23\n  Low: \u20b91105.01\n  Total Volume: 15,483,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1163.00927734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91399.54\n  High: \u20b91613.11\n  Low: \u20b91243.18\n  Total Volume: 37,797,168",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1399.5391398111979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91437.14\n  High: \u20b91562.10\n  Low: \u20b91314.76\n  Total Volume: 26,849,488",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1437.1366536458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91691.72\n  High: \u20b91920.47\n  Low: \u20b91520.98\n  Total Volume: 26,416,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1691.7160278320312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91927.05\n  High: \u20b92042.62\n  Low: \u20b91835.89\n  Total Volume: 15,282,452",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1927.0480021158853,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91782.06\n  High: \u20b91960.84\n  Low: \u20b91642.09\n  Total Volume: 12,589,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1782.0635050455728,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91742.64\n  High: \u20b91885.78\n  Low: \u20b91656.31\n  Total Volume: 15,532,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1742.6358235677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91678.85\n  High: \u20b91874.06\n  Low: \u20b91369.67\n  Total Volume: 13,224,706",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1678.8510864257812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91317.55\n  High: \u20b91558.61\n  Low: \u20b91128.91\n  Total Volume: 15,146,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1317.5537150065104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91308.17\n  High: \u20b91372.14\n  Low: \u20b91244.74\n  Total Volume: 15,361,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1308.1744506835937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91049.44\n  High: \u20b91208.80\n  Low: \u20b9891.07\n  Total Volume: 28,211,536",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1049.4440185546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91014.09\n  High: \u20b91090.05\n  Low: \u20b9956.91\n  Total Volume: 12,973,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1014.0944315592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91183.89\n  High: \u20b91286.75\n  Low: \u20b91012.29\n  Total Volume: 16,239,052",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1183.8883158365886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91192.23\n  High: \u20b91314.88\n  Low: \u20b91106.47\n  Total Volume: 16,752,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1192.2292317708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91213.71\n  High: \u20b91287.45\n  Low: \u20b91148.18\n  Total Volume: 15,151,452",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1213.7140380859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91117.71\n  High: \u20b91202.69\n  Low: \u20b91043.20\n  Total Volume: 18,159,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1117.7053833007812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9977.95\n  High: \u20b91053.48\n  Low: \u20b9919.96\n  Total Volume: 10,786,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 977.9454569498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9907.85\n  High: \u20b9966.76\n  Low: \u20b9868.59\n  Total Volume: 12,329,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 907.8527770996094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9964.02\n  High: \u20b9998.57\n  Low: \u20b9928.69\n  Total Volume: 11,597,304",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 964.0150899251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91059.52\n  High: \u20b91188.78\n  Low: \u20b9954.38\n  Total Volume: 21,416,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1059.5161987304687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91132.75\n  High: \u20b91211.23\n  Low: \u20b91072.62\n  Total Volume: 11,945,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1132.7480590820312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91147.25\n  High: \u20b91238.21\n  Low: \u20b91064.67\n  Total Volume: 14,432,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1147.246964518229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91257.45\n  High: \u20b91340.34\n  Low: \u20b91152.33\n  Total Volume: 17,645,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1257.4525797526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91274.80\n  High: \u20b91345.49\n  Low: \u20b91211.38\n  Total Volume: 14,509,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1274.795340983073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91207.08\n  High: \u20b91234.80\n  Low: \u20b91162.99\n  Total Volume: 12,153,448",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1207.0756551106772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91092.88\n  High: \u20b91206.65\n  Low: \u20b9991.27\n  Total Volume: 17,130,692",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1092.880332438151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91179.63\n  High: \u20b91297.52\n  Low: \u20b91088.94\n  Total Volume: 19,915,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1179.6289469401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91358.66\n  High: \u20b91444.94\n  Low: \u20b91290.05\n  Total Volume: 15,329,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1358.6564615885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91544.49\n  High: \u20b91653.53\n  Low: \u20b91455.42\n  Total Volume: 18,037,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1544.4851033528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91659.35\n  High: \u20b91729.72\n  Low: \u20b91601.52\n  Total Volume: 11,504,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1659.3532552083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91588.20\n  High: \u20b91784.28\n  Low: \u20b91465.89\n  Total Volume: 12,837,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1588.2045450846354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91498.00\n  High: \u20b91569.95\n  Low: \u20b91449.90\n  Total Volume: 9,915,178",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1497.9951090494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91414.06\n  High: \u20b91537.42\n  Low: \u20b91329.81\n  Total Volume: 14,894,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1414.0585327148438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91253.22\n  High: \u20b91328.39\n  Low: \u20b91148.04\n  Total Volume: 12,459,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1253.2231526692708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91346.04\n  High: \u20b91446.55\n  Low: \u20b91192.24\n  Total Volume: 14,382,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1346.044942220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91419.32\n  High: \u20b91486.39\n  Low: \u20b91363.00\n  Total Volume: 7,423,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1419.3177083333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91485.42\n  High: \u20b91602.93\n  Low: \u20b91372.66\n  Total Volume: 9,251,174",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1485.4150756835938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91650.27\n  High: \u20b91732.84\n  Low: \u20b91584.42\n  Total Volume: 8,185,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1650.273038736979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91571.21\n  High: \u20b91661.40\n  Low: \u20b91520.67\n  Total Volume: 8,279,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1571.211543782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91516.11\n  High: \u20b91604.05\n  Low: \u20b91396.80\n  Total Volume: 7,402,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1516.1083414713542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LAL_PATHOLOGY\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91424.30\n  High: \u20b91509.80\n  Low: \u20b91376.40\n  Total Volume: 9,983,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LAL_PATHOLOGY",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1424.3035714285713,
+      "data_type": "market_data"
+    }
+  }
+]

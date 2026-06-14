@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.03\n  High: \u20b9378.98\n  Low: \u20b9305.18\n  Total Volume: 53,433,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 353.0272277832031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9328.44\n  High: \u20b9355.41\n  Low: \u20b9299.91\n  Total Volume: 66,348,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 328.4382029215495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9342.01\n  High: \u20b9351.44\n  Low: \u20b9320.77\n  Total Volume: 47,157,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 342.0125742594401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9379.29\n  High: \u20b9398.17\n  Low: \u20b9343.43\n  Total Volume: 54,563,242",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 379.29425150553385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9366.62\n  High: \u20b9374.65\n  Low: \u20b9358.97\n  Total Volume: 41,317,066",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 366.62225646972655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9343.96\n  High: \u20b9364.74\n  Low: \u20b9331.10\n  Total Volume: 47,648,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 343.9574879964193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.58\n  High: \u20b9335.76\n  Low: \u20b9302.05\n  Total Volume: 111,663,727",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 316.575732421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9345.05\n  High: \u20b9361.78\n  Low: \u20b9318.61\n  Total Volume: 69,935,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 345.04798380533856,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9352.06\n  High: \u20b9370.10\n  Low: \u20b9332.47\n  Total Volume: 66,565,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 352.0616058349609,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.41\n  High: \u20b9375.53\n  Low: \u20b9350.88\n  Total Volume: 122,342,389",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 364.41309407552086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9322.35\n  High: \u20b9350.55\n  Low: \u20b9305.34\n  Total Volume: 74,000,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 322.34978739420575,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9302.36\n  High: \u20b9328.07\n  Low: \u20b9280.53\n  Total Volume: 89,673,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 302.3587249755859,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9287.58\n  High: \u20b9304.58\n  Low: \u20b9278.20\n  Total Volume: 60,273,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 287.5839131673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9320.30\n  High: \u20b9336.25\n  Low: \u20b9298.07\n  Total Volume: 76,335,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 320.30030619303386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9350.05\n  High: \u20b9367.47\n  Low: \u20b9336.86\n  Total Volume: 48,156,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 350.0517150878906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.83\n  High: \u20b9379.31\n  Low: \u20b9348.47\n  Total Volume: 76,446,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 367.8291483561198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.70\n  High: \u20b9456.47\n  Low: \u20b9371.33\n  Total Volume: 78,412,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 398.69809875488284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.13\n  High: \u20b9477.43\n  Low: \u20b9433.24\n  Total Volume: 102,394,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 459.1330525716146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9485.49\n  High: \u20b9531.28\n  Low: \u20b9458.85\n  Total Volume: 93,501,357",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 485.4876342773438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9515.01\n  High: \u20b9539.11\n  Low: \u20b9494.16\n  Total Volume: 99,306,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 515.0057037353515,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9510.24\n  High: \u20b9540.55\n  Low: \u20b9480.50\n  Total Volume: 104,576,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 510.23529052734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.44\n  High: \u20b9592.71\n  Low: \u20b9477.81\n  Total Volume: 122,973,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 526.4350708007812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9570.67\n  High: \u20b9599.87\n  Low: \u20b9534.66\n  Total Volume: 103,315,537",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 570.674727376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9540.55\n  High: \u20b9575.76\n  Low: \u20b9504.16\n  Total Volume: 97,231,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 540.5517842610677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9543.35\n  High: \u20b9562.56\n  Low: \u20b9526.18\n  Total Volume: 69,017,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 543.3548319498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9598.42\n  High: \u20b9644.95\n  Low: \u20b9546.08\n  Total Volume: 113,281,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 598.4190287272136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9613.22\n  High: \u20b9643.79\n  Low: \u20b9592.05\n  Total Volume: 85,354,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 613.2237976074218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9609.45\n  High: \u20b9647.81\n  Low: \u20b9561.94\n  Total Volume: 88,254,107",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 609.4545430501302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.01\n  High: \u20b9594.56\n  Low: \u20b9515.23\n  Total Volume: 80,618,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 554.0124247233073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9523.80\n  High: \u20b9546.51\n  Low: \u20b9494.72\n  Total Volume: 97,872,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 523.7987915039063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9560.23\n  High: \u20b9575.42\n  Low: \u20b9539.91\n  Total Volume: 81,035,069",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 560.2289591471355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9595.87\n  High: \u20b9611.43\n  Low: \u20b9567.47\n  Total Volume: 79,767,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 595.8699157714843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9607.57\n  High: \u20b9622.03\n  Low: \u20b9589.06\n  Total Volume: 62,027,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 607.5661844889323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9637.47\n  High: \u20b9664.93\n  Low: \u20b9608.03\n  Total Volume: 51,375,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 637.4651245117187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.43\n  High: \u20b9641.64\n  Low: \u20b9390.49\n  Total Volume: 120,312,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 495.4292460123698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9417.10\n  High: \u20b9437.82\n  Low: \u20b9400.71\n  Total Volume: 153,570,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 417.10455322265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9448.67\n  High: \u20b9473.29\n  Low: \u20b9425.16\n  Total Volume: 133,581,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 448.67030029296876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.41\n  High: \u20b9587.20\n  Low: \u20b9456.05\n  Total Volume: 206,511,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 530.4071014404296,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9617.51\n  High: \u20b9664.61\n  Low: \u20b9583.81\n  Total Volume: 162,430,377",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 617.5133972167969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9686.17\n  High: \u20b9732.54\n  Low: \u20b9649.90\n  Total Volume: 174,825,545",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 686.1693359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9758.49\n  High: \u20b9810.51\n  Low: \u20b9690.70\n  Total Volume: 138,334,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 758.4910217285156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9836.66\n  High: \u20b9904.48\n  Low: \u20b9790.45\n  Total Volume: 135,478,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 836.6592183430989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9824.90\n  High: \u20b9861.71\n  Low: \u20b9771.23\n  Total Volume: 119,566,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 824.8971903483073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9828.85\n  High: \u20b9883.83\n  Low: \u20b9797.55\n  Total Volume: 123,609,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 828.854726155599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9862.72\n  High: \u20b9906.70\n  Low: \u20b9799.22\n  Total Volume: 83,575,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 862.7195007324219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9948.72\n  High: \u20b91089.90\n  Low: \u20b9877.87\n  Total Volume: 102,701,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 948.7207641601562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91224.24\n  High: \u20b91262.49\n  Low: \u20b91109.60\n  Total Volume: 105,053,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1224.2387654622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91265.35\n  High: \u20b91351.26\n  Low: \u20b91181.82\n  Total Volume: 121,685,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1265.353605143229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91376.46\n  High: \u20b91438.52\n  Low: \u20b91310.74\n  Total Volume: 70,999,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1376.4569742838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91458.78\n  High: \u20b91572.09\n  Low: \u20b91227.88\n  Total Volume: 94,567,328",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1458.7811360677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91254.96\n  High: \u20b91310.66\n  Low: \u20b91160.29\n  Total Volume: 79,874,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1254.9648030598958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91239.58\n  High: \u20b91365.32\n  Low: \u20b91095.88\n  Total Volume: 81,479,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1239.5798502604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91013.40\n  High: \u20b91123.51\n  Low: \u20b9915.65\n  Total Volume: 102,955,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1013.3963297526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9876.75\n  High: \u20b9925.50\n  Low: \u20b9840.01\n  Total Volume: 100,033,859",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 876.7498840332031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9951.59\n  High: \u20b9990.38\n  Low: \u20b9895.57\n  Total Volume: 100,334,595",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 951.5909830729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9935.33\n  High: \u20b91030.66\n  Low: \u20b9900.49\n  Total Volume: 86,000,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 935.3304158528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9966.35\n  High: \u20b91016.35\n  Low: \u20b9930.96\n  Total Volume: 76,575,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 966.3514383951823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9932.20\n  High: \u20b9982.89\n  Low: \u20b9899.10\n  Total Volume: 60,313,533",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 932.1952372233073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9968.22\n  High: \u20b91043.20\n  Low: \u20b9913.96\n  Total Volume: 90,202,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 968.2205688476563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9994.56\n  High: \u20b91033.71\n  Low: \u20b9924.40\n  Total Volume: 78,243,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 994.5587972005209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9963.43\n  High: \u20b91021.86\n  Low: \u20b9908.35\n  Total Volume: 68,937,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 963.432470703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91021.64\n  High: \u20b91120.19\n  Low: \u20b9969.21\n  Total Volume: 73,961,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1021.6416076660156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91110.28\n  High: \u20b91156.24\n  Low: \u20b91020.81\n  Total Volume: 96,590,804",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1110.2801737467448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91169.29\n  High: \u20b91221.31\n  Low: \u20b91120.13\n  Total Volume: 69,834,614",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1169.2876831054687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91095.37\n  High: \u20b91149.41\n  Low: \u20b91043.64\n  Total Volume: 57,756,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1095.372403971354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91181.44\n  High: \u20b91235.19\n  Low: \u20b91137.12\n  Total Volume: 65,845,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1181.4363159179688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91250.28\n  High: \u20b91331.51\n  Low: \u20b91173.53\n  Total Volume: 75,846,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1250.279142252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91203.58\n  High: \u20b91250.46\n  Low: \u20b91169.65\n  Total Volume: 51,220,606",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1203.5816853841145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91193.87\n  High: \u20b91264.88\n  Low: \u20b91115.60\n  Total Volume: 79,250,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1193.8708089192708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91300.87\n  High: \u20b91399.46\n  Low: \u20b91161.75\n  Total Volume: 69,830,773",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1300.872900390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91461.74\n  High: \u20b91568.71\n  Low: \u20b91381.30\n  Total Volume: 69,583,452",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1461.7388712565105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91562.72\n  High: \u20b91595.15\n  Low: \u20b91519.20\n  Total Volume: 67,064,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1562.7191365559895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91617.05\n  High: \u20b91672.12\n  Low: \u20b91558.56\n  Total Volume: 62,097,759",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1617.0488891601562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91693.31\n  High: \u20b91745.89\n  Low: \u20b91638.64\n  Total Volume: 55,808,771",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1693.3054036458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91627.30\n  High: \u20b91678.39\n  Low: \u20b91594.37\n  Total Volume: 49,464,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1627.3001424153647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91486.07\n  High: \u20b91657.06\n  Low: \u20b91356.89\n  Total Volume: 62,415,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1486.0745930989583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91390.19\n  High: \u20b91583.29\n  Low: \u20b91236.96\n  Total Volume: 75,035,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1390.1921264648438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91576.22\n  High: \u20b91670.27\n  Low: \u20b91500.39\n  Total Volume: 53,388,137",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1576.218115234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91537.53\n  High: \u20b91639.56\n  Low: \u20b91423.89\n  Total Volume: 63,332,653",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1537.5314208984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91492.15\n  High: \u20b91537.70\n  Low: \u20b91445.56\n  Total Volume: 50,366,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1492.1498250325521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91431.93\n  High: \u20b91463.40\n  Low: \u20b91385.79\n  Total Volume: 51,527,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1431.9290486653647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91507.76\n  High: \u20b91605.60\n  Low: \u20b91386.70\n  Total Volume: 59,744,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1507.7566691080729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TECH_MAHINDRA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91644.40\n  High: \u20b91768.40\n  Low: \u20b91577.90\n  Total Volume: 53,231,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TECH_MAHINDRA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1644.396551724138,
+      "data_type": "market_data"
+    }
+  }
+]

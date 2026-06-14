@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91368.97\n  High: \u20b91449.17\n  Low: \u20b91305.74\n  Total Volume: 6,407,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 1368.9684692382812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91361.04\n  High: \u20b91448.64\n  Low: \u20b91282.94\n  Total Volume: 7,125,036",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 1361.0434529622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91297.86\n  High: \u20b91346.61\n  Low: \u20b91256.86\n  Total Volume: 6,559,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 1297.8601399739584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91301.25\n  High: \u20b91372.89\n  Low: \u20b91257.79\n  Total Volume: 6,190,927",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 1301.2532267252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91320.62\n  High: \u20b91365.02\n  Low: \u20b91277.75\n  Total Volume: 4,896,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 1320.6193929036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91313.43\n  High: \u20b91375.07\n  Low: \u20b91242.20\n  Total Volume: 6,203,291",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 1313.4284912109374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91289.25\n  High: \u20b91338.60\n  Low: \u20b91229.43\n  Total Volume: 4,930,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 1289.2463826497396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91163.49\n  High: \u20b91202.47\n  Low: \u20b91093.69\n  Total Volume: 5,923,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 1163.4902587890624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91165.26\n  High: \u20b91230.59\n  Low: \u20b91108.35\n  Total Volume: 4,635,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 1165.2579630533853,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91212.39\n  High: \u20b91288.14\n  Low: \u20b91149.54\n  Total Volume: 19,219,976",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 1212.3888427734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91154.89\n  High: \u20b91242.34\n  Low: \u20b91112.34\n  Total Volume: 12,016,088",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 1154.8926391601562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91240.11\n  High: \u20b91313.69\n  Low: \u20b91170.66\n  Total Volume: 18,769,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 1240.1081705729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91230.24\n  High: \u20b91260.56\n  Low: \u20b91195.53\n  Total Volume: 6,585,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 1230.2381469726563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91098.05\n  High: \u20b91231.66\n  Low: \u20b91021.13\n  Total Volume: 14,402,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 1098.0456502278646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91024.29\n  High: \u20b91062.87\n  Low: \u20b9969.22\n  Total Volume: 8,431,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 1024.2893290201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91060.33\n  High: \u20b91162.88\n  Low: \u20b9962.92\n  Total Volume: 23,996,003",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1060.333799235026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91146.61\n  High: \u20b91203.46\n  Low: \u20b91084.85\n  Total Volume: 8,667,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1146.6066853841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91143.24\n  High: \u20b91217.33\n  Low: \u20b91096.47\n  Total Volume: 13,780,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1143.2356567382812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91051.00\n  High: \u20b91107.51\n  Low: \u20b9981.57\n  Total Volume: 10,043,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1051.0020141601562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9989.68\n  High: \u20b91075.67\n  Low: \u20b9905.44\n  Total Volume: 10,281,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 989.6805725097656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9990.29\n  High: \u20b91056.62\n  Low: \u20b9918.72\n  Total Volume: 17,736,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 990.2860941569011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91028.65\n  High: \u20b91173.09\n  Low: \u20b9907.83\n  Total Volume: 38,387,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1028.6549173990886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91075.10\n  High: \u20b91152.04\n  Low: \u20b9997.74\n  Total Volume: 20,040,259",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1075.1040771484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91160.75\n  High: \u20b91267.73\n  Low: \u20b91062.34\n  Total Volume: 21,948,289",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1160.749755859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91230.15\n  High: \u20b91322.08\n  Low: \u20b91154.32\n  Total Volume: 15,781,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1230.1534912109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91212.68\n  High: \u20b91340.43\n  Low: \u20b91095.26\n  Total Volume: 30,625,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1212.6840087890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91174.73\n  High: \u20b91251.05\n  Low: \u20b91096.44\n  Total Volume: 19,929,786",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1174.7299235026042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91175.59\n  High: \u20b91331.60\n  Low: \u20b91114.93\n  Total Volume: 15,785,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1175.5851236979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91324.52\n  High: \u20b91371.72\n  Low: \u20b91278.57\n  Total Volume: 23,045,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1324.515360514323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91365.03\n  High: \u20b91492.59\n  Low: \u20b91277.00\n  Total Volume: 22,596,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1365.0250935872396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91423.95\n  High: \u20b91479.59\n  Low: \u20b91348.73\n  Total Volume: 19,972,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1423.953348795573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91431.68\n  High: \u20b91513.76\n  Low: \u20b91367.83\n  Total Volume: 19,924,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1431.6766805013021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91403.30\n  High: \u20b91472.25\n  Low: \u20b91332.72\n  Total Volume: 22,646,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1403.300174967448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91652.06\n  High: \u20b91773.71\n  Low: \u20b91470.92\n  Total Volume: 25,421,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1652.0594604492187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91394.25\n  High: \u20b91771.69\n  Low: \u20b91074.47\n  Total Volume: 40,098,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1394.24892578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91323.81\n  High: \u20b91431.79\n  Low: \u20b91249.33\n  Total Volume: 34,833,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1323.8098714192708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91358.79\n  High: \u20b91418.52\n  Low: \u20b91302.22\n  Total Volume: 27,328,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1358.791748046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91582.89\n  High: \u20b91761.58\n  Low: \u20b91383.93\n  Total Volume: 32,408,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1582.8944661458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91740.02\n  High: \u20b92123.14\n  Low: \u20b91585.24\n  Total Volume: 45,394,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1740.022021484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92124.69\n  High: \u20b92250.70\n  Low: \u20b92009.82\n  Total Volume: 46,953,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2124.693436686198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92343.82\n  High: \u20b92434.44\n  Low: \u20b92215.51\n  Total Volume: 47,097,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2343.8225667317706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92562.55\n  High: \u20b92756.96\n  Low: \u20b92368.56\n  Total Volume: 29,535,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2562.5481526692706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92949.31\n  High: \u20b93197.49\n  Low: \u20b92716.23\n  Total Volume: 39,103,197",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2949.305769856771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93092.85\n  High: \u20b93308.34\n  Low: \u20b92818.63\n  Total Volume: 30,391,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 3092.851700846354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93214.18\n  High: \u20b93385.93\n  Low: \u20b93104.53\n  Total Volume: 19,075,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 3214.1849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93794.41\n  High: \u20b94052.80\n  Low: \u20b93399.12\n  Total Volume: 23,350,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 3794.4078450520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94646.68\n  High: \u20b94988.06\n  Low: \u20b93957.27\n  Total Volume: 37,330,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 4646.6830647786455,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94350.97\n  High: \u20b95028.31\n  Low: \u20b93984.12\n  Total Volume: 19,022,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 4350.968904622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95154.91\n  High: \u20b95670.92\n  Low: \u20b94356.92\n  Total Volume: 33,932,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 5154.911311848959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94757.00\n  High: \u20b95009.57\n  Low: \u20b94245.07\n  Total Volume: 26,220,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 4756.999202473959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94590.74\n  High: \u20b94869.38\n  Low: \u20b94333.78\n  Total Volume: 21,678,094",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 4590.743701171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94599.91\n  High: \u20b94889.30\n  Low: \u20b94405.38\n  Total Volume: 25,461,043",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 4599.910286458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93696.72\n  High: \u20b94257.43\n  Low: \u20b93485.56\n  Total Volume: 24,760,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 3696.715885416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93826.83\n  High: \u20b94143.84\n  Low: \u20b93623.38\n  Total Volume: 16,479,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 3826.8329915364584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94239.38\n  High: \u20b94467.49\n  Low: \u20b93991.55\n  Total Volume: 17,140,423",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 4239.376847330729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94341.34\n  High: \u20b94570.71\n  Low: \u20b94207.79\n  Total Volume: 14,765,646",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 4341.337955729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94507.05\n  High: \u20b94831.08\n  Low: \u20b94249.94\n  Total Volume: 19,939,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 4507.045084635417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94513.25\n  High: \u20b94742.08\n  Low: \u20b94259.06\n  Total Volume: 11,666,947",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 4513.249820963541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94338.99\n  High: \u20b94604.67\n  Low: \u20b94189.34\n  Total Volume: 13,741,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 4338.99228515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94291.50\n  High: \u20b94390.39\n  Low: \u20b94171.77\n  Total Volume: 11,791,567",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 4291.50498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94506.71\n  High: \u20b94780.81\n  Low: \u20b94318.19\n  Total Volume: 14,170,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 4506.707796223958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95054.30\n  High: \u20b95246.35\n  Low: \u20b94890.54\n  Total Volume: 15,001,392",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 5054.298665364583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95003.40\n  High: \u20b95309.80\n  Low: \u20b94787.36\n  Total Volume: 14,317,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 5003.395719401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94991.39\n  High: \u20b95111.46\n  Low: \u20b94789.47\n  Total Volume: 12,114,027",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 4991.394368489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95092.21\n  High: \u20b95503.69\n  Low: \u20b94735.94\n  Total Volume: 13,600,458",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 5092.209212239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95560.11\n  High: \u20b95767.98\n  Low: \u20b95339.34\n  Total Volume: 12,442,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 5560.109423828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96266.89\n  High: \u20b96740.64\n  Low: \u20b95766.04\n  Total Volume: 13,375,063",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 6266.892626953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96236.44\n  High: \u20b96745.47\n  Low: \u20b95957.95\n  Total Volume: 17,433,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 6236.435481770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96025.80\n  High: \u20b96462.47\n  Low: \u20b95781.90\n  Total Volume: 15,479,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 6025.799690755209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96081.45\n  High: \u20b96301.85\n  Low: \u20b95742.12\n  Total Volume: 12,885,415",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 6081.4490234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96541.22\n  High: \u20b96812.18\n  Low: \u20b96327.09\n  Total Volume: 12,298,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 6541.218977864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96957.04\n  High: \u20b97214.55\n  Low: \u20b96755.39\n  Total Volume: 11,570,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 6957.042578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96978.90\n  High: \u20b97404.88\n  Low: \u20b96723.77\n  Total Volume: 10,178,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 6978.900260416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97135.38\n  High: \u20b97349.83\n  Low: \u20b96668.92\n  Total Volume: 9,758,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 7135.375048828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96878.64\n  High: \u20b97416.75\n  Low: \u20b96300.36\n  Total Volume: 10,606,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 6878.63896484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96300.08\n  High: \u20b96636.21\n  Low: \u20b96044.86\n  Total Volume: 11,980,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 6300.077587890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96897.99\n  High: \u20b97150.35\n  Low: \u20b96607.74\n  Total Volume: 12,377,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 6897.987386067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96967.38\n  High: \u20b97104.91\n  Low: \u20b96803.79\n  Total Volume: 12,498,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 6967.381917317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97362.29\n  High: \u20b97606.26\n  Low: \u20b97160.83\n  Total Volume: 13,918,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 7362.293115234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97751.83\n  High: \u20b97929.00\n  Low: \u20b97075.44\n  Total Volume: 12,959,299",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 7751.831103515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97729.88\n  High: \u20b98012.00\n  Low: \u20b97409.00\n  Total Volume: 9,470,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 7729.883333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97277.05\n  High: \u20b97642.00\n  Low: \u20b96918.50\n  Total Volume: 9,977,262",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 7277.05,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for APOLLO_HOSPITALS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97093.93\n  High: \u20b97447.50\n  Low: \u20b96793.50\n  Total Volume: 10,962,011",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "APOLLO_HOSPITALS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 7093.928571428572,
+      "data_type": "market_data"
+    }
+  }
+]

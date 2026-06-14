@@ -1,0 +1,890 @@
+[
+  {
+    "text": "Market Data for DMART\nPeriod: 2017-03-21 00:00:00+05:30 to 2017-05-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9705.25\n  High: \u20b9783.25\n  Low: \u20b9614.40\n  Total Volume: 199,749,474",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2017-03-21",
+      "end_date": "2017-05-04",
+      "rows": 30,
+      "avg_close": 705.2549967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2017-05-05 00:00:00+05:30 to 2017-06-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9760.61\n  High: \u20b9808.90\n  Low: \u20b9708.40\n  Total Volume: 32,252,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2017-05-05",
+      "end_date": "2017-06-15",
+      "rows": 30,
+      "avg_close": 760.611669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2017-06-16 00:00:00+05:30 to 2017-07-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9868.79\n  High: \u20b9934.60\n  Low: \u20b9796.40\n  Total Volume: 30,936,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2017-06-16",
+      "end_date": "2017-07-28",
+      "rows": 30,
+      "avg_close": 868.7916646321614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2017-07-31 00:00:00+05:30 to 2017-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9975.74\n  High: \u20b91088.80\n  Low: \u20b9880.80\n  Total Volume: 21,725,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2017-07-31",
+      "end_date": "2017-09-12",
+      "rows": 30,
+      "avg_close": 975.7383260091145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2017-09-13 00:00:00+05:30 to 2017-10-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91122.71\n  High: \u20b91268.65\n  Low: \u20b91029.00\n  Total Volume: 44,106,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2017-09-13",
+      "end_date": "2017-10-26",
+      "rows": 30,
+      "avg_close": 1122.714998372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2017-10-27 00:00:00+05:30 to 2017-12-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91129.33\n  High: \u20b91160.95\n  Low: \u20b91098.05\n  Total Volume: 16,524,899",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2017-10-27",
+      "end_date": "2017-12-07",
+      "rows": 30,
+      "avg_close": 1129.3283365885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2017-12-08 00:00:00+05:30 to 2018-01-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91169.39\n  High: \u20b91249.30\n  Low: \u20b91104.20\n  Total Volume: 14,389,392",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2017-12-08",
+      "end_date": "2018-01-19",
+      "rows": 30,
+      "avg_close": 1169.389998372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2018-01-22 00:00:00+05:30 to 2018-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91210.68\n  High: \u20b91354.70\n  Low: \u20b91105.70\n  Total Volume: 22,901,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2018-01-22",
+      "end_date": "2018-03-07",
+      "rows": 30,
+      "avg_close": 1210.6833455403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2018-03-08 00:00:00+05:30 to 2018-04-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91388.84\n  High: \u20b91506.80\n  Low: \u20b91281.10\n  Total Volume: 21,148,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2018-03-08",
+      "end_date": "2018-04-20",
+      "rows": 30,
+      "avg_close": 1388.8400105794271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2018-04-23 00:00:00+05:30 to 2018-06-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91473.24\n  High: \u20b91572.15\n  Low: \u20b91345.45\n  Total Volume: 51,757,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2018-04-23",
+      "end_date": "2018-06-04",
+      "rows": 30,
+      "avg_close": 1473.2416666666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2018-06-05 00:00:00+05:30 to 2018-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91533.14\n  High: \u20b91607.95\n  Low: \u20b91435.45\n  Total Volume: 17,464,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2018-06-05",
+      "end_date": "2018-07-16",
+      "rows": 30,
+      "avg_close": 1533.1383341471353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2018-07-17 00:00:00+05:30 to 2018-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91589.39\n  High: \u20b91669.70\n  Low: \u20b91521.50\n  Total Volume: 14,244,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2018-07-17",
+      "end_date": "2018-08-29",
+      "rows": 30,
+      "avg_close": 1589.3899943033855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2018-08-30 00:00:00+05:30 to 2018-10-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91459.14\n  High: \u20b91604.65\n  Low: \u20b91301.40\n  Total Volume: 16,284,061",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2018-08-30",
+      "end_date": "2018-10-15",
+      "rows": 30,
+      "avg_close": 1459.141670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2018-10-16 00:00:00+05:30 to 2018-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91348.72\n  High: \u20b91462.50\n  Low: \u20b91133.70\n  Total Volume: 17,389,746",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2018-10-16",
+      "end_date": "2018-11-29",
+      "rows": 30,
+      "avg_close": 1348.7183227539062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2018-11-30 00:00:00+05:30 to 2019-01-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91570.89\n  High: \u20b91668.15\n  Low: \u20b91477.45\n  Total Volume: 18,155,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2018-11-30",
+      "end_date": "2019-01-11",
+      "rows": 30,
+      "avg_close": 1570.8933349609374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2019-01-14 00:00:00+05:30 to 2019-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91426.24\n  High: \u20b91512.65\n  Low: \u20b91351.30\n  Total Volume: 19,734,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2019-01-14",
+      "end_date": "2019-02-25",
+      "rows": 30,
+      "avg_close": 1426.2433430989583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2019-02-26 00:00:00+05:30 to 2019-04-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91476.26\n  High: \u20b91522.30\n  Low: \u20b91443.85\n  Total Volume: 13,448,606",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2019-02-26",
+      "end_date": "2019-04-11",
+      "rows": 30,
+      "avg_close": 1476.2566650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2019-04-12 00:00:00+05:30 to 2019-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91300.12\n  High: \u20b91465.35\n  Low: \u20b91234.25\n  Total Volume: 18,171,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2019-04-12",
+      "end_date": "2019-05-29",
+      "rows": 30,
+      "avg_close": 1300.1200073242187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2019-05-30 00:00:00+05:30 to 2019-07-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91351.29\n  High: \u20b91460.10\n  Low: \u20b91296.65\n  Total Volume: 11,131,881",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2019-05-30",
+      "end_date": "2019-07-11",
+      "rows": 30,
+      "avg_close": 1351.285001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2019-07-12 00:00:00+05:30 to 2019-08-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91457.35\n  High: \u20b91531.05\n  Low: \u20b91359.40\n  Total Volume: 17,858,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2019-07-12",
+      "end_date": "2019-08-26",
+      "rows": 30,
+      "avg_close": 1457.3533365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2019-08-27 00:00:00+05:30 to 2019-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91704.53\n  High: \u20b91917.00\n  Low: \u20b91508.00\n  Total Volume: 15,982,777",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2019-08-27",
+      "end_date": "2019-10-11",
+      "rows": 30,
+      "avg_close": 1704.5266723632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2019-10-14 00:00:00+05:30 to 2019-11-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91904.63\n  High: \u20b91994.65\n  Low: \u20b91787.20\n  Total Volume: 11,943,457",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2019-10-14",
+      "end_date": "2019-11-26",
+      "rows": 30,
+      "avg_close": 1904.6333170572916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2019-11-27 00:00:00+05:30 to 2020-01-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91840.49\n  High: \u20b91935.60\n  Low: \u20b91724.00\n  Total Volume: 14,830,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2019-11-27",
+      "end_date": "2020-01-08",
+      "rows": 30,
+      "avg_close": 1840.4933349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-01-09 00:00:00+05:30 to 2020-02-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92123.70\n  High: \u20b92544.15\n  Low: \u20b91876.95\n  Total Volume: 39,222,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-01-09",
+      "end_date": "2020-02-19",
+      "rows": 30,
+      "avg_close": 2123.698319498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-02-20 00:00:00+05:30 to 2020-04-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92120.03\n  High: \u20b92462.65\n  Low: \u20b91808.70\n  Total Volume: 20,533,002",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-02-20",
+      "end_date": "2020-04-07",
+      "rows": 30,
+      "avg_close": 2120.034977213542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-04-08 00:00:00+05:30 to 2020-05-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92297.29\n  High: \u20b92470.25\n  Low: \u20b92137.85\n  Total Volume: 9,627,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-04-08",
+      "end_date": "2020-05-22",
+      "rows": 30,
+      "avg_close": 2297.2900146484376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-05-26 00:00:00+05:30 to 2020-07-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92345.04\n  High: \u20b92499.00\n  Low: \u20b92200.20\n  Total Volume: 16,915,299",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-05-26",
+      "end_date": "2020-07-06",
+      "rows": 30,
+      "avg_close": 2345.038330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-07-07 00:00:00+05:30 to 2020-08-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92136.39\n  High: \u20b92361.70\n  Low: \u20b91989.75\n  Total Volume: 27,343,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-07-07",
+      "end_date": "2020-08-17",
+      "rows": 30,
+      "avg_close": 2136.3933349609374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-08-18 00:00:00+05:30 to 2020-09-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92213.52\n  High: \u20b92410.10\n  Low: \u20b92047.35\n  Total Volume: 20,449,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-08-18",
+      "end_date": "2020-09-28",
+      "rows": 30,
+      "avg_close": 2213.5183227539064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-09-29 00:00:00+05:30 to 2020-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92146.46\n  High: \u20b92362.40\n  Low: \u20b91974.55\n  Total Volume: 22,636,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-09-29",
+      "end_date": "2020-11-10",
+      "rows": 30,
+      "avg_close": 2146.4616821289064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-11-11 00:00:00+05:30 to 2020-12-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92497.00\n  High: \u20b92685.10\n  Low: \u20b92289.20\n  Total Volume: 19,416,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-11-11",
+      "end_date": "2020-12-23",
+      "rows": 30,
+      "avg_close": 2497.000008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2020-12-24 00:00:00+05:30 to 2021-02-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92833.26\n  High: \u20b92998.20\n  Low: \u20b92651.50\n  Total Volume: 19,962,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2020-12-24",
+      "end_date": "2021-02-05",
+      "rows": 30,
+      "avg_close": 2833.260001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2021-02-08 00:00:00+05:30 to 2021-03-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93067.74\n  High: \u20b93286.10\n  Low: \u20b92880.10\n  Total Volume: 15,345,880",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2021-02-08",
+      "end_date": "2021-03-22",
+      "rows": 30,
+      "avg_close": 3067.739998372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2021-03-23 00:00:00+05:30 to 2021-05-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92860.28\n  High: \u20b92947.75\n  Low: \u20b92713.70\n  Total Volume: 12,874,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2021-03-23",
+      "end_date": "2021-05-07",
+      "rows": 30,
+      "avg_close": 2860.2766357421874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2021-05-10 00:00:00+05:30 to 2021-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93103.25\n  High: \u20b93359.50\n  Low: \u20b92844.65\n  Total Volume: 12,600,929",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2021-05-10",
+      "end_date": "2021-06-21",
+      "rows": 30,
+      "avg_close": 3103.2466552734377,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2021-06-22 00:00:00+05:30 to 2021-08-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93386.14\n  High: \u20b93566.25\n  Low: \u20b93270.85\n  Total Volume: 8,050,763",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2021-06-22",
+      "end_date": "2021-08-03",
+      "rows": 30,
+      "avg_close": 3386.1383463541665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2021-08-04 00:00:00+05:30 to 2021-09-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93777.14\n  High: \u20b94084.50\n  Low: \u20b93523.00\n  Total Volume: 7,663,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2021-08-04",
+      "end_date": "2021-09-16",
+      "rows": 30,
+      "avg_close": 3777.1400146484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2021-09-17 00:00:00+05:30 to 2021-10-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94508.79\n  High: \u20b95323.75\n  Low: \u20b94218.55\n  Total Volume: 24,948,359",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2021-09-17",
+      "end_date": "2021-10-29",
+      "rows": 30,
+      "avg_close": 4508.791682942709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2021-11-01 00:00:00+05:30 to 2021-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94821.17\n  High: \u20b95126.40\n  Low: \u20b94564.75\n  Total Volume: 13,710,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2021-11-01",
+      "end_date": "2021-12-14",
+      "rows": 30,
+      "avg_close": 4821.174967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2021-12-15 00:00:00+05:30 to 2022-01-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94550.25\n  High: \u20b94749.45\n  Low: \u20b94035.30\n  Total Volume: 16,906,687",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2021-12-15",
+      "end_date": "2022-01-25",
+      "rows": 30,
+      "avg_close": 4550.251676432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2022-01-27 00:00:00+05:30 to 2022-03-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94123.01\n  High: \u20b94340.35\n  Low: \u20b93979.75\n  Total Volume: 13,203,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2022-01-27",
+      "end_date": "2022-03-10",
+      "rows": 30,
+      "avg_close": 4123.008365885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2022-03-11 00:00:00+05:30 to 2022-04-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94083.60\n  High: \u20b94231.05\n  Low: \u20b93973.40\n  Total Volume: 10,838,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2022-03-11",
+      "end_date": "2022-04-26",
+      "rows": 30,
+      "avg_close": 4083.6000081380207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2022-04-27 00:00:00+05:30 to 2022-06-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93694.67\n  High: \u20b94024.55\n  Low: \u20b93230.60\n  Total Volume: 15,422,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2022-04-27",
+      "end_date": "2022-06-08",
+      "rows": 30,
+      "avg_close": 3694.6700032552085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2022-06-09 00:00:00+05:30 to 2022-07-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93676.00\n  High: \u20b93986.85\n  Low: \u20b93388.75\n  Total Volume: 14,545,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2022-06-09",
+      "end_date": "2022-07-20",
+      "rows": 30,
+      "avg_close": 3676.0000244140624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2022-07-21 00:00:00+05:30 to 2022-09-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94288.56\n  High: \u20b94577.45\n  Low: \u20b93932.40\n  Total Volume: 11,208,533",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2022-07-21",
+      "end_date": "2022-09-05",
+      "rows": 30,
+      "avg_close": 4288.563346354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2022-09-06 00:00:00+05:30 to 2022-10-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94379.20\n  High: \u20b94557.10\n  Low: \u20b94139.35\n  Total Volume: 9,616,972",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2022-09-06",
+      "end_date": "2022-10-18",
+      "rows": 30,
+      "avg_close": 4379.203336588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2022-10-19 00:00:00+05:30 to 2022-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94100.26\n  High: \u20b94320.90\n  Low: \u20b93882.30\n  Total Volume: 8,626,966",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2022-10-19",
+      "end_date": "2022-12-01",
+      "rows": 30,
+      "avg_close": 4100.260026041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2022-12-02 00:00:00+05:30 to 2023-01-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94013.51\n  High: \u20b94201.10\n  Low: \u20b93842.50\n  Total Volume: 8,606,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2022-12-02",
+      "end_date": "2023-01-12",
+      "rows": 30,
+      "avg_close": 4013.5116617838544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2023-01-13 00:00:00+05:30 to 2023-02-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93534.87\n  High: \u20b93863.70\n  Low: \u20b93434.00\n  Total Volume: 12,339,459",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2023-01-13",
+      "end_date": "2023-02-24",
+      "rows": 30,
+      "avg_close": 3534.8700276692707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2023-02-27 00:00:00+05:30 to 2023-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93411.82\n  High: \u20b93654.85\n  Low: \u20b93306.80\n  Total Volume: 8,471,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2023-02-27",
+      "end_date": "2023-04-13",
+      "rows": 30,
+      "avg_close": 3411.8166748046874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2023-04-17 00:00:00+05:30 to 2023-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93513.16\n  High: \u20b93704.65\n  Low: \u20b93368.55\n  Total Volume: 7,935,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2023-04-17",
+      "end_date": "2023-05-29",
+      "rows": 30,
+      "avg_close": 3513.163338216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2023-05-30 00:00:00+05:30 to 2023-07-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93753.04\n  High: \u20b94085.60\n  Low: \u20b93471.25\n  Total Volume: 13,392,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2023-05-30",
+      "end_date": "2023-07-11",
+      "rows": 30,
+      "avg_close": 3753.0416748046873,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2023-07-12 00:00:00+05:30 to 2023-08-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93657.32\n  High: \u20b93838.75\n  Low: \u20b93499.35\n  Total Volume: 10,999,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2023-07-12",
+      "end_date": "2023-08-23",
+      "rows": 30,
+      "avg_close": 3657.325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2023-08-24 00:00:00+05:30 to 2023-10-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93731.08\n  High: \u20b93872.95\n  Low: \u20b93534.60\n  Total Volume: 10,837,763",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2023-08-24",
+      "end_date": "2023-10-06",
+      "rows": 30,
+      "avg_close": 3731.076668294271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2023-10-09 00:00:00+05:30 to 2023-11-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93753.06\n  High: \u20b93935.85\n  Low: \u20b93633.40\n  Total Volume: 9,674,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2023-10-09",
+      "end_date": "2023-11-21",
+      "rows": 30,
+      "avg_close": 3753.0633219401043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2023-11-22 00:00:00+05:30 to 2024-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93999.92\n  High: \u20b94137.15\n  Low: \u20b93838.25\n  Total Volume: 11,641,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2023-11-22",
+      "end_date": "2024-01-04",
+      "rows": 30,
+      "avg_close": 3999.916650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-01-05 00:00:00+05:30 to 2024-02-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93756.05\n  High: \u20b93863.50\n  Low: \u20b93675.60\n  Total Volume: 10,520,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-01-05",
+      "end_date": "2024-02-19",
+      "rows": 30,
+      "avg_close": 3756.054996744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-02-20 00:00:00+05:30 to 2024-04-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94068.02\n  High: \u20b94645.05\n  Low: \u20b93756.20\n  Total Volume: 15,937,706",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-02-20",
+      "end_date": "2024-04-04",
+      "rows": 30,
+      "avg_close": 4068.021663411458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-04-05 00:00:00+05:30 to 2024-05-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94683.94\n  High: \u20b94806.75\n  Low: \u20b94483.80\n  Total Volume: 13,015,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-04-05",
+      "end_date": "2024-05-22",
+      "rows": 30,
+      "avg_close": 4683.936604817708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-05-23 00:00:00+05:30 to 2024-07-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94706.57\n  High: \u20b95039.30\n  Low: \u20b94302.15\n  Total Volume: 17,185,909",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-05-23",
+      "end_date": "2024-07-04",
+      "rows": 30,
+      "avg_close": 4706.568359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-07-05 00:00:00+05:30 to 2024-08-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94980.45\n  High: \u20b95171.35\n  Low: \u20b94806.35\n  Total Volume: 14,286,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-07-05",
+      "end_date": "2024-08-19",
+      "rows": 30,
+      "avg_close": 4980.445052083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-08-20 00:00:00+05:30 to 2024-09-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95159.48\n  High: \u20b95391.45\n  Low: \u20b94901.50\n  Total Volume: 14,316,996",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-08-20",
+      "end_date": "2024-09-30",
+      "rows": 30,
+      "avg_close": 5159.481656901042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-10-01 00:00:00+05:30 to 2024-11-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94179.35\n  High: \u20b94954.35\n  Low: \u20b93777.00\n  Total Volume: 24,809,595",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-10-01",
+      "end_date": "2024-11-12",
+      "rows": 30,
+      "avg_close": 4179.35,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-11-13 00:00:00+05:30 to 2024-12-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93668.08\n  High: \u20b93863.95\n  Low: \u20b93408.30\n  Total Volume: 22,795,153",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-11-13",
+      "end_date": "2024-12-27",
+      "rows": 30,
+      "avg_close": 3668.0833333333335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2024-12-30 00:00:00+05:30 to 2025-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93685.94\n  High: \u20b94025.20\n  Low: \u20b93476.50\n  Total Volume: 32,298,939",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2024-12-30",
+      "end_date": "2025-02-06",
+      "rows": 30,
+      "avg_close": 3685.940006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2025-02-07 00:00:00+05:30 to 2025-03-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93659.60\n  High: \u20b93905.10\n  Low: \u20b93403.95\n  Total Volume: 14,500,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2025-02-07",
+      "end_date": "2025-03-24",
+      "rows": 30,
+      "avg_close": 3659.6033203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2025-03-25 00:00:00+05:30 to 2025-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94154.26\n  High: \u20b94508.10\n  Low: \u20b93945.70\n  Total Volume: 19,891,569",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2025-03-25",
+      "end_date": "2025-05-12",
+      "rows": 30,
+      "avg_close": 4154.264990234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2025-05-13 00:00:00+05:30 to 2025-06-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94116.58\n  High: \u20b94335.80\n  Low: \u20b94002.10\n  Total Volume: 16,699,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2025-05-13",
+      "end_date": "2025-06-23",
+      "rows": 30,
+      "avg_close": 4116.57666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2025-06-24 00:00:00+05:30 to 2025-08-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94169.80\n  High: \u20b94452.40\n  Low: \u20b93949.90\n  Total Volume: 21,737,567",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2025-06-24",
+      "end_date": "2025-08-04",
+      "rows": 30,
+      "avg_close": 4169.799975585937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2025-08-05 00:00:00+05:30 to 2025-09-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94582.41\n  High: \u20b94829.30\n  Low: \u20b94170.10\n  Total Volume: 15,873,952",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2025-08-05",
+      "end_date": "2025-09-17",
+      "rows": 30,
+      "avg_close": 4582.409977213541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2025-09-18 00:00:00+05:30 to 2025-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94377.30\n  High: \u20b94775.30\n  Low: \u20b94153.50\n  Total Volume: 12,468,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2025-09-18",
+      "end_date": "2025-10-31",
+      "rows": 30,
+      "avg_close": 4377.303304036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2025-11-03 00:00:00+05:30 to 2025-12-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93989.07\n  High: \u20b94182.40\n  Low: \u20b93816.30\n  Total Volume: 10,533,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2025-11-03",
+      "end_date": "2025-12-15",
+      "rows": 30,
+      "avg_close": 3989.073347981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2025-12-16 00:00:00+05:30 to 2026-01-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93765.77\n  High: \u20b93856.80\n  Low: \u20b93646.30\n  Total Volume: 15,041,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2025-12-16",
+      "end_date": "2026-01-28",
+      "rows": 30,
+      "avg_close": 3765.770011393229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DMART\nPeriod: 2026-01-29 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93667.20\n  High: \u20b93667.20\n  Low: \u20b93667.20\n  Total Volume: 448,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DMART",
+      "start_date": "2026-01-29",
+      "end_date": "2026-01-29",
+      "rows": 1,
+      "avg_close": 3667.199951171875,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.26\n  High: \u20b9334.00\n  Low: \u20b9278.20\n  Total Volume: 4,910,673",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 306.26000162760414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.37\n  High: \u20b9303.60\n  Low: \u20b9267.35\n  Total Volume: 3,712,721",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 281.3666666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9325.87\n  High: \u20b9344.80\n  Low: \u20b9301.80\n  Total Volume: 6,743,507",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 325.86500040690106,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9333.63\n  High: \u20b9363.45\n  Low: \u20b9319.55\n  Total Volume: 4,021,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 333.6266672770182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.93\n  High: \u20b9377.80\n  Low: \u20b9346.70\n  Total Volume: 6,242,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 364.925,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9350.84\n  High: \u20b9365.90\n  Low: \u20b9330.80\n  Total Volume: 3,961,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 350.8383331298828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.61\n  High: \u20b9365.65\n  Low: \u20b9323.45\n  Total Volume: 6,823,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 353.60666809082034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9301.14\n  High: \u20b9307.45\n  Low: \u20b9293.60\n  Total Volume: 3,672,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 301.14333292643227,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9331.31\n  High: \u20b9386.60\n  Low: \u20b9301.60\n  Total Volume: 6,372,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 331.31333414713544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.69\n  High: \u20b9395.80\n  Low: \u20b9354.45\n  Total Volume: 8,161,023",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 369.6933339436849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9450.79\n  High: \u20b9541.95\n  Low: \u20b9377.55\n  Total Volume: 23,049,641",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 450.7883290608724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9516.80\n  High: \u20b9559.00\n  Low: \u20b9484.80\n  Total Volume: 10,992,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 516.7999989827474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9516.94\n  High: \u20b9552.75\n  Low: \u20b9503.20\n  Total Volume: 6,557,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 516.9433288574219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9552.41\n  High: \u20b9653.30\n  Low: \u20b9494.40\n  Total Volume: 8,273,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 552.4083272298177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9635.03\n  High: \u20b9679.30\n  Low: \u20b9593.50\n  Total Volume: 5,257,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 635.0283325195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9708.13\n  High: \u20b9728.20\n  Low: \u20b9669.20\n  Total Volume: 6,611,592",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 708.1266662597657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9755.23\n  High: \u20b9882.05\n  Low: \u20b9692.55\n  Total Volume: 6,610,469",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 755.2266621907552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9787.10\n  High: \u20b9839.35\n  Low: \u20b9736.20\n  Total Volume: 5,092,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 787.098329671224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9746.05\n  High: \u20b9815.10\n  Low: \u20b9716.15\n  Total Volume: 4,412,323",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 746.0499979654948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9780.56\n  High: \u20b9880.70\n  Low: \u20b9706.35\n  Total Volume: 8,473,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 780.5583292643229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9726.14\n  High: \u20b9789.90\n  Low: \u20b9665.75\n  Total Volume: 2,937,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 726.136669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9702.87\n  High: \u20b9743.25\n  Low: \u20b9657.95\n  Total Volume: 3,847,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 702.8716634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9591.66\n  High: \u20b9694.60\n  Low: \u20b9467.40\n  Total Volume: 6,502,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 591.658334350586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9613.88\n  High: \u20b9697.80\n  Low: \u20b9511.65\n  Total Volume: 5,137,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 613.8833323160808,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9685.36\n  High: \u20b9742.10\n  Low: \u20b9625.45\n  Total Volume: 10,619,823",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 685.363330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9732.28\n  High: \u20b9764.70\n  Low: \u20b9703.25\n  Total Volume: 5,716,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 732.2766642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9817.14\n  High: \u20b9976.15\n  Low: \u20b9694.45\n  Total Volume: 23,715,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 817.1416687011719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9848.78\n  High: \u20b9928.75\n  Low: \u20b9757.20\n  Total Volume: 10,073,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 848.7766662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9936.58\n  High: \u20b91096.25\n  Low: \u20b9843.70\n  Total Volume: 21,550,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 936.5766642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9923.90\n  High: \u20b9989.90\n  Low: \u20b9889.50\n  Total Volume: 6,853,251",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 923.9033365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9968.52\n  High: \u20b91093.50\n  Low: \u20b9882.30\n  Total Volume: 8,042,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 968.5183308919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9943.34\n  High: \u20b91001.00\n  Low: \u20b9859.50\n  Total Volume: 9,299,533",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 943.3399963378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9936.33\n  High: \u20b9990.20\n  Low: \u20b9883.40\n  Total Volume: 6,260,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 936.3333333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91076.70\n  High: \u20b91168.80\n  Low: \u20b9953.50\n  Total Volume: 8,385,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1076.6983337402344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9777.49\n  High: \u20b91082.10\n  Low: \u20b9560.00\n  Total Volume: 11,413,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 777.4949971516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9639.01\n  High: \u20b9686.10\n  Low: \u20b9584.60\n  Total Volume: 17,689,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 639.0083312988281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9840.23\n  High: \u20b9912.90\n  Low: \u20b9688.40\n  Total Volume: 19,579,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 840.2316650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9887.97\n  High: \u20b9931.35\n  Low: \u20b9854.90\n  Total Volume: 15,103,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 887.9666666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9885.21\n  High: \u20b9944.75\n  Low: \u20b9843.90\n  Total Volume: 24,813,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 885.2083374023438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9961.09\n  High: \u20b91141.75\n  Low: \u20b9849.15\n  Total Volume: 60,607,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 961.086659749349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91221.84\n  High: \u20b91424.20\n  Low: \u20b91002.85\n  Total Volume: 46,034,777",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1221.839998372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91394.00\n  High: \u20b91474.00\n  Low: \u20b91242.80\n  Total Volume: 35,499,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1394.0016642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91466.69\n  High: \u20b91550.35\n  Low: \u20b91317.75\n  Total Volume: 28,550,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1466.686678059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91326.17\n  High: \u20b91406.75\n  Low: \u20b91223.40\n  Total Volume: 23,710,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1326.1683268229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91367.28\n  High: \u20b91438.95\n  Low: \u20b91221.20\n  Total Volume: 23,454,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1367.2816650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91516.41\n  High: \u20b91659.55\n  Low: \u20b91385.80\n  Total Volume: 30,003,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1516.4116739908854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91556.59\n  High: \u20b91723.65\n  Low: \u20b91440.50\n  Total Volume: 22,885,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1556.588330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92323.34\n  High: \u20b92502.80\n  Low: \u20b91951.10\n  Total Volume: 79,623,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 2323.3399943033855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92146.06\n  High: \u20b92446.80\n  Low: \u20b91884.70\n  Total Volume: 49,673,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2146.0583292643228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91843.08\n  High: \u20b91977.95\n  Low: \u20b91609.95\n  Total Volume: 26,632,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1843.0799967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91538.05\n  High: \u20b91782.20\n  Low: \u20b91374.80\n  Total Volume: 51,770,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1538.053328450521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91612.11\n  High: \u20b91692.15\n  Low: \u20b91510.80\n  Total Volume: 21,717,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1612.1083333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91365.18\n  High: \u20b91615.75\n  Low: \u20b91243.05\n  Total Volume: 24,063,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1365.1750040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91274.81\n  High: \u20b91448.95\n  Low: \u20b91150.90\n  Total Volume: 17,474,226",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1274.811669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91399.37\n  High: \u20b91512.25\n  Low: \u20b91302.50\n  Total Volume: 22,736,461",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1399.3683349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91248.89\n  High: \u20b91459.60\n  Low: \u20b91154.60\n  Total Volume: 18,905,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1248.8949869791666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91273.46\n  High: \u20b91355.40\n  Low: \u20b91169.70\n  Total Volume: 20,470,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1273.461669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91250.22\n  High: \u20b91332.25\n  Low: \u20b91173.10\n  Total Volume: 11,939,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1250.2199991861978,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91167.49\n  High: \u20b91255.25\n  Low: \u20b91080.50\n  Total Volume: 13,884,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1167.4900065104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91136.69\n  High: \u20b91307.25\n  Low: \u20b91013.45\n  Total Volume: 21,130,128",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1136.688338216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91338.58\n  High: \u20b91402.70\n  Low: \u20b91272.55\n  Total Volume: 21,187,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1338.575,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91528.48\n  High: \u20b91666.10\n  Low: \u20b91414.10\n  Total Volume: 25,862,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1528.4816650390626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91604.80\n  High: \u20b91751.95\n  Low: \u20b91519.95\n  Total Volume: 21,840,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1604.8033325195313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91626.76\n  High: \u20b91727.45\n  Low: \u20b91537.10\n  Total Volume: 19,156,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1626.758321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91744.94\n  High: \u20b91890.85\n  Low: \u20b91576.85\n  Total Volume: 22,632,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1744.9433349609376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91988.10\n  High: \u20b92244.30\n  Low: \u20b91839.50\n  Total Volume: 23,490,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1988.1033243815104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92308.04\n  High: \u20b92430.40\n  Low: \u20b92210.90\n  Total Volume: 21,926,461",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2308.0383056640626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92369.70\n  High: \u20b92704.50\n  Low: \u20b92135.55\n  Total Volume: 27,907,121",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2369.700016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92693.52\n  High: \u20b92860.00\n  Low: \u20b92500.90\n  Total Volume: 29,882,663",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2693.52001953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93007.44\n  High: \u20b93330.65\n  Low: \u20b92583.95\n  Total Volume: 23,280,104",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3007.4366455078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93084.13\n  High: \u20b93381.40\n  Low: \u20b92835.25\n  Total Volume: 27,305,851",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3084.129988606771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92974.79\n  High: \u20b93327.45\n  Low: \u20b92832.90\n  Total Volume: 22,562,298",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2974.788321940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92898.28\n  High: \u20b93227.85\n  Low: \u20b92569.15\n  Total Volume: 17,433,299",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2898.27666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92866.24\n  High: \u20b93001.05\n  Low: \u20b92692.75\n  Total Volume: 26,338,469",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2866.241650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92346.34\n  High: \u20b92811.95\n  Low: \u20b92025.95\n  Total Volume: 27,634,406",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2346.341650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92031.38\n  High: \u20b92189.10\n  Low: \u20b91929.75\n  Total Volume: 30,118,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2031.3783365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92082.43\n  High: \u20b92219.20\n  Low: \u20b91927.15\n  Total Volume: 31,020,199",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2082.425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92328.09\n  High: \u20b92467.30\n  Low: \u20b92164.50\n  Total Volume: 30,622,415",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2328.0900065104165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92241.17\n  High: \u20b92403.90\n  Low: \u20b92043.80\n  Total Volume: 23,082,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2241.173347981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92009.83\n  High: \u20b92145.20\n  Low: \u20b91936.60\n  Total Volume: 20,860,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2009.8266642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92151.88\n  High: \u20b92320.30\n  Low: \u20b91957.60\n  Total Volume: 17,841,874",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2151.876668294271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92096.13\n  High: \u20b92206.10\n  Low: \u20b91975.10\n  Total Volume: 13,330,288",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2096.1333455403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_PROPERTIES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91893.52\n  High: \u20b92138.20\n  Low: \u20b91517.90\n  Total Volume: 32,549,528",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_PROPERTIES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1893.5214364188057,
+      "data_type": "market_data"
+    }
+  }
+]

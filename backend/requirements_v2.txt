@@ -1,0 +1,10 @@
+# Additional requirements for Clarity V2
+
+# Redis (async)
+redis[hiredis]>=5.0.0
+
+# Already in requirements.txt:
+# - fastapi
+# - pydantic
+# - anthropic
+# - asyncio (built-in)

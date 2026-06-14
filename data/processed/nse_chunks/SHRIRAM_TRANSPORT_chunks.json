@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136.22\n  High: \u20b9148.35\n  Low: \u20b9125.98\n  Total Volume: 81,690,393",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 136.2227747599284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9150.78\n  High: \u20b9162.04\n  Low: \u20b9135.32\n  Total Volume: 71,232,581",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 150.78179016113282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9171.68\n  High: \u20b9193.09\n  Low: \u20b9156.97\n  Total Volume: 111,431,843",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 171.68059590657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.90\n  High: \u20b9205.63\n  Low: \u20b9182.35\n  Total Volume: 95,289,411",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 196.9023681640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.62\n  High: \u20b9221.95\n  Low: \u20b9199.27\n  Total Volume: 113,996,551",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 212.62011159261067,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.73\n  High: \u20b9221.37\n  Low: \u20b9193.05\n  Total Volume: 83,973,827",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 207.72905629475912,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.69\n  High: \u20b9210.47\n  Low: \u20b9151.23\n  Total Volume: 107,507,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 190.69121348063152,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.42\n  High: \u20b9159.11\n  Low: \u20b9134.64\n  Total Volume: 159,692,143",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 147.42130432128906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.05\n  High: \u20b9167.99\n  Low: \u20b9138.60\n  Total Volume: 96,820,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 159.0495162963867,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9166.35\n  High: \u20b9183.15\n  Low: \u20b9154.17\n  Total Volume: 122,187,057",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 166.3450169881185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.14\n  High: \u20b9189.90\n  Low: \u20b9171.26\n  Total Volume: 102,488,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 181.14060872395834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.43\n  High: \u20b9176.13\n  Low: \u20b9161.98\n  Total Volume: 83,502,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 170.4276901245117,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.24\n  High: \u20b9191.66\n  Low: \u20b9165.56\n  Total Volume: 183,834,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 174.24058634440104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.41\n  High: \u20b9186.72\n  Low: \u20b9161.07\n  Total Volume: 102,417,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 173.4051071166992,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.56\n  High: \u20b9203.73\n  Low: \u20b9169.40\n  Total Volume: 124,512,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 186.5576431274414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9223.49\n  High: \u20b9240.98\n  Low: \u20b9206.53\n  Total Volume: 165,087,697",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 223.48955383300782,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9253.35\n  High: \u20b9263.43\n  Low: \u20b9236.56\n  Total Volume: 90,747,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 253.35431315104168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.44\n  High: \u20b9250.46\n  Low: \u20b9218.53\n  Total Volume: 105,732,137",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 232.4355692545573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9259.86\n  High: \u20b9281.57\n  Low: \u20b9234.93\n  Total Volume: 130,942,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 259.8585698445638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9259.30\n  High: \u20b9283.85\n  Low: \u20b9239.14\n  Total Volume: 125,305,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 259.30494791666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.37\n  High: \u20b9261.04\n  Low: \u20b9192.55\n  Total Volume: 315,859,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 231.3737772623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.95\n  High: \u20b9249.31\n  Low: \u20b9204.05\n  Total Volume: 218,289,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 234.94695587158202,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.22\n  High: \u20b9225.73\n  Low: \u20b9163.66\n  Total Volume: 269,824,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 196.2226069132487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9202.94\n  High: \u20b9220.22\n  Low: \u20b9174.93\n  Total Volume: 185,878,257",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 202.9360112508138,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.06\n  High: \u20b9222.76\n  Low: \u20b9190.65\n  Total Volume: 174,935,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 207.0557652791341,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.19\n  High: \u20b9200.82\n  Low: \u20b9174.87\n  Total Volume: 203,966,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 187.19109903971355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9214.35\n  High: \u20b9223.68\n  Low: \u20b9202.64\n  Total Volume: 172,301,479",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 214.35265096028647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.94\n  High: \u20b9212.38\n  Low: \u20b9172.53\n  Total Volume: 194,188,889",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 190.94378560384115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.83\n  High: \u20b9203.60\n  Low: \u20b9177.84\n  Total Volume: 434,375,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 188.83153025309244,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9176.40\n  High: \u20b9190.68\n  Low: \u20b9162.75\n  Total Volume: 280,907,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 176.39808146158853,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.18\n  High: \u20b9205.30\n  Low: \u20b9169.34\n  Total Volume: 169,568,148",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 185.18257904052734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.49\n  High: \u20b9203.58\n  Low: \u20b9188.23\n  Total Volume: 142,981,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 198.49266459147137,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.92\n  High: \u20b9208.82\n  Low: \u20b9189.54\n  Total Volume: 115,352,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 198.92237192789713,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9204.94\n  High: \u20b9236.94\n  Low: \u20b9174.52\n  Total Volume: 284,370,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 204.94475351969402,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.50\n  High: \u20b9226.75\n  Low: \u20b979.86\n  Total Volume: 584,375,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 144.49774958292645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.63\n  High: \u20b9141.68\n  Low: \u20b995.04\n  Total Volume: 953,245,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 116.63491770426432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9117.31\n  High: \u20b9133.89\n  Low: \u20b9101.10\n  Total Volume: 1,127,840,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 117.31172180175781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9123.82\n  High: \u20b9131.36\n  Low: \u20b9116.45\n  Total Volume: 618,572,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 123.81963399251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.84\n  High: \u20b9140.10\n  Low: \u20b9102.23\n  Total Volume: 717,413,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 119.84065678914388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9131.25\n  High: \u20b9161.26\n  Low: \u20b9114.61\n  Total Volume: 674,811,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 131.2487887064616,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.45\n  High: \u20b9199.47\n  Low: \u20b9157.22\n  Total Volume: 766,446,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 184.4536153157552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9226.98\n  High: \u20b9267.56\n  Low: \u20b9189.73\n  Total Volume: 732,987,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 226.98225962320964,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.47\n  High: \u20b9276.33\n  Low: \u20b9231.14\n  Total Volume: 370,296,825",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 249.46754760742186,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9251.81\n  High: \u20b9273.95\n  Low: \u20b9235.97\n  Total Volume: 402,956,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 251.80536295572918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.84\n  High: \u20b9273.02\n  Low: \u20b9243.21\n  Total Volume: 299,412,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 261.839692179362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.36\n  High: \u20b9268.41\n  Low: \u20b9242.27\n  Total Volume: 207,875,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 255.36333160400392,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.59\n  High: \u20b9258.93\n  Low: \u20b9229.34\n  Total Volume: 169,129,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 242.59041341145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9258.15\n  High: \u20b9295.06\n  Low: \u20b9238.33\n  Total Volume: 223,229,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 258.15037943522134,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.90\n  High: \u20b9306.48\n  Low: \u20b9235.63\n  Total Volume: 155,566,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 279.9046869913737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9224.76\n  High: \u20b9231.79\n  Low: \u20b9213.59\n  Total Volume: 178,656,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 224.7567611694336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9216.66\n  High: \u20b9237.50\n  Low: \u20b9188.93\n  Total Volume: 175,974,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 216.66434529622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9213.74\n  High: \u20b9228.90\n  Low: \u20b9203.24\n  Total Volume: 201,832,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 213.73821919759115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9214.15\n  High: \u20b9230.15\n  Low: \u20b9198.60\n  Total Volume: 177,726,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 214.151025390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9238.34\n  High: \u20b9279.96\n  Low: \u20b9213.06\n  Total Volume: 134,501,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 238.33594614664713,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.58\n  High: \u20b9276.56\n  Low: \u20b9244.80\n  Total Volume: 136,348,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 255.58136240641275,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9230.20\n  High: \u20b9249.68\n  Low: \u20b9217.95\n  Total Volume: 115,354,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 230.19541931152344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9237.61\n  High: \u20b9252.55\n  Low: \u20b9224.30\n  Total Volume: 170,681,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 237.60822550455728,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9252.13\n  High: \u20b9260.63\n  Low: \u20b9240.50\n  Total Volume: 115,649,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 252.12571665445964,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9238.02\n  High: \u20b9248.70\n  Low: \u20b9227.00\n  Total Volume: 88,213,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 238.02454783121746,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.59\n  High: \u20b9258.44\n  Low: \u20b9228.72\n  Total Volume: 133,296,795",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 239.58699951171874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9257.63\n  High: \u20b9270.96\n  Low: \u20b9249.42\n  Total Volume: 122,343,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 257.6307215372721,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9307.34\n  High: \u20b9346.36\n  Low: \u20b9264.95\n  Total Volume: 294,051,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 307.34071553548176,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9351.04\n  High: \u20b9363.17\n  Low: \u20b9339.45\n  Total Volume: 213,335,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 351.04210611979164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.27\n  High: \u20b9375.46\n  Low: \u20b9349.31\n  Total Volume: 200,180,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 364.27257385253904,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9372.56\n  High: \u20b9394.44\n  Low: \u20b9344.84\n  Total Volume: 160,735,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 372.5633900960286,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.42\n  High: \u20b9425.56\n  Low: \u20b9380.87\n  Total Volume: 194,212,555",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 398.41627298990886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9456.32\n  High: \u20b9477.96\n  Low: \u20b9416.58\n  Total Volume: 190,990,325",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 456.3204386393229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9468.87\n  High: \u20b9499.93\n  Low: \u20b9441.08\n  Total Volume: 305,319,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 468.86741841634114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9472.33\n  High: \u20b9503.69\n  Low: \u20b9447.89\n  Total Volume: 218,423,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 472.3313456217448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9521.88\n  High: \u20b9581.78\n  Low: \u20b9439.90\n  Total Volume: 255,493,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 521.8841013590495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9567.17\n  High: \u20b9618.14\n  Low: \u20b9524.07\n  Total Volume: 231,532,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 567.1667622884114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9659.88\n  High: \u20b9709.80\n  Low: \u20b9611.62\n  Total Volume: 172,096,155",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 659.8846842447916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.44\n  High: \u20b9665.34\n  Low: \u20b9556.00\n  Total Volume: 215,305,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 624.4418640136719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9593.10\n  High: \u20b9639.85\n  Low: \u20b9551.98\n  Total Volume: 186,133,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 593.0950134277343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9542.27\n  High: \u20b9602.77\n  Low: \u20b9503.93\n  Total Volume: 201,246,148",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 542.2725952148437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9609.83\n  High: \u20b9674.84\n  Low: \u20b9533.49\n  Total Volume: 208,473,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 609.8315144856771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9640.74\n  High: \u20b9696.51\n  Low: \u20b9595.14\n  Total Volume: 246,285,387",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 640.7353861490885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9658.75\n  High: \u20b9695.82\n  Low: \u20b9632.64\n  Total Volume: 181,827,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 658.7493123372395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9651.29\n  High: \u20b9699.43\n  Low: \u20b9610.48\n  Total Volume: 157,972,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 651.2935791015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9605.89\n  High: \u20b9629.36\n  Low: \u20b9568.19\n  Total Volume: 183,174,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 605.8945332845052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.67\n  High: \u20b9791.68\n  Low: \u20b9602.38\n  Total Volume: 206,318,813",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 681.6711059570313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9837.36\n  High: \u20b9869.45\n  Low: \u20b9809.30\n  Total Volume: 207,746,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 837.3600016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHRIRAM_TRANSPORT\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9987.06\n  High: \u20b91022.80\n  Low: \u20b9901.70\n  Total Volume: 250,582,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHRIRAM_TRANSPORT",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 987.0568931842672,
+      "data_type": "market_data"
+    }
+  }
+]

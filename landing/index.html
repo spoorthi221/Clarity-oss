@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover"/>
+<title>Clarity — AI-Powered Personal Finance for India</title>
+<meta name="description" content="Upload documents, track markets, plan taxes — all with Yuthi, your intelligent AI finance companion. Built for India."/>
+<meta property="og:title" content="Clarity — Your Money, Crystal Clear"/>
+<meta property="og:description" content="AI-powered personal finance for India. Upload documents, track investments, plan taxes."/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="theme-color" content="#FAF8F5"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>✿</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+/* ═══════════ RESET & BASE ═══════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#C8A96F;--gold-h:#B89A5E;--gold-m:#F5EFE0;
+  --terra:#B85C38;--terra-m:#FBF0EB;
+  --green:#6B8F71;--green-m:#EDF3EE;
+  --red:#DC6B5A;
+  --bg:#FAF8F5;--bg2:#F5F0E8;
+  --surface:#FFF;--border:#E8E0D4;
+  --fg:#1C1917;--muted:#78716C;--soft:#A8A29E;
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'Manrope',system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1)
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--fg);background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -webkit-overflow-scrolling:touch;touch-action:pan-y}
+::selection{background:rgba(200,169,110,.25)}
+button{cursor:pointer;border:none;background:none;font:inherit;-webkit-tap-highlight-color:transparent}
+input{font:inherit;-webkit-appearance:none;appearance:none}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+
+/* ═══════════ ANIMATIONS ═══════════ */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+@keyframes float1{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.fade-in.vis{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* ═══════════ NAV ═══════════ */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .3s,border .3s,backdrop-filter .3s}
+.nav.scrolled{background:rgba(250,248,245,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.nav-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.logo{display:flex;align-items:center;gap:8px}
+.logo b{font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:-.02em}
+.logo span{color:var(--gold);font-size:18px;line-height:1}
+.nav-r{display:flex;align-items:center;gap:12px}
+.nav-r a{font-size:13px;color:var(--muted);display:none}
+@media(min-width:640px){.nav-r a{display:block}}
+.btn{padding:10px 22px;border-radius:99px;font-size:13px;font-weight:600;color:#fff;background:linear-gradient(135deg,var(--gold),var(--gold-h));box-shadow:0 2px 12px rgba(200,169,111,.2);transition:transform .15s;white-space:nowrap}
+.btn:active{transform:scale(.96)}
+
+/* ═══════════ HERO ═══════════ */
+.hero{padding:100px 20px 40px;text-align:center;position:relative;overflow:hidden}
+@media(min-width:768px){.hero{padding:120px 24px 60px}}
+.hero-orb{position:absolute;border-radius:50%;pointer-events:none;filter:blur(80px);touch-action:none}
+.hero-o1{width:300px;height:300px;top:5%;left:10%;background:rgba(200,169,111,.07)}
+.hero-o2{width:250px;height:250px;bottom:15%;right:5%;background:rgba(107,143,113,.05)}
+@media(min-width:768px){.hero-o1{width:500px;height:500px}.hero-o2{width:400px;height:400px}}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border-radius:99px;background:var(--gold-m);border:1px solid var(--border);margin-bottom:24px;animation:fadeUp .7s var(--ease) both}
+.badge-dot{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+.badge span{font-size:12px;font-weight:500;color:var(--muted)}
+.hero h1{font-family:var(--serif);font-size:2.25rem;font-weight:700;line-height:1.1;letter-spacing:-.02em;margin-bottom:16px;animation:fadeUp .8s var(--ease) .1s both}
+.hero h1 em{font-style:normal;color:var(--gold)}
+@media(min-width:640px){.hero h1{font-size:3rem}}
+@media(min-width:768px){.hero h1{font-size:4.2rem}}
+.hero-p{font-size:15px;line-height:1.65;color:var(--muted);max-width:480px;margin:0 auto 28px;animation:fadeUp .7s var(--ease) .2s both}
+@media(min-width:768px){.hero-p{font-size:17px}}
+
+/* Hero form */
+.hero-form{display:flex;flex-direction:column;gap:10px;max-width:400px;margin:0 auto;animation:fadeUp .7s var(--ease) .3s both}
+@media(min-width:500px){.hero-form{flex-direction:row}}
+.hero-form input{flex:1;min-width:0;padding:14px 18px;border-radius:99px;border:1px solid var(--border);background:var(--surface);font-size:15px;color:var(--fg);outline:none;transition:border .2s}
+.hero-form input:focus{border-color:var(--gold)}
+.hero-form .btn{display:flex;align-items:center;justify-content:center;gap:6px;padding:14px 24px;font-size:14px}
+.hero-note{font-size:11px;color:var(--soft);margin-top:12px;animation:fadeUp .7s var(--ease) .4s both}
+
+/* ═══════════ PHONES ═══════════ */
+.phone{width:200px;height:400px;border-radius:28px;padding:7px;background:linear-gradient(145deg,#1C1917,#0C0A09);box-shadow:0 20px 50px -10px rgba(0,0,0,.3);position:relative;flex-shrink:0}
+.phone-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:70px;height:20px;background:#0C0A09;border-radius:0 0 14px 14px;z-index:5}
+.phone-scr{width:100%;height:100%;border-radius:21px;overflow:hidden;background:var(--bg)}
+.phone-bar{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);width:50px;height:3px;background:rgba(255,255,255,.15);border-radius:99px}
+.phone-glow{position:absolute;inset:-40px;border-radius:50%;pointer-events:none;z-index:-1;touch-action:none}
+
+/* Desktop 3-fan */
+.phones-d{display:none;justify-content:center;align-items:flex-end;height:480px;position:relative;margin-top:20px}
+@media(min-width:768px){.phones-d{display:flex}}
+.ph-l,.ph-r{position:absolute;bottom:20px}
+.ph-l{left:calc(50% - 240px);transform:perspective(1000px) rotateY(12deg) scale(.82)}
+.ph-r{right:calc(50% - 240px);transform:perspective(1000px) rotateY(-12deg) scale(.82)}
+.ph-c{position:relative;z-index:10;margin-bottom:30px}
+
+/* Mobile single phone */
+.phones-m{display:flex;flex-direction:column;align-items:center;margin-top:24px;position:relative;touch-action:pan-y}
+@media(min-width:768px){.phones-m{display:none}}
+.dots{display:flex;gap:6px;margin-top:14px}
+.dot{width:6px;height:6px;border-radius:3px;background:rgba(200,169,111,.25);border:none;padding:0;transition:all .3s}
+.dot.on{width:20px;background:var(--gold)}
+
+/* Phone screen content */
+.ps{padding:8px 10px;font-size:10px;height:100%;display:flex;flex-direction:column;font-family:var(--sans);color:var(--fg)}
+.ps-top{display:flex;justify-content:space-between;font-size:7px;color:var(--soft);margin-bottom:6px}
+.nw{border-radius:10px;padding:10px;margin-bottom:6px;background:linear-gradient(135deg,#1C1917,#292524);position:relative;overflow:hidden}
+.nw::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(200,169,111,.12),transparent 60%)}
+.nw *{position:relative;z-index:1}
+.nw-l{font-size:7px;color:var(--soft)}.nw-v{font-size:16px;font-weight:700;color:#fff}
+.nw-pills{display:flex;gap:6px;margin-top:4px;font-size:6px;color:rgba(255,255,255,.6)}
+.nw-pills i{width:5px;height:5px;border-radius:50%;display:inline-block;vertical-align:middle;margin-right:2px}
+.mp{display:flex;gap:4px;margin-bottom:6px}
+.mp>div{flex:1;background:rgba(255,255,255,.8);border:1px solid var(--border);border-radius:6px;padding:5px}
+.mp p:first-child{font-size:6px;color:var(--muted)}.mp p:nth-child(2){font-size:8px;font-weight:700}
+.mp p:last-child{font-size:6px}
+.qa{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.qa>div{display:flex;flex-direction:column;align-items:center;gap:2px}
+.qa span:first-child{width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px}
+.qa span:last-child{font-size:5px;color:var(--muted)}
+.doc-row{display:flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;margin-bottom:3px}
+.doc-row .ico{width:20px;height:20px;background:var(--gold-m);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:8px;flex-shrink:0}
+.doc-row .info{flex:1;min-width:0}.doc-row .info p{font-size:7px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.doc-row .info small{font-size:5px;color:var(--muted)}
+.doc-row .tag{font-size:5px;padding:2px 5px;border-radius:99px;white-space:nowrap}
+.chat-bubble{padding:7px 9px;border-radius:10px;font-size:7px;max-width:82%;line-height:1.5}
+.chat-user{background:var(--gold);color:#fff;border-bottom-right-radius:2px;align-self:flex-end}
+.chat-ai{background:var(--surface);border:1px solid var(--border);border-bottom-left-radius:2px}
+.chat-input{display:flex;align-items:center;gap:4px;border:1px solid var(--border);border-radius:99px;padding:5px 10px;background:var(--surface);margin-top:auto}
+.chat-input span{font-size:7px;color:var(--soft);flex:1}
+.chat-input i{width:18px;height:18px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-h));display:flex;align-items:center;justify-content:center;color:#fff;font-size:8px;font-style:normal}
+
+/* ═══════════ TRUST ═══════════ */
+.trust{border-top:1px solid var(--border);background:rgba(245,240,232,.4);padding:16px 20px}
+.trust-in{max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px}
+.trust-i{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--soft)}
+.trust-i svg{width:13px;height:13px;color:var(--gold);flex-shrink:0}
+
+/* ═══════════ SECTIONS ═══════════ */
+.sec{padding:56px 20px}
+@media(min-width:768px){.sec{padding:88px 24px}}
+.sec-alt{background:var(--bg2);border-top:1px solid var(--border)}
+.sec-in{max-width:1100px;margin:0 auto}
+.sec-n{max-width:720px;margin:0 auto}
+.lbl{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.ttl{font-family:var(--serif);font-weight:700;line-height:1.15;color:var(--fg)}
+.ttl-s{font-size:1.3rem}@media(min-width:768px){.ttl-s{font-size:2.1rem}}
+.desc{font-size:14px;line-height:1.7;color:var(--muted);margin-top:14px;max-width:480px}
+.tc{text-align:center}.mx{margin-left:auto;margin-right:auto}
+
+/* ═══════════ PROBLEM ═══════════ */
+.probs{display:grid;gap:12px;margin-top:36px}
+@media(min-width:768px){.probs{grid-template-columns:repeat(3,1fr)}}
+.prob{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px}
+.prob-pain{font-size:14px;color:var(--red);text-decoration:line-through;text-decoration-color:rgba(220,107,90,.25);margin-bottom:14px;line-height:1.5}
+.prob-fix{font-size:14px;font-weight:600;color:var(--green);display:flex;align-items:center;gap:6px}
+
+/* ═══════════ FEATURES ═══════════ */
+.feats{display:flex;flex-direction:column;gap:64px}
+@media(min-width:768px){.feats{gap:100px}}
+.feat{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.feat{grid-template-columns:1fr 1fr;gap:64px}}
+@media(min-width:900px){.feat-rev .feat-txt{order:2}.feat-rev .feat-ph{order:1}}
+.feat-ico{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.feat-tag{font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.feat-t{font-family:var(--serif);font-size:1.1rem;font-weight:700;margin-bottom:10px}
+@media(min-width:768px){.feat-t{font-size:1.5rem}}
+.feat-d{font-size:14px;line-height:1.7;color:var(--muted);margin-bottom:20px}
+.feat-ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.feat-li{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--muted);line-height:1.5}
+.feat-dot{width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.feat-dot i{width:5px;height:5px;border-radius:50%;display:block}
+.feat-ph{display:flex;justify-content:center;position:relative;touch-action:pan-y;overflow:visible}
+.feat-ph .phone-glow{filter:blur(60px);opacity:.12;display:none}
+@media(min-width:768px){.feat-ph .phone-glow{display:block}}
+
+/* ═══════════ STEPS ═══════════ */
+.steps{display:grid;gap:32px;margin-top:48px}
+@media(min-width:768px){.steps{grid-template-columns:repeat(3,1fr);gap:20px}}
+.step{text-align:center}
+.step-ico{width:56px;height:56px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;border:1px solid var(--border)}
+.step-n{font-size:10px;font-weight:700;letter-spacing:.18em;margin-bottom:6px}
+.step-t{font-size:16px;font-weight:700;margin-bottom:6px}
+.step-d{font-size:13px;line-height:1.6;color:var(--muted)}
+
+/* ═══════════ INDIA GRID ═══════════ */
+.igrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:36px}
+@media(min-width:768px){.igrid{grid-template-columns:repeat(3,1fr)}}
+.icard{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 12px;text-align:center;transition:transform .15s}
+.icard:active{transform:scale(.97)}
+.icard svg{width:18px;height:18px;color:var(--gold);margin:0 auto 10px;display:block}
+.icard p{font-size:12px;font-weight:500}
+
+/* ═══════════ PERSONAS ═══════════ */
+.pers{display:grid;gap:14px;margin-top:36px}
+@media(min-width:768px){.pers{grid-template-columns:repeat(3,1fr)}}
+.per{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px;border-top:3px solid var(--gold)}
+.per:nth-child(2){border-top-color:var(--green)}.per:nth-child(3){border-top-color:var(--terra)}
+.per-e{font-size:28px;margin-bottom:12px}
+.per-t{font-size:15px;font-weight:700;margin-bottom:8px}
+.per-d{font-size:13px;line-height:1.6;color:var(--muted);font-style:italic}
+
+/* ═══════════ STATS ═══════════ */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:700px;margin:0 auto;padding:44px 20px}
+@media(min-width:768px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{text-align:center}
+.stat-v{font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--gold)}
+@media(min-width:768px){.stat-v{font-size:2rem}}
+.stat-l{font-size:11px;color:var(--muted);margin-top:4px}
+
+/* ═══════════ YUTHI ═══════════ */
+.yuthi{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.yuthi{grid-template-columns:1fr 1fr}}
+.yuthi-prompts{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.yuthi-p{display:inline-flex;align-items:center;gap:5px;padding:8px 14px;border-radius:99px;font-size:12px;background:var(--gold-m);color:var(--gold);border:1px solid var(--border)}
+
+/* ═══════════ FAQ ═══════════ */
+.faq{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:8px 20px;margin-top:36px}
+@media(min-width:768px){.faq{padding:8px 28px}}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;padding:18px 0;text-align:left;font-size:14px;font-weight:500;color:var(--fg);gap:12px;min-height:48px;line-height:1.4}
+.faq-q svg{width:18px;height:18px;flex-shrink:0;color:var(--soft);transition:transform .3s var(--ease)}
+.faq-q.open svg{transform:rotate(180deg);color:var(--gold)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.faq-a p{font-size:14px;line-height:1.7;color:var(--muted);padding:0 0 18px}
+
+/* ═══════════ WAITLIST CTA ═══════════ */
+.wl{padding:56px 20px;background:linear-gradient(180deg,var(--bg),var(--gold-m));position:relative;overflow:hidden}
+@media(min-width:768px){.wl{padding:96px 24px}}
+.wl-orb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:400px;height:400px;border-radius:50%;background:rgba(200,169,111,.08);filter:blur(100px);pointer-events:none;touch-action:none}
+html{overflow-x:hidden}
+.wl-lotus{font-size:40px;color:var(--gold);margin-bottom:24px}
+.wl-form{max-width:440px;margin:0 auto}
+.wl-row{display:grid;gap:10px;margin-bottom:14px}
+@media(min-width:500px){.wl-row{grid-template-columns:1fr 1fr}}
+.wl-inp{padding:14px 16px;border-radius:12px;border:1px solid var(--border);background:var(--surface);font-size:15px;color:var(--fg);outline:none;transition:border .2s;width:100%}
+.wl-inp:focus{border-color:var(--gold)}
+.wl-tags{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.wl-tag{padding:9px 14px;border-radius:99px;font-size:12px;font-weight:500;border:1px solid var(--border);background:var(--surface);color:var(--muted);transition:all .15s;-webkit-tap-highlight-color:transparent}
+.wl-tag.sel{background:var(--gold-m);border-color:var(--gold);color:var(--gold)}
+.wl-sub{width:100%;padding:16px;border-radius:99px;font-size:14px;font-weight:600;color:#fff;background:linear-gradient(135deg,var(--gold),var(--gold-h));box-shadow:0 4px 14px rgba(200,169,111,.35);display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .15s}
+.wl-sub:active{transform:scale(.97)}
+.wl-sub:disabled{opacity:.5}
+.wl-note{font-size:11px;color:var(--soft);margin-top:14px}
+.wl-ok{padding:32px 0}.wl-ok-ico{width:52px;height:52px;border-radius:50%;background:var(--green-m);display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.wl-ok h3{font-size:18px;font-weight:600;margin-bottom:6px}.wl-ok p{font-size:14px;color:var(--muted)}
+
+/* ═══════════ FOOTER ═══════════ */
+.foot{padding:36px 20px;border-top:1px solid var(--border);text-align:center}
+.foot-links{display:flex;align-items:center;justify-content:center;gap:20px;font-size:12px;color:var(--soft);margin-top:14px}
+.foot-c{font-size:11px;color:var(--soft);margin-top:14px}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+<div class="nav-in">
+  <div class="logo"><span>✿</span><b>Clarity</b></div>
+  <div class="nav-r">
+    <a href="/signin">Sign In</a>
+    <button class="btn" onclick="document.getElementById('hEmail').scrollIntoView({behavior:'smooth',block:'center'});document.getElementById('hEmail').focus()">Get Early Access</button>
+  </div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-orb hero-o1"></div><div class="hero-orb hero-o2"></div>
+<div class="badge"><span class="badge-dot"></span><span>Early access opening soon</span></div>
+<h1>Your Money.<br><em>Crystal Clear.</em></h1>
+<p class="hero-p">AI-powered personal finance for India. Upload documents, track markets, plan taxes — all with Yuthi, your intelligent finance companion.</p>
+<form class="hero-form" id="hForm" onsubmit="return handleHero(event)">
+  <input type="email" placeholder="Enter your email" required id="hEmail"/>
+  <button type="submit" class="btn">Join Waitlist →</button>
+</form>
+<p class="hero-note">Free during early access.</p>
+
+<!-- Desktop: 3 phones -->
+<div class="phones-d">
+  <div class="ph-l"><div class="phone"><div class="phone-notch"></div><div class="phone-scr" id="pVD"></div><div class="phone-bar"></div></div></div>
+  <div class="ph-c"><div class="phone"><div class="phone-notch"></div><div class="phone-scr" id="pDD"></div><div class="phone-bar"></div></div></div>
+  <div class="ph-r"><div class="phone"><div class="phone-notch"></div><div class="phone-scr" id="pMD"></div><div class="phone-bar"></div></div></div>
+</div>
+<!-- Mobile: 1 phone -->
+<div class="phones-m">
+  <div class="phone"><div class="phone-notch"></div><div class="phone-scr" id="pMob"></div><div class="phone-bar"></div></div>
+  <div class="dots" id="dots"></div>
+</div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+<div class="trust-in">
+  <div class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Encrypted & secure</div>
+  <div class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Per-user data isolation</div>
+  <div class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>5 years NSE/BSE data</div>
+  <div class="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3Z"/></svg>Powered by Claude AI</div>
+</div>
+</div>
+
+<!-- PROBLEM -->
+<section class="sec sec-alt">
+<div class="sec-n tc">
+  <div class="fade-in"><p class="lbl">The Problem</p><h2 class="ttl ttl-s">Managing money in India shouldn't require a CA and 3 different apps</h2></div>
+  <div class="probs">
+    <div class="prob fade-in d1"><p class="prob-pain">Documents scattered across email, WhatsApp, and drawers</p><p class="prob-fix">⚡ One vault. AI-organized.</p></div>
+    <div class="prob fade-in d2"><p class="prob-pain">ChatGPT doesn't understand Indian tax rules or SEBI filings</p><p class="prob-fix">⚡ Yuthi is built for India.</p></div>
+    <div class="prob fade-in d3"><p class="prob-pain">A CA costs ₹5,000–15,000/year for basic tax planning</p><p class="prob-fix">⚡ Clarity does it in seconds.</p></div>
+  </div>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section class="sec">
+<div class="sec-in">
+  <div class="tc fade-in" style="margin-bottom:56px"><p class="lbl">What Clarity Does</p><h2 class="ttl ttl-s">Three pillars of financial clarity</h2></div>
+  <div class="feats">
+    <!-- Vault -->
+    <div class="feat fade-in">
+      <div class="feat-txt">
+        <div class="feat-ico" style="background:var(--gold-m)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14,2 14,8 20,8"/></svg></div>
+        <p class="feat-tag" style="color:var(--gold)">Every document. Instantly organized.</p>
+        <h3 class="feat-t">Smart Document Vault</h3>
+        <p class="feat-d">Upload ITR, Form 16, bank statements, insurance policies, CAMS statements — AI reads every page, extracts data, cross-references documents. 40+ Indian types. Zero manual entry.</p>
+        <ul class="feat-ul">
+          <li class="feat-li"><div class="feat-dot" style="background:var(--gold-m)"><i style="background:var(--gold)"></i></div>AI extraction with per-field confidence</li>
+          <li class="feat-li"><div class="feat-dot" style="background:var(--gold-m)"><i style="background:var(--gold)"></i></div>Automatic tax, banking, insurance classification</li>
+          <li class="feat-li"><div class="feat-dot" style="background:var(--gold-m)"><i style="background:var(--gold)"></i></div>PAN, TAN, GSTIN, IFSC auto-validation</li>
+        </ul>
+      </div>
+      <div class="feat-ph"><div class="phone"><div class="phone-notch"></div><div class="phone-scr" id="pVF"></div><div class="phone-bar"></div></div><div class="phone-glow" style="background:radial-gradient(circle,rgba(200,169,111,.15),transparent 70%)"></div></div>
+    </div>
+    <!-- Markets -->
+    <div class="feat feat-rev fade-in">
+      <div class="feat-txt">
+        <div class="feat-ico" style="background:var(--green-m)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></div>
+        <p class="feat-tag" style="color:var(--green)">Real data. Not AI hallucinations.</p>
+        <h3 class="feat-t">Live Market Intelligence</h3>
+        <p class="feat-d">Real-time NSE & BSE, FII/DII flows, insider trades — grounded in 5 years of actual Indian market history. Real answers from real data.</p>
+        <ul class="feat-ul">
+          <li class="feat-li"><div class="feat-dot" style="background:var(--green-m)"><i style="background:var(--green)"></i></div>Real-time NIFTY, SENSEX, Bank NIFTY</li>
+          <li class="feat-li"><div class="feat-dot" style="background:var(--green-m)"><i style="background:var(--green)"></i></div>SEBI PIT insider trade filings</li>
+          <li class="feat-li"><div class="feat-dot" style="background:var(--green-m)"><i style="background:var(--green)"></i></div>Daily AI morning brief with sector analysis</li>
+        </ul>
+      </div>
+      <div class="feat-ph"><div class="phone"><div class="phone-notch"></div><div class="phone-scr" id="pMF"></div><div class="phone-bar"></div></div><div class="phone-glow" style="background:radial-gradient(circle,rgba(107,143,113,.15),transparent 70%)"></div></div>
+    </div>
+    <!-- Workbench -->
+    <div class="feat fade-in">
+      <div class="feat-txt">
+        <div class="feat-ico" style="background:var(--terra-m)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--terra)" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 3.4 2.1 6.3 5 7.4V20h6v-2.6c2.9-1.1 5-4 5-7.4a8 8 0 0 0-8-8z"/><path d="M9 20h6M9 22h6"/></svg></div>
+        <p class="feat-tag" style="color:var(--terra)">Analyst-grade reports. In minutes.</p>
+        <h3 class="feat-t">AI Research Workbench</h3>
+        <p class="feat-d">Equity research reports, DCF models, comparable analyses. What takes analysts days, Clarity does with a single prompt. Export to Word, PDF, or Excel.</p>
+        <ul class="feat-ul">
+          <li class="feat-li"><div class="feat-dot" style="background:var(--terra-m)"><i style="background:var(--terra)"></i></div>Full equity research reports (Word/PDF)</li>
+          <li class="feat-li"><div class="feat-dot" style="background:var(--terra-m)"><i style="background:var(--terra)"></i></div>DCF & comp tables with live formulas</li>
+          <li class="feat-li"><div class="feat-dot" style="background:var(--terra-m)"><i style="background:var(--terra)"></i></div>Multi-source: NSE + news + your vault</li>
+        </ul>
+      </div>
+      <div class="feat-ph"><div class="phone"><div class="phone-notch"></div><div class="phone-scr" id="pCF"></div><div class="phone-bar"></div></div><div class="phone-glow" style="background:radial-gradient(circle,rgba(184,92,56,.15),transparent 70%)"></div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec sec-alt">
+<div class="sec-n tc">
+  <div class="fade-in"><p class="lbl">How It Works</p><h2 class="ttl ttl-s">Three steps to clarity</h2></div>
+  <div class="steps">
+    <div class="step fade-in d1">
+      <div class="step-ico" style="background:var(--gold-m)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17,8 12,3 7,8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+      <p class="step-n" style="color:var(--gold)">STEP 01</p><h3 class="step-t">Upload</h3>
+      <p class="step-d">Drop your financial documents — ITR, Form 16, bank statements, insurance, demat.</p>
+    </div>
+    <div class="step fade-in d2">
+      <div class="step-ico" style="background:var(--green-m)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+      <p class="step-n" style="color:var(--green)">STEP 02</p><h3 class="step-t">AI Analyzes</h3>
+      <p class="step-d">Yuthi extracts, classifies, cross-references, and builds your financial profile.</p>
+    </div>
+    <div class="step fade-in d3">
+      <div class="step-ico" style="background:var(--terra-m)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--terra)" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+      <p class="step-n" style="color:var(--terra)">STEP 03</p><h3 class="step-t">Get Clarity</h3>
+      <p class="step-d">Net worth, tax readiness, market insights, research reports — all connected.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- BUILT FOR INDIA -->
+<section class="sec">
+<div class="sec-n">
+  <div class="tc fade-in"><p class="lbl">Made for India</p><h2 class="ttl ttl-s">Built for India, not retrofitted</h2><p class="desc mx">Most AI tools hallucinate on Indian finance. Clarity is built from the ground up for NSE, SEBI, Indian tax law.</p></div>
+  <div class="igrid">
+    <div class="icard fade-in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 12-4-4v3H3v2h15v3l4-4z"/></svg><p>NSE & BSE live data</p></div>
+    <div class="icard fade-in d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 6 3 1 4-3 4 3 4-1 3-2v14l-3 2-4-1-4 3-4-3-3 1z"/></svg><p>SEBI PIT filings</p></div>
+    <div class="icard fade-in d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg><p>FII/DII flow tracking</p></div>
+    <div class="icard fade-in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/></svg><p>40+ document types</p></div>
+    <div class="icard fade-in d1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h4"/></svg><p>Section 80C/80D</p></div>
+    <div class="icard fade-in d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><p>ITR pre-filling</p></div>
+  </div>
+  <div class="tc fade-in" style="margin-top:32px"><span style="font-size:22px">🇮🇳</span><p style="font-size:12px;color:var(--soft);margin-top:6px">Indian regulations · Indian tax law · Indian market context</p></div>
+</div>
+</section>
+
+<!-- PERSONAS -->
+<section class="sec sec-alt">
+<div class="sec-in tc">
+  <div class="fade-in"><p class="lbl">Who It's For</p><h2 class="ttl ttl-s">Built for everyone who manages money in India</h2></div>
+  <div class="pers">
+    <div class="per fade-in d1"><div class="per-e">💼</div><h3 class="per-t">Salaried Professional</h3><p class="per-d">"ITR season sorted. Documents organized, deductions maximized, tax-ready year-round."</p></div>
+    <div class="per fade-in d2"><div class="per-e">📊</div><h3 class="per-t">Active Trader</h3><p class="per-d">"NSE/BSE intelligence with 5 years of context. Understand why markets moved."</p></div>
+    <div class="per fade-in d3"><div class="per-e">🏛️</div><h3 class="per-t">Financial Advisor</h3><p class="per-d">"Generate client research reports in minutes. DCF models at a click."</p></div>
+  </div>
+</div>
+</section>
+
+<!-- STATS -->
+<div style="background:var(--bg);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+<div class="stats">
+  <div class="stat fade-in"><p class="stat-v">40+</p><p class="stat-l">Indian doc types</p></div>
+  <div class="stat fade-in d1"><p class="stat-v">5 yrs</p><p class="stat-l">NSE/BSE history</p></div>
+  <div class="stat fade-in d2"><p class="stat-v">&lt;3s</p><p class="stat-l">AI response time</p></div>
+  <div class="stat fade-in d3"><p class="stat-v">100%</p><p class="stat-l">Your data, isolated</p></div>
+</div>
+</div>
+
+<!-- YUTHI -->
+<section class="sec">
+<div class="sec-in">
+  <div class="yuthi">
+    <div class="feat-ph fade-in"><div class="phone"><div class="phone-notch"></div><div class="phone-scr" id="pY"></div><div class="phone-bar"></div></div><div class="phone-glow" style="background:radial-gradient(circle,rgba(200,169,111,.1),transparent 70%)"></div></div>
+    <div class="fade-in d2">
+      <p class="lbl">Meet Yuthi</p><h2 class="ttl ttl-s">Your AI finance companion</h2>
+      <p class="desc">Ask anything in plain language. Yuthi reads your documents, tracks investments, understands Indian tax law, and connects the dots.</p>
+      <div class="yuthi-prompts">
+        <span class="yuthi-p">✦ How much tax can I save?</span>
+        <span class="yuthi-p">✦ Why did NIFTY fall today?</span>
+        <span class="yuthi-p">✦ Compare my MF vs NIFTY 50</span>
+        <span class="yuthi-p">✦ Research report on Reliance</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sec-alt" style="border-bottom:1px solid var(--border)">
+<div class="sec-n">
+  <div class="tc fade-in"><p class="lbl">FAQ</p><h2 class="ttl ttl-s">Common questions</h2></div>
+  <div class="faq fade-in" id="faqList"></div>
+</div>
+</section>
+
+<!-- WAITLIST anchor for nav scroll -->
+<div id="waitlist"></div>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="logo" style="justify-content:center"><span style="color:var(--gold);font-size:16px">✿</span><b style="font-family:var(--serif);font-size:16px">Clarity</b></div>
+  <p style="font-size:13px;color:var(--muted);margin-top:12px">Made in India 🇮🇳</p>
+  <div class="foot-links"><button>Privacy</button><span style="color:var(--border)">·</span><button>Terms</button></div>
+  <p class="foot-c">© 2026 Clarity. All rights reserved.</p>
+</footer>
+
+<!-- ═══════════ SCRIPTS ═══════════ -->
+<script type="module">
+import{initializeApp}from"https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+import{getFirestore,collection,addDoc,serverTimestamp}from"https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+const db=getFirestore(initializeApp({apiKey:"YOUR_FIREBASE_API_KEY",authDomain:"clarity-c6def.firebaseapp.com",projectId:"clarity-c6def",storageBucket:"clarity-c6def.firebasestorage.app",messagingSenderId:"816058429370",appId:"1:816058429370:web:20c5dfc6d356a22d6e7783"}));
+async function save(email,name,interests){
+  await addDoc(collection(db,'waitlist'),{email,name:name||null,interests,source:'landing',timestamp:serverTimestamp(),ua:navigator.userAgent});
+}
+window.handleHero=async function(e){
+  e.preventDefault();const b=e.target.querySelector('.btn');b.disabled=true;
+  try{await save(document.getElementById('hEmail').value.trim().toLowerCase(),'',[]); document.getElementById('hEmail').value='';alert("You're on the list! We'll send details soon.")}
+  catch(err){console.error(err);alert('Something went wrong, please try again.')}
+  b.disabled=false;return false;
+};
+window.handleMain=async function(e){
+  e.preventDefault();const b=document.getElementById('wlBtn');b.disabled=true;
+  const tags=[];document.querySelectorAll('.wl-tag.sel').forEach(t=>tags.push(t.dataset.v));
+  try{await save(document.getElementById('wlE').value.trim().toLowerCase(),document.getElementById('wlN').value.trim(),tags);
+    document.getElementById('wlWrap').style.display='none';document.getElementById('wlOk').style.display='block';}
+  catch(err){console.error(err);alert('Something went wrong, please try again.')}
+  b.disabled=false;return false;
+};
+</script>
+
+<script>
+/* ── Nav scroll ── */
+window.addEventListener('scroll',function(){document.getElementById('nav').classList.toggle('scrolled',window.scrollY>50)},{passive:true});
+
+/* ── Fade-in on scroll ── */
+var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -30px 0px',threshold:0.01});
+document.querySelectorAll('.fade-in').forEach(function(el){io.observe(el)});
+
+/* ── FAQ (dynamic, not hardcoded structure) ── */
+var faqs=[
+  {q:"Is my data safe?",a:"Your data is encrypted at rest and in transit using industry-standard encryption. Each user's documents are stored in isolated namespaces — no other user can access your vault. We use SHA-256 document hashing and Firebase security rules to protect your data."},
+  {q:"What documents can I upload?",a:"Form 16, Form 16A, Form 26AS, ITR acknowledgements, bank statements, salary slips, CAMS and CAS mutual fund statements, demat statements, broker contract notes, insurance policies, home loan certificates, EPF and NPS statements, ESOP letters, and more — 40+ Indian document types."},
+  {q:"How is this different from ChatGPT?",a:"ChatGPT hallucinates on Indian markets and doesn't have access to your personal documents. Clarity uses a RAG system with 5 years of actual NSE/BSE corporate announcements, news archives, and SEBI filings stored in a vector database. When you ask 'Why did HDFC Bank fall in Q3 2022?', you get answers grounded in real data. Plus, Yuthi connects your personal vault documents with market data for truly personalized insights."},
+  {q:"Is it free?",a:"Yes, completely free during the early access period. We'll introduce a premium tier later for advanced features like the research workbench and priority AI processing. Early waitlist members get founding member perks including extended free access and exclusive features."},
+  {q:"When does it launch?",a:"We're rolling out early access in waves. The earlier you join the waitlist, the sooner you get access. We'll email you with onboarding details when your spot opens up."}
+];
+var faqEl=document.getElementById('faqList');
+faqs.forEach(function(f){
+  var item=document.createElement('div');item.className='faq-item';
+  var q=document.createElement('button');q.className='faq-q';q.type='button';
+  q.innerHTML=f.q+'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>';
+  var a=document.createElement('div');a.className='faq-a';
+  var p=document.createElement('p');p.textContent=f.a;a.appendChild(p);
+  q.addEventListener('click',function(){
+    var isOpen=a.style.maxHeight&&a.style.maxHeight!=='0px';
+    // close all
+    document.querySelectorAll('.faq-a').forEach(function(el){el.style.maxHeight='0px'});
+    document.querySelectorAll('.faq-q').forEach(function(el){el.classList.remove('open')});
+    if(!isOpen){a.style.maxHeight=a.scrollHeight+'px';q.classList.add('open')}
+  });
+  item.appendChild(q);item.appendChild(a);faqEl.appendChild(item);
+});
+
+/* ── Phone screens ── */
+var S={
+dashboard:'<div class="ps"><div class="ps-top"><span>9:41</span><span>●●●</span></div><p style="font-size:8px;color:var(--muted)">Good morning,</p><p style="font-size:11px;font-weight:700;margin-bottom:6px">Virat</p><div class="nw"><div><p class="nw-l">Net Worth</p><p class="nw-v">₹ 24.5L</p><div class="nw-pills"><span><i style="background:var(--green)"></i>Equity 12.3L</span><span><i style="background:var(--gold)"></i>FD 8.2L</span><span><i style="background:var(--terra)"></i>MF 4.0L</span></div></div></div><p style="font-size:8px;font-weight:600;margin-bottom:4px">Market Pulse</p><div class="mp"><div><p>NIFTY 50</p><p>22,456</p><p style="color:var(--green)">▲ +1.2%</p></div><div><p>SENSEX</p><p>73,891</p><p style="color:var(--green)">▲ +0.9%</p></div><div><p>BANKNIFTY</p><p>47,234</p><p style="color:var(--red)">▼ -0.3%</p></div></div><div class="qa"><div><span style="background:var(--gold-m);color:var(--gold)">↑</span><span>Upload</span></div><div><span style="background:var(--terra-m);color:var(--terra)">💬</span><span>Yuthi</span></div><div><span style="background:var(--green-m);color:var(--green)">📊</span><span>Markets</span></div><div><span style="background:var(--gold-m);color:var(--gold)">📋</span><span>Research</span></div></div></div>',
+vault:'<div class="ps"><div class="ps-top"><span>9:41</span><span>●●●</span></div><p style="font-size:11px;font-weight:700;margin-bottom:8px">Document Vault</p><div style="display:flex;gap:4px;margin-bottom:8px"><div style="flex:1;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;text-align:center"><p style="font-size:12px;font-weight:700;color:var(--gold)">12</p><p style="font-size:6px;color:var(--muted)">Documents</p></div><div style="flex:1;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;text-align:center"><p style="font-size:12px;font-weight:700;color:var(--green)">98%</p><p style="font-size:6px;color:var(--muted)">Tax Ready</p></div><div style="flex:1;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;text-align:center"><p style="font-size:12px;font-weight:700;color:var(--terra)">3</p><p style="font-size:6px;color:var(--muted)">Alerts</p></div></div><p style="font-size:8px;font-weight:600;margin-bottom:4px">Recent</p><div class="doc-row"><div class="ico">📄</div><div class="info"><p>Form 16 — FY 2024-25</p><small>Tax</small></div><span class="tag" style="color:var(--green);background:var(--green-m)">Extracted</span></div><div class="doc-row"><div class="ico">📄</div><div class="info"><p>HDFC Bank Statement</p><small>Banking</small></div><span class="tag" style="color:var(--gold);background:var(--gold-m)">Processing</span></div><div class="doc-row"><div class="ico">📄</div><div class="info"><p>LIC Policy #48291</p><small>Insurance</small></div><span class="tag" style="color:var(--green);background:var(--green-m)">Extracted</span></div><div class="doc-row"><div class="ico">📄</div><div class="info"><p>CAMS MF Statement</p><small>Investment</small></div><span class="tag" style="color:var(--green);background:var(--green-m)">Extracted</span></div></div>',
+markets:'<div class="ps"><div class="ps-top"><span>9:41</span><span>●●●</span></div><p style="font-size:11px;font-weight:700;margin-bottom:2px">Morning Brief</p><p style="font-size:6px;color:var(--muted);margin-bottom:6px">Tue, 25 Mar 2026</p><div style="background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:8px;padding:8px;margin-bottom:6px"><p style="font-size:7px;font-weight:600;color:var(--gold);margin-bottom:3px">🧠 Executive Summary</p><p style="font-size:6px;color:var(--muted);line-height:1.5">Markets opened positive on FII inflows. NIFTY testing resistance at 22,500. Banking leads gains.</p></div><p style="font-size:7px;font-weight:600;margin-bottom:3px">Sector Moves</p><div style="font-size:7px"><div style="display:flex;justify-content:space-between;padding:3px 6px;background:var(--surface);border-radius:3px;margin-bottom:2px"><span>Bank NIFTY</span><span style="color:var(--green)">▲ +1.8%</span></div><div style="display:flex;justify-content:space-between;padding:3px 6px;background:var(--surface);border-radius:3px;margin-bottom:2px"><span>NIFTY Auto</span><span style="color:var(--green)">▲ +1.2%</span></div><div style="display:flex;justify-content:space-between;padding:3px 6px;background:var(--surface);border-radius:3px;margin-bottom:2px"><span>NIFTY IT</span><span style="color:var(--red)">▼ -0.9%</span></div></div><div style="background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;margin-top:6px;font-size:6px"><p style="font-weight:600;margin-bottom:3px">NIFTY Key Levels</p><p><span style="color:var(--green)">R1: 22,550</span> · <span style="color:var(--green)">R2: 22,680</span></p><p><span style="color:var(--red)">S1: 22,350</span> · <span style="color:var(--red)">S2: 22,200</span></p></div></div>',
+chat:'<div class="ps"><div class="ps-top"><span>9:41</span><span>●●●</span></div><div style="display:flex;align-items:center;gap:6px;margin-bottom:10px"><div style="width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-h));display:flex;align-items:center;justify-content:center;color:#fff;font-size:8px;font-weight:700">Y</div><div><p style="font-size:9px;font-weight:700">Yuthi</p><p style="font-size:5px;color:var(--green)">Online</p></div></div><div style="display:flex;flex-direction:column;gap:6px;flex:1"><div style="display:flex;justify-content:flex-end"><div class="chat-bubble chat-user">How much tax can I save this year?</div></div><div style="display:flex;gap:5px"><div style="width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-h));display:flex;align-items:center;justify-content:center;color:#fff;font-size:5px;flex-shrink:0;margin-top:2px">Y</div><div class="chat-bubble chat-ai"><p style="margin-bottom:3px">Based on your vault documents:</p><p style="font-size:6px"><b>80C:</b> ₹1.2L / ₹1.5L used</p><p style="font-size:6px"><b>80D:</b> ₹15K / ₹25K used</p><p style="font-size:6px"><b>24(b):</b> ₹1.8L / ₹2L used</p><p style="margin-top:3px;font-size:6px;color:var(--green);font-weight:500">You can save ₹67,500 more.</p></div></div></div><div class="chat-input"><span>Ask about your finances...</span><i>→</i></div></div>'
+};
+function fill(id,k){var e=document.getElementById(id);if(e)e.innerHTML=S[k]}
+fill('pDD','dashboard');fill('pVD','vault');fill('pMD','markets');
+fill('pVF','vault');fill('pMF','markets');fill('pCF','chat');fill('pY','chat');
+
+/* Mobile phone cycling */
+var keys=['dashboard','vault','markets','chat'],mi=0,mob=document.getElementById('pMob'),dotsEl=document.getElementById('dots');
+keys.forEach(function(_,i){var d=document.createElement('button');d.className='dot'+(i===0?' on':'');d.onclick=function(){mi=i;cycle()};dotsEl.appendChild(d)});
+function cycle(){mob.style.opacity='0';setTimeout(function(){mob.innerHTML=S[keys[mi]];mob.style.opacity='1'},200);dotsEl.querySelectorAll('.dot').forEach(function(d,i){d.classList.toggle('on',i===mi)})}
+mob.style.transition='opacity .25s ease';cycle();
+setInterval(function(){mi=(mi+1)%keys.length;cycle()},4000);
+</script>
+</body>
+</html>

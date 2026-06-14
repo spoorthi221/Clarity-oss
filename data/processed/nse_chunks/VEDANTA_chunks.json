@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924.32\n  High: \u20b931.19\n  Low: \u20b920.81\n  Total Volume: 697,785,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 24.32103385925293,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.24\n  High: \u20b932.70\n  Low: \u20b923.50\n  Total Volume: 669,106,021",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 28.238190523783366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.54\n  High: \u20b937.37\n  Low: \u20b928.97\n  Total Volume: 556,627,588",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 33.5405860265096,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.96\n  High: \u20b943.38\n  Low: \u20b932.05\n  Total Volume: 424,655,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 37.95793965657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.48\n  High: \u20b958.12\n  Low: \u20b944.54\n  Total Volume: 541,295,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 53.478026453653975,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.43\n  High: \u20b960.53\n  Low: \u20b954.45\n  Total Volume: 290,184,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 57.432883199055986,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.14\n  High: \u20b978.22\n  Low: \u20b956.92\n  Total Volume: 429,536,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 68.13924204508463,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.25\n  High: \u20b984.01\n  Low: \u20b966.97\n  Total Volume: 377,844,312",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 76.24880676269531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.27\n  High: \u20b988.74\n  Low: \u20b972.13\n  Total Volume: 276,029,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 81.26670506795247,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.37\n  High: \u20b992.21\n  Low: \u20b984.30\n  Total Volume: 346,062,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 88.36608276367187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.10\n  High: \u20b994.02\n  Low: \u20b980.76\n  Total Volume: 370,180,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 88.10128275553386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.89\n  High: \u20b989.23\n  Low: \u20b981.51\n  Total Volume: 403,177,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 85.88870671590169,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.25\n  High: \u20b9102.68\n  Low: \u20b985.28\n  Total Volume: 280,206,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 95.24839477539062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.30\n  High: \u20b9120.39\n  Low: \u20b9101.61\n  Total Volume: 339,425,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 111.30049794514974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.03\n  High: \u20b9124.81\n  Low: \u20b9111.69\n  Total Volume: 256,894,926",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 118.03357111612955,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.32\n  High: \u20b9125.00\n  Low: \u20b9102.59\n  Total Volume: 225,094,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 112.31558278401693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.63\n  High: \u20b9125.05\n  Low: \u20b9103.23\n  Total Volume: 290,124,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 118.6318244934082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.55\n  High: \u20b9125.82\n  Low: \u20b9110.73\n  Total Volume: 334,986,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 118.54627380371093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.32\n  High: \u20b9121.89\n  Low: \u20b9107.26\n  Total Volume: 380,220,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 113.31887893676758,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.21\n  High: \u20b9116.68\n  Low: \u20b996.29\n  Total Volume: 423,542,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 105.21479466756185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.91\n  High: \u20b996.31\n  Low: \u20b979.65\n  Total Volume: 431,628,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 88.91064529418945,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.32\n  High: \u20b990.17\n  Low: \u20b979.15\n  Total Volume: 372,106,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 86.32069803873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.14\n  High: \u20b994.45\n  Low: \u20b980.85\n  Total Volume: 570,615,871",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 88.14226481119792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.95\n  High: \u20b989.48\n  Low: \u20b979.63\n  Total Volume: 395,055,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 84.94970932006837,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.71\n  High: \u20b988.30\n  Low: \u20b979.58\n  Total Volume: 349,571,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 83.70841700236002,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.17\n  High: \u20b984.13\n  Low: \u20b962.37\n  Total Volume: 472,347,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 73.17306760152181,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.58\n  High: \u20b982.01\n  Low: \u20b971.98\n  Total Volume: 273,042,653",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 76.58198903401693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.72\n  High: \u20b976.41\n  Low: \u20b965.97\n  Total Volume: 339,404,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 70.72164459228516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.06\n  High: \u20b976.09\n  Low: \u20b968.45\n  Total Volume: 248,790,153",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 72.06358642578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.33\n  High: \u20b973.35\n  Low: \u20b955.21\n  Total Volume: 375,229,313",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 63.33381385803223,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.33\n  High: \u20b971.06\n  Low: \u20b957.39\n  Total Volume: 365,841,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 63.325968424479164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.35\n  High: \u20b968.86\n  Low: \u20b959.49\n  Total Volume: 404,609,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 63.350216166178384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.08\n  High: \u20b968.64\n  Low: \u20b959.25\n  Total Volume: 445,671,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 64.0846487681071,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.48\n  High: \u20b970.59\n  Low: \u20b956.77\n  Total Volume: 373,200,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 62.4845822652181,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.01\n  High: \u20b955.85\n  Low: \u20b927.22\n  Total Volume: 975,975,139",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 37.01229381561279,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.04\n  High: \u20b941.11\n  Low: \u20b933.66\n  Total Volume: 1,212,976,239",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 37.03779042561849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.52\n  High: \u20b949.54\n  Low: \u20b940.78\n  Total Volume: 775,530,081",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 46.52390403747559,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.70\n  High: \u20b957.08\n  Low: \u20b947.81\n  Total Volume: 595,798,786",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 51.703714497884114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.00\n  High: \u20b961.90\n  Low: \u20b955.53\n  Total Volume: 536,853,969",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 58.000271224975585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.69\n  High: \u20b960.99\n  Low: \u20b941.97\n  Total Volume: 1,511,548,473",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 47.686109670003255,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.63\n  High: \u20b979.67\n  Low: \u20b952.33\n  Total Volume: 1,196,028,345",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 64.62534217834472,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.20\n  High: \u20b990.72\n  Low: \u20b978.19\n  Total Volume: 534,150,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 84.20077794392904,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.14\n  High: \u20b9110.41\n  Low: \u20b988.89\n  Total Volume: 603,589,103",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 103.14170837402344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.90\n  High: \u20b9143.24\n  Low: \u20b9103.93\n  Total Volume: 584,596,927",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 118.90036137898763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9131.55\n  High: \u20b9139.17\n  Low: \u20b9122.33\n  Total Volume: 393,195,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 131.5506675720215,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9134.93\n  High: \u20b9153.13\n  Low: \u20b9124.84\n  Total Volume: 296,080,511",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 134.93361638387043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9150.27\n  High: \u20b9164.03\n  Low: \u20b9131.25\n  Total Volume: 624,949,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 150.2684321085612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.38\n  High: \u20b9194.19\n  Low: \u20b9148.12\n  Total Volume: 457,389,275",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 161.3842041015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9175.94\n  High: \u20b9190.49\n  Low: \u20b9160.40\n  Total Volume: 896,861,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 175.9392303466797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.51\n  High: \u20b9190.53\n  Low: \u20b9168.07\n  Total Volume: 306,710,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 179.51393330891926,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.81\n  High: \u20b9213.23\n  Low: \u20b9182.05\n  Total Volume: 408,947,287",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 198.80538482666014,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9230.22\n  High: \u20b9244.06\n  Low: \u20b9208.15\n  Total Volume: 276,832,573",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 230.21944274902344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.50\n  High: \u20b9227.39\n  Low: \u20b9173.59\n  Total Volume: 409,810,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 193.4985336303711,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.54\n  High: \u20b9176.13\n  Low: \u20b9129.34\n  Total Volume: 614,620,157",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 143.53922017415366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.14\n  High: \u20b9176.73\n  Low: \u20b9157.86\n  Total Volume: 304,746,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 169.1432312011719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.57\n  High: \u20b9205.47\n  Low: \u20b9167.93\n  Total Volume: 460,433,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 183.56939086914062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.87\n  High: \u20b9221.24\n  Low: \u20b9183.11\n  Total Volume: 453,961,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 201.86719563802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9215.27\n  High: \u20b9221.45\n  Low: \u20b9197.64\n  Total Volume: 233,360,733",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 215.26966247558593,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9222.04\n  High: \u20b9230.35\n  Low: \u20b9193.36\n  Total Volume: 304,960,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 222.03753865559895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.09\n  High: \u20b9218.52\n  Low: \u20b9194.37\n  Total Volume: 386,507,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 205.09075876871745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.28\n  High: \u20b9236.21\n  Low: \u20b9213.20\n  Total Volume: 239,723,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 220.2814188639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.01\n  High: \u20b9235.59\n  Low: \u20b9228.44\n  Total Volume: 166,188,264",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 231.00827026367188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.65\n  High: \u20b9234.76\n  Low: \u20b9192.95\n  Total Volume: 496,747,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 211.64661712646483,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.09\n  High: \u20b9199.90\n  Low: \u20b9172.32\n  Total Volume: 345,768,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 190.08909657796224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.30\n  High: \u20b9202.84\n  Low: \u20b9175.55\n  Total Volume: 198,490,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 190.29586486816407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.07\n  High: \u20b9229.78\n  Low: \u20b9193.00\n  Total Volume: 355,549,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 212.07427317301432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.46\n  High: \u20b9244.33\n  Low: \u20b9217.70\n  Total Volume: 394,871,631",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 233.45748901367188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9241.45\n  High: \u20b9291.81\n  Low: \u20b9217.48\n  Total Volume: 381,761,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 241.4492914835612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9356.22\n  High: \u20b9424.51\n  Low: \u20b9312.36\n  Total Volume: 633,373,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 356.21766662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9400.87\n  High: \u20b9418.85\n  Low: \u20b9369.35\n  Total Volume: 570,682,704",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 400.8665445963542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9390.53\n  High: \u20b9409.87\n  Low: \u20b9368.57\n  Total Volume: 505,209,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 390.5280426025391,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9428.28\n  High: \u20b9481.26\n  Low: \u20b9397.02\n  Total Volume: 475,604,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 428.2789072672526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9438.61\n  High: \u20b9466.48\n  Low: \u20b9404.10\n  Total Volume: 264,780,351",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 438.61122538248696,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9441.56\n  High: \u20b9486.72\n  Low: \u20b9412.87\n  Total Volume: 312,022,512",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 441.5615692138672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9418.03\n  High: \u20b9437.65\n  Low: \u20b9392.79\n  Total Volume: 218,534,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 418.0331207275391,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9414.06\n  High: \u20b9448.48\n  Low: \u20b9374.80\n  Total Volume: 261,185,312",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 414.05646158854165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9394.89\n  High: \u20b9439.98\n  Low: \u20b9351.82\n  Total Volume: 334,801,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 394.88844604492186,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.27\n  High: \u20b9445.58\n  Low: \u20b9410.55\n  Total Volume: 238,787,739",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 425.26902974446614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9431.17\n  High: \u20b9452.77\n  Low: \u20b9409.37\n  Total Volume: 224,466,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 431.1719034830729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9435.16\n  High: \u20b9461.30\n  Low: \u20b9414.82\n  Total Volume: 287,288,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 435.16025797526044,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.84\n  High: \u20b9516.20\n  Low: \u20b9447.95\n  Total Volume: 335,368,038",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 480.8433349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.51\n  High: \u20b9579.15\n  Low: \u20b9495.15\n  Total Volume: 337,949,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 526.514995320638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VEDANTA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9642.19\n  High: \u20b9766.35\n  Low: \u20b9581.60\n  Total Volume: 516,191,552",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VEDANTA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 642.1931068157328,
+      "data_type": "market_data"
+    }
+  }
+]

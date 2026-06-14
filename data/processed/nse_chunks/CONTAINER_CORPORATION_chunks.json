@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9339.84\n  High: \u20b9374.15\n  Low: \u20b9309.89\n  Total Volume: 19,947,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 339.839267985026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9339.29\n  High: \u20b9360.88\n  Low: \u20b9321.10\n  Total Volume: 33,139,774",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 339.2941040039062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9380.52\n  High: \u20b9395.65\n  Low: \u20b9359.87\n  Total Volume: 16,527,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 380.51502583821616,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9391.79\n  High: \u20b9416.14\n  Low: \u20b9379.88\n  Total Volume: 14,899,835",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 391.788129679362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9417.73\n  High: \u20b9435.31\n  Low: \u20b9406.90\n  Total Volume: 19,811,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 417.72925618489586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.77\n  High: \u20b9404.37\n  Low: \u20b9370.02\n  Total Volume: 13,273,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 389.7660858154297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9393.29\n  High: \u20b9403.94\n  Low: \u20b9380.15\n  Total Volume: 12,619,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 393.29149068196614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.38\n  High: \u20b9375.23\n  Low: \u20b9309.12\n  Total Volume: 23,861,385",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 329.3778584798177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9339.64\n  High: \u20b9365.46\n  Low: \u20b9313.51\n  Total Volume: 24,931,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 339.63575948079426,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.07\n  High: \u20b9381.69\n  Low: \u20b9343.49\n  Total Volume: 32,513,729",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 359.07062276204425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.98\n  High: \u20b9440.93\n  Low: \u20b9357.37\n  Total Volume: 40,142,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 409.9796417236328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.25\n  High: \u20b9441.85\n  Low: \u20b9409.93\n  Total Volume: 23,349,547",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 425.2480428059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9422.96\n  High: \u20b9434.34\n  Low: \u20b9409.68\n  Total Volume: 20,601,973",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 422.9585866292318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9462.28\n  High: \u20b9508.98\n  Low: \u20b9414.51\n  Total Volume: 41,461,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 462.28265584309895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9485.60\n  High: \u20b9502.38\n  Low: \u20b9458.86\n  Total Volume: 25,821,355",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 485.60154520670574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9484.54\n  High: \u20b9505.80\n  Low: \u20b9464.37\n  Total Volume: 21,651,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 484.54034729003905,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9504.60\n  High: \u20b9539.05\n  Low: \u20b9469.17\n  Total Volume: 23,254,835",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 504.59967651367185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9481.93\n  High: \u20b9523.48\n  Low: \u20b9451.84\n  Total Volume: 24,009,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 481.9324615478516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9462.38\n  High: \u20b9499.14\n  Low: \u20b9431.66\n  Total Volume: 22,093,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 462.3797566731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9498.77\n  High: \u20b9514.29\n  Low: \u20b9472.71\n  Total Volume: 40,652,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 498.7653493245443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9469.25\n  High: \u20b9498.09\n  Low: \u20b9443.30\n  Total Volume: 25,557,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 469.2496795654297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9472.15\n  High: \u20b9489.28\n  Low: \u20b9459.24\n  Total Volume: 18,694,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 472.1488535563151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9456.99\n  High: \u20b9481.97\n  Low: \u20b9434.83\n  Total Volume: 24,659,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 456.99432983398435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9475.97\n  High: \u20b9501.33\n  Low: \u20b9404.02\n  Total Volume: 33,379,411",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 475.96681111653646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9491.81\n  High: \u20b9511.79\n  Low: \u20b9475.70\n  Total Volume: 33,791,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 491.8110809326172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9467.58\n  High: \u20b9509.95\n  Low: \u20b9428.69\n  Total Volume: 29,635,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 467.5752726236979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9468.50\n  High: \u20b9490.38\n  Low: \u20b9438.93\n  Total Volume: 25,955,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 468.4950663248698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9456.99\n  High: \u20b9487.35\n  Low: \u20b9430.58\n  Total Volume: 24,235,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 456.9882537841797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.01\n  High: \u20b9532.06\n  Low: \u20b9481.29\n  Total Volume: 21,666,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 506.0066324869792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9463.08\n  High: \u20b9506.45\n  Low: \u20b9430.58\n  Total Volume: 25,817,069",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 463.0785400390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9520.92\n  High: \u20b9596.39\n  Low: \u20b9458.28\n  Total Volume: 59,990,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 520.9239613850912,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9540.60\n  High: \u20b9571.09\n  Low: \u20b9513.71\n  Total Volume: 54,464,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 540.5954345703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9528.53\n  High: \u20b9542.03\n  Low: \u20b9515.01\n  Total Volume: 30,279,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 528.5301432291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9523.53\n  High: \u20b9553.81\n  Low: \u20b9499.39\n  Total Volume: 25,694,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 523.5299743652344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9350.00\n  High: \u20b9481.02\n  Low: \u20b9260.51\n  Total Volume: 63,090,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 350.00330708821616,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9337.22\n  High: \u20b9357.69\n  Low: \u20b9313.35\n  Total Volume: 43,948,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 337.2239034016927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9381.37\n  High: \u20b9406.23\n  Low: \u20b9350.74\n  Total Volume: 78,199,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 381.3720286051432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.47\n  High: \u20b9427.87\n  Low: \u20b9338.25\n  Total Volume: 98,882,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 398.4739044189453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.66\n  High: \u20b9381.52\n  Low: \u20b9334.19\n  Total Volume: 66,753,385",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 359.6626332600911,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9358.63\n  High: \u20b9382.08\n  Low: \u20b9330.72\n  Total Volume: 64,806,555",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 358.6332967122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9381.51\n  High: \u20b9394.05\n  Low: \u20b9358.00\n  Total Volume: 79,400,774",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 381.5132670084635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9416.75\n  High: \u20b9474.11\n  Low: \u20b9376.36\n  Total Volume: 103,087,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 416.749750773112,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.71\n  High: \u20b9580.84\n  Low: \u20b9472.70\n  Total Volume: 130,223,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 530.7090169270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9542.74\n  High: \u20b9577.96\n  Low: \u20b9518.13\n  Total Volume: 79,302,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 542.7383951822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.41\n  High: \u20b9679.11\n  Low: \u20b9535.12\n  Total Volume: 143,924,148",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 630.4135437011719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9638.50\n  High: \u20b9661.89\n  Low: \u20b9594.57\n  Total Volume: 54,552,327",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 638.5033793131511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9652.51\n  High: \u20b9701.05\n  Low: \u20b9607.26\n  Total Volume: 59,328,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 652.5062805175781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9649.56\n  High: \u20b9673.32\n  Low: \u20b9619.56\n  Total Volume: 51,689,795",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 649.5554646809895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9616.36\n  High: \u20b9669.49\n  Low: \u20b9568.52\n  Total Volume: 39,155,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 616.3594075520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9602.91\n  High: \u20b9658.13\n  Low: \u20b9572.32\n  Total Volume: 35,091,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 602.9142150878906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9573.97\n  High: \u20b9632.73\n  Low: \u20b9531.90\n  Total Volume: 31,054,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 573.9720581054687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9627.44\n  High: \u20b9677.65\n  Low: \u20b9585.77\n  Total Volume: 56,363,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 627.4396952311198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.06\n  High: \u20b9631.11\n  Low: \u20b9546.23\n  Total Volume: 66,015,614",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 599.0610270182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9612.04\n  High: \u20b9651.69\n  Low: \u20b9566.14\n  Total Volume: 43,509,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 612.0436848958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9662.69\n  High: \u20b9699.12\n  Low: \u20b9634.83\n  Total Volume: 68,605,582",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 662.6865315755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9693.52\n  High: \u20b9738.72\n  Low: \u20b9656.68\n  Total Volume: 59,029,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 693.5225992838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.19\n  High: \u20b9775.50\n  Low: \u20b9702.37\n  Total Volume: 48,626,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 739.1921773274739,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9712.08\n  High: \u20b9755.37\n  Low: \u20b9668.31\n  Total Volume: 33,027,857",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 712.0765258789063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9603.73\n  High: \u20b9683.78\n  Low: \u20b9566.95\n  Total Volume: 58,511,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 603.7319600423177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9569.65\n  High: \u20b9587.96\n  Low: \u20b9544.11\n  Total Volume: 34,413,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 569.6535502115886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9615.63\n  High: \u20b9650.80\n  Low: \u20b9582.60\n  Total Volume: 30,276,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 615.6340596516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9642.11\n  High: \u20b9666.55\n  Low: \u20b9614.72\n  Total Volume: 33,925,047",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 642.1059956868489,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9656.41\n  High: \u20b9686.50\n  Low: \u20b9634.03\n  Total Volume: 31,503,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 656.4054992675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9687.76\n  High: \u20b9720.32\n  Low: \u20b9648.75\n  Total Volume: 39,453,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 687.7569946289062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9701.09\n  High: \u20b9733.28\n  Low: \u20b9655.59\n  Total Volume: 32,373,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 701.08994140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9820.94\n  High: \u20b9889.20\n  Low: \u20b9746.61\n  Total Volume: 46,717,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 820.9384908040364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9889.80\n  High: \u20b9990.34\n  Low: \u20b9803.52\n  Total Volume: 75,991,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 889.8044514973958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9896.98\n  High: \u20b9981.79\n  Low: \u20b9812.53\n  Total Volume: 50,314,983",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 896.979746500651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9993.11\n  High: \u20b91080.36\n  Low: \u20b9902.85\n  Total Volume: 80,737,321",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 993.1103230794271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91042.84\n  High: \u20b91147.19\n  Low: \u20b9926.88\n  Total Volume: 96,137,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1042.8404947916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9990.19\n  High: \u20b91034.59\n  Low: \u20b9929.47\n  Total Volume: 69,340,769",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 990.1879943847656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9918.22\n  High: \u20b9971.55\n  Low: \u20b9864.01\n  Total Volume: 55,205,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 918.2202596028645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9826.86\n  High: \u20b9879.01\n  Low: \u20b9765.65\n  Total Volume: 34,393,774",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 826.8574971516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9791.02\n  High: \u20b9844.27\n  Low: \u20b9613.40\n  Total Volume: 29,967,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 791.0182861328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9591.58\n  High: \u20b9621.58\n  Low: \u20b9548.18\n  Total Volume: 43,004,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 591.5809346516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.99\n  High: \u20b9566.79\n  Low: \u20b9493.76\n  Total Volume: 45,371,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 530.9859659830729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9544.70\n  High: \u20b9565.64\n  Low: \u20b9513.51\n  Total Volume: 40,601,099",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 544.7014078776042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9604.52\n  High: \u20b9642.44\n  Low: \u20b9570.70\n  Total Volume: 87,194,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 604.517588297526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9594.16\n  High: \u20b9622.85\n  Low: \u20b9549.19\n  Total Volume: 42,215,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 594.1628560384114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9543.58\n  High: \u20b9561.32\n  Low: \u20b9524.70\n  Total Volume: 35,966,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 543.5835795084636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9532.11\n  High: \u20b9551.07\n  Low: \u20b9516.74\n  Total Volume: 39,241,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 532.110030110677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9510.96\n  High: \u20b9527.79\n  Low: \u20b9496.35\n  Total Volume: 88,369,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 510.95672098795575,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CONTAINER_CORPORATION\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9512.44\n  High: \u20b9532.80\n  Low: \u20b9479.75\n  Total Volume: 35,730,638",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CONTAINER_CORPORATION",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 512.4428569248745,
+      "data_type": "market_data"
+    }
+  }
+]

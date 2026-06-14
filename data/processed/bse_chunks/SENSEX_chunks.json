@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924370.09\n  High: \u20b925580.34\n  Low: \u20b922951.83\n  Total Volume: 405,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 24370.087565104168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924388.97\n  High: \u20b925341.86\n  Low: \u20b922976.00\n  Total Volume: 483,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 24388.9720703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925480.18\n  High: \u20b926064.12\n  Low: \u20b924673.84\n  Total Volume: 369,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 25480.183984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926477.43\n  High: \u20b927020.66\n  Low: \u20b925230.36\n  Total Volume: 372,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 26477.430859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927754.84\n  High: \u20b928208.62\n  Low: \u20b926999.72\n  Total Volume: 398,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 27754.837890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928361.30\n  High: \u20b929045.28\n  Low: \u20b927782.25\n  Total Volume: 381,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 28361.304817708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927827.85\n  High: \u20b928334.55\n  Low: \u20b926818.82\n  Total Volume: 397,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 27827.853385416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926304.01\n  High: \u20b926747.18\n  Low: \u20b925765.14\n  Total Volume: 283,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 26304.005598958334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927242.49\n  High: \u20b928439.28\n  Low: \u20b926210.68\n  Total Volume: 300,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 27242.486197916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928878.96\n  High: \u20b929648.99\n  Low: \u20b928155.56\n  Total Volume: 1,570,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 28878.960677083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929701.76\n  High: \u20b930133.35\n  Low: \u20b929237.15\n  Total Volume: 413,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 29701.7611328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930877.83\n  High: \u20b931311.57\n  Low: \u20b930188.15\n  Total Volume: 349,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 30877.834635416668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931726.93\n  High: \u20b932575.17\n  Low: \u20b930834.32\n  Total Volume: 460,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 31726.931770833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931777.43\n  High: \u20b932325.41\n  Low: \u20b931213.59\n  Total Volume: 312,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 31777.431119791665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932214.15\n  High: \u20b933266.16\n  Low: \u20b931159.81\n  Total Volume: 353,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 32214.145703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933289.29\n  High: \u20b933731.19\n  Low: \u20b932597.18\n  Total Volume: 799,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 33289.2873046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934331.24\n  High: \u20b936161.64\n  Low: \u20b933053.04\n  Total Volume: 493,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 34331.23528645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934350.23\n  High: \u20b936283.25\n  Low: \u20b933033.09\n  Total Volume: 490,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 34350.227864583336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933687.93\n  High: \u20b934616.64\n  Low: \u20b932596.54\n  Total Volume: 350,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 33687.93203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935079.27\n  High: \u20b935556.71\n  Low: \u20b934344.91\n  Total Volume: 341,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 35079.273697916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935744.78\n  High: \u20b936548.41\n  Low: \u20b935037.64\n  Total Volume: 418,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 35744.775130208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937797.51\n  High: \u20b938896.63\n  Low: \u20b936496.37\n  Total Volume: 383,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 37797.51080729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936276.09\n  High: \u20b938389.82\n  Low: \u20b934001.15\n  Total Volume: 577,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 36276.086588541664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934993.66\n  High: \u20b936241.00\n  Low: \u20b933349.31\n  Total Volume: 605,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 34993.65963541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935904.22\n  High: \u20b936484.33\n  Low: \u20b934959.72\n  Total Volume: 200,871,400",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-17",
+      "rows": 30,
+      "avg_close": 35904.22408854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2019-01-18 00:00:00+05:30 to 2019-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936121.10\n  High: \u20b936975.23\n  Low: \u20b935352.61\n  Total Volume: 114,524,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2019-01-18",
+      "end_date": "2019-03-01",
+      "rows": 30,
+      "avg_close": 36121.09908854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2019-03-05 00:00:00+05:30 to 2019-04-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938186.70\n  High: \u20b939275.64\n  Low: \u20b936442.54\n  Total Volume: 495,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2019-03-05",
+      "end_date": "2019-04-18",
+      "rows": 30,
+      "avg_close": 38186.700911458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2019-04-22 00:00:00+05:30 to 2019-06-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938736.23\n  High: \u20b940267.62\n  Low: \u20b937090.82\n  Total Volume: 546,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2019-04-22",
+      "end_date": "2019-06-04",
+      "rows": 30,
+      "avg_close": 38736.227864583336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2019-06-06 00:00:00+05:30 to 2019-07-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939348.42\n  High: \u20b939950.46\n  Low: \u20b938557.04\n  Total Volume: 494,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2019-06-06",
+      "end_date": "2019-07-17",
+      "rows": 30,
+      "avg_close": 39348.423046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2019-07-18 00:00:00+05:30 to 2019-08-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937412.05\n  High: \u20b938897.46\n  Low: \u20b936472.93\n  Total Volume: 774,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2019-07-18",
+      "end_date": "2019-08-30",
+      "rows": 30,
+      "avg_close": 37412.047265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2019-09-03 00:00:00+05:30 to 2019-10-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937784.36\n  High: \u20b939097.14\n  Low: \u20b936093.47\n  Total Volume: 1,025,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2019-09-03",
+      "end_date": "2019-10-17",
+      "rows": 30,
+      "avg_close": 37784.355859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2019-10-18 00:00:00+05:30 to 2019-12-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940238.39\n  High: \u20b941130.17\n  Low: \u20b938963.84\n  Total Volume: 1,183,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2019-10-18",
+      "end_date": "2019-12-03",
+      "rows": 30,
+      "avg_close": 40238.39244791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2019-12-04 00:00:00+05:30 to 2020-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941226.35\n  High: \u20b941952.63\n  Low: \u20b940239.88\n  Total Volume: 576,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2019-12-04",
+      "end_date": "2020-01-16",
+      "rows": 30,
+      "avg_close": 41226.35260416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2020-01-17 00:00:00+05:30 to 2020-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940920.73\n  High: \u20b941945.37\n  Low: \u20b938297.29\n  Total Volume: 294,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2020-01-17",
+      "end_date": "2020-02-28",
+      "rows": 30,
+      "avg_close": 40920.73190104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2020-03-02 00:00:00+05:30 to 2020-04-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931586.06\n  High: \u20b938623.70\n  Low: \u20b925981.24\n  Total Volume: 883,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2020-03-02",
+      "end_date": "2020-04-17",
+      "rows": 30,
+      "avg_close": 31586.056315104168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2020-04-20 00:00:00+05:30 to 2020-06-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931628.99\n  High: \u20b933825.53\n  Low: \u20b930028.98\n  Total Volume: 808,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2020-04-20",
+      "end_date": "2020-06-02",
+      "rows": 30,
+      "avg_close": 31628.990494791666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2020-06-03 00:00:00+05:30 to 2020-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934982.78\n  High: \u20b936737.69\n  Low: \u20b933228.80\n  Total Volume: 636,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2020-06-03",
+      "end_date": "2020-07-14",
+      "rows": 30,
+      "avg_close": 34982.778515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2020-07-15 00:00:00+05:30 to 2020-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937929.03\n  High: \u20b938843.88\n  Low: \u20b936051.81\n  Total Volume: 550,400",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2020-07-15",
+      "end_date": "2020-08-25",
+      "rows": 30,
+      "avg_close": 37929.03216145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2020-08-26 00:00:00+05:30 to 2020-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938591.49\n  High: \u20b939878.95\n  Low: \u20b936553.60\n  Total Volume: 445,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2020-08-26",
+      "end_date": "2020-10-07",
+      "rows": 30,
+      "avg_close": 38591.49231770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2020-10-08 00:00:00+05:30 to 2020-11-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941238.95\n  High: \u20b944180.05\n  Low: \u20b939614.07\n  Total Volume: 573,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2020-10-08",
+      "end_date": "2020-11-19",
+      "rows": 30,
+      "avg_close": 41238.952864583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2020-11-20 00:00:00+05:30 to 2021-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945914.21\n  High: \u20b948176.80\n  Low: \u20b943828.10\n  Total Volume: 589,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2020-11-20",
+      "end_date": "2021-01-04",
+      "rows": 30,
+      "avg_close": 45914.20598958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-01-05 00:00:00+05:30 to 2021-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949562.74\n  High: \u20b952154.13\n  Low: \u20b946285.77\n  Total Volume: 587,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-01-05",
+      "end_date": "2021-02-16",
+      "rows": 30,
+      "avg_close": 49562.74127604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-02-17 00:00:00+05:30 to 2021-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950215.95\n  High: \u20b951703.83\n  Low: \u20b948440.12\n  Total Volume: 459,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-02-17",
+      "end_date": "2021-04-01",
+      "rows": 30,
+      "avg_close": 50215.95169270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-04-05 00:00:00+05:30 to 2021-05-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948952.63\n  High: \u20b950193.33\n  Low: \u20b947705.80\n  Total Volume: 410,700",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-04-05",
+      "end_date": "2021-05-20",
+      "rows": 30,
+      "avg_close": 48952.625390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-05-21 00:00:00+05:30 to 2021-07-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952081.17\n  High: \u20b952925.04\n  Low: \u20b950540.48\n  Total Volume: 363,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-05-21",
+      "end_date": "2021-07-01",
+      "rows": 30,
+      "avg_close": 52081.16510416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-07-02 00:00:00+05:30 to 2021-08-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953264.66\n  High: \u20b955437.29\n  Low: \u20b952198.51\n  Total Volume: 308,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-07-02",
+      "end_date": "2021-08-13",
+      "rows": 30,
+      "avg_close": 53264.65768229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-08-16 00:00:00+05:30 to 2021-09-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957738.97\n  High: \u20b960077.88\n  Low: \u20b955329.32\n  Total Volume: 319,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-08-16",
+      "end_date": "2021-09-28",
+      "rows": 30,
+      "avg_close": 57738.965625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-09-29 00:00:00+05:30 to 2021-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960274.56\n  High: \u20b961765.59\n  Low: \u20b958765.58\n  Total Volume: 326,700",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-09-29",
+      "end_date": "2021-11-11",
+      "rows": 30,
+      "avg_close": 60274.557942708336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-11-12 00:00:00+05:30 to 2021-12-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958138.35\n  High: \u20b960718.71\n  Low: \u20b955822.01\n  Total Volume: 257,700",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-11-12",
+      "end_date": "2021-12-24",
+      "rows": 30,
+      "avg_close": 58138.347005208336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2021-12-27 00:00:00+05:30 to 2022-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959146.08\n  High: \u20b961308.91\n  Low: \u20b957200.23\n  Total Volume: 254,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2021-12-27",
+      "end_date": "2022-02-07",
+      "rows": 30,
+      "avg_close": 59146.07825520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2022-02-08 00:00:00+05:30 to 2022-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956573.98\n  High: \u20b958926.03\n  Low: \u20b952842.75\n  Total Volume: 284,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2022-02-08",
+      "end_date": "2022-03-23",
+      "rows": 30,
+      "avg_close": 56573.979817708336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2022-03-24 00:00:00+05:30 to 2022-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957685.08\n  High: \u20b960611.74\n  Low: \u20b954470.67\n  Total Volume: 328,400",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2022-03-24",
+      "end_date": "2022-05-09",
+      "rows": 30,
+      "avg_close": 57685.0796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2022-05-10 00:00:00+05:30 to 2022-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954010.65\n  High: \u20b955925.74\n  Low: \u20b951360.42\n  Total Volume: 202,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2022-05-10",
+      "end_date": "2022-06-20",
+      "rows": 30,
+      "avg_close": 54010.6515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2022-06-21 00:00:00+05:30 to 2022-08-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954274.31\n  High: \u20b958115.50\n  Low: \u20b951822.53\n  Total Volume: 331,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2022-06-21",
+      "end_date": "2022-08-01",
+      "rows": 30,
+      "avg_close": 54274.30755208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2022-08-02 00:00:00+05:30 to 2022-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959239.50\n  High: \u20b960571.08\n  Low: \u20b957972.62\n  Total Volume: 342,700",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2022-08-02",
+      "end_date": "2022-09-15",
+      "rows": 30,
+      "avg_close": 59239.502604166664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2022-09-16 00:00:00+05:30 to 2022-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958436.00\n  High: \u20b960746.59\n  Low: \u20b956409.96\n  Total Volume: 447,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2022-09-16",
+      "end_date": "2022-10-31",
+      "rows": 30,
+      "avg_close": 58436.003645833334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2022-11-01 00:00:00+05:30 to 2022-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961923.37\n  High: \u20b963284.19\n  Low: \u20b960613.70\n  Total Volume: 373,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2022-11-01",
+      "end_date": "2022-12-13",
+      "rows": 30,
+      "avg_close": 61923.37096354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2022-12-14 00:00:00+05:30 to 2023-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960839.88\n  High: \u20b962677.91\n  Low: \u20b959845.29\n  Total Volume: 235,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2022-12-14",
+      "end_date": "2023-01-24",
+      "rows": 30,
+      "avg_close": 60839.87838541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2023-01-25 00:00:00+05:30 to 2023-03-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960133.77\n  High: \u20b961319.51\n  Low: \u20b958909.35\n  Total Volume: 254,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2023-01-25",
+      "end_date": "2023-03-09",
+      "rows": 30,
+      "avg_close": 60133.768359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2023-03-10 00:00:00+05:30 to 2023-04-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958949.36\n  High: \u20b960431.00\n  Low: \u20b957527.10\n  Total Volume: 197,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2023-03-10",
+      "end_date": "2023-04-26",
+      "rows": 30,
+      "avg_close": 58949.35598958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2023-04-27 00:00:00+05:30 to 2023-06-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962019.69\n  High: \u20b963142.96\n  Low: \u20b960649.38\n  Total Volume: 214,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2023-04-27",
+      "end_date": "2023-06-08",
+      "rows": 30,
+      "avg_close": 62019.69036458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2023-06-09 00:00:00+05:30 to 2023-07-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964639.74\n  High: \u20b967571.90\n  Low: \u20b962625.63\n  Total Volume: 297,700",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2023-06-09",
+      "end_date": "2023-07-21",
+      "rows": 30,
+      "avg_close": 64639.74127604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2023-07-24 00:00:00+05:30 to 2023-09-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965615.62\n  High: \u20b966707.20\n  Low: \u20b964831.41\n  Total Volume: 410,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2023-07-24",
+      "end_date": "2023-09-04",
+      "rows": 30,
+      "avg_close": 65615.62369791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2023-09-05 00:00:00+05:30 to 2023-10-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966311.77\n  High: \u20b967838.63\n  Low: \u20b965226.04\n  Total Volume: 251,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2023-09-05",
+      "end_date": "2023-10-18",
+      "rows": 30,
+      "avg_close": 66311.76848958334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2023-10-19 00:00:00+05:30 to 2023-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965320.36\n  High: \u20b968865.12\n  Low: \u20b963148.15\n  Total Volume: 308,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2023-10-19",
+      "end_date": "2023-12-04",
+      "rows": 30,
+      "avg_close": 65320.35950520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2023-12-05 00:00:00+05:30 to 2024-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971212.83\n  High: \u20b973327.94\n  Low: \u20b969296.14\n  Total Volume: 368,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2023-12-05",
+      "end_date": "2024-01-17",
+      "rows": 30,
+      "avg_close": 71212.82786458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2024-01-18 00:00:00+05:30 to 2024-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972023.76\n  High: \u20b973745.35\n  Low: \u20b970370.55\n  Total Volume: 404,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2024-01-18",
+      "end_date": "2024-03-01",
+      "rows": 30,
+      "avg_close": 72023.75546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2024-03-04 00:00:00+05:30 to 2024-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973459.41\n  High: \u20b975038.15\n  Low: \u20b972012.05\n  Total Volume: 878,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2024-03-04",
+      "end_date": "2024-04-19",
+      "rows": 30,
+      "avg_close": 73459.41354166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2024-04-22 00:00:00+05:30 to 2024-06-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973993.51\n  High: \u20b976468.78\n  Low: \u20b972079.05\n  Total Volume: 352,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2024-04-22",
+      "end_date": "2024-06-04",
+      "rows": 30,
+      "avg_close": 73993.50885416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2024-06-05 00:00:00+05:30 to 2024-07-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978450.28\n  High: \u20b981343.46\n  Low: \u20b974382.24\n  Total Volume: 337,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2024-06-05",
+      "end_date": "2024-07-18",
+      "rows": 30,
+      "avg_close": 78450.28020833334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2024-07-19 00:00:00+05:30 to 2024-08-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980599.59\n  High: \u20b982365.77\n  Low: \u20b978593.07\n  Total Volume: 336,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2024-07-19",
+      "end_date": "2024-08-30",
+      "rows": 30,
+      "avg_close": 80599.5859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2024-09-02 00:00:00+05:30 to 2024-10-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982891.54\n  High: \u20b985836.12\n  Low: \u20b981050.00\n  Total Volume: 307,800",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2024-09-02",
+      "end_date": "2024-10-14",
+      "rows": 30,
+      "avg_close": 82891.54166666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2024-10-15 00:00:00+05:30 to 2024-11-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979618.32\n  High: \u20b981820.12\n  Low: \u20b977155.79\n  Total Volume: 272,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2024-10-15",
+      "end_date": "2024-11-27",
+      "rows": 30,
+      "avg_close": 79618.32239583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2024-11-28 00:00:00+05:30 to 2025-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979746.43\n  High: \u20b982133.12\n  Low: \u20b977620.21\n  Total Volume: 232,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2024-11-28",
+      "end_date": "2025-01-09",
+      "rows": 30,
+      "avg_close": 79746.43385416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-01-10 00:00:00+05:30 to 2025-02-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976671.25\n  High: \u20b978583.81\n  Low: \u20b975366.17\n  Total Volume: 335,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-01-10",
+      "end_date": "2025-02-20",
+      "rows": 30,
+      "avg_close": 76671.25182291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-02-21 00:00:00+05:30 to 2025-04-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975162.84\n  High: \u20b978017.19\n  Low: \u20b972989.93\n  Total Volume: 331,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-02-21",
+      "end_date": "2025-04-08",
+      "rows": 30,
+      "avg_close": 75162.84192708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-04-09 00:00:00+05:30 to 2025-05-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980071.94\n  High: \u20b982530.74\n  Low: \u20b973847.15\n  Total Volume: 344,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-04-09",
+      "end_date": "2025-05-26",
+      "rows": 30,
+      "avg_close": 80071.94427083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-05-27 00:00:00+05:30 to 2025-07-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982226.53\n  High: \u20b984058.90\n  Low: \u20b980737.51\n  Total Volume: 464,100",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-05-27",
+      "end_date": "2025-07-07",
+      "rows": 30,
+      "avg_close": 82226.52604166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-07-08 00:00:00+05:30 to 2025-08-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981610.73\n  High: \u20b983712.51\n  Low: \u20b979857.79\n  Total Volume: 371,700",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-07-08",
+      "end_date": "2025-08-19",
+      "rows": 30,
+      "avg_close": 81610.73046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-08-20 00:00:00+05:30 to 2025-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981281.47\n  High: \u20b983013.96\n  Low: \u20b979809.65\n  Total Volume: 340,400",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-08-20",
+      "end_date": "2025-10-01",
+      "rows": 30,
+      "avg_close": 81281.471875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-10-03 00:00:00+05:30 to 2025-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983529.62\n  High: \u20b984997.13\n  Low: \u20b981207.17\n  Total Volume: 408,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-10-03",
+      "end_date": "2025-11-17",
+      "rows": 30,
+      "avg_close": 83529.62421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-11-18 00:00:00+05:30 to 2025-12-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985104.54\n  High: \u20b985720.38\n  Low: \u20b984391.27\n  Total Volume: 359,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-11-18",
+      "end_date": "2025-12-30",
+      "rows": 30,
+      "avg_close": 85104.54036458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SENSEX\nPeriod: 2025-12-31 00:00:00+05:30 to 2026-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983414.79\n  High: \u20b985762.01\n  Low: \u20b981054.31\n  Total Volume: 388,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "SENSEX",
+      "start_date": "2025-12-31",
+      "end_date": "2026-02-01",
+      "rows": 22,
+      "avg_close": 83414.79119318182,
+      "data_type": "market_data"
+    }
+  }
+]

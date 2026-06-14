@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.39\n  High: \u20b9629.35\n  Low: \u20b9517.70\n  Total Volume: 14,949,275",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 554.3889587402343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9553.93\n  High: \u20b9596.39\n  Low: \u20b9523.68\n  Total Volume: 14,545,748",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 553.9340677897136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9613.92\n  High: \u20b9627.96\n  Low: \u20b9586.72\n  Total Volume: 13,281,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 613.9243896484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9649.97\n  High: \u20b9686.94\n  Low: \u20b9598.27\n  Total Volume: 14,206,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 649.969384765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9693.71\n  High: \u20b9715.86\n  Low: \u20b9661.45\n  Total Volume: 12,966,178",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 693.7075764973958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9702.74\n  High: \u20b9720.36\n  Low: \u20b9685.12\n  Total Volume: 10,119,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 702.7430826822916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9658.82\n  High: \u20b9709.65\n  Low: \u20b9597.33\n  Total Volume: 6,472,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 658.822694905599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9605.32\n  High: \u20b9625.94\n  Low: \u20b9576.79\n  Total Volume: 9,595,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 605.3212524414063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9638.30\n  High: \u20b9685.78\n  Low: \u20b9584.77\n  Total Volume: 11,466,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 638.3033365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9677.04\n  High: \u20b9702.50\n  Low: \u20b9661.58\n  Total Volume: 12,278,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 677.0428039550782,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9727.34\n  High: \u20b9804.33\n  Low: \u20b9689.53\n  Total Volume: 11,268,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 727.3400573730469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.45\n  High: \u20b9812.72\n  Low: \u20b9729.31\n  Total Volume: 8,554,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 757.4548583984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9754.52\n  High: \u20b9808.42\n  Low: \u20b9718.39\n  Total Volume: 7,971,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 754.5196716308594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9726.91\n  High: \u20b9768.64\n  Low: \u20b9697.58\n  Total Volume: 7,840,497",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 726.9094970703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9702.65\n  High: \u20b9795.97\n  Low: \u20b9660.47\n  Total Volume: 10,891,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 702.6530110677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9666.31\n  High: \u20b9707.03\n  Low: \u20b9626.19\n  Total Volume: 10,138,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 666.3140991210937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9698.74\n  High: \u20b9734.17\n  Low: \u20b9634.31\n  Total Volume: 10,864,534",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 698.7372538248698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.37\n  High: \u20b9742.20\n  Low: \u20b9608.79\n  Total Volume: 11,239,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 681.3699645996094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9616.59\n  High: \u20b9635.03\n  Low: \u20b9596.85\n  Total Volume: 8,667,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 616.5886352539062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9584.99\n  High: \u20b9632.93\n  Low: \u20b9542.88\n  Total Volume: 14,970,641",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 584.9941630045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9553.94\n  High: \u20b9584.82\n  Low: \u20b9529.23\n  Total Volume: 7,315,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 553.9397928873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9563.82\n  High: \u20b9581.06\n  Low: \u20b9538.96\n  Total Volume: 13,906,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 563.8227783203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.70\n  High: \u20b9559.81\n  Low: \u20b9490.18\n  Total Volume: 16,554,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 530.6957753499349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9516.44\n  High: \u20b9550.28\n  Low: \u20b9482.36\n  Total Volume: 43,299,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 516.4385294596354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9567.18\n  High: \u20b9600.52\n  Low: \u20b9508.18\n  Total Volume: 42,077,723",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 567.1756540934244,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.00\n  High: \u20b9597.02\n  Low: \u20b9535.54\n  Total Volume: 24,534,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 571.0029032389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9618.46\n  High: \u20b9675.11\n  Low: \u20b9572.56\n  Total Volume: 26,757,962",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 618.4616556803386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9664.36\n  High: \u20b9736.95\n  Low: \u20b9596.13\n  Total Volume: 25,358,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 664.3617818196615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9718.06\n  High: \u20b9770.13\n  Low: \u20b9687.96\n  Total Volume: 25,226,882",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 718.0644877115885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9659.38\n  High: \u20b9692.44\n  Low: \u20b9624.80\n  Total Volume: 21,043,659",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 659.3784912109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9786.09\n  High: \u20b9913.98\n  Low: \u20b9656.74\n  Total Volume: 32,825,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 786.0940755208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9910.00\n  High: \u20b9954.94\n  Low: \u20b9833.97\n  Total Volume: 49,441,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 909.996103922526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9850.25\n  High: \u20b9873.82\n  Low: \u20b9830.88\n  Total Volume: 19,576,367",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 850.2531168619792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9849.00\n  High: \u20b9921.76\n  Low: \u20b9785.53\n  Total Volume: 27,250,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 848.997119140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9675.01\n  High: \u20b9775.61\n  Low: \u20b9569.54\n  Total Volume: 25,368,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 675.0131042480468,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9622.51\n  High: \u20b9691.87\n  Low: \u20b9570.11\n  Total Volume: 32,543,537",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 622.5088033040364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.99\n  High: \u20b9670.55\n  Low: \u20b9587.55\n  Total Volume: 38,310,267",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 630.993320719401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.10\n  High: \u20b9711.09\n  Low: \u20b9646.59\n  Total Volume: 44,536,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 668.0953165690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9701.12\n  High: \u20b9723.04\n  Low: \u20b9663.20\n  Total Volume: 34,695,799",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 701.12421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9740.83\n  High: \u20b9803.58\n  Low: \u20b9704.60\n  Total Volume: 26,027,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 740.8279012044271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9856.99\n  High: \u20b9901.04\n  Low: \u20b9780.07\n  Total Volume: 45,175,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 856.9884867350261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9965.22\n  High: \u20b91082.27\n  Low: \u20b9899.64\n  Total Volume: 22,127,146",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 965.2208943684896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91075.95\n  High: \u20b91117.89\n  Low: \u20b91031.59\n  Total Volume: 21,952,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1075.9515584309895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91060.37\n  High: \u20b91154.00\n  Low: \u20b9996.17\n  Total Volume: 24,351,807",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1060.3694498697917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91179.18\n  High: \u20b91232.84\n  Low: \u20b91143.95\n  Total Volume: 21,889,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1179.180782063802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91152.99\n  High: \u20b91201.08\n  Low: \u20b91118.50\n  Total Volume: 17,171,513",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1152.985693359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91271.38\n  High: \u20b91316.26\n  Low: \u20b91186.19\n  Total Volume: 24,880,919",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1271.3794718424479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91266.89\n  High: \u20b91331.26\n  Low: \u20b91207.44\n  Total Volume: 14,160,852",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1266.8873901367188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91329.95\n  High: \u20b91448.92\n  Low: \u20b91207.10\n  Total Volume: 29,067,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1329.9538981119792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91351.35\n  High: \u20b91396.05\n  Low: \u20b91292.10\n  Total Volume: 20,697,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1351.3534627278646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91374.54\n  High: \u20b91423.38\n  Low: \u20b91286.28\n  Total Volume: 15,102,168",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1374.5358968098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91369.48\n  High: \u20b91458.83\n  Low: \u20b91309.39\n  Total Volume: 12,964,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1369.4793009440104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91351.51\n  High: \u20b91409.80\n  Low: \u20b91273.39\n  Total Volume: 16,127,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1351.5137573242187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91461.94\n  High: \u20b91623.91\n  Low: \u20b91317.27\n  Total Volume: 16,984,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1461.940519205729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91637.74\n  High: \u20b91709.17\n  Low: \u20b91514.46\n  Total Volume: 25,519,657",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1637.7402709960938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91647.71\n  High: \u20b91800.57\n  Low: \u20b91564.02\n  Total Volume: 13,492,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1647.7106363932292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91650.64\n  High: \u20b91722.14\n  Low: \u20b91600.83\n  Total Volume: 16,505,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1650.6376220703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91683.57\n  High: \u20b91759.88\n  Low: \u20b91614.41\n  Total Volume: 21,459,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1683.572196451823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91810.58\n  High: \u20b91919.28\n  Low: \u20b91689.62\n  Total Volume: 24,686,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1810.5808146158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91921.31\n  High: \u20b91971.37\n  Low: \u20b91824.81\n  Total Volume: 13,383,367",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1921.3053263346353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92078.53\n  High: \u20b92267.11\n  Low: \u20b91893.21\n  Total Volume: 35,624,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2078.532462565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92161.48\n  High: \u20b92231.10\n  Low: \u20b92052.00\n  Total Volume: 15,671,593",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 2161.4826822916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92173.56\n  High: \u20b92320.59\n  Low: \u20b92083.50\n  Total Volume: 19,975,104",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2173.5643798828123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92187.24\n  High: \u20b92304.14\n  Low: \u20b92040.00\n  Total Volume: 15,243,884",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2187.236649576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92023.84\n  High: \u20b92114.11\n  Low: \u20b91937.61\n  Total Volume: 16,709,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2023.842439778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92288.58\n  High: \u20b92443.18\n  Low: \u20b92118.28\n  Total Volume: 20,083,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2288.581331380208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92472.68\n  High: \u20b92662.94\n  Low: \u20b92354.85\n  Total Volume: 14,533,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2472.6760823567706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92909.60\n  High: \u20b93315.44\n  Low: \u20b92653.58\n  Total Volume: 15,634,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2909.597859700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93647.67\n  High: \u20b94311.97\n  Low: \u20b93182.57\n  Total Volume: 26,216,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3647.6673828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94312.55\n  High: \u20b94612.57\n  Low: \u20b93727.32\n  Total Volume: 24,801,836",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 4312.545393880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94134.04\n  High: \u20b94589.81\n  Low: \u20b93855.86\n  Total Volume: 21,808,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 4134.037508138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94040.14\n  High: \u20b94393.89\n  Low: \u20b93836.18\n  Total Volume: 14,805,729",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 4040.137247721354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94200.93\n  High: \u20b94671.50\n  Low: \u20b93884.11\n  Total Volume: 15,231,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 4200.934090169271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94278.50\n  High: \u20b94661.35\n  Low: \u20b93763.27\n  Total Volume: 25,400,499",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 4278.4989827473955,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93461.94\n  High: \u20b93918.22\n  Low: \u20b93055.24\n  Total Volume: 20,791,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 3461.942692057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92942.02\n  High: \u20b93180.51\n  Low: \u20b92713.99\n  Total Volume: 29,660,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2942.0218587239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92901.99\n  High: \u20b93101.03\n  Low: \u20b92715.85\n  Total Volume: 25,240,411",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2901.9867919921876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93260.45\n  High: \u20b93383.30\n  Low: \u20b93069.50\n  Total Volume: 19,526,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 3260.450016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93150.51\n  High: \u20b93323.10\n  Low: \u20b92993.60\n  Total Volume: 16,176,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 3150.5066731770835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93171.38\n  High: \u20b93325.90\n  Low: \u20b93031.80\n  Total Volume: 12,949,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 3171.376668294271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93142.55\n  High: \u20b93251.70\n  Low: \u20b93077.50\n  Total Volume: 7,573,607",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 3142.5499918619794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93192.13\n  High: \u20b93362.50\n  Low: \u20b93022.00\n  Total Volume: 14,107,247",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 3192.126668294271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SIEMENS_INDIA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93023.20\n  High: \u20b93140.00\n  Low: \u20b92848.60\n  Total Volume: 8,083,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SIEMENS_INDIA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 27,
+      "avg_close": 3023.1963161892363,
+      "data_type": "market_data"
+    }
+  }
+]

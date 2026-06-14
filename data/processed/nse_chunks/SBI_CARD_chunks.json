@@ -1,0 +1,590 @@
+[
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2020-03-16 00:00:00+05:30 to 2020-04-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9588.14\n  High: \u20b9720.08\n  Low: \u20b9497.18\n  Total Volume: 226,888,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2020-03-16",
+      "end_date": "2020-04-30",
+      "rows": 30,
+      "avg_close": 588.1392557779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2020-05-04 00:00:00+05:30 to 2020-06-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.10\n  High: \u20b9617.88\n  Low: \u20b9492.28\n  Total Volume: 78,650,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2020-05-04",
+      "end_date": "2020-06-15",
+      "rows": 30,
+      "avg_close": 554.0968190511068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2020-06-16 00:00:00+05:30 to 2020-07-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9674.44\n  High: \u20b9767.02\n  Low: \u20b9571.99\n  Total Volume: 86,529,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2020-06-16",
+      "end_date": "2020-07-27",
+      "rows": 30,
+      "avg_close": 674.4388977050781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2020-07-28 00:00:00+05:30 to 2020-09-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9781.34\n  High: \u20b9828.02\n  Low: \u20b9717.43\n  Total Volume: 54,503,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2020-07-28",
+      "end_date": "2020-09-07",
+      "rows": 30,
+      "avg_close": 781.3412719726563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2020-09-08 00:00:00+05:30 to 2020-10-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9835.89\n  High: \u20b9888.53\n  Low: \u20b9798.66\n  Total Volume: 48,486,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2020-09-08",
+      "end_date": "2020-10-20",
+      "rows": 30,
+      "avg_close": 835.8897338867188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2020-10-21 00:00:00+05:30 to 2020-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9801.89\n  High: \u20b9883.69\n  Low: \u20b9764.01\n  Total Volume: 54,985,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2020-10-21",
+      "end_date": "2020-12-02",
+      "rows": 30,
+      "avg_close": 801.8929870605468,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2020-12-03 00:00:00+05:30 to 2021-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9860.52\n  High: \u20b9964.83\n  Low: \u20b9803.15\n  Total Volume: 50,553,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2020-12-03",
+      "end_date": "2021-01-14",
+      "rows": 30,
+      "avg_close": 860.5244669596354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2021-01-15 00:00:00+05:30 to 2021-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9997.29\n  High: \u20b91095.85\n  Low: \u20b9943.06\n  Total Volume: 45,833,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2021-01-15",
+      "end_date": "2021-02-26",
+      "rows": 30,
+      "avg_close": 997.2895874023437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2021-03-01 00:00:00+05:30 to 2021-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9976.14\n  High: \u20b91093.78\n  Low: \u20b9878.90\n  Total Volume: 75,707,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2021-03-01",
+      "end_date": "2021-04-15",
+      "rows": 30,
+      "avg_close": 976.1357849121093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2021-04-16 00:00:00+05:30 to 2021-05-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9978.21\n  High: \u20b91076.46\n  Low: \u20b9907.43\n  Total Volume: 85,248,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2021-04-16",
+      "end_date": "2021-05-31",
+      "rows": 30,
+      "avg_close": 978.2069213867187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2021-06-01 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91004.50\n  High: \u20b91090.87\n  Low: \u20b9921.59\n  Total Volume: 115,303,823",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2021-06-01",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 1004.4982259114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9999.43\n  High: \u20b91051.39\n  Low: \u20b9930.63\n  Total Volume: 50,253,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 999.4281392415364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91064.29\n  High: \u20b91125.76\n  Low: \u20b9998.09\n  Total Volume: 95,475,427",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 1064.286181640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91080.10\n  High: \u20b91125.96\n  Low: \u20b9993.55\n  Total Volume: 41,998,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 1080.0984415690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9924.88\n  High: \u20b91004.31\n  Low: \u20b9857.24\n  Total Volume: 68,793,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 924.8758219401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9859.42\n  High: \u20b9923.27\n  Low: \u20b9804.33\n  Total Volume: 36,793,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 859.4156901041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9804.08\n  High: \u20b9862.67\n  Low: \u20b9721.08\n  Total Volume: 37,848,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 804.0810139973959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9792.56\n  High: \u20b9867.33\n  Low: \u20b9708.49\n  Total Volume: 109,279,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 792.5557210286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9742.13\n  High: \u20b9777.00\n  Low: \u20b9668.30\n  Total Volume: 37,813,894",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 742.1254069010416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9866.98\n  High: \u20b9934.84\n  Low: \u20b9760.51\n  Total Volume: 46,906,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 866.9802714029948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9928.19\n  High: \u20b9990.72\n  Low: \u20b9866.88\n  Total Volume: 47,717,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 928.1925659179688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9851.60\n  High: \u20b9904.30\n  Low: \u20b9798.38\n  Total Volume: 44,525,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 851.6033732096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9798.45\n  High: \u20b9829.91\n  Low: \u20b9778.93\n  Total Volume: 36,089,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 798.452402750651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9758.89\n  High: \u20b9791.20\n  Low: \u20b9692.31\n  Total Volume: 37,632,966",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-03",
+      "rows": 30,
+      "avg_close": 758.8915181477864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2023-02-06 00:00:00+05:30 to 2023-03-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.06\n  High: \u20b9759.37\n  Low: \u20b9703.44\n  Total Volume: 22,283,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2023-02-06",
+      "end_date": "2023-03-20",
+      "rows": 30,
+      "avg_close": 739.0582885742188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2023-03-21 00:00:00+05:30 to 2023-05-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9749.87\n  High: \u20b9809.54\n  Low: \u20b9703.94\n  Total Volume: 28,471,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2023-03-21",
+      "end_date": "2023-05-08",
+      "rows": 30,
+      "avg_close": 749.8687520345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2023-05-09 00:00:00+05:30 to 2023-06-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9892.34\n  High: \u20b9921.60\n  Low: \u20b9815.30\n  Total Volume: 37,725,005",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2023-05-09",
+      "end_date": "2023-06-19",
+      "rows": 30,
+      "avg_close": 892.343017578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2023-06-20 00:00:00+05:30 to 2023-08-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9848.38\n  High: \u20b9887.92\n  Low: \u20b9828.81\n  Total Volume: 38,996,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2023-06-20",
+      "end_date": "2023-08-01",
+      "rows": 30,
+      "avg_close": 848.3824320475261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2023-08-02 00:00:00+05:30 to 2023-09-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9840.05\n  High: \u20b9875.50\n  Low: \u20b9811.18\n  Total Volume: 32,153,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2023-08-02",
+      "end_date": "2023-09-13",
+      "rows": 30,
+      "avg_close": 840.0509399414062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2023-09-14 00:00:00+05:30 to 2023-10-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9788.81\n  High: \u20b9833.48\n  Low: \u20b9745.41\n  Total Volume: 42,448,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2023-09-14",
+      "end_date": "2023-10-30",
+      "rows": 30,
+      "avg_close": 788.8118855794271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2023-10-31 00:00:00+05:30 to 2023-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9743.11\n  High: \u20b9767.47\n  Low: \u20b9726.89\n  Total Volume: 61,720,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2023-10-31",
+      "end_date": "2023-12-13",
+      "rows": 30,
+      "avg_close": 743.1128153483073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2023-12-14 00:00:00+05:30 to 2024-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.24\n  High: \u20b9776.06\n  Low: \u20b9710.84\n  Total Volume: 57,096,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2023-12-14",
+      "end_date": "2024-01-29",
+      "rows": 30,
+      "avg_close": 757.2376200358073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2024-01-30 00:00:00+05:30 to 2024-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9714.48\n  High: \u20b9735.88\n  Low: \u20b9695.94\n  Total Volume: 50,839,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2024-01-30",
+      "end_date": "2024-03-12",
+      "rows": 30,
+      "avg_close": 714.4807352701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2024-03-13 00:00:00+05:30 to 2024-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9713.50\n  High: \u20b9756.14\n  Low: \u20b9680.52\n  Total Volume: 61,815,103",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2024-03-13",
+      "end_date": "2024-04-29",
+      "rows": 30,
+      "avg_close": 713.4988972981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2024-04-30 00:00:00+05:30 to 2024-06-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9708.42\n  High: \u20b9727.23\n  Low: \u20b9675.38\n  Total Volume: 33,704,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2024-04-30",
+      "end_date": "2024-06-12",
+      "rows": 30,
+      "avg_close": 708.4184102376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2024-06-13 00:00:00+05:30 to 2024-07-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9727.01\n  High: \u20b9743.08\n  Low: \u20b9709.03\n  Total Volume: 40,966,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2024-06-13",
+      "end_date": "2024-07-26",
+      "rows": 30,
+      "avg_close": 727.0078735351562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2024-07-29 00:00:00+05:30 to 2024-09-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9722.60\n  High: \u20b9799.96\n  Low: \u20b9687.60\n  Total Volume: 69,115,242",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2024-07-29",
+      "end_date": "2024-09-09",
+      "rows": 30,
+      "avg_close": 722.6043660481771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2024-09-10 00:00:00+05:30 to 2024-10-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9761.00\n  High: \u20b9802.80\n  Low: \u20b9701.85\n  Total Volume: 48,915,429",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2024-09-10",
+      "end_date": "2024-10-22",
+      "rows": 30,
+      "avg_close": 760.9996480305989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2024-10-23 00:00:00+05:30 to 2024-12-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9692.03\n  High: \u20b9722.24\n  Low: \u20b9665.56\n  Total Volume: 37,880,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2024-10-23",
+      "end_date": "2024-12-05",
+      "rows": 30,
+      "avg_close": 692.025732421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2024-12-06 00:00:00+05:30 to 2025-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9711.35\n  High: \u20b9750.51\n  Low: \u20b9661.87\n  Total Volume: 31,157,682",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2024-12-06",
+      "end_date": "2025-01-17",
+      "rows": 30,
+      "avg_close": 711.351318359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2025-01-20 00:00:00+05:30 to 2025-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9808.35\n  High: \u20b9862.77\n  Low: \u20b9751.45\n  Total Volume: 70,389,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2025-01-20",
+      "end_date": "2025-02-28",
+      "rows": 30,
+      "avg_close": 808.3474365234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2025-03-03 00:00:00+05:30 to 2025-04-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9852.00\n  High: \u20b9906.35\n  Low: \u20b9812.05\n  Total Volume: 34,154,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2025-03-03",
+      "end_date": "2025-04-17",
+      "rows": 30,
+      "avg_close": 852.0049947102865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2025-04-21 00:00:00+05:30 to 2025-06-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9900.05\n  High: \u20b9926.55\n  Low: \u20b9863.90\n  Total Volume: 36,552,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2025-04-21",
+      "end_date": "2025-06-02",
+      "rows": 30,
+      "avg_close": 900.0533365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2025-06-03 00:00:00+05:30 to 2025-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9956.06\n  High: \u20b91017.00\n  Low: \u20b9903.50\n  Total Volume: 49,616,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2025-06-03",
+      "end_date": "2025-07-14",
+      "rows": 30,
+      "avg_close": 956.0616617838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2025-07-15 00:00:00+05:30 to 2025-08-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9834.37\n  High: \u20b9908.80\n  Low: \u20b9786.90\n  Total Volume: 25,526,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2025-07-15",
+      "end_date": "2025-08-26",
+      "rows": 30,
+      "avg_close": 834.3699971516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2025-08-28 00:00:00+05:30 to 2025-10-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9859.20\n  High: \u20b9923.10\n  Low: \u20b9791.45\n  Total Volume: 32,946,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2025-08-28",
+      "end_date": "2025-10-09",
+      "rows": 30,
+      "avg_close": 859.2016642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2025-10-10 00:00:00+05:30 to 2025-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9895.90\n  High: \u20b9937.95\n  Low: \u20b9863.45\n  Total Volume: 35,390,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2025-10-10",
+      "end_date": "2025-11-24",
+      "rows": 30,
+      "avg_close": 895.8950012207031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2025-11-25 00:00:00+05:30 to 2026-01-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9867.89\n  High: \u20b9901.55\n  Low: \u20b9834.40\n  Total Volume: 33,410,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2025-11-25",
+      "end_date": "2026-01-06",
+      "rows": 30,
+      "avg_close": 867.8900044759115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_CARD\nPeriod: 2026-01-07 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9819.82\n  High: \u20b9885.60\n  Low: \u20b9753.55\n  Total Volume: 22,330,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_CARD",
+      "start_date": "2026-01-07",
+      "end_date": "2026-01-30",
+      "rows": 17,
+      "avg_close": 819.8205853630515,
+      "data_type": "market_data"
+    }
+  }
+]

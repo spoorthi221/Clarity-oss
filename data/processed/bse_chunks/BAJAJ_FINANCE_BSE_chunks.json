@@ -1,0 +1,1010 @@
+[
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-01-05 00:00:00-05:00 to 2016-02-17 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91798.73\n  High: \u20b91914.83\n  Low: \u20b91738.12\n  Total Volume: 607,458",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-17",
+      "rows": 30,
+      "avg_close": 1798.7301839192708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-02-18 00:00:00-05:00 to 2016-03-31 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91797.92\n  High: \u20b91898.16\n  Low: \u20b91687.35\n  Total Volume: 616,514",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-02-18",
+      "end_date": "2016-03-31",
+      "rows": 30,
+      "avg_close": 1797.9233561197916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-04-01 00:00:00-04:00 to 2016-05-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91952.94\n  High: \u20b92023.46\n  Low: \u20b91861.95\n  Total Volume: 533,734",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-04-01",
+      "end_date": "2016-05-12",
+      "rows": 30,
+      "avg_close": 1952.9408894856772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-05-13 00:00:00-04:00 to 2016-06-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92009.55\n  High: \u20b92100.45\n  Low: \u20b91869.55\n  Total Volume: 661,121",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-05-13",
+      "end_date": "2016-06-24",
+      "rows": 30,
+      "avg_close": 2009.5487915039062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-06-27 00:00:00-04:00 to 2016-08-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92115.80\n  High: \u20b92256.81\n  Low: \u20b92043.57\n  Total Volume: 762,239",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-06-27",
+      "end_date": "2016-08-08",
+      "rows": 30,
+      "avg_close": 2115.7992919921876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-08-09 00:00:00-04:00 to 2016-09-20 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92303.47\n  High: \u20b92427.70\n  Low: \u20b92234.58\n  Total Volume: 559,789",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-20",
+      "rows": 30,
+      "avg_close": 2303.47109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-09-21 00:00:00-04:00 to 2016-11-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92234.41\n  High: \u20b92298.91\n  Low: \u20b92163.57\n  Total Volume: 849,502",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-09-21",
+      "end_date": "2016-11-01",
+      "rows": 30,
+      "avg_close": 2234.410546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-11-02 00:00:00-04:00 to 2016-12-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92110.55\n  High: \u20b92251.07\n  Low: \u20b91985.49\n  Total Volume: 562,812",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-11-02",
+      "end_date": "2016-12-14",
+      "rows": 30,
+      "avg_close": 2110.551973470052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2016-12-15 00:00:00-05:00 to 2017-01-30 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92119.95\n  High: \u20b92241.49\n  Low: \u20b92016.08\n  Total Volume: 419,268",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2016-12-15",
+      "end_date": "2017-01-30",
+      "rows": 30,
+      "avg_close": 2119.9455322265626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2017-01-31 00:00:00-05:00 to 2017-03-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92213.05\n  High: \u20b92261.32\n  Low: \u20b92166.67\n  Total Volume: 580,932",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2017-01-31",
+      "end_date": "2017-03-14",
+      "rows": 30,
+      "avg_close": 2213.049625651042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2017-03-15 00:00:00-04:00 to 2017-04-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92233.21\n  High: \u20b92306.84\n  Low: \u20b92168.59\n  Total Volume: 702,268",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2017-03-15",
+      "end_date": "2017-04-26",
+      "rows": 30,
+      "avg_close": 2233.2086588541665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2017-04-27 00:00:00-04:00 to 2017-06-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92275.62\n  High: \u20b92382.18\n  Low: \u20b92177.12\n  Total Volume: 835,373",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2017-04-27",
+      "end_date": "2017-06-08",
+      "rows": 30,
+      "avg_close": 2275.615201822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2017-06-09 00:00:00-04:00 to 2017-07-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92219.74\n  High: \u20b92263.83\n  Low: \u20b92170.22\n  Total Volume: 816,688",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2017-06-09",
+      "end_date": "2017-07-21",
+      "rows": 30,
+      "avg_close": 2219.7428059895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2017-07-24 00:00:00-04:00 to 2017-09-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92254.15\n  High: \u20b92339.08\n  Low: \u20b92189.69\n  Total Volume: 664,102",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2017-07-24",
+      "end_date": "2017-09-01",
+      "rows": 30,
+      "avg_close": 2254.1514241536456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2017-09-05 00:00:00-04:00 to 2017-10-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92454.25\n  High: \u20b92582.03\n  Low: \u20b92335.23\n  Total Volume: 558,976",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2017-09-05",
+      "end_date": "2017-10-16",
+      "rows": 30,
+      "avg_close": 2454.253971354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2017-10-17 00:00:00-04:00 to 2017-11-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92597.17\n  High: \u20b92654.48\n  Low: \u20b92535.11\n  Total Volume: 303,291",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2017-10-17",
+      "end_date": "2017-11-28",
+      "rows": 30,
+      "avg_close": 2597.172224934896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2017-11-29 00:00:00-05:00 to 2018-01-11 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92601.89\n  High: \u20b92695.11\n  Low: \u20b92492.43\n  Total Volume: 2,413,408",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2017-11-29",
+      "end_date": "2018-01-11",
+      "rows": 30,
+      "avg_close": 2601.8912434895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-01-12 00:00:00-05:00 to 2018-02-26 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92551.49\n  High: \u20b92732.46\n  Low: \u20b92381.03\n  Total Volume: 489,998",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-01-12",
+      "end_date": "2018-02-26",
+      "rows": 30,
+      "avg_close": 2551.4882568359376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-02-27 00:00:00-05:00 to 2018-04-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92305.78\n  High: \u20b92431.40\n  Low: \u20b92203.04\n  Total Volume: 585,684",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-02-27",
+      "end_date": "2018-04-10",
+      "rows": 30,
+      "avg_close": 2305.775252278646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-04-11 00:00:00-04:00 to 2018-05-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92289.38\n  High: \u20b92381.76\n  Low: \u20b92179.80\n  Total Volume: 667,167",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-04-11",
+      "end_date": "2018-05-22",
+      "rows": 30,
+      "avg_close": 2289.3834716796873,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-05-23 00:00:00-04:00 to 2018-07-05 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92276.47\n  High: \u20b92430.98\n  Low: \u20b92178.43\n  Total Volume: 1,234,184",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-05-23",
+      "end_date": "2018-07-05",
+      "rows": 30,
+      "avg_close": 2276.467838541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-07-06 00:00:00-04:00 to 2018-08-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92302.60\n  High: \u20b92582.05\n  Low: \u20b92144.03\n  Total Volume: 2,503,821",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-07-06",
+      "end_date": "2018-08-16",
+      "rows": 30,
+      "avg_close": 2302.596964518229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-08-17 00:00:00-04:00 to 2018-09-28 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92266.76\n  High: \u20b92393.49\n  Low: \u20b92178.13\n  Total Volume: 832,877",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-08-17",
+      "end_date": "2018-09-28",
+      "rows": 30,
+      "avg_close": 2266.764111328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-10-01 00:00:00-04:00 to 2018-11-09 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92130.06\n  High: \u20b92237.31\n  Low: \u20b92026.20\n  Total Volume: 1,041,114",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-10-01",
+      "end_date": "2018-11-09",
+      "rows": 30,
+      "avg_close": 2130.05654296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-11-12 00:00:00-05:00 to 2018-12-26 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92234.76\n  High: \u20b92360.91\n  Low: \u20b92123.45\n  Total Volume: 916,732",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-11-12",
+      "end_date": "2018-12-26",
+      "rows": 30,
+      "avg_close": 2234.7594970703126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2018-12-27 00:00:00-05:00 to 2019-02-08 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92199.82\n  High: \u20b92337.42\n  Low: \u20b92045.48\n  Total Volume: 1,133,450",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2018-12-27",
+      "end_date": "2019-02-08",
+      "rows": 30,
+      "avg_close": 2199.816202799479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2019-02-11 00:00:00-05:00 to 2019-03-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92376.36\n  High: \u20b92473.96\n  Low: \u20b92274.14\n  Total Volume: 826,193",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2019-02-11",
+      "end_date": "2019-03-25",
+      "rows": 30,
+      "avg_close": 2376.3607584635415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2019-03-26 00:00:00-04:00 to 2019-05-07 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92443.63\n  High: \u20b92519.59\n  Low: \u20b92332.02\n  Total Volume: 1,396,208",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2019-03-26",
+      "end_date": "2019-05-07",
+      "rows": 30,
+      "avg_close": 2443.6347412109376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2019-05-08 00:00:00-04:00 to 2019-06-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92426.10\n  High: \u20b92518.98\n  Low: \u20b92309.79\n  Total Volume: 1,219,116",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2019-05-08",
+      "end_date": "2019-06-19",
+      "rows": 30,
+      "avg_close": 2426.09970703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2019-06-20 00:00:00-04:00 to 2019-08-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92245.77\n  High: \u20b92382.61\n  Low: \u20b92059.19\n  Total Volume: 644,683",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2019-06-20",
+      "end_date": "2019-08-01",
+      "rows": 30,
+      "avg_close": 2245.7749837239585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2019-08-02 00:00:00-04:00 to 2019-09-13 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92295.74\n  High: \u20b92434.03\n  Low: \u20b92176.48\n  Total Volume: 622,218",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2019-08-02",
+      "end_date": "2019-09-13",
+      "rows": 30,
+      "avg_close": 2295.7443033854165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2019-09-16 00:00:00-04:00 to 2019-10-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92476.15\n  High: \u20b92652.08\n  Low: \u20b92291.80\n  Total Volume: 666,587",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2019-09-16",
+      "end_date": "2019-10-25",
+      "rows": 30,
+      "avg_close": 2476.149308268229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2019-10-28 00:00:00-04:00 to 2019-12-09 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92686.34\n  High: \u20b92733.17\n  Low: \u20b92622.45\n  Total Volume: 514,635",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2019-10-28",
+      "end_date": "2019-12-09",
+      "rows": 30,
+      "avg_close": 2686.3375162760417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2019-12-10 00:00:00-05:00 to 2020-01-23 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92642.00\n  High: \u20b92736.06\n  Low: \u20b92541.48\n  Total Volume: 350,680",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2019-12-10",
+      "end_date": "2020-01-23",
+      "rows": 30,
+      "avg_close": 2641.996761067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2020-01-24 00:00:00-05:00 to 2020-03-06 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92547.84\n  High: \u20b92752.92\n  Low: \u20b92341.34\n  Total Volume: 560,845",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2020-01-24",
+      "end_date": "2020-03-06",
+      "rows": 30,
+      "avg_close": 2547.8432454427084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2020-03-09 00:00:00-04:00 to 2020-04-20 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91962.23\n  High: \u20b92391.09\n  Low: \u20b91690.67\n  Total Volume: 887,367",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2020-03-09",
+      "end_date": "2020-04-20",
+      "rows": 30,
+      "avg_close": 1962.227205403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2020-04-21 00:00:00-04:00 to 2020-06-02 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92228.76\n  High: \u20b92444.56\n  Low: \u20b92031.55\n  Total Volume: 736,490",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2020-04-21",
+      "end_date": "2020-06-02",
+      "rows": 30,
+      "avg_close": 2228.758821614583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2020-06-03 00:00:00-04:00 to 2020-07-15 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92460.16\n  High: \u20b92571.39\n  Low: \u20b92339.55\n  Total Volume: 832,186",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2020-06-03",
+      "end_date": "2020-07-15",
+      "rows": 30,
+      "avg_close": 2460.164933268229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2020-07-16 00:00:00-04:00 to 2020-08-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92642.30\n  High: \u20b92730.57\n  Low: \u20b92550.58\n  Total Volume: 823,269",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2020-07-16",
+      "end_date": "2020-08-26",
+      "rows": 30,
+      "avg_close": 2642.296565755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2020-08-27 00:00:00-04:00 to 2020-10-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b92591.71\n  High: \u20b92690.79\n  Low: \u20b92517.79\n  Total Volume: 1,183,145",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2020-08-27",
+      "end_date": "2020-10-08",
+      "rows": 30,
+      "avg_close": 2591.708992513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2020-10-09 00:00:00-04:00 to 2020-11-19 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92616.84\n  High: \u20b92695.86\n  Low: \u20b92486.31\n  Total Volume: 873,035",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2020-10-09",
+      "end_date": "2020-11-19",
+      "rows": 30,
+      "avg_close": 2616.843123372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2020-11-20 00:00:00-05:00 to 2021-01-05 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b92879.72\n  High: \u20b93079.37\n  Low: \u20b92667.31\n  Total Volume: 803,205",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2020-11-20",
+      "end_date": "2021-01-05",
+      "rows": 30,
+      "avg_close": 2879.718302408854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-01-06 00:00:00-05:00 to 2021-02-18 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b93451.09\n  High: \u20b93705.73\n  Low: \u20b93005.92\n  Total Volume: 1,202,633",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-01-06",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 3451.091357421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-02-19 00:00:00-05:00 to 2021-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93292.56\n  High: \u20b93498.33\n  Low: \u20b93061.97\n  Total Volume: 1,572,299",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-01",
+      "rows": 30,
+      "avg_close": 3292.5637939453127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-04-05 00:00:00-04:00 to 2021-05-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93265.15\n  High: \u20b93448.40\n  Low: \u20b93076.87\n  Total Volume: 1,021,505",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-04-05",
+      "end_date": "2021-05-14",
+      "rows": 30,
+      "avg_close": 3265.1503662109376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-05-17 00:00:00-04:00 to 2021-06-28 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93646.57\n  High: \u20b93755.27\n  Low: \u20b93380.16\n  Total Volume: 761,995",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-05-17",
+      "end_date": "2021-06-28",
+      "rows": 30,
+      "avg_close": 3646.5703938802085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-06-29 00:00:00-04:00 to 2021-08-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93536.94\n  High: \u20b93687.61\n  Low: \u20b93403.96\n  Total Volume: 555,323",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-06-29",
+      "end_date": "2021-08-10",
+      "rows": 30,
+      "avg_close": 3536.9350748697916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-08-11 00:00:00-04:00 to 2021-09-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93390.74\n  High: \u20b93467.87\n  Low: \u20b93317.52\n  Total Volume: 588,999",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-08-11",
+      "end_date": "2021-09-22",
+      "rows": 30,
+      "avg_close": 3390.737825520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-09-23 00:00:00-04:00 to 2021-11-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93471.01\n  High: \u20b93598.77\n  Low: \u20b93344.44\n  Total Volume: 633,547",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-09-23",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 3471.013533528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-11-04 00:00:00-04:00 to 2021-12-16 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b93132.43\n  High: \u20b93432.64\n  Low: \u20b92933.87\n  Total Volume: 453,930",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-16",
+      "rows": 30,
+      "avg_close": 3132.4268147786456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2021-12-17 00:00:00-05:00 to 2022-01-31 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b93019.28\n  High: \u20b93215.75\n  Low: \u20b92804.46\n  Total Volume: 482,340",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2021-12-17",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 3019.2810791015627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2022-02-01 00:00:00-05:00 to 2022-03-15 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93152.33\n  High: \u20b93288.44\n  Low: \u20b92922.97\n  Total Volume: 398,155",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 3152.333260091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2022-03-16 00:00:00-04:00 to 2022-04-27 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93353.02\n  High: \u20b93533.46\n  Low: \u20b93230.54\n  Total Volume: 343,444",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-27",
+      "rows": 30,
+      "avg_close": 3353.017439778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2022-04-28 00:00:00-04:00 to 2022-06-09 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93357.95\n  High: \u20b93507.18\n  Low: \u20b93162.88\n  Total Volume: 491,397",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2022-04-28",
+      "end_date": "2022-06-09",
+      "rows": 30,
+      "avg_close": 3357.9537841796873,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2022-06-10 00:00:00-04:00 to 2022-07-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93535.77\n  High: \u20b93808.39\n  Low: \u20b93283.64\n  Total Volume: 887,310",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2022-06-10",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 3535.7725423177085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2022-07-26 00:00:00-04:00 to 2022-09-06 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93772.11\n  High: \u20b93840.96\n  Low: \u20b93623.20\n  Total Volume: 833,147",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-06",
+      "rows": 30,
+      "avg_close": 3772.109969075521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2022-09-07 00:00:00-04:00 to 2022-10-18 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93440.27\n  High: \u20b93632.87\n  Low: \u20b93262.96\n  Total Volume: 766,485",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2022-09-07",
+      "end_date": "2022-10-18",
+      "rows": 30,
+      "avg_close": 3440.2748209635415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2022-10-19 00:00:00-04:00 to 2022-11-30 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b93468.51\n  High: \u20b93541.35\n  Low: \u20b93386.34\n  Total Volume: 360,348",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2022-10-19",
+      "end_date": "2022-11-30",
+      "rows": 30,
+      "avg_close": 3468.5114990234374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2022-12-01 00:00:00-05:00 to 2023-01-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b93389.44\n  High: \u20b93479.87\n  Low: \u20b93319.93\n  Total Volume: 176,596",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2022-12-01",
+      "end_date": "2023-01-13",
+      "rows": 30,
+      "avg_close": 3389.4362223307294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-01-17 00:00:00-05:00 to 2023-02-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b93553.09\n  High: \u20b93695.99\n  Low: \u20b93353.67\n  Total Volume: 338,210",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-01-17",
+      "end_date": "2023-02-28",
+      "rows": 30,
+      "avg_close": 3553.088590494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-03-01 00:00:00-05:00 to 2023-04-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b93631.69\n  High: \u20b94022.49\n  Low: \u20b93487.62\n  Total Volume: 208,138",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-03-01",
+      "end_date": "2023-04-12",
+      "rows": 30,
+      "avg_close": 3631.6867838541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-04-13 00:00:00-04:00 to 2023-05-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b94158.05\n  High: \u20b94286.28\n  Low: \u20b93951.57\n  Total Volume: 432,329",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-04-13",
+      "end_date": "2023-05-24",
+      "rows": 30,
+      "avg_close": 4158.053198242187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-05-25 00:00:00-04:00 to 2023-07-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b94442.50\n  High: \u20b94756.94\n  Low: \u20b94283.33\n  Total Volume: 449,281",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-05-25",
+      "end_date": "2023-07-10",
+      "rows": 30,
+      "avg_close": 4442.502067057291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-07-11 00:00:00-04:00 to 2023-08-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b94618.94\n  High: \u20b94770.63\n  Low: \u20b94446.13\n  Total Volume: 398,516",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-07-11",
+      "end_date": "2023-08-21",
+      "rows": 30,
+      "avg_close": 4618.942529296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-08-22 00:00:00-04:00 to 2023-10-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b94702.84\n  High: \u20b95017.41\n  Low: \u20b94438.87\n  Total Volume: 674,374",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-08-22",
+      "end_date": "2023-10-03",
+      "rows": 30,
+      "avg_close": 4702.840901692708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-10-04 00:00:00-04:00 to 2023-11-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b95089.57\n  High: \u20b95309.02\n  Low: \u20b94751.09\n  Total Volume: 545,920",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-10-04",
+      "end_date": "2023-11-14",
+      "rows": 30,
+      "avg_close": 5089.569547526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-11-15 00:00:00-05:00 to 2023-12-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b95917.11\n  High: \u20b96498.79\n  Low: \u20b95356.18\n  Total Volume: 295,408",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-11-15",
+      "end_date": "2023-12-28",
+      "rows": 30,
+      "avg_close": 5917.114095052083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2023-12-29 00:00:00-05:00 to 2024-02-12 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b97093.79\n  High: \u20b97568.36\n  Low: \u20b96445.10\n  Total Volume: 559,973",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2023-12-29",
+      "end_date": "2024-02-12",
+      "rows": 30,
+      "avg_close": 7093.793717447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2024-02-13 00:00:00-05:00 to 2024-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b98214.08\n  High: \u20b98872.14\n  Low: \u20b97652.67\n  Total Volume: 510,922",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2024-02-13",
+      "end_date": "2024-04-01",
+      "rows": 30,
+      "avg_close": 8214.079020182291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2024-04-02 00:00:00-04:00 to 2024-05-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b98651.69\n  High: \u20b98973.95\n  Low: \u20b98395.42\n  Total Volume: 372,808",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2024-04-02",
+      "end_date": "2024-05-16",
+      "rows": 30,
+      "avg_close": 8651.692936197916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2024-05-17 00:00:00-04:00 to 2024-07-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b99144.97\n  High: \u20b99712.44\n  Low: \u20b98492.93\n  Total Volume: 241,370",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2024-05-17",
+      "end_date": "2024-07-03",
+      "rows": 30,
+      "avg_close": 9144.96953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2024-07-05 00:00:00-04:00 to 2024-08-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b99340.27\n  High: \u20b99642.76\n  Low: \u20b99033.05\n  Total Volume: 393,385",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2024-07-05",
+      "end_date": "2024-08-19",
+      "rows": 30,
+      "avg_close": 9340.268424479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2024-08-20 00:00:00-04:00 to 2024-10-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b911048.08\n  High: \u20b912368.59\n  Low: \u20b99537.15\n  Total Volume: 360,613",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2024-08-20",
+      "end_date": "2024-10-01",
+      "rows": 30,
+      "avg_close": 11048.078776041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2024-10-03 00:00:00-04:00 to 2024-11-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b910321.68\n  High: \u20b911602.54\n  Low: \u20b99222.05\n  Total Volume: 585,329",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2024-10-03",
+      "end_date": "2024-11-13",
+      "rows": 30,
+      "avg_close": 10321.68447265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2024-11-14 00:00:00-05:00 to 2024-12-31 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b98850.76\n  High: \u20b99310.02\n  Low: \u20b98548.02\n  Total Volume: 498,187",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2024-11-14",
+      "end_date": "2024-12-31",
+      "rows": 30,
+      "avg_close": 8850.759765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-01-02 00:00:00-05:00 to 2025-02-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b98482.86\n  High: \u20b98847.80\n  Low: \u20b98172.79\n  Total Volume: 461,488",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-14",
+      "rows": 30,
+      "avg_close": 8482.862825520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-02-18 00:00:00-05:00 to 2025-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b97721.66\n  High: \u20b98414.95\n  Low: \u20b97155.14\n  Total Volume: 406,435",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-02-18",
+      "end_date": "2025-04-01",
+      "rows": 30,
+      "avg_close": 7721.662434895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-04-02 00:00:00-04:00 to 2025-05-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b97792.21\n  High: \u20b98626.96\n  Low: \u20b97128.08\n  Total Volume: 352,270",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-04-02",
+      "end_date": "2025-05-19",
+      "rows": 30,
+      "avg_close": 7792.212369791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-05-20 00:00:00-04:00 to 2025-07-02 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b98409.92\n  High: \u20b98739.70\n  Low: \u20b98254.18\n  Total Volume: 417,930",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-05-20",
+      "end_date": "2025-07-02",
+      "rows": 30,
+      "avg_close": 8409.920052083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-07-03 00:00:00-04:00 to 2025-08-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b98233.76\n  High: \u20b98461.20\n  Low: \u20b98007.25\n  Total Volume: 255,678",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-07-03",
+      "end_date": "2025-08-14",
+      "rows": 30,
+      "avg_close": 8233.755013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-08-18 00:00:00-04:00 to 2025-09-29 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b98928.12\n  High: \u20b99442.65\n  Low: \u20b98588.10\n  Total Volume: 393,685",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-08-18",
+      "end_date": "2025-09-29",
+      "rows": 30,
+      "avg_close": 8928.121712239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-09-30 00:00:00-04:00 to 2025-11-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b98920.53\n  High: \u20b99150.50\n  Low: \u20b98618.70\n  Total Volume: 373,770",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-09-30",
+      "end_date": "2025-11-13",
+      "rows": 30,
+      "avg_close": 8920.533365885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-11-14 00:00:00-05:00 to 2025-12-29 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b99012.51\n  High: \u20b99165.70\n  Low: \u20b98828.95\n  Total Volume: 434,763",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-11-14",
+      "end_date": "2025-12-29",
+      "rows": 30,
+      "avg_close": 9012.5099609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_FINANCE_BSE\nPeriod: 2025-12-30 00:00:00-05:00 to 2026-01-29 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b99478.60\n  High: \u20b99793.00\n  Low: \u20b99176.50\n  Total Volume: 389,562",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_FINANCE_BSE",
+      "start_date": "2025-12-30",
+      "end_date": "2026-01-29",
+      "rows": 19,
+      "avg_close": 9478.599917763158,
+      "data_type": "market_data"
+    }
+  }
+]

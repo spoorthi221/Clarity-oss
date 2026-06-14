@@ -1,0 +1,170 @@
+[
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2024-05-30 00:00:00+05:30 to 2024-07-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91245.80\n  High: \u20b91295.24\n  Low: \u20b91139.64\n  Total Volume: 36,602,799",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2024-05-30",
+      "end_date": "2024-07-11",
+      "rows": 30,
+      "avg_close": 1245.8032348632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2024-07-12 00:00:00+05:30 to 2024-08-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91376.63\n  High: \u20b91443.49\n  Low: \u20b91272.62\n  Total Volume: 32,750,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2024-07-12",
+      "end_date": "2024-08-26",
+      "rows": 30,
+      "avg_close": 1376.6263061523437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2024-08-28 00:00:00+05:30 to 2024-10-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91516.07\n  High: \u20b91622.89\n  Low: \u20b91429.18\n  Total Volume: 28,007,345",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2024-08-28",
+      "end_date": "2024-10-09",
+      "rows": 30,
+      "avg_close": 1516.0722330729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2024-10-10 00:00:00+05:30 to 2024-11-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91461.43\n  High: \u20b91532.79\n  Low: \u20b91408.85\n  Total Volume: 21,038,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2024-10-10",
+      "end_date": "2024-11-26",
+      "rows": 30,
+      "avg_close": 1461.426708984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2024-11-27 00:00:00+05:30 to 2025-01-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91543.49\n  High: \u20b91666.26\n  Low: \u20b91482.91\n  Total Volume: 24,141,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2024-11-27",
+      "end_date": "2025-01-08",
+      "rows": 30,
+      "avg_close": 1543.4920206705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-01-09 00:00:00+05:30 to 2025-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91415.70\n  High: \u20b91553.66\n  Low: \u20b91317.37\n  Total Volume: 26,512,153",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-01-09",
+      "end_date": "2025-02-18",
+      "rows": 30,
+      "avg_close": 1415.7018229166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-02-19 00:00:00+05:30 to 2025-04-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91337.41\n  High: \u20b91415.51\n  Low: \u20b91267.49\n  Total Volume: 18,423,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-02-19",
+      "end_date": "2025-04-04",
+      "rows": 30,
+      "avg_close": 1337.4123128255208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-04-07 00:00:00+05:30 to 2025-05-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91518.24\n  High: \u20b91572.90\n  Low: \u20b91389.14\n  Total Volume: 25,071,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-04-07",
+      "end_date": "2025-05-22",
+      "rows": 30,
+      "avg_close": 1518.2435221354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-05-23 00:00:00+05:30 to 2025-07-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91482.15\n  High: \u20b91593.19\n  Low: \u20b91367.27\n  Total Volume: 47,746,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-05-23",
+      "end_date": "2025-07-03",
+      "rows": 30,
+      "avg_close": 1482.1543823242187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-07-04 00:00:00+05:30 to 2025-08-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91328.13\n  High: \u20b91369.55\n  Low: \u20b91284.19\n  Total Volume: 31,698,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-07-04",
+      "end_date": "2025-08-14",
+      "rows": 30,
+      "avg_close": 1328.129032389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-08-18 00:00:00+05:30 to 2025-09-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91314.31\n  High: \u20b91344.82\n  Low: \u20b91275.73\n  Total Volume: 32,386,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-08-18",
+      "end_date": "2025-09-29",
+      "rows": 30,
+      "avg_close": 1314.3074096679688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-09-30 00:00:00+05:30 to 2025-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91367.25\n  High: \u20b91444.37\n  Low: \u20b91296.54\n  Total Volume: 32,574,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-09-30",
+      "end_date": "2025-11-13",
+      "rows": 30,
+      "avg_close": 1367.2480550130208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-11-14 00:00:00+05:30 to 2025-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91426.57\n  High: \u20b91452.93\n  Low: \u20b91384.94\n  Total Volume: 17,896,931",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-11-14",
+      "end_date": "2025-12-26",
+      "rows": 30,
+      "avg_close": 1426.5664998372397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_SPRINGS\nPeriod: 2025-12-29 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91351.10\n  High: \u20b91437.20\n  Low: \u20b91311.50\n  Total Volume: 26,729,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_SPRINGS",
+      "start_date": "2025-12-29",
+      "end_date": "2026-01-30",
+      "rows": 23,
+      "avg_close": 1351.1042851987092,
+      "data_type": "market_data"
+    }
+  }
+]

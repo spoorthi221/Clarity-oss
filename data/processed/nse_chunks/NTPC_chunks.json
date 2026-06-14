@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.62\n  High: \u20b983.47\n  Low: \u20b970.42\n  Total Volume: 150,773,230",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 77.62315979003907,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.52\n  High: \u20b975.66\n  Low: \u20b968.99\n  Total Volume: 206,722,625",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 73.51959533691407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.10\n  High: \u20b983.64\n  Low: \u20b973.48\n  Total Volume: 160,295,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 80.1036885579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.42\n  High: \u20b989.93\n  Low: \u20b978.81\n  Total Volume: 178,389,458",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 85.42238871256511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.66\n  High: \u20b994.00\n  Low: \u20b988.85\n  Total Volume: 135,002,524",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 91.6629633585612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.73\n  High: \u20b997.12\n  Low: \u20b989.56\n  Total Volume: 141,069,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 92.73137868245443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.87\n  High: \u20b992.12\n  Low: \u20b985.20\n  Total Volume: 143,179,676",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 88.86616999308268,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.36\n  High: \u20b997.39\n  Low: \u20b988.38\n  Total Volume: 152,518,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 94.36095301310222,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.53\n  High: \u20b9104.48\n  Low: \u20b994.41\n  Total Volume: 175,378,057",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 99.52905578613282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b997.70\n  High: \u20b9103.11\n  Low: \u20b993.22\n  Total Volume: 194,236,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 97.6959353129069,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.19\n  High: \u20b9100.57\n  Low: \u20b995.22\n  Total Volume: 153,487,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 98.18595021565756,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.11\n  High: \u20b997.19\n  Low: \u20b993.25\n  Total Volume: 133,591,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 95.11450169881185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b997.24\n  High: \u20b9102.72\n  Low: \u20b993.70\n  Total Volume: 181,954,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 97.23951466878255,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9102.32\n  High: \u20b9106.01\n  Low: \u20b9100.24\n  Total Volume: 308,820,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 102.31562042236328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.13\n  High: \u20b9111.80\n  Low: \u20b999.90\n  Total Volume: 233,254,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 105.13125559488932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.61\n  High: \u20b9112.83\n  Low: \u20b9105.48\n  Total Volume: 291,170,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 108.60774052937826,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.60\n  High: \u20b9109.05\n  Low: \u20b9104.23\n  Total Volume: 249,311,871",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 106.60258178710937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.23\n  High: \u20b9105.37\n  Low: \u20b998.97\n  Total Volume: 190,499,679",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 101.22890446980794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.09\n  High: \u20b9109.92\n  Low: \u20b9101.49\n  Total Volume: 155,876,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 105.08565902709961,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.22\n  High: \u20b9107.31\n  Low: \u20b999.30\n  Total Volume: 195,337,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 103.22126083374023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.86\n  High: \u20b999.58\n  Low: \u20b992.44\n  Total Volume: 189,541,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 95.86421635945638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.37\n  High: \u20b9105.58\n  Low: \u20b992.96\n  Total Volume: 179,270,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 98.36684290568034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.30\n  High: \u20b9109.26\n  Low: \u20b9100.83\n  Total Volume: 166,556,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 104.29639790852865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.76\n  High: \u20b9103.05\n  Low: \u20b987.62\n  Total Volume: 350,880,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 95.7575294494629,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b990.78\n  High: \u20b994.02\n  Low: \u20b985.06\n  Total Volume: 359,641,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 90.78411636352538,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.54\n  High: \u20b990.56\n  Low: \u20b983.58\n  Total Volume: 423,399,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 87.54235076904297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.50\n  High: \u20b9108.33\n  Low: \u20b991.69\n  Total Volume: 565,793,755",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 101.50074946085611,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.85\n  High: \u20b9104.64\n  Low: \u20b995.06\n  Total Volume: 320,140,488",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 100.84526697794597,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.01\n  High: \u20b9110.37\n  Low: \u20b998.33\n  Total Volume: 355,177,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 104.01390914916992,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.01\n  High: \u20b9102.37\n  Low: \u20b990.11\n  Total Volume: 466,112,377",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 96.00784632364909,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.88\n  High: \u20b999.73\n  Low: \u20b990.42\n  Total Volume: 376,704,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 93.87988662719727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.25\n  High: \u20b996.11\n  Low: \u20b990.54\n  Total Volume: 284,109,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 93.24776865641276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.41\n  High: \u20b995.60\n  Low: \u20b986.38\n  Total Volume: 219,315,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 91.41160456339519,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.78\n  High: \u20b997.25\n  Low: \u20b986.06\n  Total Volume: 510,893,647",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 89.7756746927897,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.89\n  High: \u20b985.67\n  Low: \u20b959.99\n  Total Volume: 901,317,106",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 71.88651212056477,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.12\n  High: \u20b978.15\n  Low: \u20b968.47\n  Total Volume: 481,185,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 73.12131271362304,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.37\n  High: \u20b979.61\n  Low: \u20b971.91\n  Total Volume: 529,471,152",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 75.37207285563152,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.80\n  High: \u20b982.35\n  Low: \u20b967.64\n  Total Volume: 661,952,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 70.8033810933431,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.64\n  High: \u20b986.30\n  Low: \u20b967.32\n  Total Volume: 882,967,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 75.63653157552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.62\n  High: \u20b975.67\n  Low: \u20b964.35\n  Total Volume: 1,077,899,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 69.62253316243489,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.25\n  High: \u20b986.22\n  Low: \u20b971.92\n  Total Volume: 1,207,906,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 79.25442988077799,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.44\n  High: \u20b983.53\n  Low: \u20b972.45\n  Total Volume: 895,310,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 79.44313151041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.90\n  High: \u20b994.64\n  Low: \u20b979.95\n  Total Volume: 919,571,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 88.89640884399414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.40\n  High: \u20b995.15\n  Low: \u20b983.10\n  Total Volume: 597,329,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 87.39882100423178,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.01\n  High: \u20b9100.60\n  Low: \u20b991.49\n  Total Volume: 560,954,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 96.00924072265624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.17\n  High: \u20b9101.95\n  Low: \u20b997.46\n  Total Volume: 402,858,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 99.17096506754557,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.10\n  High: \u20b9107.21\n  Low: \u20b994.68\n  Total Volume: 316,712,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 99.10203069051107,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.96\n  High: \u20b9129.18\n  Low: \u20b9107.26\n  Total Volume: 638,538,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 120.95855102539062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.11\n  High: \u20b9121.11\n  Low: \u20b9107.34\n  Total Volume: 337,995,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 113.10738830566406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.64\n  High: \u20b9122.62\n  Low: \u20b9104.67\n  Total Volume: 406,209,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 112.64267705281576,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.14\n  High: \u20b9121.85\n  Low: \u20b9110.52\n  Total Volume: 342,885,525",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 118.13711217244466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.93\n  High: \u20b9144.99\n  Low: \u20b9117.94\n  Total Volume: 616,697,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 130.92734095255534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136.19\n  High: \u20b9141.30\n  Low: \u20b9128.07\n  Total Volume: 634,289,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 136.19268697102865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.88\n  High: \u20b9134.51\n  Low: \u20b9121.27\n  Total Volume: 484,891,749",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 127.87859013875325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.02\n  High: \u20b9152.52\n  Low: \u20b9133.00\n  Total Volume: 472,580,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 143.02173970540363,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.73\n  High: \u20b9158.55\n  Low: \u20b9143.02\n  Total Volume: 422,984,530",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 149.72942301432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9155.70\n  High: \u20b9164.61\n  Low: \u20b9148.86\n  Total Volume: 391,586,592",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 155.69638417561848,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.25\n  High: \u20b9155.83\n  Low: \u20b9147.59\n  Total Volume: 269,477,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 152.25262756347655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.78\n  High: \u20b9160.97\n  Low: \u20b9150.22\n  Total Volume: 364,150,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 154.78060506184895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.87\n  High: \u20b9167.94\n  Low: \u20b9155.26\n  Total Volume: 375,676,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 162.87259012858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.06\n  High: \u20b9166.82\n  Low: \u20b9157.67\n  Total Volume: 305,529,203",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 162.0611602783203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.40\n  High: \u20b9182.80\n  Low: \u20b9161.76\n  Total Volume: 332,593,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 173.3979263305664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.10\n  High: \u20b9209.19\n  Low: \u20b9173.28\n  Total Volume: 509,778,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 197.10427703857422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9222.19\n  High: \u20b9231.34\n  Low: \u20b9207.55\n  Total Volume: 498,835,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 222.19207204182942,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.97\n  High: \u20b9241.51\n  Low: \u20b9218.24\n  Total Volume: 300,498,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 228.9748524983724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.17\n  High: \u20b9304.15\n  Low: \u20b9244.99\n  Total Volume: 542,421,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 281.1727961222331,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9308.34\n  High: \u20b9332.05\n  Low: \u20b9284.70\n  Total Volume: 553,624,678",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 308.3447296142578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9325.22\n  High: \u20b9349.14\n  Low: \u20b9301.07\n  Total Volume: 502,976,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 325.22461954752606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9345.27\n  High: \u20b9360.14\n  Low: \u20b9329.36\n  Total Volume: 473,027,739",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 345.27191162109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9351.51\n  High: \u20b9376.32\n  Low: \u20b9318.17\n  Total Volume: 627,106,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 351.50877583821614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9382.67\n  High: \u20b9406.72\n  Low: \u20b9350.25\n  Total Volume: 619,940,618",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 382.67250773111977,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.26\n  High: \u20b9429.05\n  Low: \u20b9377.21\n  Total Volume: 549,596,423",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 402.26476236979164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9395.59\n  High: \u20b9412.98\n  Low: \u20b9357.18\n  Total Volume: 379,210,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 395.5885050455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9344.78\n  High: \u20b9363.08\n  Low: \u20b9322.80\n  Total Volume: 437,298,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 344.7795420328776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9313.12\n  High: \u20b9331.03\n  Low: \u20b9290.46\n  Total Volume: 407,215,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 313.1209187825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9322.29\n  High: \u20b9360.21\n  Low: \u20b9294.84\n  Total Volume: 430,982,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 322.2865254720052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9346.08\n  High: \u20b9357.86\n  Low: \u20b9328.61\n  Total Volume: 387,593,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 346.0782775878906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.06\n  High: \u20b9339.80\n  Low: \u20b9322.22\n  Total Volume: 483,903,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 330.0627746582031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9331.35\n  High: \u20b9337.69\n  Low: \u20b9323.70\n  Total Volume: 311,338,327",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 331.3454569498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.47\n  High: \u20b9336.34\n  Low: \u20b9321.37\n  Total Volume: 256,408,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 329.4668426513672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9336.75\n  High: \u20b9344.67\n  Low: \u20b9323.90\n  Total Volume: 292,444,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 336.75254414876304,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9324.82\n  High: \u20b9330.20\n  Low: \u20b9318.50\n  Total Volume: 210,109,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 324.81667175292966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NTPC\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9339.18\n  High: \u20b9358.15\n  Low: \u20b9319.90\n  Total Volume: 312,027,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NTPC",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 339.1810355350889,
+      "data_type": "market_data"
+    }
+  }
+]

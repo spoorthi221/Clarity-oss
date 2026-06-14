@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9216.98\n  High: \u20b9233.34\n  Low: \u20b9196.43\n  Total Volume: 692,345,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 216.9768061319987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9217.98\n  High: \u20b9229.61\n  Low: \u20b9203.70\n  Total Volume: 474,550,043",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 217.97738189697264,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.95\n  High: \u20b9233.60\n  Low: \u20b9212.32\n  Total Volume: 507,189,687",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 220.95401153564453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.09\n  High: \u20b9216.98\n  Low: \u20b9203.78\n  Total Volume: 376,559,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 211.08650817871094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.46\n  High: \u20b9225.85\n  Low: \u20b9212.36\n  Total Volume: 349,409,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 220.4606185913086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9229.37\n  High: \u20b9243.34\n  Low: \u20b9221.41\n  Total Volume: 558,364,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 229.3665323893229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.00\n  High: \u20b9243.40\n  Low: \u20b9219.38\n  Total Volume: 431,483,055",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 231.99747263590496,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9222.87\n  High: \u20b9232.98\n  Low: \u20b9214.25\n  Total Volume: 418,071,867",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 222.86841888427733,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.31\n  High: \u20b9238.93\n  Low: \u20b9222.61\n  Total Volume: 376,092,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 231.30723622639974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.95\n  High: \u20b9286.03\n  Low: \u20b9224.63\n  Total Volume: 942,962,016",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 261.94691975911456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.95\n  High: \u20b9315.21\n  Low: \u20b9272.97\n  Total Volume: 710,246,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 297.9489227294922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9294.21\n  High: \u20b9309.48\n  Low: \u20b9284.36\n  Total Volume: 454,035,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 294.21067606608074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9331.73\n  High: \u20b9359.83\n  Low: \u20b9302.39\n  Total Volume: 660,730,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 331.7258707682292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9354.55\n  High: \u20b9375.03\n  Low: \u20b9338.40\n  Total Volume: 477,630,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 354.5487823486328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9381.21\n  High: \u20b9418.50\n  Low: \u20b9344.95\n  Total Volume: 480,049,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 381.2116709391276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.36\n  High: \u20b9420.77\n  Low: \u20b9386.63\n  Total Volume: 400,712,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 406.36382344563805,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9410.81\n  High: \u20b9434.33\n  Low: \u20b9401.86\n  Total Volume: 393,606,915",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 410.80543721516926,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.27\n  High: \u20b9426.67\n  Low: \u20b9393.03\n  Total Volume: 447,727,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 409.26673380533856,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9405.58\n  High: \u20b9428.70\n  Low: \u20b9389.92\n  Total Volume: 401,479,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 405.5782877604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.18\n  High: \u20b9440.10\n  Low: \u20b9402.97\n  Total Volume: 429,648,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 420.1804453531901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9449.40\n  High: \u20b9491.31\n  Low: \u20b9420.20\n  Total Volume: 573,840,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 449.39544881184895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.94\n  High: \u20b9586.54\n  Low: \u20b9493.89\n  Total Volume: 494,644,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 534.9413553873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.44\n  High: \u20b9568.57\n  Low: \u20b9466.41\n  Total Volume: 764,732,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 530.4359568277995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9489.37\n  High: \u20b9519.61\n  Low: \u20b9458.38\n  Total Volume: 586,337,172",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 489.3708831787109,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.43\n  High: \u20b9513.68\n  Low: \u20b9484.33\n  Total Volume: 475,739,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 495.42600504557294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9550.23\n  High: \u20b9582.65\n  Low: \u20b9504.47\n  Total Volume: 668,641,843",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 550.2280731201172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.75\n  High: \u20b9618.93\n  Low: \u20b9545.20\n  Total Volume: 590,000,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 592.7510050455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9591.70\n  High: \u20b9626.49\n  Low: \u20b9547.87\n  Total Volume: 721,602,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 591.7045064290364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9574.16\n  High: \u20b9601.06\n  Low: \u20b9556.77\n  Total Volume: 414,280,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 574.1624796549479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9549.21\n  High: \u20b9578.25\n  Low: \u20b9496.29\n  Total Volume: 702,540,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 549.2139923095704,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9568.46\n  High: \u20b9613.93\n  Low: \u20b9527.45\n  Total Volume: 589,952,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 568.4567993164062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9660.44\n  High: \u20b9706.95\n  Low: \u20b9622.89\n  Total Volume: 556,547,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 660.444521077474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9694.60\n  High: \u20b9720.22\n  Low: \u20b9671.70\n  Total Volume: 530,760,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 694.5992024739584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9662.12\n  High: \u20b9707.27\n  Low: \u20b9619.81\n  Total Volume: 565,586,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 662.1228515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9510.02\n  High: \u20b9622.72\n  Low: \u20b9395.48\n  Total Volume: 1,332,826,211",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 510.0205596923828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9632.96\n  High: \u20b9705.39\n  Low: \u20b9514.39\n  Total Volume: 1,757,558,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 632.9631713867187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9752.67\n  High: \u20b9839.66\n  Low: \u20b9661.31\n  Total Volume: 1,133,235,537",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 752.6707702636719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9931.91\n  High: \u20b9987.44\n  Low: \u20b9835.86\n  Total Volume: 1,680,297,616",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 931.9108235677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9992.20\n  High: \u20b91054.02\n  Low: \u20b9941.89\n  Total Volume: 1,096,087,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 992.1998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9950.81\n  High: \u20b91037.22\n  Low: \u20b9839.03\n  Total Volume: 1,129,273,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 950.8075663248698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9893.91\n  High: \u20b9919.08\n  Low: \u20b9861.29\n  Total Volume: 813,066,637",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 893.909501139323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9885.94\n  High: \u20b9951.93\n  Low: \u20b9835.20\n  Total Volume: 904,838,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 885.9404439290364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9948.49\n  High: \u20b9998.50\n  Low: \u20b9902.99\n  Total Volume: 672,419,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 948.4875081380209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9887.55\n  High: \u20b9920.15\n  Low: \u20b9862.04\n  Total Volume: 509,446,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 887.5516479492187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9965.07\n  High: \u20b91023.78\n  Low: \u20b9878.43\n  Total Volume: 629,999,269",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 965.0692443847656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9952.39\n  High: \u20b9978.37\n  Low: \u20b9926.09\n  Total Volume: 411,740,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 952.3932556152344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91033.51\n  High: \u20b91110.64\n  Low: \u20b9945.13\n  Total Volume: 438,635,112",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1033.510516357422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91178.00\n  High: \u20b91243.02\n  Low: \u20b91105.91\n  Total Volume: 370,470,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1177.997334798177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91114.02\n  High: \u20b91179.89\n  Low: \u20b91064.93\n  Total Volume: 443,204,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1114.0195719401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91101.54\n  High: \u20b91161.30\n  Low: \u20b91036.22\n  Total Volume: 400,970,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1101.535575358073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91074.82\n  High: \u20b91111.82\n  Low: \u20b91017.18\n  Total Volume: 407,757,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1074.8172688802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91197.12\n  High: \u20b91283.07\n  Low: \u20b91093.55\n  Total Volume: 452,736,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1197.1162068684896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91190.23\n  High: \u20b91273.46\n  Low: \u20b91091.76\n  Total Volume: 548,511,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1190.2333455403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91128.56\n  High: \u20b91195.82\n  Low: \u20b91081.81\n  Total Volume: 586,244,502",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1128.5556966145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91176.59\n  High: \u20b91214.87\n  Low: \u20b91100.77\n  Total Volume: 352,470,504",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1176.5906087239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91119.07\n  High: \u20b91195.91\n  Low: \u20b91061.49\n  Total Volume: 334,469,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1119.06796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91185.99\n  High: \u20b91246.85\n  Low: \u20b91114.56\n  Total Volume: 328,894,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1185.9919067382812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91167.74\n  High: \u20b91209.94\n  Low: \u20b91115.72\n  Total Volume: 288,537,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1167.7427164713542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91085.60\n  High: \u20b91129.69\n  Low: \u20b91052.64\n  Total Volume: 467,703,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1085.6029825846354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91052.04\n  High: \u20b91103.51\n  Low: \u20b91004.86\n  Total Volume: 476,143,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1052.0390604654947,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91115.08\n  High: \u20b91150.65\n  Low: \u20b91070.96\n  Total Volume: 303,338,843",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1115.0789591471355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91174.51\n  High: \u20b91263.47\n  Low: \u20b91120.79\n  Total Volume: 373,938,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1174.5056966145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91251.70\n  High: \u20b91297.29\n  Low: \u20b91212.90\n  Total Volume: 499,238,089",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1251.7025716145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91183.94\n  High: \u20b91228.21\n  Low: \u20b91140.68\n  Total Volume: 430,875,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1183.9421264648438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91154.72\n  High: \u20b91188.95\n  Low: \u20b91105.07\n  Total Volume: 293,467,676",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1154.7151000976562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91246.15\n  High: \u20b91296.26\n  Low: \u20b91179.99\n  Total Volume: 361,579,880",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1246.1516723632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91408.17\n  High: \u20b91470.86\n  Low: \u20b91315.31\n  Total Volume: 381,076,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1408.1741292317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91457.19\n  High: \u20b91496.33\n  Low: \u20b91407.81\n  Total Volume: 348,826,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1457.1913411458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91436.59\n  High: \u20b91475.13\n  Low: \u20b91383.88\n  Total Volume: 341,918,236",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1436.5913330078124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91479.09\n  High: \u20b91589.14\n  Low: \u20b91387.01\n  Total Volume: 438,620,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1479.0884521484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91498.02\n  High: \u20b91585.49\n  Low: \u20b91436.69\n  Total Volume: 315,685,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1498.0216430664063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91476.30\n  High: \u20b91520.10\n  Low: \u20b91381.01\n  Total Volume: 502,860,014",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1476.3012980143228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91325.69\n  High: \u20b91391.79\n  Low: \u20b91247.07\n  Total Volume: 459,350,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1325.6853434244792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91257.33\n  High: \u20b91318.04\n  Low: \u20b91200.51\n  Total Volume: 424,514,906",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1257.3300130208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91251.93\n  High: \u20b91300.26\n  Low: \u20b91213.15\n  Total Volume: 357,523,525",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1251.9265869140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91227.85\n  High: \u20b91296.92\n  Low: \u20b91157.28\n  Total Volume: 373,043,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1227.84609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91314.53\n  High: \u20b91448.42\n  Low: \u20b91161.06\n  Total Volume: 444,725,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1314.5348754882812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91430.91\n  High: \u20b91489.35\n  Low: \u20b91399.91\n  Total Volume: 303,293,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1430.911759440104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91453.22\n  High: \u20b91535.37\n  Low: \u20b91382.08\n  Total Volume: 308,047,203",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1453.2159912109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91387.57\n  High: \u20b91424.80\n  Low: \u20b91353.90\n  Total Volume: 290,853,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1387.565116373698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91418.49\n  High: \u20b91504.20\n  Low: \u20b91363.40\n  Total Volume: 354,356,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1418.4900065104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91535.21\n  High: \u20b91569.90\n  Low: \u20b91478.00\n  Total Volume: 286,218,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1535.2066772460937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RELIANCE\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91484.97\n  High: \u20b91592.30\n  Low: \u20b91380.50\n  Total Volume: 342,379,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RELIANCE",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1484.9655130320582,
+      "data_type": "market_data"
+    }
+  }
+]

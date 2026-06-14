@@ -1,0 +1,950 @@
+[
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2016-07-01 00:00:00+05:30 to 2016-08-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.62\n  High: \u20b9422.59\n  Low: \u20b9388.53\n  Total Volume: 42,159,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2016-07-01",
+      "end_date": "2016-08-12",
+      "rows": 30,
+      "avg_close": 401.61899617513023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2016-08-16 00:00:00+05:30 to 2016-09-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9484.04\n  High: \u20b9532.22\n  Low: \u20b9420.09\n  Total Volume: 15,458,415",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2016-08-16",
+      "end_date": "2016-09-28",
+      "rows": 30,
+      "avg_close": 484.0378784179687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2016-09-29 00:00:00+05:30 to 2016-11-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9589.73\n  High: \u20b9636.43\n  Low: \u20b9520.63\n  Total Volume: 10,866,021",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2016-09-29",
+      "end_date": "2016-11-15",
+      "rows": 30,
+      "avg_close": 589.7346557617187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2016-11-16 00:00:00+05:30 to 2016-12-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9609.93\n  High: \u20b9631.29\n  Low: \u20b9587.97\n  Total Volume: 6,491,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2016-11-16",
+      "end_date": "2016-12-27",
+      "rows": 30,
+      "avg_close": 609.934169514974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2016-12-28 00:00:00+05:30 to 2017-02-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9685.71\n  High: \u20b9748.69\n  Low: \u20b9624.21\n  Total Volume: 4,704,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2016-12-28",
+      "end_date": "2017-02-08",
+      "rows": 30,
+      "avg_close": 685.7139038085937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2017-02-09 00:00:00+05:30 to 2017-03-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9711.75\n  High: \u20b9741.37\n  Low: \u20b9687.30\n  Total Volume: 5,685,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2017-02-09",
+      "end_date": "2017-03-24",
+      "rows": 30,
+      "avg_close": 711.7514302571615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2017-03-27 00:00:00+05:30 to 2017-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9780.22\n  High: \u20b9836.97\n  Low: \u20b9717.58\n  Total Volume: 4,466,018",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2017-03-27",
+      "end_date": "2017-05-10",
+      "rows": 30,
+      "avg_close": 780.2231506347656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2017-05-11 00:00:00+05:30 to 2017-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9792.84\n  High: \u20b9818.34\n  Low: \u20b9759.30\n  Total Volume: 3,956,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2017-05-11",
+      "end_date": "2017-06-21",
+      "rows": 30,
+      "avg_close": 792.8388692220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2017-06-22 00:00:00+05:30 to 2017-08-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9799.41\n  High: \u20b9819.72\n  Low: \u20b9782.43\n  Total Volume: 5,299,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2017-06-22",
+      "end_date": "2017-08-03",
+      "rows": 30,
+      "avg_close": 799.410546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2017-08-04 00:00:00+05:30 to 2017-09-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9863.21\n  High: \u20b9957.54\n  Low: \u20b9783.89\n  Total Volume: 7,865,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2017-08-04",
+      "end_date": "2017-09-18",
+      "rows": 30,
+      "avg_close": 863.2118916829427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2017-09-19 00:00:00+05:30 to 2017-11-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9941.40\n  High: \u20b91026.86\n  Low: \u20b9870.99\n  Total Volume: 6,055,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2017-09-19",
+      "end_date": "2017-11-01",
+      "rows": 30,
+      "avg_close": 941.3976704915365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2017-11-02 00:00:00+05:30 to 2017-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9930.07\n  High: \u20b91048.45\n  Low: \u20b9873.78\n  Total Volume: 8,436,549",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2017-11-02",
+      "end_date": "2017-12-13",
+      "rows": 30,
+      "avg_close": 930.0682535807292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2017-12-14 00:00:00+05:30 to 2018-01-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9894.12\n  High: \u20b9928.68\n  Low: \u20b9849.44\n  Total Volume: 5,653,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2017-12-14",
+      "end_date": "2018-01-25",
+      "rows": 30,
+      "avg_close": 894.1214986165364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2018-01-29 00:00:00+05:30 to 2018-03-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9830.07\n  High: \u20b9865.72\n  Low: \u20b9771.18\n  Total Volume: 6,557,559",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2018-01-29",
+      "end_date": "2018-03-13",
+      "rows": 30,
+      "avg_close": 830.0725565592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2018-03-14 00:00:00+05:30 to 2018-04-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9788.95\n  High: \u20b9852.05\n  Low: \u20b9736.05\n  Total Volume: 26,591,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2018-03-14",
+      "end_date": "2018-04-26",
+      "rows": 30,
+      "avg_close": 788.9486572265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2018-04-27 00:00:00+05:30 to 2018-06-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9697.99\n  High: \u20b9739.24\n  Low: \u20b9651.54\n  Total Volume: 10,689,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2018-04-27",
+      "end_date": "2018-06-08",
+      "rows": 30,
+      "avg_close": 697.988612874349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2018-06-11 00:00:00+05:30 to 2018-07-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9680.03\n  High: \u20b9706.69\n  Low: \u20b9660.71\n  Total Volume: 7,552,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2018-06-11",
+      "end_date": "2018-07-20",
+      "rows": 30,
+      "avg_close": 680.0254475911458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2018-07-23 00:00:00+05:30 to 2018-09-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9744.72\n  High: \u20b9807.43\n  Low: \u20b9688.55\n  Total Volume: 49,252,436",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2018-07-23",
+      "end_date": "2018-09-04",
+      "rows": 30,
+      "avg_close": 744.7236694335937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2018-09-05 00:00:00+05:30 to 2018-10-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9688.00\n  High: \u20b9714.57\n  Low: \u20b9652.43\n  Total Volume: 11,787,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2018-09-05",
+      "end_date": "2018-10-22",
+      "rows": 30,
+      "avg_close": 687.9963297526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2018-10-23 00:00:00+05:30 to 2018-12-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.07\n  High: \u20b9725.20\n  Low: \u20b9676.32\n  Total Volume: 9,196,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2018-10-23",
+      "end_date": "2018-12-05",
+      "rows": 30,
+      "avg_close": 703.0654296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2018-12-06 00:00:00+05:30 to 2019-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9743.17\n  High: \u20b9763.61\n  Low: \u20b9708.33\n  Total Volume: 6,964,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2018-12-06",
+      "end_date": "2019-01-17",
+      "rows": 30,
+      "avg_close": 743.1682291666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2019-01-18 00:00:00+05:30 to 2019-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9759.87\n  High: \u20b9808.51\n  Low: \u20b9726.61\n  Total Volume: 11,084,139",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2019-01-18",
+      "end_date": "2019-03-01",
+      "rows": 30,
+      "avg_close": 759.8663065592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2019-03-05 00:00:00+05:30 to 2019-04-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9821.64\n  High: \u20b9878.88\n  Low: \u20b9742.50\n  Total Volume: 13,191,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2019-03-05",
+      "end_date": "2019-04-18",
+      "rows": 30,
+      "avg_close": 821.6350911458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2019-04-22 00:00:00+05:30 to 2019-06-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9766.47\n  High: \u20b9836.75\n  Low: \u20b9714.65\n  Total Volume: 8,654,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2019-04-22",
+      "end_date": "2019-06-04",
+      "rows": 30,
+      "avg_close": 766.4719543457031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2019-06-06 00:00:00+05:30 to 2019-07-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9707.71\n  High: \u20b9749.56\n  Low: \u20b9665.33\n  Total Volume: 10,280,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2019-06-06",
+      "end_date": "2019-07-17",
+      "rows": 30,
+      "avg_close": 707.708056640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2019-07-18 00:00:00+05:30 to 2019-08-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9683.05\n  High: \u20b9727.88\n  Low: \u20b9645.97\n  Total Volume: 28,745,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2019-07-18",
+      "end_date": "2019-08-30",
+      "rows": 30,
+      "avg_close": 683.0502319335938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2019-09-03 00:00:00+05:30 to 2019-10-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9759.55\n  High: \u20b9837.73\n  Low: \u20b9709.24\n  Total Volume: 13,909,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2019-09-03",
+      "end_date": "2019-10-17",
+      "rows": 30,
+      "avg_close": 759.5532877604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2019-10-18 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9856.71\n  High: \u20b9894.08\n  Low: \u20b9810.78\n  Total Volume: 22,742,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2019-10-18",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 856.7116760253906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9891.75\n  High: \u20b9917.14\n  Low: \u20b9860.07\n  Total Volume: 13,626,773",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 891.7544230143229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9995.63\n  High: \u20b91058.47\n  Low: \u20b9920.23\n  Total Volume: 39,072,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 995.6261393229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9763.73\n  High: \u20b9908.84\n  Low: \u20b9604.24\n  Total Volume: 23,646,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 763.7266153971354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9793.89\n  High: \u20b9840.22\n  Low: \u20b9742.36\n  Total Volume: 21,200,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 793.8868713378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9894.52\n  High: \u20b9935.15\n  Low: \u20b9830.85\n  Total Volume: 39,669,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 894.5218322753906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9854.08\n  High: \u20b9900.99\n  Low: \u20b9827.22\n  Total Volume: 26,101,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 854.0835754394532,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9793.91\n  High: \u20b9915.63\n  Low: \u20b9726.37\n  Total Volume: 32,172,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 793.914882405599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9737.47\n  High: \u20b9780.32\n  Low: \u20b9699.65\n  Total Volume: 28,555,625",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-14",
+      "rows": 30,
+      "avg_close": 737.4735493977864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-11-17 00:00:00+05:30 to 2020-12-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9902.18\n  High: \u20b9961.28\n  Low: \u20b9772.41\n  Total Volume: 40,296,098",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-11-17",
+      "end_date": "2020-12-30",
+      "rows": 30,
+      "avg_close": 902.176426188151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2020-12-31 00:00:00+05:30 to 2021-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9967.02\n  High: \u20b91033.24\n  Low: \u20b9919.10\n  Total Volume: 27,285,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2020-12-31",
+      "end_date": "2021-02-11",
+      "rows": 30,
+      "avg_close": 967.0222086588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2021-02-12 00:00:00+05:30 to 2021-03-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91040.00\n  High: \u20b91094.82\n  Low: \u20b9995.79\n  Total Volume: 23,842,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2021-02-12",
+      "end_date": "2021-03-26",
+      "rows": 30,
+      "avg_close": 1040.0040486653645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2021-03-30 00:00:00+05:30 to 2021-05-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91004.95\n  High: \u20b91057.36\n  Low: \u20b9963.26\n  Total Volume: 13,157,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2021-03-30",
+      "end_date": "2021-05-14",
+      "rows": 30,
+      "avg_close": 1004.948154703776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2021-05-17 00:00:00+05:30 to 2021-06-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91054.14\n  High: \u20b91132.81\n  Low: \u20b9990.65\n  Total Volume: 22,927,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2021-05-17",
+      "end_date": "2021-06-25",
+      "rows": 30,
+      "avg_close": 1054.14111328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2021-06-28 00:00:00+05:30 to 2021-08-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91034.22\n  High: \u20b91064.03\n  Low: \u20b9992.30\n  Total Volume: 15,627,650",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2021-06-28",
+      "end_date": "2021-08-09",
+      "rows": 30,
+      "avg_close": 1034.2214050292969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2021-08-10 00:00:00+05:30 to 2021-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91023.51\n  High: \u20b91064.12\n  Low: \u20b9970.11\n  Total Volume: 10,182,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2021-08-10",
+      "end_date": "2021-09-22",
+      "rows": 30,
+      "avg_close": 1023.5090189615886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2021-09-23 00:00:00+05:30 to 2021-11-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9950.88\n  High: \u20b91000.83\n  Low: \u20b9884.85\n  Total Volume: 14,492,650",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2021-09-23",
+      "end_date": "2021-11-04",
+      "rows": 30,
+      "avg_close": 950.879052734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2021-11-08 00:00:00+05:30 to 2021-12-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9850.64\n  High: \u20b9923.84\n  Low: \u20b9764.48\n  Total Volume: 16,499,661",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2021-11-08",
+      "end_date": "2021-12-20",
+      "rows": 30,
+      "avg_close": 850.6363423665365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2021-12-21 00:00:00+05:30 to 2022-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9777.09\n  High: \u20b9806.73\n  Low: \u20b9732.69\n  Total Volume: 15,449,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2021-12-21",
+      "end_date": "2022-02-01",
+      "rows": 30,
+      "avg_close": 777.0868896484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2022-02-02 00:00:00+05:30 to 2022-03-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.05\n  High: \u20b9770.91\n  Low: \u20b9624.52\n  Total Volume: 22,361,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2022-02-02",
+      "end_date": "2022-03-16",
+      "rows": 30,
+      "avg_close": 703.0451497395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2022-03-17 00:00:00+05:30 to 2022-05-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9733.55\n  High: \u20b9765.23\n  Low: \u20b9690.29\n  Total Volume: 19,439,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2022-03-17",
+      "end_date": "2022-05-02",
+      "rows": 30,
+      "avg_close": 733.5460184733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2022-05-04 00:00:00+05:30 to 2022-06-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9692.64\n  High: \u20b9707.16\n  Low: \u20b9664.39\n  Total Volume: 11,066,692",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2022-05-04",
+      "end_date": "2022-06-14",
+      "rows": 30,
+      "avg_close": 692.6446634928385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2022-06-15 00:00:00+05:30 to 2022-07-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.74\n  High: \u20b9736.63\n  Low: \u20b9621.04\n  Total Volume: 12,333,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2022-06-15",
+      "end_date": "2022-07-26",
+      "rows": 30,
+      "avg_close": 699.7350118001302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2022-07-27 00:00:00+05:30 to 2022-09-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9782.45\n  High: \u20b9861.27\n  Low: \u20b9685.34\n  Total Volume: 21,517,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2022-07-27",
+      "end_date": "2022-09-09",
+      "rows": 30,
+      "avg_close": 782.4501932779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2022-09-12 00:00:00+05:30 to 2022-10-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9774.42\n  High: \u20b9836.88\n  Low: \u20b9728.67\n  Total Volume: 16,349,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2022-09-12",
+      "end_date": "2022-10-24",
+      "rows": 30,
+      "avg_close": 774.4204650878906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2022-10-25 00:00:00+05:30 to 2022-12-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9826.34\n  High: \u20b9850.81\n  Low: \u20b9783.38\n  Total Volume: 15,558,055",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2022-10-25",
+      "end_date": "2022-12-07",
+      "rows": 30,
+      "avg_close": 826.3361246744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2022-12-08 00:00:00+05:30 to 2023-01-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9808.67\n  High: \u20b9850.15\n  Low: \u20b9774.51\n  Total Volume: 7,971,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2022-12-08",
+      "end_date": "2023-01-18",
+      "rows": 30,
+      "avg_close": 808.6742350260416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2023-01-19 00:00:00+05:30 to 2023-03-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9828.63\n  High: \u20b9870.28\n  Low: \u20b9793.80\n  Total Volume: 9,807,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2023-01-19",
+      "end_date": "2023-03-02",
+      "rows": 30,
+      "avg_close": 828.6275146484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2023-03-03 00:00:00+05:30 to 2023-04-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9927.51\n  High: \u20b9962.10\n  Low: \u20b9857.10\n  Total Volume: 26,513,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2023-03-03",
+      "end_date": "2023-04-20",
+      "rows": 30,
+      "avg_close": 927.507725016276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2023-04-21 00:00:00+05:30 to 2023-06-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9976.23\n  High: \u20b91039.08\n  Low: \u20b9925.81\n  Total Volume: 18,789,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2023-04-21",
+      "end_date": "2023-06-02",
+      "rows": 30,
+      "avg_close": 976.2301493326823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2023-06-05 00:00:00+05:30 to 2023-07-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9997.29\n  High: \u20b91052.40\n  Low: \u20b9960.73\n  Total Volume: 10,695,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2023-06-05",
+      "end_date": "2023-07-17",
+      "rows": 30,
+      "avg_close": 997.2898763020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2023-07-18 00:00:00+05:30 to 2023-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9994.67\n  High: \u20b91059.40\n  Low: \u20b9941.80\n  Total Volume: 15,245,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2023-07-18",
+      "end_date": "2023-08-29",
+      "rows": 30,
+      "avg_close": 994.6677876790365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2023-08-30 00:00:00+05:30 to 2023-10-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91013.85\n  High: \u20b91078.40\n  Low: \u20b9970.51\n  Total Volume: 19,903,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2023-08-30",
+      "end_date": "2023-10-12",
+      "rows": 30,
+      "avg_close": 1013.8500712076823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2023-10-13 00:00:00+05:30 to 2023-11-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91005.27\n  High: \u20b91095.30\n  Low: \u20b9949.05\n  Total Volume: 15,136,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2023-10-13",
+      "end_date": "2023-11-28",
+      "rows": 30,
+      "avg_close": 1005.2667093912761,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2023-11-29 00:00:00+05:30 to 2024-01-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91121.91\n  High: \u20b91188.93\n  Low: \u20b9992.55\n  Total Volume: 15,331,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2023-11-29",
+      "end_date": "2024-01-10",
+      "rows": 30,
+      "avg_close": 1121.9108093261718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2024-01-11 00:00:00+05:30 to 2024-02-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91373.05\n  High: \u20b91485.09\n  Low: \u20b91190.85\n  Total Volume: 18,327,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2024-01-11",
+      "end_date": "2024-02-23",
+      "rows": 30,
+      "avg_close": 1373.0465169270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2024-02-26 00:00:00+05:30 to 2024-04-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91340.79\n  High: \u20b91515.54\n  Low: \u20b91181.43\n  Total Volume: 26,406,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2024-02-26",
+      "end_date": "2024-04-10",
+      "rows": 30,
+      "avg_close": 1340.787548828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2024-04-12 00:00:00+05:30 to 2024-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91326.09\n  High: \u20b91417.81\n  Low: \u20b91244.17\n  Total Volume: 12,242,113",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2024-04-12",
+      "end_date": "2024-05-28",
+      "rows": 30,
+      "avg_close": 1326.086181640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2024-05-29 00:00:00+05:30 to 2024-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91447.31\n  High: \u20b91691.16\n  Low: \u20b91222.72\n  Total Volume: 32,887,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2024-05-29",
+      "end_date": "2024-07-10",
+      "rows": 30,
+      "avg_close": 1447.3114379882813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2024-07-11 00:00:00+05:30 to 2024-08-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91735.21\n  High: \u20b91831.45\n  Low: \u20b91642.47\n  Total Volume: 15,894,595",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2024-07-11",
+      "end_date": "2024-08-23",
+      "rows": 30,
+      "avg_close": 1735.2055419921876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2024-08-26 00:00:00+05:30 to 2024-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91823.74\n  High: \u20b91921.68\n  Low: \u20b91733.13\n  Total Volume: 21,298,031",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2024-08-26",
+      "end_date": "2024-10-07",
+      "rows": 30,
+      "avg_close": 1823.7362874348958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2024-10-08 00:00:00+05:30 to 2024-11-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91490.76\n  High: \u20b91828.33\n  Low: \u20b91101.26\n  Total Volume: 26,031,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2024-10-08",
+      "end_date": "2024-11-19",
+      "rows": 30,
+      "avg_close": 1490.758418782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2024-11-21 00:00:00+05:30 to 2025-01-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91216.18\n  High: \u20b91271.57\n  Low: \u20b91100.57\n  Total Volume: 22,318,577",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2024-11-21",
+      "end_date": "2025-01-02",
+      "rows": 30,
+      "avg_close": 1216.1757242838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-01-03 00:00:00+05:30 to 2025-02-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91274.42\n  High: \u20b91349.47\n  Low: \u20b91200.62\n  Total Volume: 25,003,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-01-03",
+      "end_date": "2025-02-12",
+      "rows": 30,
+      "avg_close": 1274.41943359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-02-13 00:00:00+05:30 to 2025-03-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91293.69\n  High: \u20b91371.47\n  Low: \u20b91197.58\n  Total Volume: 11,921,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-02-13",
+      "end_date": "2025-03-28",
+      "rows": 30,
+      "avg_close": 1293.6876708984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-04-01 00:00:00+05:30 to 2025-05-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91323.96\n  High: \u20b91391.01\n  Low: \u20b91228.02\n  Total Volume: 17,514,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-04-01",
+      "end_date": "2025-05-16",
+      "rows": 30,
+      "avg_close": 1323.9565755208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-05-19 00:00:00+05:30 to 2025-06-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91360.25\n  High: \u20b91491.54\n  Low: \u20b91283.57\n  Total Volume: 23,160,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-05-19",
+      "end_date": "2025-06-27",
+      "rows": 30,
+      "avg_close": 1360.2453776041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-06-30 00:00:00+05:30 to 2025-08-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91421.10\n  High: \u20b91522.03\n  Low: \u20b91273.90\n  Total Volume: 18,174,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-06-30",
+      "end_date": "2025-08-08",
+      "rows": 30,
+      "avg_close": 1421.0955810546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-08-11 00:00:00+05:30 to 2025-09-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91308.78\n  High: \u20b91363.20\n  Low: \u20b91251.80\n  Total Volume: 8,550,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-08-11",
+      "end_date": "2025-09-23",
+      "rows": 30,
+      "avg_close": 1308.7832763671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-09-24 00:00:00+05:30 to 2025-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91281.17\n  High: \u20b91313.60\n  Low: \u20b91215.60\n  Total Volume: 7,521,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-09-24",
+      "end_date": "2025-11-07",
+      "rows": 30,
+      "avg_close": 1281.166658528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-11-10 00:00:00+05:30 to 2025-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91182.12\n  High: \u20b91253.30\n  Low: \u20b91105.60\n  Total Volume: 7,003,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-11-10",
+      "end_date": "2025-12-19",
+      "rows": 30,
+      "avg_close": 1182.1166666666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAHANAGAR_GAS\nPeriod: 2025-12-22 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91091.35\n  High: \u20b91160.70\n  Low: \u20b91028.60\n  Total Volume: 6,922,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAHANAGAR_GAS",
+      "start_date": "2025-12-22",
+      "end_date": "2026-01-30",
+      "rows": 28,
+      "avg_close": 1091.346431187221,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.54\n  High: \u20b9297.40\n  Low: \u20b9261.69\n  Total Volume: 1,792,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 282.5445322672526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.16\n  High: \u20b9290.41\n  Low: \u20b9251.84\n  Total Volume: 2,297,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 271.16175842285156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.02\n  High: \u20b9317.49\n  Low: \u20b9281.59\n  Total Volume: 756,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 299.01964009602864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9310.69\n  High: \u20b9322.39\n  Low: \u20b9302.27\n  Total Volume: 1,353,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 310.6915242513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9322.25\n  High: \u20b9339.31\n  Low: \u20b9304.10\n  Total Volume: 3,875,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 322.2523579915365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9377.80\n  High: \u20b9410.29\n  Low: \u20b9335.89\n  Total Volume: 5,511,246",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 377.7981333414713,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.72\n  High: \u20b9527.63\n  Low: \u20b9410.34\n  Total Volume: 6,418,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 482.72369283040365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.18\n  High: \u20b9566.19\n  Low: \u20b9425.34\n  Total Volume: 7,430,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 494.1783396402995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9514.07\n  High: \u20b9541.83\n  Low: \u20b9492.44\n  Total Volume: 5,328,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 514.0671112060547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.26\n  High: \u20b9664.29\n  Low: \u20b9531.98\n  Total Volume: 8,835,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 592.2594787597657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.15\n  High: \u20b9718.04\n  Low: \u20b9640.05\n  Total Volume: 6,091,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 668.1507507324219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9708.59\n  High: \u20b9751.65\n  Low: \u20b9674.29\n  Total Volume: 8,759,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 708.5895935058594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9766.19\n  High: \u20b9795.77\n  Low: \u20b9739.32\n  Total Volume: 9,671,208",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 766.1884236653646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.22\n  High: \u20b9782.76\n  Low: \u20b9680.34\n  Total Volume: 10,156,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 735.2169982910157,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9784.93\n  High: \u20b9808.46\n  Low: \u20b9755.17\n  Total Volume: 10,607,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 784.9258911132813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9955.90\n  High: \u20b91125.01\n  Low: \u20b9805.36\n  Total Volume: 23,270,504",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 955.8976867675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91099.97\n  High: \u20b91163.47\n  Low: \u20b91043.37\n  Total Volume: 14,945,354",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1099.9747517903645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91016.28\n  High: \u20b91096.05\n  Low: \u20b9941.52\n  Total Volume: 11,733,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1016.2801839192708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91097.50\n  High: \u20b91226.40\n  Low: \u20b9973.46\n  Total Volume: 15,450,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1097.4958760579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91091.34\n  High: \u20b91191.71\n  Low: \u20b91009.03\n  Total Volume: 14,452,272",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1091.3385721842449,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91047.43\n  High: \u20b91148.24\n  Low: \u20b9946.16\n  Total Volume: 13,944,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1047.42919921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91191.89\n  High: \u20b91326.99\n  Low: \u20b91104.03\n  Total Volume: 25,628,088",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1191.8865112304688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91010.90\n  High: \u20b91095.82\n  Low: \u20b9913.90\n  Total Volume: 29,778,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1010.9005798339844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9926.14\n  High: \u20b91057.12\n  Low: \u20b9868.36\n  Total Volume: 29,674,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 926.1425760904948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9845.44\n  High: \u20b9879.14\n  Low: \u20b9809.57\n  Total Volume: 22,111,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 845.4398844401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9778.83\n  High: \u20b9838.89\n  Low: \u20b9709.86\n  Total Volume: 21,776,041",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 778.8283548990886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9885.29\n  High: \u20b9938.55\n  Low: \u20b9836.92\n  Total Volume: 16,906,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 885.2927510579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9791.50\n  High: \u20b9900.25\n  Low: \u20b9717.65\n  Total Volume: 18,852,843",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 791.4996805826823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9707.57\n  High: \u20b9744.88\n  Low: \u20b9673.15\n  Total Volume: 19,082,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 707.5679809570313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9685.32\n  High: \u20b9724.27\n  Low: \u20b9650.22\n  Total Volume: 15,250,898",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 685.3200622558594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9710.72\n  High: \u20b9749.01\n  Low: \u20b9677.63\n  Total Volume: 13,336,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 710.7159505208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9803.75\n  High: \u20b9879.62\n  Low: \u20b9747.32\n  Total Volume: 21,855,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 803.748828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9905.45\n  High: \u20b9979.98\n  Low: \u20b9861.00\n  Total Volume: 22,268,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 905.454160563151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91068.23\n  High: \u20b91204.02\n  Low: \u20b91008.59\n  Total Volume: 27,430,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1068.2278645833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9882.57\n  High: \u20b91132.68\n  Low: \u20b9669.46\n  Total Volume: 28,449,247",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 882.5707743326823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9891.97\n  High: \u20b91055.67\n  Low: \u20b9828.53\n  Total Volume: 24,900,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 891.9691813151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91152.86\n  High: \u20b91254.70\n  Low: \u20b91030.13\n  Total Volume: 23,664,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1152.8602783203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91242.12\n  High: \u20b91328.57\n  Low: \u20b91185.57\n  Total Volume: 24,304,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1242.1184448242188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91295.29\n  High: \u20b91417.56\n  Low: \u20b91204.17\n  Total Volume: 24,629,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1295.2902791341146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91348.99\n  High: \u20b91524.79\n  Low: \u20b91279.00\n  Total Volume: 28,341,894",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 1348.987674967448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91556.91\n  High: \u20b91608.88\n  Low: \u20b91475.09\n  Total Volume: 35,055,790",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1556.912947591146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91615.85\n  High: \u20b91766.61\n  Low: \u20b91523.92\n  Total Volume: 32,952,262",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1615.8465576171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91548.32\n  High: \u20b91588.06\n  Low: \u20b91480.62\n  Total Volume: 22,620,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1548.3170532226563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91663.48\n  High: \u20b91846.07\n  Low: \u20b91545.72\n  Total Volume: 14,674,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1663.4755574544272,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92118.69\n  High: \u20b92217.34\n  Low: \u20b91824.70\n  Total Volume: 19,955,564",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2118.694620768229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92253.99\n  High: \u20b92430.10\n  Low: \u20b92159.57\n  Total Volume: 9,794,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2253.991007486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92287.59\n  High: \u20b92449.52\n  Low: \u20b92160.45\n  Total Volume: 11,959,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 2287.5924153645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92457.42\n  High: \u20b92601.00\n  Low: \u20b92332.57\n  Total Volume: 11,926,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 2457.4227701822915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92204.14\n  High: \u20b92434.11\n  Low: \u20b92055.06\n  Total Volume: 9,045,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2204.1420654296876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92255.75\n  High: \u20b92433.21\n  Low: \u20b92027.91\n  Total Volume: 7,240,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 2255.748494466146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91969.21\n  High: \u20b92316.50\n  Low: \u20b91714.93\n  Total Volume: 9,751,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1969.2055582682292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92048.75\n  High: \u20b92149.01\n  Low: \u20b91980.80\n  Total Volume: 8,388,863",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2048.7451171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92082.33\n  High: \u20b92281.99\n  Low: \u20b91842.11\n  Total Volume: 10,505,101",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2082.330928548177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92154.00\n  High: \u20b92296.25\n  Low: \u20b92021.78\n  Total Volume: 6,687,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2153.9999186197915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92114.13\n  High: \u20b92384.13\n  Low: \u20b91933.65\n  Total Volume: 14,056,792",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 2114.1275349934895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91880.33\n  High: \u20b91989.42\n  Low: \u20b91805.90\n  Total Volume: 11,631,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1880.3291341145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91930.67\n  High: \u20b92025.70\n  Low: \u20b91836.75\n  Total Volume: 10,681,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1930.6659993489584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92100.26\n  High: \u20b92198.85\n  Low: \u20b92019.62\n  Total Volume: 9,362,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 2100.259899902344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92119.22\n  High: \u20b92286.14\n  Low: \u20b91958.29\n  Total Volume: 9,360,069",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2119.2164306640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91965.30\n  High: \u20b92089.84\n  Low: \u20b91904.15\n  Total Volume: 7,210,272",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1965.2991088867188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92158.39\n  High: \u20b92427.88\n  Low: \u20b92001.49\n  Total Volume: 11,168,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2158.38828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92320.16\n  High: \u20b92434.96\n  Low: \u20b92227.20\n  Total Volume: 8,295,409",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 2320.1642903645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92376.14\n  High: \u20b92504.19\n  Low: \u20b92319.66\n  Total Volume: 7,676,229",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2376.1379150390626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92450.76\n  High: \u20b92551.80\n  Low: \u20b92292.16\n  Total Volume: 6,523,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2450.7586751302083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92539.78\n  High: \u20b92622.62\n  Low: \u20b92437.04\n  Total Volume: 9,089,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2539.777864583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92525.79\n  High: \u20b92592.53\n  Low: \u20b92406.90\n  Total Volume: 7,976,357",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2525.78515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92431.36\n  High: \u20b92682.51\n  Low: \u20b92234.82\n  Total Volume: 9,198,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2431.3557373046874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92274.45\n  High: \u20b92416.89\n  Low: \u20b92206.26\n  Total Volume: 12,394,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2274.4526123046876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92513.23\n  High: \u20b93081.81\n  Low: \u20b92308.95\n  Total Volume: 14,045,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2513.228727213542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93138.93\n  High: \u20b93311.54\n  Low: \u20b92868.05\n  Total Volume: 10,172,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3138.9265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93065.33\n  High: \u20b93316.00\n  Low: \u20b92756.00\n  Total Volume: 10,336,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3065.327115885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92967.59\n  High: \u20b93105.97\n  Low: \u20b92799.29\n  Total Volume: 7,614,905",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2967.5931477864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92875.63\n  High: \u20b93036.89\n  Low: \u20b92636.46\n  Total Volume: 5,793,491",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2875.6296630859374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92796.37\n  High: \u20b92892.28\n  Low: \u20b92701.31\n  Total Volume: 6,000,551",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2796.371834309896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92711.19\n  High: \u20b92874.09\n  Low: \u20b92548.95\n  Total Volume: 6,585,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2711.1879313151044,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92588.91\n  High: \u20b92709.34\n  Low: \u20b92485.54\n  Total Volume: 7,389,775",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2588.9133870442706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92555.91\n  High: \u20b92759.76\n  Low: \u20b92262.59\n  Total Volume: 8,221,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2555.913191731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92488.02\n  High: \u20b92697.05\n  Low: \u20b92382.62\n  Total Volume: 15,541,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2488.0166259765624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92617.27\n  High: \u20b92765.24\n  Low: \u20b92396.10\n  Total Volume: 13,520,172",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2617.268131510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92392.82\n  High: \u20b92531.67\n  Low: \u20b92285.49\n  Total Volume: 5,769,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2392.8208170572916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92307.38\n  High: \u20b92492.23\n  Low: \u20b92208.12\n  Total Volume: 4,404,904",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2307.3837158203123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92341.40\n  High: \u20b92445.60\n  Low: \u20b92265.00\n  Total Volume: 5,661,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2341.403369140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BALKRISHNA_INDUSTRIES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92376.69\n  High: \u20b92447.40\n  Low: \u20b92293.40\n  Total Volume: 3,092,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BALKRISHNA_INDUSTRIES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 2376.6892700195312,
+      "data_type": "market_data"
+    }
+  }
+]

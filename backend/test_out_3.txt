@@ -1,0 +1,6 @@
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Table has 3 rows.
+Row 0: FII Rs Crores  | DII Rs Crores
+Row 1: Date  | Gross Purchase | Gross Sales | Net Purchase / Sales | Gross Purchase | Gross Sales | Net Purchase / Sales
+Row 2: Month till date | 288,008.39 | 283,646.82 | 4,361.57 | 302,611.78 | 281,513.05 | 21,098.73

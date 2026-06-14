@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.53\n  High: \u20b9288.07\n  Low: \u20b9215.41\n  Total Volume: 49,172,346",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 261.52779388427734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.53\n  High: \u20b9268.42\n  Low: \u20b9210.51\n  Total Volume: 47,480,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 234.5272455851237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9280.91\n  High: \u20b9315.25\n  Low: \u20b9254.99\n  Total Volume: 68,255,431",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 280.9112747192383,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9309.14\n  High: \u20b9319.96\n  Low: \u20b9291.55\n  Total Volume: 39,116,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 309.1368418375651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9317.23\n  High: \u20b9349.74\n  Low: \u20b9296.31\n  Total Volume: 49,541,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 317.2275360107422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9362.73\n  High: \u20b9374.78\n  Low: \u20b9347.25\n  Total Volume: 43,344,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 362.7332478841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.99\n  High: \u20b9381.57\n  Low: \u20b9316.34\n  Total Volume: 36,277,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 360.99107767740884,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9295.48\n  High: \u20b9311.79\n  Low: \u20b9277.89\n  Total Volume: 50,812,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 295.4846516927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9318.73\n  High: \u20b9334.34\n  Low: \u20b9301.44\n  Total Volume: 37,788,128",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 318.7263193766276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.54\n  High: \u20b9370.65\n  Low: \u20b9317.77\n  Total Volume: 47,243,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 349.54430033365884,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9390.96\n  High: \u20b9406.40\n  Low: \u20b9368.37\n  Total Volume: 53,551,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 390.9593495686849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.84\n  High: \u20b9483.11\n  Low: \u20b9389.12\n  Total Volume: 73,528,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 442.84009602864586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9458.19\n  High: \u20b9514.91\n  Low: \u20b9423.49\n  Total Volume: 40,344,791",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 458.18580118815106,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.69\n  High: \u20b9537.54\n  Low: \u20b9494.25\n  Total Volume: 37,363,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 509.6857147216797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9507.73\n  High: \u20b9542.41\n  Low: \u20b9478.77\n  Total Volume: 31,253,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 507.7330322265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9575.85\n  High: \u20b9620.30\n  Low: \u20b9521.44\n  Total Volume: 40,228,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 575.8470052083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9607.92\n  High: \u20b9638.88\n  Low: \u20b9573.81\n  Total Volume: 36,482,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 607.9242451985677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9575.63\n  High: \u20b9610.50\n  Low: \u20b9532.95\n  Total Volume: 52,929,589",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 575.6272033691406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9603.94\n  High: \u20b9625.55\n  Low: \u20b9577.44\n  Total Volume: 40,791,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 603.9440450032552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9551.19\n  High: \u20b9613.99\n  Low: \u20b9495.21\n  Total Volume: 58,438,459",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 551.1918080647787,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9503.58\n  High: \u20b9522.06\n  Low: \u20b9488.80\n  Total Volume: 41,162,098",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 503.57764485677086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9572.02\n  High: \u20b9605.84\n  Low: \u20b9528.41\n  Total Volume: 47,545,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 572.0239664713541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9527.13\n  High: \u20b9594.01\n  Low: \u20b9461.11\n  Total Volume: 38,873,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 527.1342051188151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9518.10\n  High: \u20b9540.50\n  Low: \u20b9481.99\n  Total Volume: 40,518,261",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 518.1009897867839,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9529.78\n  High: \u20b9556.96\n  Low: \u20b9511.05\n  Total Volume: 38,913,128",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 529.7758382161459,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9514.51\n  High: \u20b9545.22\n  Low: \u20b9495.56\n  Total Volume: 31,844,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 514.5114278157552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9588.01\n  High: \u20b9602.72\n  Low: \u20b9553.30\n  Total Volume: 46,340,156",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 588.0073445638021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9567.27\n  High: \u20b9598.82\n  Low: \u20b9536.36\n  Total Volume: 55,640,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 567.2656107584636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9593.46\n  High: \u20b9630.96\n  Low: \u20b9565.09\n  Total Volume: 42,366,061",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 593.459033203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9578.51\n  High: \u20b9610.71\n  Low: \u20b9547.59\n  Total Volume: 40,630,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 578.5149088541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9634.12\n  High: \u20b9661.13\n  Low: \u20b9600.63\n  Total Volume: 32,160,257",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 634.1196614583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9677.63\n  High: \u20b9697.32\n  Low: \u20b9645.87\n  Total Volume: 38,145,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 677.628495279948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9649.37\n  High: \u20b9674.75\n  Low: \u20b9628.24\n  Total Volume: 36,133,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 649.3723815917969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9678.80\n  High: \u20b9710.30\n  Low: \u20b9660.75\n  Total Volume: 40,081,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 678.804024251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9556.36\n  High: \u20b9670.14\n  Low: \u20b9450.61\n  Total Volume: 49,530,834",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 556.3560017903645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9461.25\n  High: \u20b9507.28\n  Low: \u20b9422.70\n  Total Volume: 92,541,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 461.25499369303384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.28\n  High: \u20b9561.68\n  Low: \u20b9465.19\n  Total Volume: 87,426,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 534.2842905680338,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.75\n  High: \u20b9652.86\n  Low: \u20b9527.34\n  Total Volume: 74,944,706",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 579.7475341796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9646.09\n  High: \u20b9676.46\n  Low: \u20b9619.02\n  Total Volume: 60,319,832",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 646.0885131835937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9691.73\n  High: \u20b9771.01\n  Low: \u20b9650.03\n  Total Volume: 76,695,498",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 691.7322062174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9778.90\n  High: \u20b9817.68\n  Low: \u20b9734.68\n  Total Volume: 51,748,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 778.9008931477864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9902.77\n  High: \u20b91064.02\n  Low: \u20b9799.49\n  Total Volume: 71,069,616",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 902.7655924479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91004.78\n  High: \u20b91075.87\n  Low: \u20b9934.85\n  Total Volume: 67,135,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1004.7820719401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9947.21\n  High: \u20b9985.22\n  Low: \u20b9915.30\n  Total Volume: 56,268,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 947.209765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91003.28\n  High: \u20b91084.01\n  Low: \u20b9959.28\n  Total Volume: 51,240,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1003.2834838867187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91004.95\n  High: \u20b91032.96\n  Low: \u20b9980.59\n  Total Volume: 32,648,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1004.9462137858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91056.65\n  High: \u20b91229.23\n  Low: \u20b9938.38\n  Total Volume: 57,601,168",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1056.6455057779947,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91213.76\n  High: \u20b91311.12\n  Low: \u20b91132.35\n  Total Volume: 33,337,917",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1213.7585530598958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91202.43\n  High: \u20b91241.83\n  Low: \u20b91141.17\n  Total Volume: 20,874,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1202.4331095377604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91199.34\n  High: \u20b91277.75\n  Low: \u20b91134.16\n  Total Volume: 24,089,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1199.3375122070313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91184.67\n  High: \u20b91238.05\n  Low: \u20b91125.14\n  Total Volume: 32,793,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1184.6714640299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91249.52\n  High: \u20b91295.74\n  Low: \u20b91207.13\n  Total Volume: 40,676,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1249.5219360351562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9996.88\n  High: \u20b91206.49\n  Low: \u20b9912.90\n  Total Volume: 47,014,327",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 996.8825703938802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9966.87\n  High: \u20b91037.69\n  Low: \u20b9932.33\n  Total Volume: 29,069,962",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 966.8668355305989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9978.01\n  High: \u20b91030.00\n  Low: \u20b9955.10\n  Total Volume: 37,411,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 978.0090494791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9891.55\n  High: \u20b9956.18\n  Low: \u20b9853.33\n  Total Volume: 37,044,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 891.5488098144531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9830.54\n  High: \u20b9896.16\n  Low: \u20b9798.29\n  Total Volume: 42,247,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 830.543359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9806.25\n  High: \u20b9838.55\n  Low: \u20b9766.55\n  Total Volume: 22,880,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 806.2515686035156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9821.92\n  High: \u20b9901.04\n  Low: \u20b9734.22\n  Total Volume: 52,844,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 821.9226277669271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9839.24\n  High: \u20b9905.57\n  Low: \u20b9799.86\n  Total Volume: 33,872,983",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 839.2380065917969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9804.25\n  High: \u20b9854.96\n  Low: \u20b9785.77\n  Total Volume: 36,693,254",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 804.2458638509114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9771.63\n  High: \u20b9811.40\n  Low: \u20b9741.99\n  Total Volume: 40,126,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 771.6336629231771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9794.79\n  High: \u20b9841.66\n  Low: \u20b9751.60\n  Total Volume: 48,313,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 794.7850545247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9866.29\n  High: \u20b9898.83\n  Low: \u20b9841.12\n  Total Volume: 32,894,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 866.2885091145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9824.23\n  High: \u20b9849.09\n  Low: \u20b9805.94\n  Total Volume: 27,041,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 824.2309631347656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9900.31\n  High: \u20b91004.80\n  Low: \u20b9812.88\n  Total Volume: 62,532,627",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 900.3104105631511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91047.74\n  High: \u20b91096.95\n  Low: \u20b9995.99\n  Total Volume: 55,684,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1047.7380879720051,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91105.78\n  High: \u20b91302.05\n  Low: \u20b91032.94\n  Total Volume: 57,471,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1105.779423014323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91346.77\n  High: \u20b91477.83\n  Low: \u20b91264.35\n  Total Volume: 69,953,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1346.7714477539062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91441.86\n  High: \u20b91522.07\n  Low: \u20b91338.12\n  Total Volume: 41,689,502",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1441.8609700520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91514.80\n  High: \u20b91674.45\n  Low: \u20b91420.92\n  Total Volume: 57,645,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1514.8041422526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91822.71\n  High: \u20b91918.49\n  Low: \u20b91681.17\n  Total Volume: 47,600,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1822.7070475260416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91748.54\n  High: \u20b91870.86\n  Low: \u20b91633.73\n  Total Volume: 49,516,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1748.5410481770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91711.67\n  High: \u20b91816.81\n  Low: \u20b91635.12\n  Total Volume: 61,426,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1711.6701985677084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91514.00\n  High: \u20b91825.61\n  Low: \u20b91253.85\n  Total Volume: 58,546,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1514.001953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91356.15\n  High: \u20b91486.90\n  Low: \u20b91207.11\n  Total Volume: 61,465,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1356.1497680664063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91274.88\n  High: \u20b91450.60\n  Low: \u20b91196.92\n  Total Volume: 63,230,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1274.8767740885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91269.40\n  High: \u20b91317.10\n  Low: \u20b91221.28\n  Total Volume: 43,480,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1269.404296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91349.33\n  High: \u20b91397.30\n  Low: \u20b91305.30\n  Total Volume: 32,453,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1349.3299967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91373.53\n  High: \u20b91440.60\n  Low: \u20b91245.00\n  Total Volume: 37,232,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1373.5300048828126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91390.25\n  High: \u20b91455.80\n  Low: \u20b91292.40\n  Total Volume: 33,531,637",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1390.2466674804687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91361.07\n  High: \u20b91411.80\n  Low: \u20b91303.80\n  Total Volume: 28,433,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1361.0666788736978,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for VOLTAS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91395.20\n  High: \u20b91507.60\n  Low: \u20b91290.60\n  Total Volume: 19,736,877",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "VOLTAS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1395.1965458310883,
+      "data_type": "market_data"
+    }
+  }
+]

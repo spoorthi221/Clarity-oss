@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939.23\n  High: \u20b946.80\n  Low: \u20b933.30\n  Total Volume: 215,707,755",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 39.22731335957845,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.67\n  High: \u20b940.62\n  Low: \u20b931.03\n  Total Volume: 203,218,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 34.66995061238607,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.50\n  High: \u20b946.46\n  Low: \u20b939.15\n  Total Volume: 224,228,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 42.50398305257161,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.16\n  High: \u20b944.46\n  Low: \u20b936.78\n  Total Volume: 161,650,123",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 40.16073824564616,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.30\n  High: \u20b946.30\n  Low: \u20b940.11\n  Total Volume: 243,643,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 43.29929796854655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.70\n  High: \u20b941.07\n  Low: \u20b936.88\n  Total Volume: 155,917,336",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 38.696433766682944,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.73\n  High: \u20b938.11\n  Low: \u20b933.04\n  Total Volume: 145,060,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 35.72779134114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.35\n  High: \u20b939.29\n  Low: \u20b932.91\n  Total Volume: 107,549,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 36.347852579752605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.65\n  High: \u20b951.88\n  Low: \u20b937.79\n  Total Volume: 229,531,005",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 43.64891510009765,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.64\n  High: \u20b955.81\n  Low: \u20b948.44\n  Total Volume: 245,746,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 51.636759694417314,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.01\n  High: \u20b980.09\n  Low: \u20b955.43\n  Total Volume: 900,708,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 64.0095147450765,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.71\n  High: \u20b970.72\n  Low: \u20b959.46\n  Total Volume: 528,015,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 65.70956598917643,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.00\n  High: \u20b976.16\n  Low: \u20b967.44\n  Total Volume: 256,375,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 72.998464457194,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.95\n  High: \u20b975.17\n  Low: \u20b957.03\n  Total Volume: 355,514,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 66.94982109069824,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.89\n  High: \u20b972.00\n  Low: \u20b959.98\n  Total Volume: 217,954,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 65.89376589457194,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.99\n  High: \u20b986.06\n  Low: \u20b971.41\n  Total Volume: 307,699,901",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 79.99176228841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.49\n  High: \u20b9110.26\n  Low: \u20b979.14\n  Total Volume: 474,447,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 96.4897939046224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.25\n  High: \u20b9117.74\n  Low: \u20b983.75\n  Total Volume: 426,665,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 107.24525960286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.68\n  High: \u20b994.61\n  Low: \u20b981.26\n  Total Volume: 514,236,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 87.678822072347,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.06\n  High: \u20b989.58\n  Low: \u20b972.90\n  Total Volume: 258,652,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 79.05768636067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.64\n  High: \u20b995.43\n  Low: \u20b966.37\n  Total Volume: 447,639,727",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 78.64283676147461,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.75\n  High: \u20b9145.56\n  Low: \u20b9102.94\n  Total Volume: 960,137,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 127.75088729858399,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.52\n  High: \u20b9166.66\n  Low: \u20b9128.59\n  Total Volume: 472,447,331",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 142.5212824503581,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9163.26\n  High: \u20b9173.43\n  Low: \u20b9155.41\n  Total Volume: 174,587,151",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 163.2568837483724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.88\n  High: \u20b9160.34\n  Low: \u20b9141.38\n  Total Volume: 123,431,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 152.88172556559246,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.28\n  High: \u20b9147.16\n  Low: \u20b9115.50\n  Total Volume: 167,807,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 129.2820671081543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9140.51\n  High: \u20b9149.78\n  Low: \u20b9132.20\n  Total Volume: 145,817,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 140.50823974609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.63\n  High: \u20b9159.06\n  Low: \u20b9115.95\n  Total Volume: 293,449,977",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 135.63094482421874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.85\n  High: \u20b9155.65\n  Low: \u20b9136.24\n  Total Volume: 173,204,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 146.8505386352539,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.83\n  High: \u20b9136.34\n  Low: \u20b9123.52\n  Total Volume: 141,169,692",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 129.8262491861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.47\n  High: \u20b9158.64\n  Low: \u20b9133.68\n  Total Volume: 141,434,939",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 142.46798706054688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.52\n  High: \u20b9213.17\n  Low: \u20b9161.01\n  Total Volume: 155,865,121",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 196.5208297729492,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.88\n  High: \u20b9216.73\n  Low: \u20b9197.66\n  Total Volume: 86,987,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 206.883669535319,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.87\n  High: \u20b9256.21\n  Low: \u20b9212.33\n  Total Volume: 120,513,367",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 233.87294209798176,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.68\n  High: \u20b9240.51\n  Low: \u20b9120.61\n  Total Volume: 115,134,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 162.68116938273113,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.72\n  High: \u20b9146.34\n  Low: \u20b9131.23\n  Total Volume: 108,016,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 138.72136891682942,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.42\n  High: \u20b9167.74\n  Low: \u20b9145.85\n  Total Volume: 143,586,852",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 154.42323150634766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.66\n  High: \u20b9238.97\n  Low: \u20b9147.39\n  Total Volume: 155,310,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 179.6569396972656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9285.15\n  High: \u20b9307.40\n  Low: \u20b9232.78\n  Total Volume: 311,406,559",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 285.14735819498696,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.54\n  High: \u20b9367.71\n  Low: \u20b9306.26\n  Total Volume: 156,121,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 329.5362080891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9434.79\n  High: \u20b9489.66\n  Low: \u20b9370.35\n  Total Volume: 181,144,463",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 434.78720906575523,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.24\n  High: \u20b9649.12\n  Low: \u20b9478.39\n  Total Volume: 151,771,555",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 534.2439605712891,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9862.74\n  High: \u20b91055.84\n  Low: \u20b9657.00\n  Total Volume: 318,725,088",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 862.7393778483073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91172.84\n  High: \u20b91300.94\n  Low: \u20b9985.91\n  Total Volume: 280,937,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1172.8444254557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91441.82\n  High: \u20b91696.83\n  Low: \u20b91217.39\n  Total Volume: 419,295,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1441.8210611979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91430.31\n  High: \u20b91533.91\n  Low: \u20b91363.27\n  Total Volume: 143,685,633",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1430.3124755859376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91489.44\n  High: \u20b91584.77\n  Low: \u20b91394.21\n  Total Volume: 120,920,645",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1489.442236328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91513.93\n  High: \u20b91643.42\n  Low: \u20b91396.06\n  Total Volume: 80,902,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1513.9318522135416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91683.43\n  High: \u20b91759.91\n  Low: \u20b91486.80\n  Total Volume: 71,303,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1683.4277425130208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91742.76\n  High: \u20b91874.46\n  Low: \u20b91587.12\n  Total Volume: 53,166,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1742.761857096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91694.19\n  High: \u20b91782.92\n  Low: \u20b91541.20\n  Total Volume: 43,917,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1694.1852254231771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92085.80\n  High: \u20b92391.03\n  Low: \u20b91754.87\n  Total Volume: 59,338,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2085.803096516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92161.98\n  High: \u20b92335.33\n  Low: \u20b92041.56\n  Total Volume: 48,625,713",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2161.9838012695313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92272.64\n  High: \u20b92547.11\n  Low: \u20b92076.15\n  Total Volume: 46,016,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2272.6363932291665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92974.55\n  High: \u20b93468.99\n  Low: \u20b92545.21\n  Total Volume: 67,713,284",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 2974.551302083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93440.15\n  High: \u20b93829.30\n  Low: \u20b93152.98\n  Total Volume: 103,835,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 3440.145987955729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93810.22\n  High: \u20b94052.24\n  Low: \u20b93295.98\n  Total Volume: 65,155,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 3810.2233642578126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93851.50\n  High: \u20b94159.59\n  Low: \u20b93614.84\n  Total Volume: 50,542,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 3851.498396809896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92136.90\n  High: \u20b93591.77\n  Low: \u20b91191.87\n  Total Volume: 391,804,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2136.9004069010416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91810.72\n  High: \u20b92036.86\n  Low: \u20b91598.66\n  Total Volume: 244,338,354",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1810.7178385416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92071.09\n  High: \u20b92630.09\n  Low: \u20b91799.48\n  Total Volume: 185,206,589",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2071.085660807292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92402.58\n  High: \u20b92506.16\n  Low: \u20b92230.49\n  Total Volume: 152,619,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 2402.5807942708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92491.52\n  High: \u20b92695.66\n  Low: \u20b92406.42\n  Total Volume: 151,803,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2491.5169270833335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92483.26\n  High: \u20b92612.63\n  Low: \u20b92385.13\n  Total Volume: 96,923,880",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2483.2559326171877,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92272.66\n  High: \u20b92504.13\n  Low: \u20b92147.95\n  Total Volume: 39,323,171",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2272.6626546223956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92818.05\n  High: \u20b93011.93\n  Low: \u20b92356.46\n  Total Volume: 157,796,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2818.052294921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93113.05\n  High: \u20b93260.16\n  Low: \u20b92891.04\n  Total Volume: 70,541,387",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3113.0523030598956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93187.25\n  High: \u20b93324.80\n  Low: \u20b92903.62\n  Total Volume: 43,661,959",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3187.2465576171876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93057.70\n  High: \u20b93384.30\n  Low: \u20b92764.20\n  Total Volume: 60,113,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3057.69638671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93208.36\n  High: \u20b93642.02\n  Low: \u20b92938.64\n  Total Volume: 109,363,622",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3208.364363606771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93090.36\n  High: \u20b93215.66\n  Low: \u20b92969.23\n  Total Volume: 54,271,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3090.3563313802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93035.88\n  High: \u20b93184.52\n  Low: \u20b92936.39\n  Total Volume: 40,626,852",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 3035.883333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92951.19\n  High: \u20b93172.63\n  Low: \u20b92692.12\n  Total Volume: 35,668,812",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2951.186971028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92442.30\n  High: \u20b92820.10\n  Low: \u20b92149.43\n  Total Volume: 144,174,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2442.297599283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92368.05\n  High: \u20b92596.41\n  Low: \u20b92224.05\n  Total Volume: 41,592,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2368.0460856119794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92231.58\n  High: \u20b92367.53\n  Low: \u20b92094.96\n  Total Volume: 37,959,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2231.583740234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92367.53\n  High: \u20b92518.75\n  Low: \u20b92211.60\n  Total Volume: 36,582,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2367.5329752604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92518.70\n  High: \u20b92611.81\n  Low: \u20b92420.60\n  Total Volume: 28,580,448",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2518.703824869792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92540.86\n  High: \u20b92646.30\n  Low: \u20b92249.80\n  Total Volume: 20,315,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2540.8566731770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92337.28\n  High: \u20b92629.50\n  Low: \u20b92178.10\n  Total Volume: 38,410,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2337.2833170572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92530.44\n  High: \u20b92676.40\n  Low: \u20b92314.30\n  Total Volume: 33,256,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2530.439973958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92313.41\n  High: \u20b92462.00\n  Low: \u20b92189.80\n  Total Volume: 49,865,346",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2313.409773763021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_ENTERPRISES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92156.62\n  High: \u20b92279.80\n  Low: \u20b91864.20\n  Total Volume: 37,045,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_ENTERPRISES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 2156.6206938644937,
+      "data_type": "market_data"
+    }
+  }
+]

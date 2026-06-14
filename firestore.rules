@@ -1,0 +1,361 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // ==============================================================
+    // DUMB QUESTIONS - Public Read, Admin Write
+    // ==============================================================
+    match /dumb_questions/{questionId} {
+      allow read: if true;
+      allow write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // QUESTION VIEWS - User Write, Own Read
+    // ==============================================================
+    match /question_views/{viewId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated();
+      allow update, delete: if false;
+    }
+
+    // ==============================================================
+    // HISTORICAL PATTERNS - Public Read, Admin Write
+    // ==============================================================
+    match /historical_patterns/{patternId} {
+      allow read: if true;
+      allow write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // PATTERN SEARCHES - User Create, Own Read
+    // ==============================================================
+    match /pattern_searches/{searchId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated();
+      allow update, delete: if false;
+    }
+
+    // ==============================================================
+    // USER PORTFOLIOS - User owns their portfolio
+    // ==============================================================
+    match /user_portfolios/{userId} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId)
+        && request.resource.data.user_id == userId
+        && request.resource.data.holdings is list
+        && request.resource.data.total_percentage is number;
+      allow delete: if isOwner(userId);
+    }
+
+    // ==============================================================
+    // PORTFOLIO ANALYSES - User Read Own, Backend Write
+    // ==============================================================
+    match /portfolio_analyses/{analysisId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create, update, delete: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // CHAT SESSIONS - User owns their chats
+    // ==============================================================
+    match /chat_sessions/{sessionId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
+      allow update: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+    }
+
+    // ==============================================================
+    // CHAT MESSAGES - DEPRECATED top-level collection
+    // Current code writes to users/{uid}/chat_sessions/{sid}/messages
+    // via Admin SDK (which bypasses rules). Lock clients out entirely.
+    // ==============================================================
+    match /chat_messages/{messageId} {
+      allow read, write: if false;
+    }
+
+    // ==============================================================
+    // CONVERSATION SESSIONS - Full conversation logs (memory system)
+    // ==============================================================
+    match /conversation_sessions/{sessionId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // CONVERSATION MESSAGES - DEPRECATED top-level collection
+    // Current code writes nested under chat_sessions via Admin SDK.
+    // Lock clients out entirely.
+    // ==============================================================
+    match /conversation_messages/{messageId} {
+      allow read, write: if false;
+    }
+
+    // ==============================================================
+    // USERS COLLECTION - root doc + all subcollections
+    // ==============================================================
+    match /users/{userId} {
+      // Root doc: backend only for write; user can read own
+      allow read: if isOwner(userId);
+      allow create, update, delete: if false;  // Backend only via Admin SDK
+
+      // Profile subcollection
+      match /profile/{profileId} {
+        allow read: if isOwner(userId);
+        allow create, update, delete: if false;  // Backend only via Admin SDK
+      }
+
+      // Settings subcollection
+      match /settings/{settingId} {
+        allow read: if isOwner(userId);
+        allow write: if false;  // Backend only via Admin SDK
+      }
+
+      // Learning progress
+      match /learning_progress/{progressId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      // Memory subcollection (Yuthi personalization)
+      match /memory/{memoryId} {
+        allow read: if isOwner(userId);
+        allow write: if false;  // Backend only via Admin SDK
+      }
+
+      // Vault documents
+      match /vault_documents/{docId} {
+        allow read: if isOwner(userId);
+        allow create: if isOwner(userId);
+        allow update: if isOwner(userId);
+        allow delete: if isOwner(userId);
+      }
+
+      // Vault metadata (stats, counts)
+      match /vault_meta/{metaId} {
+        allow read: if isOwner(userId);
+        allow write: if false;  // Backend only via Admin SDK
+      }
+
+      // Vault collections (taxonomy folders)
+      match /vault_collections/{collectionId} {
+        allow read, write: if isOwner(userId);
+
+        match /folders/{folderId} {
+          allow read, write: if isOwner(userId);
+        }
+      }
+
+      // Vault cache (query result caching)
+      match /vault_cache/{cacheId} {
+        allow read: if isOwner(userId);
+        allow write: if false;  // Backend only via Admin SDK
+      }
+
+      // Gamification profile
+      match /gamification/{gamificationId} {
+        allow read: if isOwner(userId);
+        allow write: if false;  // Backend only via Admin SDK
+      }
+
+      // Gamification events
+      match /gamification_events/{eventId} {
+        allow read: if isOwner(userId);
+        allow write: if false;  // Backend only via Admin SDK
+      }
+
+      // Data Edge items (custom user data)
+      match /data_edge_items/{itemId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId);
+        allow delete: if isOwner(userId);
+      }
+    }
+
+    // ==============================================================
+    // ANALYTICS (Admin/Backend only)
+    // ==============================================================
+    match /question_analytics/{docId} {
+      allow read, write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // GUARDRAIL EVENTS (Backend only)
+    // ==============================================================
+    match /guardrail_events/{eventId} {
+      allow read, write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // USER ACTIONS LOG (Backend only)
+    // ==============================================================
+    match /user_actions/{actionId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // MEMORY EMBEDDINGS (Backend only - vector store)
+    // ==============================================================
+    match /memory_embeddings/{embeddingId} {
+      allow read, write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // OTP VERIFICATIONS - Backend only (ephemeral)
+    // ==============================================================
+    match /otp_verifications/{verificationId} {
+      allow read, write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // KITE SESSIONS - User owns their Zerodha session
+    // ==============================================================
+    match /kite_sessions/{sessionId} {
+      allow read, delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
+      allow update: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+    }
+
+    // ==============================================================
+    // TRANSACTIONS - User owns their portfolio transactions
+    // ==============================================================
+    match /transactions/{transactionId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
+      allow update, delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+    }
+
+    // ==============================================================
+    // WORKBENCH SESSIONS - User owns their workbench workflows
+    // ==============================================================
+    match /workbench_sessions/{sessionId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // DISCUSSIONS - Public read, author write
+    // ==============================================================
+    match /discussions/{discussionId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && request.resource.data.author_id == request.auth.uid;
+      allow update, delete: if isAuthenticated() && resource.data.author_id == request.auth.uid;
+    }
+
+    // ==============================================================
+    // REPLIES - Public read, author write
+    // ==============================================================
+    match /replies/{replyId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && request.resource.data.author_id == request.auth.uid;
+      allow update, delete: if isAuthenticated() && resource.data.author_id == request.auth.uid;
+    }
+
+    // ==============================================================
+    // LIKES - User creates own likes, public read
+    // ==============================================================
+    match /likes/{likeId} {
+      allow read: if true;
+      allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
+      allow delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow update: if false;
+    }
+
+    // ==============================================================
+    // REPORTS - User create, Backend read/write
+    // ==============================================================
+    match /reports/{reportId} {
+      allow read: if false;  // Moderation backend only
+      allow create: if isAuthenticated() && request.resource.data.reporter_id == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // ==============================================================
+    // SAVED DISCUSSIONS - User owns their saved list
+    // ==============================================================
+    match /saved_discussions/{savedId} {
+      allow read, delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
+      allow update: if false;
+    }
+
+    // ==============================================================
+    // FOLLOWS - User owns their follow relationships
+    // ==============================================================
+    match /follows/{followId} {
+      allow read, delete: if isAuthenticated() && resource.data.follower_id == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.follower_id == request.auth.uid;
+      allow update: if false;
+    }
+
+    // ==============================================================
+    // USER INTERESTS - User owns their interests (doc id = userId)
+    // ==============================================================
+    match /user_interests/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // ==============================================================
+    // NOTIFICATIONS - User reads own notifications
+    // ==============================================================
+    match /notifications/{notificationId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if false;  // Backend only
+      allow update: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+    }
+
+    // ==============================================================
+    // DAILY BRIEFS - User reads own, Backend writes
+    // ==============================================================
+    match /daily_briefs/{briefId} {
+      allow read: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create, update, delete: if false;  // Backend only
+    }
+
+    // ==============================================================
+    // SAVED INSIGHTS - User owns their saved insights
+    // ==============================================================
+    match /saved_insights/{insightId} {
+      allow read, delete: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+      allow create: if isAuthenticated() && request.resource.data.user_id == request.auth.uid;
+      allow update: if isAuthenticated() && resource.data.user_id == request.auth.uid;
+    }
+
+    // ==============================================================
+    // WAITLIST - Public create (landing page signups), no read
+    // ==============================================================
+    match /waitlist/{entryId} {
+      allow read: if false;  // Admin only
+      allow create: if request.resource.data.email is string
+        && request.resource.data.email.size() > 0
+        && request.resource.data.email.size() < 255;
+      allow update, delete: if false;
+    }
+
+    // ==============================================================
+    // AUDIT LOGS - Backend only (compliance trail)
+    // ==============================================================
+    match /audit_logs/{logId} {
+      allow read, write: if false;  // Backend only via Admin SDK
+    }
+
+    // ==============================================================
+    // DEFAULT DENY ALL — anything not matched above is blocked
+    // ==============================================================
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+node_modules
+.git
+.claude
+.env
+*.pyc
+__pycache__
+.pytest_cache
+frontend/node_modules
+frontend/dist
+*.egg-info
+.venv
+venv
+agent_v6_backup*
+frontend_backup*
+frontend_old

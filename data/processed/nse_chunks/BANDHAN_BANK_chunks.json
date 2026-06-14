@@ -1,0 +1,782 @@
+[
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2018-03-27 00:00:00+05:30 to 2018-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9484.92\n  High: \u20b9516.88\n  Low: \u20b9453.37\n  Total Volume: 158,069,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2018-03-27",
+      "end_date": "2018-05-10",
+      "rows": 30,
+      "avg_close": 484.9169901529948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2018-05-11 00:00:00+05:30 to 2018-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9481.16\n  High: \u20b9533.50\n  Low: \u20b9453.13\n  Total Volume: 26,876,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2018-05-11",
+      "end_date": "2018-06-21",
+      "rows": 30,
+      "avg_close": 481.1602406819662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2018-06-22 00:00:00+05:30 to 2018-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.95\n  High: \u20b9686.22\n  Low: \u20b9495.08\n  Total Volume: 39,441,139",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2018-06-22",
+      "end_date": "2018-08-02",
+      "rows": 30,
+      "avg_close": 579.9458791097005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2018-08-03 00:00:00+05:30 to 2018-09-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.13\n  High: \u20b9706.56\n  Low: \u20b9593.36\n  Total Volume: 41,458,284",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2018-08-03",
+      "end_date": "2018-09-18",
+      "rows": 30,
+      "avg_close": 650.1279134114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2018-09-19 00:00:00+05:30 to 2018-11-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9451.16\n  High: \u20b9583.20\n  Low: \u20b9368.00\n  Total Volume: 68,299,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2018-09-19",
+      "end_date": "2018-11-02",
+      "rows": 30,
+      "avg_close": 451.15862426757815,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2018-11-05 00:00:00+05:30 to 2018-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9457.44\n  High: \u20b9553.37\n  Low: \u20b9412.39\n  Total Volume: 24,364,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2018-11-05",
+      "end_date": "2018-12-18",
+      "rows": 30,
+      "avg_close": 457.43955688476564,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2018-12-19 00:00:00+05:30 to 2019-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9464.80\n  High: \u20b9539.04\n  Low: \u20b9393.07\n  Total Volume: 49,987,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2018-12-19",
+      "end_date": "2019-01-30",
+      "rows": 30,
+      "avg_close": 464.79688924153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2019-01-31 00:00:00+05:30 to 2019-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.56\n  High: \u20b9505.59\n  Low: \u20b9390.99\n  Total Volume: 30,323,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2019-01-31",
+      "end_date": "2019-03-15",
+      "rows": 30,
+      "avg_close": 459.55848083496096,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2019-03-18 00:00:00+05:30 to 2019-05-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9531.15\n  High: \u20b9604.89\n  Low: \u20b9472.33\n  Total Volume: 28,964,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2019-03-18",
+      "end_date": "2019-05-06",
+      "rows": 30,
+      "avg_close": 531.151724243164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2019-05-07 00:00:00+05:30 to 2019-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9556.34\n  High: \u20b9596.41\n  Low: \u20b9521.57\n  Total Volume: 23,620,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2019-05-07",
+      "end_date": "2019-06-18",
+      "rows": 30,
+      "avg_close": 556.336757405599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2019-06-19 00:00:00+05:30 to 2019-07-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9512.32\n  High: \u20b9545.30\n  Low: \u20b9428.70\n  Total Volume: 21,502,387",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2019-06-19",
+      "end_date": "2019-07-30",
+      "rows": 30,
+      "avg_close": 512.3221018473307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2019-07-31 00:00:00+05:30 to 2019-09-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9458.44\n  High: \u20b9489.26\n  Low: \u20b9437.22\n  Total Volume: 19,975,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2019-07-31",
+      "end_date": "2019-09-16",
+      "rows": 30,
+      "avg_close": 458.4447886149089,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2019-09-17 00:00:00+05:30 to 2019-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9517.84\n  High: \u20b9607.81\n  Low: \u20b9432.26\n  Total Volume: 119,010,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2019-09-17",
+      "end_date": "2019-10-31",
+      "rows": 30,
+      "avg_close": 517.8443613688152,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2019-11-01 00:00:00+05:30 to 2019-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9540.63\n  High: \u20b9583.22\n  Low: \u20b9501.43\n  Total Volume: 61,320,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2019-11-01",
+      "end_date": "2019-12-13",
+      "rows": 30,
+      "avg_close": 540.6311828613282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2019-12-16 00:00:00+05:30 to 2020-01-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9481.67\n  High: \u20b9504.89\n  Low: \u20b9462.10\n  Total Volume: 78,797,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2019-12-16",
+      "end_date": "2020-01-27",
+      "rows": 30,
+      "avg_close": 481.6665079752604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2020-01-28 00:00:00+05:30 to 2020-03-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9412.65\n  High: \u20b9457.42\n  Low: \u20b9364.44\n  Total Volume: 124,081,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2020-01-28",
+      "end_date": "2020-03-11",
+      "rows": 30,
+      "avg_close": 412.6488311767578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2020-03-12 00:00:00+05:30 to 2020-04-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.37\n  High: \u20b9326.13\n  Low: \u20b9150.67\n  Total Volume: 507,464,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2020-03-12",
+      "end_date": "2020-04-28",
+      "rows": 30,
+      "avg_close": 207.36785583496095,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2020-04-29 00:00:00+05:30 to 2020-06-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.81\n  High: \u20b9261.67\n  Low: \u20b9196.82\n  Total Volume: 475,365,012",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2020-04-29",
+      "end_date": "2020-06-11",
+      "rows": 30,
+      "avg_close": 231.81475779215495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2020-06-12 00:00:00+05:30 to 2020-07-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9325.52\n  High: \u20b9384.30\n  Low: \u20b9256.27\n  Total Volume: 513,825,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2020-06-12",
+      "end_date": "2020-07-23",
+      "rows": 30,
+      "avg_close": 325.52275390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2020-07-24 00:00:00+05:30 to 2020-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9300.20\n  High: \u20b9336.01\n  Low: \u20b9279.73\n  Total Volume: 635,000,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2020-07-24",
+      "end_date": "2020-09-03",
+      "rows": 30,
+      "avg_close": 300.2027994791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2020-09-04 00:00:00+05:30 to 2020-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9290.45\n  High: \u20b9319.21\n  Low: \u20b9248.09\n  Total Volume: 314,729,551",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2020-09-04",
+      "end_date": "2020-10-16",
+      "rows": 30,
+      "avg_close": 290.4483840942383,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2020-10-19 00:00:00+05:30 to 2020-11-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9321.25\n  High: \u20b9358.45\n  Low: \u20b9281.34\n  Total Volume: 320,892,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2020-10-19",
+      "end_date": "2020-11-27",
+      "rows": 30,
+      "avg_close": 321.2532674153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2020-12-01 00:00:00+05:30 to 2021-01-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9390.62\n  High: \u20b9412.05\n  Low: \u20b9362.49\n  Total Volume: 313,620,027",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2020-12-01",
+      "end_date": "2021-01-12",
+      "rows": 30,
+      "avg_close": 390.6182159423828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2021-01-13 00:00:00+05:30 to 2021-02-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9328.91\n  High: \u20b9365.22\n  Low: \u20b9295.70\n  Total Volume: 414,431,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2021-01-13",
+      "end_date": "2021-02-24",
+      "rows": 30,
+      "avg_close": 328.91107788085935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2021-02-25 00:00:00+05:30 to 2021-04-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9337.24\n  High: \u20b9355.04\n  Low: \u20b9318.92\n  Total Volume: 231,608,226",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2021-02-25",
+      "end_date": "2021-04-12",
+      "rows": 30,
+      "avg_close": 337.23585611979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2021-04-13 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.77\n  High: \u20b9323.35\n  Low: \u20b9273.16\n  Total Volume: 313,659,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2021-04-13",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 297.7654215494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9313.78\n  High: \u20b9337.57\n  Low: \u20b9294.87\n  Total Volume: 174,953,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-08",
+      "rows": 30,
+      "avg_close": 313.78045043945315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2021-07-09 00:00:00+05:30 to 2021-08-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9292.94\n  High: \u20b9311.28\n  Low: \u20b9260.51\n  Total Volume: 167,592,981",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2021-07-09",
+      "end_date": "2021-08-23",
+      "rows": 30,
+      "avg_close": 292.93946533203126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2021-08-24 00:00:00+05:30 to 2021-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9277.42\n  High: \u20b9291.52\n  Low: \u20b9258.50\n  Total Volume: 152,711,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2021-08-24",
+      "end_date": "2021-10-05",
+      "rows": 30,
+      "avg_close": 277.4183369954427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2021-10-06 00:00:00+05:30 to 2021-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.06\n  High: \u20b9337.83\n  Low: \u20b9281.12\n  Total Volume: 308,732,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2021-10-06",
+      "end_date": "2021-11-18",
+      "rows": 30,
+      "avg_close": 305.06458841959636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2021-11-22 00:00:00+05:30 to 2021-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9266.36\n  High: \u20b9307.79\n  Low: \u20b9240.53\n  Total Volume: 197,058,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2021-11-22",
+      "end_date": "2021-12-31",
+      "rows": 30,
+      "avg_close": 266.35755462646483,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-01-03 00:00:00+05:30 to 2022-02-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.37\n  High: \u20b9316.78\n  Low: \u20b9246.58\n  Total Volume: 283,199,046",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-01-03",
+      "end_date": "2022-02-14",
+      "rows": 30,
+      "avg_close": 293.37367146809896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-02-15 00:00:00+05:30 to 2022-03-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9287.45\n  High: \u20b9318.83\n  Low: \u20b9248.00\n  Total Volume: 287,260,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-02-15",
+      "end_date": "2022-03-30",
+      "rows": 30,
+      "avg_close": 287.4468032836914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-03-31 00:00:00+05:30 to 2022-05-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.32\n  High: \u20b9332.12\n  Low: \u20b9297.14\n  Total Volume: 326,446,771",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-03-31",
+      "end_date": "2022-05-16",
+      "rows": 30,
+      "avg_close": 316.3158823649089,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-05-17 00:00:00+05:30 to 2022-06-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.00\n  High: \u20b9333.68\n  Low: \u20b9267.74\n  Total Volume: 173,745,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-05-17",
+      "end_date": "2022-06-27",
+      "rows": 30,
+      "avg_close": 306.00409342447915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-06-28 00:00:00+05:30 to 2022-08-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9270.37\n  High: \u20b9281.12\n  Low: \u20b9257.43\n  Total Volume: 223,241,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-06-28",
+      "end_date": "2022-08-08",
+      "rows": 30,
+      "avg_close": 270.3744812011719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-08-10 00:00:00+05:30 to 2022-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.51\n  High: \u20b9299.49\n  Low: \u20b9265.00\n  Total Volume: 235,000,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-08-10",
+      "end_date": "2022-09-22",
+      "rows": 30,
+      "avg_close": 279.5073974609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-09-23 00:00:00+05:30 to 2022-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9254.25\n  High: \u20b9271.74\n  Low: \u20b9220.40\n  Total Volume: 262,966,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-09-23",
+      "end_date": "2022-11-07",
+      "rows": 30,
+      "avg_close": 254.25305735270183,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-11-09 00:00:00+05:30 to 2022-12-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.11\n  High: \u20b9245.85\n  Low: \u20b9206.04\n  Total Volume: 333,042,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-11-09",
+      "end_date": "2022-12-20",
+      "rows": 30,
+      "avg_close": 228.11131744384767,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2022-12-21 00:00:00+05:30 to 2023-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.23\n  High: \u20b9242.63\n  Low: \u20b9221.28\n  Total Volume: 239,491,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2022-12-21",
+      "end_date": "2023-02-01",
+      "rows": 30,
+      "avg_close": 234.2303227742513,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2023-02-02 00:00:00+05:30 to 2023-03-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9224.84\n  High: \u20b9238.67\n  Low: \u20b9199.69\n  Total Volume: 173,709,746",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2023-02-02",
+      "end_date": "2023-03-16",
+      "rows": 30,
+      "avg_close": 224.84339803059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2023-03-17 00:00:00+05:30 to 2023-05-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.98\n  High: \u20b9228.02\n  Low: \u20b9183.13\n  Total Volume: 289,942,308",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2023-03-17",
+      "end_date": "2023-05-04",
+      "rows": 30,
+      "avg_close": 206.9846216837565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2023-05-05 00:00:00+05:30 to 2023-06-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9246.47\n  High: \u20b9262.17\n  Low: \u20b9224.31\n  Total Volume: 210,997,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2023-05-05",
+      "end_date": "2023-06-15",
+      "rows": 30,
+      "avg_close": 246.4732243855794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2023-06-16 00:00:00+05:30 to 2023-07-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9222.90\n  High: \u20b9248.10\n  Low: \u20b9206.77\n  Total Volume: 404,172,981",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2023-06-16",
+      "end_date": "2023-07-28",
+      "rows": 30,
+      "avg_close": 222.90413462320964,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2023-07-31 00:00:00+05:30 to 2023-09-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9227.74\n  High: \u20b9239.36\n  Low: \u20b9218.25\n  Total Volume: 290,657,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2023-07-31",
+      "end_date": "2023-09-11",
+      "rows": 30,
+      "avg_close": 227.7407002766927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2023-09-12 00:00:00+05:30 to 2023-10-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9238.67\n  High: \u20b9249.64\n  Low: \u20b9208.92\n  Total Volume: 319,578,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2023-09-12",
+      "end_date": "2023-10-26",
+      "rows": 30,
+      "avg_close": 238.6672612508138,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2023-10-27 00:00:00+05:30 to 2023-12-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9217.54\n  High: \u20b9234.98\n  Low: \u20b9208.68\n  Total Volume: 228,098,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2023-10-27",
+      "end_date": "2023-12-11",
+      "rows": 30,
+      "avg_close": 217.54046020507812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2023-12-12 00:00:00+05:30 to 2024-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.29\n  High: \u20b9256.47\n  Low: \u20b9219.99\n  Total Volume: 440,194,053",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2023-12-12",
+      "end_date": "2024-01-24",
+      "rows": 30,
+      "avg_close": 234.29111022949218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2024-01-25 00:00:00+05:30 to 2024-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9204.44\n  High: \u20b9225.20\n  Low: \u20b9191.67\n  Total Volume: 367,537,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2024-01-25",
+      "end_date": "2024-03-07",
+      "rows": 30,
+      "avg_close": 204.43988037109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2024-03-11 00:00:00+05:30 to 2024-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9180.13\n  High: \u20b9194.66\n  Low: \u20b9170.42\n  Total Volume: 503,731,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2024-03-11",
+      "end_date": "2024-04-25",
+      "rows": 30,
+      "avg_close": 180.13340911865234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2024-04-26 00:00:00+05:30 to 2024-06-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.15\n  High: \u20b9195.03\n  Low: \u20b9174.31\n  Total Volume: 395,741,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2024-04-26",
+      "end_date": "2024-06-10",
+      "rows": 30,
+      "avg_close": 184.1496317545573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2024-06-11 00:00:00+05:30 to 2024-07-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.72\n  High: \u20b9207.63\n  Low: \u20b9184.98\n  Total Volume: 456,288,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2024-06-11",
+      "end_date": "2024-07-24",
+      "rows": 30,
+      "avg_close": 196.71687978108724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2024-07-25 00:00:00+05:30 to 2024-09-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.72\n  High: \u20b9216.12\n  Low: \u20b9182.75\n  Total Volume: 619,379,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2024-07-25",
+      "end_date": "2024-09-05",
+      "rows": 30,
+      "avg_close": 198.7167221069336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2024-09-06 00:00:00+05:30 to 2024-10-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.23\n  High: \u20b9211.20\n  Low: \u20b9182.67\n  Total Volume: 561,359,351",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2024-09-06",
+      "end_date": "2024-10-18",
+      "rows": 30,
+      "avg_close": 197.23092142740884,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2024-10-21 00:00:00+05:30 to 2024-12-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.38\n  High: \u20b9183.22\n  Low: \u20b9163.61\n  Total Volume: 323,021,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2024-10-21",
+      "end_date": "2024-12-03",
+      "rows": 30,
+      "avg_close": 173.38443044026693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2024-12-04 00:00:00+05:30 to 2025-01-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9160.24\n  High: \u20b9176.44\n  Low: \u20b9136.42\n  Total Volume: 255,937,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2024-12-04",
+      "end_date": "2025-01-15",
+      "rows": 30,
+      "avg_close": 160.24083251953124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2025-01-16 00:00:00+05:30 to 2025-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.48\n  High: \u20b9152.57\n  Low: \u20b9129.13\n  Total Volume: 214,639,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2025-01-16",
+      "end_date": "2025-02-25",
+      "rows": 30,
+      "avg_close": 144.48311716715494,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2025-02-27 00:00:00+05:30 to 2025-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.69\n  High: \u20b9155.18\n  Low: \u20b9135.65\n  Total Volume: 300,589,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2025-02-27",
+      "end_date": "2025-04-15",
+      "rows": 30,
+      "avg_close": 144.6935272216797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2025-04-16 00:00:00+05:30 to 2025-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9163.72\n  High: \u20b9169.38\n  Low: \u20b9154.85\n  Total Volume: 261,129,318",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2025-04-16",
+      "end_date": "2025-05-29",
+      "rows": 30,
+      "avg_close": 163.71773681640624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2025-05-30 00:00:00+05:30 to 2025-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.31\n  High: \u20b9187.92\n  Low: \u20b9165.35\n  Total Volume: 281,591,129",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2025-05-30",
+      "end_date": "2025-07-10",
+      "rows": 30,
+      "avg_close": 177.30561065673828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2025-07-11 00:00:00+05:30 to 2025-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9172.04\n  High: \u20b9185.33\n  Low: \u20b9161.94\n  Total Volume: 187,165,552",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2025-07-11",
+      "end_date": "2025-08-22",
+      "rows": 30,
+      "avg_close": 172.04430236816407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2025-08-25 00:00:00+05:30 to 2025-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9163.48\n  High: \u20b9171.45\n  Low: \u20b9155.02\n  Total Volume: 164,932,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2025-08-25",
+      "end_date": "2025-10-07",
+      "rows": 30,
+      "avg_close": 163.48333231608072,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2025-10-08 00:00:00+05:30 to 2025-11-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.06\n  High: \u20b9175.62\n  Low: \u20b9150.94\n  Total Volume: 283,228,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2025-10-08",
+      "end_date": "2025-11-20",
+      "rows": 30,
+      "avg_close": 161.06466725667318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2025-11-21 00:00:00+05:30 to 2026-01-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.86\n  High: \u20b9151.79\n  Low: \u20b9135.47\n  Total Volume: 197,389,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2025-11-21",
+      "end_date": "2026-01-02",
+      "rows": 30,
+      "avg_close": 146.8566670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANDHAN_BANK\nPeriod: 2026-01-05 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.05\n  High: \u20b9154.65\n  Low: \u20b9137.98\n  Total Volume: 205,078,014",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANDHAN_BANK",
+      "start_date": "2026-01-05",
+      "end_date": "2026-01-30",
+      "rows": 19,
+      "avg_close": 146.04789573267885,
+      "data_type": "market_data"
+    }
+  }
+]

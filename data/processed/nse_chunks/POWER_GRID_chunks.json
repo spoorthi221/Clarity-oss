@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.33\n  High: \u20b952.86\n  Low: \u20b947.27\n  Total Volume: 288,539,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 50.3279717763265,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.49\n  High: \u20b950.69\n  Low: \u20b946.75\n  Total Volume: 290,864,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 49.494079462687175,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.50\n  High: \u20b953.21\n  Low: \u20b949.83\n  Total Volume: 186,756,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 51.5024595896403,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954.68\n  High: \u20b957.25\n  Low: \u20b951.91\n  Total Volume: 172,091,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 54.6809944152832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.98\n  High: \u20b964.31\n  Low: \u20b957.97\n  Total Volume: 264,050,113",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 60.9775505065918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.02\n  High: \u20b967.56\n  Low: \u20b962.79\n  Total Volume: 249,488,759",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 65.0212574005127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.38\n  High: \u20b968.31\n  Low: \u20b962.85\n  Total Volume: 212,192,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 64.38211606343587,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.11\n  High: \u20b969.92\n  Low: \u20b964.81\n  Total Volume: 269,786,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 67.10537897745768,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.73\n  High: \u20b975.10\n  Low: \u20b965.24\n  Total Volume: 281,672,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 70.72874857584635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.60\n  High: \u20b975.20\n  Low: \u20b969.12\n  Total Volume: 314,100,397",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 71.59522374471028,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.71\n  High: \u20b976.93\n  Low: \u20b970.58\n  Total Volume: 262,022,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 73.71099065144857,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.26\n  High: \u20b977.37\n  Low: \u20b972.47\n  Total Volume: 230,962,902",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 75.25729573567709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.73\n  High: \u20b981.74\n  Low: \u20b973.69\n  Total Volume: 288,328,464",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 77.7294443766276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.77\n  High: \u20b982.31\n  Low: \u20b977.63\n  Total Volume: 191,650,901",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 79.77427520751954,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.51\n  High: \u20b979.98\n  Low: \u20b974.37\n  Total Volume: 331,959,399",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 77.51029713948567,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.71\n  High: \u20b979.64\n  Low: \u20b974.11\n  Total Volume: 343,267,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 76.70783182779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.86\n  High: \u20b975.16\n  Low: \u20b972.28\n  Total Volume: 337,667,834",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 73.85757166544596,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.78\n  High: \u20b974.39\n  Low: \u20b971.30\n  Total Volume: 399,003,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 72.7835194905599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.22\n  High: \u20b977.99\n  Low: \u20b972.05\n  Total Volume: 262,019,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 74.22086181640626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.14\n  High: \u20b980.15\n  Low: \u20b974.53\n  Total Volume: 739,692,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 78.14168395996094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.80\n  High: \u20b974.64\n  Low: \u20b966.50\n  Total Volume: 289,982,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 70.80286051432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.41\n  High: \u20b975.52\n  Low: \u20b965.83\n  Total Volume: 265,896,227",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 70.4124651590983,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.99\n  High: \u20b976.77\n  Low: \u20b970.61\n  Total Volume: 254,796,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 72.99110972086588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.94\n  High: \u20b972.89\n  Low: \u20b968.36\n  Total Volume: 205,565,322",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 70.93896942138672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.11\n  High: \u20b976.04\n  Low: \u20b968.17\n  Total Volume: 262,668,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 73.11446431477864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.25\n  High: \u20b973.72\n  Low: \u20b966.52\n  Total Volume: 381,579,971",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 70.25140329996745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.99\n  High: \u20b979.51\n  Low: \u20b969.58\n  Total Volume: 371,280,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 75.99120737711588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.71\n  High: \u20b976.35\n  Low: \u20b969.96\n  Total Volume: 302,995,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 73.71017659505209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.98\n  High: \u20b982.39\n  Low: \u20b974.92\n  Total Volume: 402,325,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 78.98456497192383,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.07\n  High: \u20b983.88\n  Low: \u20b977.65\n  Total Volume: 364,981,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 81.06941095987956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.86\n  High: \u20b980.72\n  Low: \u20b974.69\n  Total Volume: 393,187,287",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 78.85998713175455,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.01\n  High: \u20b981.81\n  Low: \u20b974.43\n  Total Volume: 333,104,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 78.00983327229818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.93\n  High: \u20b977.55\n  Low: \u20b972.09\n  Total Volume: 378,993,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 74.92653859456381,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.11\n  High: \u20b981.17\n  Low: \u20b972.82\n  Total Volume: 840,888,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 76.1131815592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.64\n  High: \u20b978.16\n  Low: \u20b959.28\n  Total Volume: 1,054,691,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 67.63990160624186,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.95\n  High: \u20b968.99\n  Low: \u20b963.54\n  Total Volume: 632,474,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 65.9477752685547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.38\n  High: \u20b977.09\n  Low: \u20b964.79\n  Total Volume: 675,064,152",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 70.37829055786133,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.11\n  High: \u20b974.85\n  Low: \u20b966.70\n  Total Volume: 505,840,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 72.10827280680338,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.79\n  High: \u20b977.77\n  Low: \u20b967.03\n  Total Volume: 504,507,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 72.78837356567382,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.46\n  High: \u20b979.78\n  Low: \u20b965.52\n  Total Volume: 555,570,128",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 71.46395543416341,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.35\n  High: \u20b983.70\n  Low: \u20b977.99\n  Total Volume: 608,671,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 81.35400670369467,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.39\n  High: \u20b991.75\n  Low: \u20b979.62\n  Total Volume: 670,490,426",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 85.38572362263997,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.82\n  High: \u20b9102.09\n  Low: \u20b991.71\n  Total Volume: 799,016,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 96.82018178304037,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.06\n  High: \u20b999.34\n  Low: \u20b988.44\n  Total Volume: 628,516,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 94.0611353556315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9102.56\n  High: \u20b9109.34\n  Low: \u20b998.66\n  Total Volume: 637,118,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 102.55891850789388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.55\n  High: \u20b9103.76\n  Low: \u20b998.13\n  Total Volume: 408,372,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 101.54698028564454,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.18\n  High: \u20b9109.62\n  Low: \u20b9101.18\n  Total Volume: 525,097,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 104.18326670328776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.16\n  High: \u20b9122.08\n  Low: \u20b9104.99\n  Total Volume: 472,500,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 113.15967356363932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.76\n  High: \u20b9127.96\n  Low: \u20b9108.57\n  Total Volume: 535,937,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 118.7583002726237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.16\n  High: \u20b9135.13\n  Low: \u20b9123.25\n  Total Volume: 528,993,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 128.1632438659668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.02\n  High: \u20b9138.25\n  Low: \u20b9121.28\n  Total Volume: 444,330,174",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 130.0163724263509,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.48\n  High: \u20b9150.18\n  Low: \u20b9130.04\n  Total Volume: 464,117,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 141.4765630086263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.32\n  High: \u20b9155.58\n  Low: \u20b9141.11\n  Total Volume: 480,302,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 146.32089080810547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9134.70\n  High: \u20b9142.12\n  Low: \u20b9131.05\n  Total Volume: 429,238,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 134.69979756673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.70\n  High: \u20b9147.69\n  Low: \u20b9132.70\n  Total Volume: 327,543,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 142.70039978027344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.77\n  High: \u20b9152.27\n  Low: \u20b9128.72\n  Total Volume: 881,494,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 138.76556701660155,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.76\n  High: \u20b9150.70\n  Low: \u20b9137.18\n  Total Volume: 363,282,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 143.76368662516276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9140.81\n  High: \u20b9145.05\n  Low: \u20b9136.55\n  Total Volume: 342,417,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 140.81480102539064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.04\n  High: \u20b9149.28\n  Low: \u20b9139.01\n  Total Volume: 348,480,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 144.03570607503255,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.08\n  High: \u20b9158.95\n  Low: \u20b9147.84\n  Total Volume: 439,161,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 152.07633514404296,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.69\n  High: \u20b9166.94\n  Low: \u20b9155.09\n  Total Volume: 332,028,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 159.6920196533203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9166.17\n  High: \u20b9176.45\n  Low: \u20b9157.58\n  Total Volume: 439,945,915",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 166.1680928548177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9167.39\n  High: \u20b9178.70\n  Low: \u20b9161.87\n  Total Volume: 431,672,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 167.3855204264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.53\n  High: \u20b9186.86\n  Low: \u20b9167.47\n  Total Volume: 475,142,611",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 178.52627817789713,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.74\n  High: \u20b9196.95\n  Low: \u20b9181.65\n  Total Volume: 391,189,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 188.74400990804037,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9214.33\n  High: \u20b9225.57\n  Low: \u20b9194.49\n  Total Volume: 623,366,088",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 214.3312525431315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9243.51\n  High: \u20b9272.45\n  Low: \u20b9217.29\n  Total Volume: 733,965,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 243.50768483479817,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9264.02\n  High: \u20b9279.17\n  Low: \u20b9245.10\n  Total Volume: 616,820,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 264.0187103271484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.94\n  High: \u20b9308.27\n  Low: \u20b9259.34\n  Total Volume: 547,277,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 283.9375366210937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.95\n  High: \u20b9322.84\n  Low: \u20b9280.07\n  Total Volume: 653,129,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 305.9509256998698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9324.44\n  High: \u20b9341.72\n  Low: \u20b9314.37\n  Total Volume: 412,945,436",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 324.4361155192057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9324.33\n  High: \u20b9348.71\n  Low: \u20b9313.50\n  Total Volume: 470,821,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 324.3345509847005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9308.22\n  High: \u20b9319.04\n  Low: \u20b9298.62\n  Total Volume: 371,448,816",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 308.22308044433595,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9314.40\n  High: \u20b9331.75\n  Low: \u20b9297.68\n  Total Volume: 409,914,854",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 314.39731648763023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.76\n  High: \u20b9305.91\n  Low: \u20b9256.02\n  Total Volume: 369,505,031",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 284.76185302734376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9262.27\n  High: \u20b9289.36\n  Low: \u20b9245.64\n  Total Volume: 467,235,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 262.27319081624347,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.46\n  High: \u20b9313.35\n  Low: \u20b9280.79\n  Total Volume: 409,531,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 296.45946248372394,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9286.85\n  High: \u20b9297.73\n  Low: \u20b9279.57\n  Total Volume: 398,523,453",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 286.85166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9288.56\n  High: \u20b9293.67\n  Low: \u20b9278.88\n  Total Volume: 268,850,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 288.55713907877606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.93\n  High: \u20b9284.32\n  Low: \u20b9269.91\n  Total Volume: 319,537,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 279.9305033365885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.22\n  High: \u20b9290.46\n  Low: \u20b9265.73\n  Total Volume: 388,910,797",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 282.21742248535156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9268.90\n  High: \u20b9277.60\n  Low: \u20b9257.95\n  Total Volume: 356,230,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 268.89833577473956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_GRID\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.28\n  High: \u20b9271.65\n  Low: \u20b9254.05\n  Total Volume: 353,427,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_GRID",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 261.2844817062904,
+      "data_type": "market_data"
+    }
+  }
+]

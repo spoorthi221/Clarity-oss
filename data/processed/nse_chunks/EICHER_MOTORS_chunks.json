@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91579.39\n  High: \u20b91740.14\n  Low: \u20b91433.05\n  Total Volume: 17,189,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 1579.3900146484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91764.55\n  High: \u20b91854.32\n  Low: \u20b91671.91\n  Total Volume: 20,607,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 1764.5525065104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91837.60\n  High: \u20b91911.75\n  Low: \u20b91733.77\n  Total Volume: 27,540,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 1837.6021321614583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91739.52\n  High: \u20b91786.40\n  Low: \u20b91694.21\n  Total Volume: 10,247,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 1739.521553548177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91911.20\n  High: \u20b92093.46\n  Low: \u20b91785.35\n  Total Volume: 12,837,530",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 1911.1963297526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92137.72\n  High: \u20b92316.44\n  Low: \u20b92029.75\n  Total Volume: 13,786,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 2137.719970703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92313.80\n  High: \u20b92449.55\n  Low: \u20b92021.17\n  Total Volume: 14,088,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 2313.7999267578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92006.08\n  High: \u20b92179.32\n  Low: \u20b91884.04\n  Total Volume: 23,207,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 2006.0805826822916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92118.71\n  High: \u20b92239.68\n  Low: \u20b91929.44\n  Total Volume: 12,962,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 2118.7124837239585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92264.91\n  High: \u20b92361.00\n  Low: \u20b92149.44\n  Total Volume: 12,734,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 2264.909147135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92399.19\n  High: \u20b92528.51\n  Low: \u20b92252.17\n  Total Volume: 11,399,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 2399.19111328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92674.07\n  High: \u20b92774.23\n  Low: \u20b92534.23\n  Total Volume: 11,932,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 2674.069384765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92646.98\n  High: \u20b92946.43\n  Low: \u20b92484.94\n  Total Volume: 14,775,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 2646.977294921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92943.49\n  High: \u20b93073.36\n  Low: \u20b92770.85\n  Total Volume: 12,303,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 2943.489737955729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92947.45\n  High: \u20b93064.39\n  Low: \u20b92823.02\n  Total Volume: 8,840,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 2947.449568684896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92824.32\n  High: \u20b92921.21\n  Low: \u20b92633.41\n  Total Volume: 11,336,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 2824.3168212890623,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92706.93\n  High: \u20b92882.70\n  Low: \u20b92469.39\n  Total Volume: 14,440,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 2706.9254475911457,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92572.38\n  High: \u20b92650.49\n  Low: \u20b92480.18\n  Total Volume: 20,360,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 2572.3848225911456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92756.50\n  High: \u20b92932.23\n  Low: \u20b92562.82\n  Total Volume: 11,719,530",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 2756.4950439453123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92826.82\n  High: \u20b92955.27\n  Low: \u20b92731.66\n  Total Volume: 10,615,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 2826.821484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92673.78\n  High: \u20b92818.35\n  Low: \u20b92523.32\n  Total Volume: 12,987,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 2673.776643880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92633.02\n  High: \u20b92722.93\n  Low: \u20b92527.32\n  Total Volume: 16,512,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 2633.024365234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92391.67\n  High: \u20b92785.47\n  Low: \u20b91979.98\n  Total Volume: 33,641,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 2391.6749186197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92159.92\n  High: \u20b92337.88\n  Low: \u20b91974.39\n  Total Volume: 28,697,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 2159.9232421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92083.67\n  High: \u20b92262.28\n  Low: \u20b91862.11\n  Total Volume: 36,416,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 2083.668143717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91901.80\n  High: \u20b92056.84\n  Low: \u20b91772.60\n  Total Volume: 34,446,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1901.8048177083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92005.73\n  High: \u20b92157.15\n  Low: \u20b91873.21\n  Total Volume: 43,854,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 2005.725899251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91914.62\n  High: \u20b91999.84\n  Low: \u20b91760.82\n  Total Volume: 32,386,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1914.6192342122397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91836.53\n  High: \u20b91893.25\n  Low: \u20b91760.75\n  Total Volume: 24,994,850",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1836.5326985677084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91570.59\n  High: \u20b91730.95\n  Low: \u20b91455.17\n  Total Volume: 55,622,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1570.586739095052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91643.45\n  High: \u20b91819.91\n  Low: \u20b91479.66\n  Total Volume: 53,770,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1643.4466837565103,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92055.39\n  High: \u20b92200.36\n  Low: \u20b91889.86\n  Total Volume: 47,256,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 2055.3922485351563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92035.12\n  High: \u20b92155.26\n  Low: \u20b91881.67\n  Total Volume: 43,010,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 2035.121044921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91883.13\n  High: \u20b92037.18\n  Low: \u20b91658.44\n  Total Volume: 47,982,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1883.1319986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91474.29\n  High: \u20b91692.12\n  Low: \u20b91208.92\n  Total Volume: 65,611,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1474.291162109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91340.08\n  High: \u20b91547.99\n  Low: \u20b91236.20\n  Total Volume: 76,221,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1340.079032389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91693.02\n  High: \u20b91900.19\n  Low: \u20b91567.66\n  Total Volume: 91,619,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1693.021818033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91966.62\n  High: \u20b92108.60\n  Low: \u20b91769.76\n  Total Volume: 80,909,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1966.6198608398438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92061.67\n  High: \u20b92144.06\n  Low: \u20b91939.65\n  Total Volume: 59,187,998",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 2061.6679117838544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92092.57\n  High: \u20b92397.42\n  Low: \u20b91935.07\n  Total Volume: 47,505,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2092.5743204752603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92400.28\n  High: \u20b92567.80\n  Low: \u20b92284.73\n  Total Volume: 44,227,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2400.2797688802084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92681.22\n  High: \u20b92834.08\n  Low: \u20b92400.04\n  Total Volume: 54,399,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2681.2153564453124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92509.31\n  High: \u20b92686.83\n  Low: \u20b92366.68\n  Total Volume: 41,201,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2509.309187825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92343.26\n  High: \u20b92516.93\n  Low: \u20b92209.32\n  Total Volume: 24,876,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 2343.2648030598957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92537.79\n  High: \u20b92638.78\n  Low: \u20b92302.65\n  Total Volume: 22,928,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2537.790478515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92526.52\n  High: \u20b92619.33\n  Low: \u20b92410.34\n  Total Volume: 18,822,797",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2526.518098958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92591.04\n  High: \u20b92780.69\n  Low: \u20b92394.36\n  Total Volume: 35,088,692",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 2591.036124674479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92622.92\n  High: \u20b92811.82\n  Low: \u20b92383.76\n  Total Volume: 22,533,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 2622.924495442708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92449.85\n  High: \u20b92635.06\n  Low: \u20b92274.06\n  Total Volume: 23,208,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2449.8536376953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92550.99\n  High: \u20b92728.64\n  Low: \u20b92308.60\n  Total Volume: 19,703,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 2550.9917154947916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92440.45\n  High: \u20b92614.67\n  Low: \u20b92164.31\n  Total Volume: 23,187,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2440.4505126953127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92403.79\n  High: \u20b92570.98\n  Low: \u20b92241.83\n  Total Volume: 21,112,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2403.792618815104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92513.16\n  High: \u20b92667.68\n  Low: \u20b92248.97\n  Total Volume: 23,036,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2513.1570963541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92762.24\n  High: \u20b93019.61\n  Low: \u20b92498.88\n  Total Volume: 22,792,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2762.239501953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93155.12\n  High: \u20b93362.11\n  Low: \u20b92900.36\n  Total Volume: 31,587,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 3155.1223876953127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93447.40\n  High: \u20b93620.25\n  Low: \u20b93291.18\n  Total Volume: 21,415,061",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 3447.398933919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93421.17\n  High: \u20b93718.46\n  Low: \u20b93186.59\n  Total Volume: 21,820,045",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 3421.171533203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93130.05\n  High: \u20b93272.74\n  Low: \u20b92996.88\n  Total Volume: 17,839,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 3130.049812825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93114.92\n  High: \u20b93203.01\n  Low: \u20b92999.44\n  Total Volume: 17,806,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 3114.91533203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92938.77\n  High: \u20b93176.84\n  Low: \u20b92754.63\n  Total Volume: 18,246,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2938.7741129557294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93355.20\n  High: \u20b93588.67\n  Low: \u20b93073.70\n  Total Volume: 21,191,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 3355.1950439453126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93376.30\n  High: \u20b93599.63\n  Low: \u20b93065.10\n  Total Volume: 30,753,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 3376.3040852864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93248.41\n  High: \u20b93298.81\n  Low: \u20b93194.46\n  Total Volume: 20,211,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 3248.406591796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93331.29\n  High: \u20b93404.25\n  Low: \u20b93241.88\n  Total Volume: 18,135,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 3331.288818359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93475.80\n  High: \u20b93792.07\n  Low: \u20b93204.73\n  Total Volume: 13,712,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3475.7997314453123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93899.07\n  High: \u20b94081.61\n  Low: \u20b93722.21\n  Total Volume: 21,461,645",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3899.069059244792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93730.12\n  High: \u20b93858.07\n  Low: \u20b93531.03\n  Total Volume: 19,868,761",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3730.119344075521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93798.04\n  High: \u20b94148.30\n  Low: \u20b93612.32\n  Total Volume: 23,409,458",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3798.039689127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94470.15\n  High: \u20b94765.67\n  Low: \u20b94119.69\n  Total Volume: 24,118,588",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 4470.151204427083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94641.83\n  High: \u20b94819.52\n  Low: \u20b94389.22\n  Total Volume: 19,262,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 4641.833056640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94749.43\n  High: \u20b94894.11\n  Low: \u20b94518.31\n  Total Volume: 19,460,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 4749.434635416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94810.90\n  High: \u20b94997.80\n  Low: \u20b94646.55\n  Total Volume: 15,684,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 4810.89755859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94708.98\n  High: \u20b94890.19\n  Low: \u20b94529.96\n  Total Volume: 18,300,063",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 4708.984033203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94778.78\n  High: \u20b94938.32\n  Low: \u20b94673.90\n  Total Volume: 12,061,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 4778.782356770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95113.49\n  High: \u20b95415.04\n  Low: \u20b94875.88\n  Total Volume: 18,687,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 5113.487386067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94951.27\n  High: \u20b95361.73\n  Low: \u20b94643.14\n  Total Volume: 12,895,061",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 4951.267464192709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95401.54\n  High: \u20b95736.12\n  Low: \u20b95000.41\n  Total Volume: 14,998,192",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 5401.535693359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95345.93\n  High: \u20b95556.95\n  Low: \u20b95240.55\n  Total Volume: 15,070,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 5345.931689453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95533.20\n  High: \u20b95681.50\n  Low: \u20b95317.06\n  Total Volume: 11,082,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 5533.199869791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96338.80\n  High: \u20b96973.50\n  Low: \u20b95658.00\n  Total Volume: 19,299,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 6338.8,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96952.90\n  High: \u20b97047.00\n  Low: \u20b96806.50\n  Total Volume: 11,707,172",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 6952.9,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97052.75\n  High: \u20b97258.50\n  Low: \u20b96695.00\n  Total Volume: 16,105,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 7052.75,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for EICHER_MOTORS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97299.11\n  High: \u20b97582.50\n  Low: \u20b96973.00\n  Total Volume: 11,566,511",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "EICHER_MOTORS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 7299.107142857143,
+      "data_type": "market_data"
+    }
+  }
+]

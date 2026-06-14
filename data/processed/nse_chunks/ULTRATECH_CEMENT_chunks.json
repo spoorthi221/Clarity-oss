@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92624.30\n  High: \u20b92728.53\n  Low: \u20b92512.47\n  Total Volume: 8,966,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 2624.301318359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92866.31\n  High: \u20b93099.74\n  Low: \u20b92657.36\n  Total Volume: 11,155,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 2866.308740234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93073.73\n  High: \u20b93268.81\n  Low: \u20b92975.35\n  Total Volume: 8,364,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 3073.728955078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93154.79\n  High: \u20b93264.16\n  Low: \u20b92996.94\n  Total Volume: 6,205,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 3154.793806966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93450.94\n  High: \u20b93664.10\n  Low: \u20b93248.55\n  Total Volume: 7,504,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 3450.9428955078124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93770.55\n  High: \u20b93960.98\n  Low: \u20b93560.54\n  Total Volume: 7,728,757",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 3770.54951171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93790.37\n  High: \u20b93885.09\n  Low: \u20b93497.79\n  Total Volume: 8,377,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 3790.367195638021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93263.76\n  High: \u20b93468.29\n  Low: \u20b92972.89\n  Total Volume: 17,640,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 3263.758260091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93332.42\n  High: \u20b93637.97\n  Low: \u20b93038.15\n  Total Volume: 7,098,323",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 3332.419156901042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93687.09\n  High: \u20b93904.39\n  Low: \u20b93540.18\n  Total Volume: 8,281,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 3687.093546549479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93957.39\n  High: \u20b94266.62\n  Low: \u20b93792.02\n  Total Volume: 6,881,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 3957.388175455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94050.40\n  High: \u20b94316.91\n  Low: \u20b93892.12\n  Total Volume: 6,498,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 4050.4017252604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93948.58\n  High: \u20b94194.91\n  Low: \u20b93732.44\n  Total Volume: 7,684,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 3948.5821614583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93900.13\n  High: \u20b94071.89\n  Low: \u20b93770.23\n  Total Volume: 6,025,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 3900.1270833333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93936.99\n  High: \u20b94326.27\n  Low: \u20b93664.97\n  Total Volume: 7,658,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 3936.9921712239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94114.60\n  High: \u20b94294.38\n  Low: \u20b93895.47\n  Total Volume: 5,520,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 4114.602547200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94200.90\n  High: \u20b94385.32\n  Low: \u20b94102.81\n  Total Volume: 5,771,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 4200.904720052084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94033.16\n  High: \u20b94237.07\n  Low: \u20b93936.42\n  Total Volume: 5,527,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 4033.1631673177085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93854.97\n  High: \u20b94081.54\n  Low: \u20b93736.17\n  Total Volume: 6,806,706",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 3854.9739013671874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93745.17\n  High: \u20b93964.84\n  Low: \u20b93529.79\n  Total Volume: 8,858,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 3745.166438802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93671.01\n  High: \u20b93834.73\n  Low: \u20b93489.75\n  Total Volume: 10,185,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 3671.0110595703127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94104.57\n  High: \u20b94329.83\n  Low: \u20b93745.68\n  Total Volume: 8,531,272",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 4104.570222981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93837.53\n  High: \u20b94129.27\n  Low: \u20b93492.11\n  Total Volume: 10,714,262",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 3837.5265218098957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93650.82\n  High: \u20b93915.27\n  Low: \u20b93234.82\n  Total Volume: 10,063,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 3650.8182373046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93801.80\n  High: \u20b93951.60\n  Low: \u20b93647.48\n  Total Volume: 7,874,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 3801.803531901042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93485.72\n  High: \u20b93762.51\n  Low: \u20b93264.61\n  Total Volume: 13,626,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 3485.7195638020835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93894.38\n  High: \u20b94116.55\n  Low: \u20b93745.05\n  Total Volume: 12,143,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 3894.380379231771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94412.45\n  High: \u20b94683.48\n  Low: \u20b94061.60\n  Total Volume: 21,190,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 4412.447029622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94409.58\n  High: \u20b94539.28\n  Low: \u20b94249.38\n  Total Volume: 11,269,423",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 4409.581331380208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94140.94\n  High: \u20b94470.36\n  Low: \u20b93722.74\n  Total Volume: 17,613,479",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 4140.941373697917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93959.65\n  High: \u20b94263.42\n  Low: \u20b93750.04\n  Total Volume: 16,745,251",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 3959.651822916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94041.51\n  High: \u20b94181.90\n  Low: \u20b93883.02\n  Total Volume: 16,207,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 4041.5139322916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94029.04\n  High: \u20b94334.33\n  Low: \u20b93872.06\n  Total Volume: 15,878,909",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 4029.0374267578127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94343.36\n  High: \u20b94536.31\n  Low: \u20b94213.38\n  Total Volume: 14,872,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 4343.361018880209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93491.78\n  High: \u20b94210.95\n  Low: \u20b92927.35\n  Total Volume: 21,101,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 3491.7817626953124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93371.47\n  High: \u20b93694.66\n  Low: \u20b93155.04\n  Total Volume: 22,068,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 3371.4652587890623,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93719.15\n  High: \u20b93824.24\n  Low: \u20b93593.49\n  Total Volume: 16,491,729",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 3719.1463704427083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93860.42\n  High: \u20b94086.40\n  Low: \u20b93657.51\n  Total Volume: 17,794,363",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 3860.417415364583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93855.66\n  High: \u20b94076.43\n  Low: \u20b93675.75\n  Total Volume: 13,639,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 3855.656209309896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94386.17\n  High: \u20b94767.40\n  Low: \u20b93937.83\n  Total Volume: 24,397,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 4386.171305338542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94861.55\n  High: \u20b95076.81\n  Low: \u20b94648.94\n  Total Volume: 23,992,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 4861.550569661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95503.60\n  High: \u20b96246.97\n  Low: \u20b95145.31\n  Total Volume: 25,579,867",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 5503.60439453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96348.36\n  High: \u20b96751.66\n  Low: \u20b95949.82\n  Total Volume: 18,567,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 6348.360595703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96334.42\n  High: \u20b96782.94\n  Low: \u20b95903.99\n  Total Volume: 18,196,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 6334.416048177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96489.22\n  High: \u20b96773.89\n  Low: \u20b96196.08\n  Total Volume: 11,581,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 6489.223291015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97055.71\n  High: \u20b97668.63\n  Low: \u20b96526.07\n  Total Volume: 11,180,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 7055.7080078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97483.87\n  High: \u20b97847.55\n  Low: \u20b97144.42\n  Total Volume: 8,102,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 7483.868587239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97264.29\n  High: \u20b97712.24\n  Low: \u20b96970.28\n  Total Volume: 12,931,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 7264.290266927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97446.63\n  High: \u20b98031.17\n  Low: \u20b97053.97\n  Total Volume: 7,929,573",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 7446.634781901042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97268.62\n  High: \u20b97694.88\n  Low: \u20b96940.31\n  Total Volume: 10,045,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 7268.615055338541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96599.58\n  High: \u20b97348.91\n  Low: \u20b95571.24\n  Total Volume: 18,106,896",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 6599.578076171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96440.06\n  High: \u20b96706.05\n  Low: \u20b96053.41\n  Total Volume: 13,631,807",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 6440.058707682291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95862.82\n  High: \u20b96530.30\n  Low: \u20b95236.90\n  Total Volume: 15,354,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 5862.816536458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95589.56\n  High: \u20b96314.90\n  Low: \u20b95062.03\n  Total Volume: 12,737,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 5589.55546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96478.71\n  High: \u20b96804.43\n  Low: \u20b96257.17\n  Total Volume: 12,329,331",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 6478.713671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96254.39\n  High: \u20b96781.47\n  Low: \u20b95975.56\n  Total Volume: 13,994,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 6254.394482421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96737.41\n  High: \u20b97152.88\n  Low: \u20b96288.12\n  Total Volume: 10,779,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 6737.407259114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96961.68\n  High: \u20b97254.80\n  Low: \u20b96794.35\n  Total Volume: 9,248,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 6961.684423828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97017.46\n  High: \u20b97303.18\n  Low: \u20b96593.45\n  Total Volume: 14,098,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 7017.4583984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97296.23\n  High: \u20b97613.53\n  Low: \u20b96946.33\n  Total Volume: 9,057,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 7296.229654947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97516.86\n  High: \u20b97770.37\n  Low: \u20b97235.97\n  Total Volume: 9,054,738",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 7516.861881510416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98096.04\n  High: \u20b98322.87\n  Low: \u20b97719.93\n  Total Volume: 8,766,859",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 8096.0427734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98098.13\n  High: \u20b98253.54\n  Low: \u20b97956.38\n  Total Volume: 8,432,635",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 8098.13076171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98255.61\n  High: \u20b98622.24\n  Low: \u20b98011.51\n  Total Volume: 10,266,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 8255.606819661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98410.53\n  High: \u20b98684.08\n  Low: \u20b98105.55\n  Total Volume: 7,863,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 8410.533528645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99655.14\n  High: \u20b910375.36\n  Low: \u20b98620.41\n  Total Volume: 13,066,373",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 9655.138216145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99837.83\n  High: \u20b910149.15\n  Low: \u20b99657.35\n  Total Volume: 9,629,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 9837.825065104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99659.25\n  High: \u20b910012.28\n  Low: \u20b99338.33\n  Total Volume: 9,633,549",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 9659.251041666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99605.76\n  High: \u20b910106.72\n  Low: \u20b99250.11\n  Total Volume: 11,032,156",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 9605.756087239582,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910811.48\n  High: \u20b911759.93\n  Low: \u20b99748.88\n  Total Volume: 16,785,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 10811.484244791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911399.04\n  High: \u20b911909.01\n  Low: \u20b910933.30\n  Total Volume: 11,004,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 11399.035514322917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911521.87\n  High: \u20b911989.00\n  Low: \u20b911151.32\n  Total Volume: 8,570,031",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 11521.87119140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911017.04\n  High: \u20b911358.05\n  Low: \u20b910563.94\n  Total Volume: 8,976,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 11017.036197916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911458.50\n  High: \u20b912007.79\n  Low: \u20b910701.71\n  Total Volume: 8,474,089",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 11458.496158854166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911139.41\n  High: \u20b911723.39\n  Low: \u20b910417.71\n  Total Volume: 10,839,524",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 11139.408951822918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910831.89\n  High: \u20b911526.54\n  Low: \u20b910064.65\n  Total Volume: 12,019,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 10831.886393229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911606.70\n  High: \u20b912159.92\n  Low: \u20b911121.11\n  Total Volume: 9,781,766",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 11606.7001953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911383.21\n  High: \u20b911875.72\n  Low: \u20b910963.51\n  Total Volume: 8,431,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 11383.211979166666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912307.28\n  High: \u20b912497.78\n  Low: \u20b912016.83\n  Total Volume: 7,614,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 12307.281966145832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912586.73\n  High: \u20b912874.00\n  Low: \u20b912157.00\n  Total Volume: 7,731,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 12586.733333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912118.73\n  High: \u20b912401.00\n  Low: \u20b911819.00\n  Total Volume: 6,688,493",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 12118.733333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911658.37\n  High: \u20b911934.00\n  Low: \u20b911317.00\n  Total Volume: 6,343,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 11658.366666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ULTRATECH_CEMENT\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912080.39\n  High: \u20b912767.00\n  Low: \u20b911496.00\n  Total Volume: 7,519,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ULTRATECH_CEMENT",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 12080.392857142857,
+      "data_type": "market_data"
+    }
+  }
+]

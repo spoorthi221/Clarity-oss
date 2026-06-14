@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.84\n  High: \u20b927.79\n  Low: \u20b924.46\n  Total Volume: 6,162,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 25.841333643595377,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.20\n  High: \u20b926.15\n  Low: \u20b924.59\n  Total Volume: 3,519,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 25.19815476735433,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.62\n  High: \u20b926.45\n  Low: \u20b924.72\n  Total Volume: 2,800,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 25.61730524698893,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.89\n  High: \u20b929.22\n  Low: \u20b923.85\n  Total Volume: 6,168,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 25.886139488220216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.68\n  High: \u20b930.27\n  Low: \u20b926.93\n  Total Volume: 6,401,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 28.68143761952718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.14\n  High: \u20b928.57\n  Low: \u20b926.28\n  Total Volume: 3,217,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 27.136363347371418,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.25\n  High: \u20b927.10\n  Low: \u20b924.54\n  Total Volume: 4,166,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 26.246030807495117,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.49\n  High: \u20b926.84\n  Low: \u20b924.54\n  Total Volume: 2,597,592",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 25.488669395446777,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.36\n  High: \u20b930.61\n  Low: \u20b924.67\n  Total Volume: 6,618,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 26.361658350626627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.02\n  High: \u20b932.17\n  Low: \u20b928.01\n  Total Volume: 14,460,489",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 29.016757583618165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.21\n  High: \u20b932.95\n  Low: \u20b929.05\n  Total Volume: 23,871,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 30.21061331431071,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.15\n  High: \u20b930.74\n  Low: \u20b925.54\n  Total Volume: 6,515,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 27.152262433369955,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924.83\n  High: \u20b925.37\n  Low: \u20b923.89\n  Total Volume: 5,189,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 24.833927790323894,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923.17\n  High: \u20b924.24\n  Low: \u20b922.46\n  Total Volume: 3,266,493",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 23.170335261027017,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922.32\n  High: \u20b925.76\n  Low: \u20b921.38\n  Total Volume: 7,912,442",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 22.319026692708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923.37\n  High: \u20b924.54\n  Low: \u20b922.24\n  Total Volume: 6,555,592",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 23.374128786722817,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919.38\n  High: \u20b922.33\n  Low: \u20b918.21\n  Total Volume: 51,465,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 19.37630297342936,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.34\n  High: \u20b917.91\n  Low: \u20b912.36\n  Total Volume: 42,884,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 15.338007386525472,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912.35\n  High: \u20b913.01\n  Low: \u20b911.79\n  Total Volume: 25,391,298",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 12.347587394714356,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911.73\n  High: \u20b912.66\n  Low: \u20b911.01\n  Total Volume: 19,798,223",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 11.731869888305663,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911.12\n  High: \u20b912.14\n  Low: \u20b910.32\n  Total Volume: 17,205,286",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 11.116152890523274,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911.15\n  High: \u20b911.66\n  Low: \u20b910.32\n  Total Volume: 16,341,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 11.146505037943522,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910.22\n  High: \u20b911.23\n  Low: \u20b99.32\n  Total Volume: 13,228,313",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 10.22003870010376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911.36\n  High: \u20b912.83\n  Low: \u20b99.45\n  Total Volume: 29,963,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 11.361861737569173,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912.43\n  High: \u20b913.57\n  Low: \u20b910.54\n  Total Volume: 36,254,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 12.42563600540161,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911.75\n  High: \u20b912.88\n  Low: \u20b910.67\n  Total Volume: 30,878,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 11.747768783569336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911.93\n  High: \u20b913.83\n  Low: \u20b911.27\n  Total Volume: 22,673,949",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 11.934218502044677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913.94\n  High: \u20b916.65\n  Low: \u20b912.31\n  Total Volume: 68,657,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 13.936022249857585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913.70\n  High: \u20b914.44\n  Low: \u20b912.57\n  Total Volume: 20,408,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 13.701876163482666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911.19\n  High: \u20b913.75\n  Low: \u20b99.80\n  Total Volume: 15,686,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 11.194201437632243,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99.92\n  High: \u20b910.88\n  Low: \u20b98.11\n  Total Volume: 12,431,211",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 9.922297445933024,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910.16\n  High: \u20b911.23\n  Low: \u20b98.33\n  Total Volume: 32,398,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 10.156443373362224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910.64\n  High: \u20b911.53\n  Low: \u20b910.02\n  Total Volume: 14,877,356",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 10.639188734690348,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910.92\n  High: \u20b912.44\n  Low: \u20b99.71\n  Total Volume: 20,945,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 10.919586022694906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98.24\n  High: \u20b99.63\n  Low: \u20b97.28\n  Total Volume: 12,314,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 8.242805973688762,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97.91\n  High: \u20b99.02\n  Low: \u20b97.37\n  Total Volume: 18,370,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 7.914712429046631,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99.31\n  High: \u20b910.15\n  Low: \u20b97.41\n  Total Volume: 130,706,139",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 9.308025550842284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910.19\n  High: \u20b910.75\n  Low: \u20b99.15\n  Total Volume: 132,476,723",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 10.185350354512533,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910.95\n  High: \u20b912.79\n  Low: \u20b99.37\n  Total Volume: 115,162,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 10.947047646840414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99.77\n  High: \u20b910.32\n  Low: \u20b99.41\n  Total Volume: 32,054,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 9.771981557210287,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911.28\n  High: \u20b913.49\n  Low: \u20b99.71\n  Total Volume: 135,893,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 11.27803144454956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912.68\n  High: \u20b914.18\n  Low: \u20b911.32\n  Total Volume: 210,085,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 12.681462160746257,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918.66\n  High: \u20b922.33\n  Low: \u20b913.70\n  Total Volume: 534,208,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 18.66230233510335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920.26\n  High: \u20b923.41\n  Low: \u20b917.99\n  Total Volume: 475,807,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 20.25940856933594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922.22\n  High: \u20b925.19\n  Low: \u20b920.51\n  Total Volume: 495,856,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 22.222188313802082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920.44\n  High: \u20b922.24\n  Low: \u20b917.73\n  Total Volume: 175,788,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 20.43863182067871,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916.16\n  High: \u20b917.73\n  Low: \u20b915.48\n  Total Volume: 202,945,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 16.164745140075684,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.72\n  High: \u20b919.08\n  Low: \u20b915.65\n  Total Volume: 284,247,992",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 17.71560074488322,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.43\n  High: \u20b918.91\n  Low: \u20b916.56\n  Total Volume: 110,741,889",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 17.433758290608726,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.45\n  High: \u20b918.69\n  Low: \u20b916.30\n  Total Volume: 166,062,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 17.452547772725424,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916.38\n  High: \u20b918.47\n  Low: \u20b915.00\n  Total Volume: 122,061,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 16.378656101226806,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.57\n  High: \u20b916.35\n  Low: \u20b914.35\n  Total Volume: 133,033,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 15.572153282165527,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914.38\n  High: \u20b915.35\n  Low: \u20b913.44\n  Total Volume: 68,476,501",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 14.381188774108887,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914.39\n  High: \u20b915.68\n  Low: \u20b913.57\n  Total Volume: 69,798,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 14.391730308532715,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.71\n  High: \u20b916.75\n  Low: \u20b914.87\n  Total Volume: 81,543,859",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 15.714316940307617,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916.52\n  High: \u20b917.74\n  Low: \u20b915.41\n  Total Volume: 170,942,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 16.52354844411214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921.75\n  High: \u20b925.80\n  Low: \u20b918.10\n  Total Volume: 871,079,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 21.749211565653482,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.72\n  High: \u20b930.77\n  Low: \u20b923.38\n  Total Volume: 2,230,332,447",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 27.722891489664715,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.10\n  High: \u20b928.67\n  Low: \u20b922.49\n  Total Volume: 492,291,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 25.102594820658364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923.23\n  High: \u20b925.67\n  Low: \u20b920.69\n  Total Volume: 394,101,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 23.23180758158366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.22\n  High: \u20b929.30\n  Low: \u20b924.95\n  Total Volume: 489,939,151",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 27.215589205423992,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.62\n  High: \u20b930.19\n  Low: \u20b925.33\n  Total Volume: 895,401,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 27.617267990112303,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.39\n  High: \u20b937.06\n  Low: \u20b929.44\n  Total Volume: 1,480,256,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 33.385599327087405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.65\n  High: \u20b946.27\n  Low: \u20b935.84\n  Total Volume: 1,955,370,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 41.654112879435225,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.14\n  High: \u20b944.44\n  Low: \u20b937.71\n  Total Volume: 876,467,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 41.13694038391113,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.93\n  High: \u20b944.68\n  Low: \u20b941.12\n  Total Volume: 795,076,739",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 42.9252321879069,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.50\n  High: \u20b962.53\n  Low: \u20b942.29\n  Total Volume: 2,106,811,747",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 52.4975777943929,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.13\n  High: \u20b962.53\n  Low: \u20b950.66\n  Total Volume: 960,592,795",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 57.12719599405924,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.81\n  High: \u20b967.47\n  Low: \u20b957.34\n  Total Volume: 867,043,799",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 61.81457595825195,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.89\n  High: \u20b969.29\n  Low: \u20b960.40\n  Total Volume: 651,155,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 62.89055557250977,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.62\n  High: \u20b965.70\n  Low: \u20b957.47\n  Total Volume: 587,169,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 61.61596895853678,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.84\n  High: \u20b960.32\n  Low: \u20b955.10\n  Total Volume: 284,274,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 57.842541758219404,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.94\n  High: \u20b954.51\n  Low: \u20b946.85\n  Total Volume: 478,890,513",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 50.94301668802897,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.52\n  High: \u20b956.31\n  Low: \u20b948.84\n  Total Volume: 461,203,068",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 52.51610094706218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.32\n  High: \u20b952.69\n  Low: \u20b944.53\n  Total Volume: 509,324,973",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 48.31579373677572,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945.37\n  High: \u20b948.04\n  Low: \u20b942.50\n  Total Volume: 270,677,631",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 45.372871017456056,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.92\n  High: \u20b949.96\n  Low: \u20b941.69\n  Total Volume: 365,175,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 46.916594950358075,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.97\n  High: \u20b956.65\n  Low: \u20b949.69\n  Total Volume: 504,679,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 52.966667048136394,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.54\n  High: \u20b957.46\n  Low: \u20b952.77\n  Total Volume: 376,201,195",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 55.54480171203613,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.62\n  High: \u20b956.46\n  Low: \u20b951.17\n  Total Volume: 200,165,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 53.618096033732094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.74\n  High: \u20b959.13\n  Low: \u20b953.18\n  Total Volume: 580,074,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 56.73602294921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.15\n  High: \u20b960.22\n  Low: \u20b955.38\n  Total Volume: 654,830,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 57.149405034383136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_MAHARASHTRA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.28\n  High: \u20b965.79\n  Low: \u20b956.14\n  Total Volume: 637,668,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_MAHARASHTRA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 62.28360945602943,
+      "data_type": "market_data"
+    }
+  }
+]

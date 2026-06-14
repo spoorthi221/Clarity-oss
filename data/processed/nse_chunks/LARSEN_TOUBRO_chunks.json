@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9646.06\n  High: \u20b9716.72\n  Low: \u20b9600.82\n  Total Volume: 129,537,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 646.057920328776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9670.10\n  High: \u20b9708.53\n  Low: \u20b9613.56\n  Total Volume: 96,776,933",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 670.099619547526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.99\n  High: \u20b9757.12\n  Low: \u20b9674.52\n  Total Volume: 72,922,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 717.9939168294271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9823.35\n  High: \u20b9863.21\n  Low: \u20b9707.76\n  Total Volume: 99,456,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 823.3451070149739,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9879.85\n  High: \u20b9913.59\n  Low: \u20b9837.75\n  Total Volume: 76,398,607",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 879.8488423665365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9856.40\n  High: \u20b9888.66\n  Low: \u20b9823.83\n  Total Volume: 59,948,591",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 856.4020914713542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9838.81\n  High: \u20b9872.12\n  Low: \u20b9801.67\n  Total Volume: 77,251,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 838.8091715494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9783.81\n  High: \u20b9801.41\n  Low: \u20b9758.87\n  Total Volume: 64,041,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 783.8147908528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9819.25\n  High: \u20b9866.03\n  Low: \u20b9773.04\n  Total Volume: 55,639,351",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 819.2523742675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9866.11\n  High: \u20b9906.87\n  Low: \u20b9846.14\n  Total Volume: 54,528,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 866.1135070800781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9968.10\n  High: \u20b91019.83\n  Low: \u20b9891.20\n  Total Volume: 70,168,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 968.104659016927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91013.11\n  High: \u20b91041.86\n  Low: \u20b9972.33\n  Total Volume: 69,074,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 1013.1090291341146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91010.68\n  High: \u20b91046.42\n  Low: \u20b9971.69\n  Total Volume: 63,830,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 1010.6792989095052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91022.41\n  High: \u20b91091.44\n  Low: \u20b9991.50\n  Total Volume: 50,956,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 1022.4120279947916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91036.94\n  High: \u20b91098.27\n  Low: \u20b91004.32\n  Total Volume: 63,001,129",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 1036.9397420247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91081.53\n  High: \u20b91122.22\n  Low: \u20b91056.84\n  Total Volume: 70,233,649",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1081.53310546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91148.22\n  High: \u20b91251.52\n  Low: \u20b91054.66\n  Total Volume: 78,134,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1148.2198689778645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91188.61\n  High: \u20b91291.36\n  Low: \u20b91120.76\n  Total Volume: 82,975,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1188.609549967448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91177.63\n  High: \u20b91228.72\n  Low: \u20b91124.84\n  Total Volume: 57,742,287",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1177.6293986002604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91207.96\n  High: \u20b91244.83\n  Low: \u20b91165.07\n  Total Volume: 60,956,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1207.955672200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91145.91\n  High: \u20b91212.22\n  Low: \u20b91093.65\n  Total Volume: 63,013,949",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1145.9117716471353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91165.45\n  High: \u20b91230.53\n  Low: \u20b91106.63\n  Total Volume: 83,175,109",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1165.4510864257813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91157.64\n  High: \u20b91221.32\n  Low: \u20b91083.63\n  Total Volume: 81,414,064",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1157.6416137695312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91213.90\n  High: \u20b91287.09\n  Low: \u20b91075.90\n  Total Volume: 62,661,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1213.900760904948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91257.73\n  High: \u20b91303.53\n  Low: \u20b91198.50\n  Total Volume: 57,216,497",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1257.7307861328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91155.62\n  High: \u20b91209.42\n  Low: \u20b91102.99\n  Total Volume: 102,610,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1155.617012532552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91229.70\n  High: \u20b91268.85\n  Low: \u20b91173.25\n  Total Volume: 92,538,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1229.6992513020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91271.97\n  High: \u20b91434.00\n  Low: \u20b91183.90\n  Total Volume: 94,954,797",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1271.9748779296874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91370.36\n  High: \u20b91417.87\n  Low: \u20b91294.37\n  Total Volume: 81,320,698",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1370.3629720052083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91237.59\n  High: \u20b91307.71\n  Low: \u20b91170.86\n  Total Volume: 92,428,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1237.5906575520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91271.57\n  High: \u20b91391.11\n  Low: \u20b91178.05\n  Total Volume: 91,849,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1271.5718912760417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91283.55\n  High: \u20b91341.74\n  Low: \u20b91210.96\n  Total Volume: 90,528,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1283.5475056966145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91188.57\n  High: \u20b91224.38\n  Low: \u20b91150.66\n  Total Volume: 99,985,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1188.573836263021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91191.15\n  High: \u20b91247.04\n  Low: \u20b91130.41\n  Total Volume: 92,400,836",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1191.1464192708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9872.02\n  High: \u20b91102.29\n  Low: \u20b9653.29\n  Total Volume: 188,213,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 872.018153889974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9787.58\n  High: \u20b9860.94\n  Low: \u20b9734.92\n  Total Volume: 169,788,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 787.5750854492187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9862.96\n  High: \u20b9892.96\n  Low: \u20b9816.55\n  Total Volume: 185,512,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 862.9606180826823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9869.12\n  High: \u20b9939.39\n  Low: \u20b9834.08\n  Total Volume: 146,401,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 869.1237426757813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9860.51\n  High: \u20b9925.47\n  Low: \u20b9791.93\n  Total Volume: 133,443,723",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 860.5050130208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9882.67\n  High: \u20b91018.41\n  Low: \u20b9820.19\n  Total Volume: 180,159,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 882.6718119303385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91123.16\n  High: \u20b91223.57\n  Low: \u20b91005.12\n  Total Volume: 207,178,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1123.161952718099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91320.46\n  High: \u20b91486.47\n  Low: \u20b91221.86\n  Total Volume: 137,624,542",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1320.4565999348958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91402.70\n  High: \u20b91470.34\n  Low: \u20b91299.24\n  Total Volume: 106,393,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1402.7014526367188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91300.96\n  High: \u20b91370.84\n  Low: \u20b91243.54\n  Total Volume: 76,881,106",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1300.957430013021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91401.92\n  High: \u20b91478.26\n  Low: \u20b91315.95\n  Total Volume: 93,441,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1401.9232788085938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91488.31\n  High: \u20b91568.46\n  Low: \u20b91409.80\n  Total Volume: 69,884,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1488.3110514322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91588.38\n  High: \u20b91651.86\n  Low: \u20b91517.02\n  Total Volume: 67,561,758",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1588.3817220052083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91691.45\n  High: \u20b91813.32\n  Low: \u20b91626.71\n  Total Volume: 82,895,976",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1691.451749674479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91791.70\n  High: \u20b91880.93\n  Low: \u20b91693.60\n  Total Volume: 74,753,423",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1791.6970703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91851.64\n  High: \u20b91985.97\n  Low: \u20b91726.81\n  Total Volume: 59,759,029",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1851.6372884114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91747.35\n  High: \u20b91910.25\n  Low: \u20b91568.55\n  Total Volume: 77,067,057",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1747.3548665364583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91683.88\n  High: \u20b91778.10\n  Low: \u20b91590.53\n  Total Volume: 66,351,407",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1683.8830403645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91538.55\n  High: \u20b91611.74\n  Low: \u20b91464.62\n  Total Volume: 65,228,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1538.5533569335937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91542.05\n  High: \u20b91732.49\n  Low: \u20b91412.46\n  Total Volume: 61,813,242",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1542.0536010742187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91814.70\n  High: \u20b91919.06\n  Low: \u20b91702.17\n  Total Volume: 60,089,323",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1814.7014404296874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91843.93\n  High: \u20b91935.54\n  Low: \u20b91764.62\n  Total Volume: 54,402,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1843.9254231770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91966.18\n  High: \u20b92045.27\n  Low: \u20b91856.23\n  Total Volume: 53,434,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1966.183447265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92072.56\n  High: \u20b92151.07\n  Low: \u20b92004.94\n  Total Volume: 55,731,317",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 2072.556201171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92114.97\n  High: \u20b92209.39\n  Low: \u20b92050.04\n  Total Volume: 68,926,625",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2114.9682454427084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92133.27\n  High: \u20b92244.97\n  Low: \u20b92062.14\n  Total Volume: 66,409,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2133.270475260417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92198.50\n  High: \u20b92317.62\n  Low: \u20b92123.91\n  Total Volume: 64,622,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2198.4995849609377,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92326.37\n  High: \u20b92418.85\n  Low: \u20b92171.92\n  Total Volume: 50,071,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 2326.372420247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92569.32\n  High: \u20b92671.49\n  Low: \u20b92399.61\n  Total Volume: 51,188,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2569.318221028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92860.59\n  High: \u20b93043.52\n  Low: \u20b92656.25\n  Total Volume: 68,883,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2860.58974609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92958.39\n  High: \u20b93056.25\n  Low: \u20b92815.99\n  Total Volume: 47,005,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2958.3900146484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93344.57\n  High: \u20b93495.61\n  Low: \u20b92998.25\n  Total Volume: 56,441,802",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3344.5660888671873,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93397.10\n  High: \u20b93645.08\n  Low: \u20b93240.47\n  Total Volume: 82,598,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3397.0976725260416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93569.09\n  High: \u20b93772.88\n  Low: \u20b93330.46\n  Total Volume: 71,005,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3569.090641276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93466.01\n  High: \u20b93689.52\n  Low: \u20b93215.94\n  Total Volume: 91,094,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3466.006599934896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93551.70\n  High: \u20b93831.02\n  Low: \u20b93345.46\n  Total Volume: 110,271,057",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3551.702644856771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93592.05\n  High: \u20b93779.75\n  Low: \u20b93486.93\n  Total Volume: 74,291,192",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3592.0526529947915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93630.04\n  High: \u20b93758.84\n  Low: \u20b93461.67\n  Total Volume: 70,832,646",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 3630.03671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93495.97\n  High: \u20b93626.48\n  Low: \u20b93295.66\n  Total Volume: 59,820,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 3495.9671549479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93692.65\n  High: \u20b93910.83\n  Low: \u20b93451.31\n  Total Volume: 56,541,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 3692.652783203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93451.99\n  High: \u20b93679.19\n  Low: \u20b93209.72\n  Total Volume: 69,319,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 3451.9888916015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93242.98\n  High: \u20b93469.24\n  Low: \u20b93134.62\n  Total Volume: 58,489,853",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 3242.976611328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93302.47\n  High: \u20b93584.77\n  Low: \u20b93025.93\n  Total Volume: 74,950,639",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 3302.4667805989584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93615.50\n  High: \u20b93684.80\n  Low: \u20b93518.58\n  Total Volume: 49,985,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 3615.4980631510416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93561.28\n  High: \u20b93679.20\n  Low: \u20b93422.20\n  Total Volume: 49,981,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 3561.2800048828126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93609.23\n  High: \u20b93693.70\n  Low: \u20b93525.00\n  Total Volume: 43,872,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 3609.230021158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93816.45\n  High: \u20b94030.90\n  Low: \u20b93644.40\n  Total Volume: 60,245,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 3816.453328450521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94015.87\n  High: \u20b94092.30\n  Low: \u20b93882.50\n  Total Volume: 43,247,308",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 4015.87333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LARSEN_TOUBRO\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93972.79\n  High: \u20b94163.40\n  Low: \u20b93743.80\n  Total Volume: 49,484,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LARSEN_TOUBRO",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 3972.7930950296336,
+      "data_type": "market_data"
+    }
+  }
+]

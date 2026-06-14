@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.72\n  High: \u20b9201.63\n  Low: \u20b9183.03\n  Total Volume: 52,758,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 192.71601359049478,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.88\n  High: \u20b9216.85\n  Low: \u20b9196.49\n  Total Volume: 52,351,536",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 207.8784428914388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9219.23\n  High: \u20b9232.12\n  Low: \u20b9211.07\n  Total Volume: 33,897,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 219.22519022623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.09\n  High: \u20b9225.83\n  Low: \u20b9211.07\n  Total Volume: 25,451,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 220.09468638102214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.23\n  High: \u20b9260.59\n  Low: \u20b9228.82\n  Total Volume: 42,238,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 244.22525177001953,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9253.00\n  High: \u20b9261.16\n  Low: \u20b9241.75\n  Total Volume: 32,702,829",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 252.99698282877605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.39\n  High: \u20b9249.09\n  Low: \u20b9214.32\n  Total Volume: 33,690,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 239.39161834716796,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9219.14\n  High: \u20b9224.06\n  Low: \u20b9208.03\n  Total Volume: 48,426,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 219.138471476237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9224.76\n  High: \u20b9235.33\n  Low: \u20b9214.54\n  Total Volume: 38,804,051",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 224.75669504801434,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.70\n  High: \u20b9258.36\n  Low: \u20b9233.68\n  Total Volume: 34,367,739",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 244.70028483072917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9266.66\n  High: \u20b9284.76\n  Low: \u20b9253.26\n  Total Volume: 34,584,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 266.664572652181,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.96\n  High: \u20b9284.23\n  Low: \u20b9268.92\n  Total Volume: 36,891,647",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 276.96327616373696,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.72\n  High: \u20b9294.53\n  Low: \u20b9270.99\n  Total Volume: 28,509,181",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 284.7217610677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.91\n  High: \u20b9297.21\n  Low: \u20b9275.13\n  Total Volume: 46,490,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 282.9090047200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9278.89\n  High: \u20b9292.11\n  Low: \u20b9271.12\n  Total Volume: 24,252,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 278.8918823242187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9272.82\n  High: \u20b9278.03\n  Low: \u20b9256.68\n  Total Volume: 26,676,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 272.82493387858074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.98\n  High: \u20b9289.33\n  Low: \u20b9270.75\n  Total Volume: 24,230,498",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 279.9801890055339,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9272.84\n  High: \u20b9279.29\n  Low: \u20b9261.41\n  Total Volume: 34,155,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 272.844233194987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.84\n  High: \u20b9294.09\n  Low: \u20b9268.62\n  Total Volume: 39,180,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 284.8439931233724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.57\n  High: \u20b9299.22\n  Low: \u20b9276.34\n  Total Volume: 57,356,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 284.5748697916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.01\n  High: \u20b9316.62\n  Low: \u20b9295.47\n  Total Volume: 43,632,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 305.01060384114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9324.72\n  High: \u20b9340.70\n  Low: \u20b9313.45\n  Total Volume: 66,894,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 324.71778259277346,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9294.48\n  High: \u20b9318.89\n  Low: \u20b9262.82\n  Total Volume: 58,918,331",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 294.4760264078776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9302.03\n  High: \u20b9327.46\n  Low: \u20b9265.45\n  Total Volume: 61,196,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 302.0286071777344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9335.96\n  High: \u20b9353.76\n  Low: \u20b9310.73\n  Total Volume: 49,816,996",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 335.9606435139974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9322.55\n  High: \u20b9341.19\n  Low: \u20b9301.17\n  Total Volume: 47,371,615",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 322.55177714029946,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9313.26\n  High: \u20b9329.15\n  Low: \u20b9302.30\n  Total Volume: 54,053,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 313.2556396484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9325.76\n  High: \u20b9341.32\n  Low: \u20b9307.09\n  Total Volume: 76,767,107",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 325.7631429036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9335.93\n  High: \u20b9342.54\n  Low: \u20b9329.20\n  Total Volume: 34,347,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 335.9331125895182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9341.36\n  High: \u20b9358.13\n  Low: \u20b9325.81\n  Total Volume: 60,666,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 341.36473490397134,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9348.13\n  High: \u20b9358.50\n  Low: \u20b9342.54\n  Total Volume: 53,576,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 348.12714029947915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9335.59\n  High: \u20b9357.28\n  Low: \u20b9319.18\n  Total Volume: 63,181,051",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 335.5870300292969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9308.44\n  High: \u20b9322.37\n  Low: \u20b9300.23\n  Total Volume: 56,054,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 308.4441670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.77\n  High: \u20b9318.59\n  Low: \u20b9273.06\n  Total Volume: 76,456,098",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 293.76856994628906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.81\n  High: \u20b9282.08\n  Low: \u20b9221.77\n  Total Volume: 112,068,914",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 250.80947774251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.88\n  High: \u20b9304.82\n  Low: \u20b9262.54\n  Total Volume: 129,981,651",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 281.881440226237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9313.40\n  High: \u20b9331.00\n  Low: \u20b9301.36\n  Total Volume: 93,745,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 313.4024943033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9332.87\n  High: \u20b9344.85\n  Low: \u20b9317.24\n  Total Volume: 83,358,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 332.87156982421874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9336.78\n  High: \u20b9350.25\n  Low: \u20b9314.20\n  Total Volume: 74,778,807",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 336.7755411783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9339.39\n  High: \u20b9354.17\n  Low: \u20b9323.01\n  Total Volume: 115,479,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 339.3890797932943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.88\n  High: \u20b9386.24\n  Low: \u20b9341.93\n  Total Volume: 87,025,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 364.8763010660807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9386.64\n  High: \u20b9400.57\n  Low: \u20b9374.79\n  Total Volume: 74,488,996",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 386.6354695638021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9378.88\n  High: \u20b9395.45\n  Low: \u20b9362.99\n  Total Volume: 70,397,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 378.8823008219401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.10\n  High: \u20b9451.48\n  Low: \u20b9378.29\n  Total Volume: 88,128,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 401.1037526448568,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.63\n  High: \u20b9490.59\n  Low: \u20b9432.23\n  Total Volume: 63,407,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 459.62828470865884,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9499.39\n  High: \u20b9514.64\n  Low: \u20b9479.67\n  Total Volume: 74,750,063",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 499.3851826985677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.48\n  High: \u20b9541.85\n  Low: \u20b9482.31\n  Total Volume: 91,528,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 509.4765930175781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9531.02\n  High: \u20b9550.09\n  Low: \u20b9515.40\n  Total Volume: 64,239,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 531.0243835449219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9508.10\n  High: \u20b9534.04\n  Low: \u20b9473.56\n  Total Volume: 41,842,525",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 508.09523518880206,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9469.11\n  High: \u20b9486.57\n  Low: \u20b9438.44\n  Total Volume: 34,700,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 469.11085815429686,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9481.10\n  High: \u20b9493.29\n  Low: \u20b9461.81\n  Total Volume: 48,417,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 481.1047068277995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9490.59\n  High: \u20b9521.27\n  Low: \u20b9454.95\n  Total Volume: 58,233,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 490.5914235432943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9491.10\n  High: \u20b9513.56\n  Low: \u20b9469.09\n  Total Volume: 52,713,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 491.0977823893229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9476.07\n  High: \u20b9509.10\n  Low: \u20b9453.71\n  Total Volume: 40,511,853",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 476.0700368245443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9496.84\n  High: \u20b9509.44\n  Low: \u20b9486.77\n  Total Volume: 36,918,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 496.841796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9502.72\n  High: \u20b9526.59\n  Low: \u20b9485.77\n  Total Volume: 50,683,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 502.7231842041016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9484.36\n  High: \u20b9517.20\n  Low: \u20b9465.78\n  Total Volume: 47,853,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 484.35862426757814,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9493.23\n  High: \u20b9511.55\n  Low: \u20b9475.89\n  Total Volume: 36,107,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 493.2302215576172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9477.91\n  High: \u20b9486.92\n  Low: \u20b9468.71\n  Total Volume: 35,659,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 477.90538330078124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9467.67\n  High: \u20b9480.26\n  Low: \u20b9452.74\n  Total Volume: 38,043,793",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 467.665864054362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9502.35\n  High: \u20b9537.99\n  Low: \u20b9456.22\n  Total Volume: 48,580,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 502.3543650309245,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9517.42\n  High: \u20b9531.71\n  Low: \u20b9500.03\n  Total Volume: 42,362,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 517.4216084798177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9538.88\n  High: \u20b9565.89\n  Low: \u20b9513.04\n  Total Volume: 51,623,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 538.8764770507812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9551.44\n  High: \u20b9568.89\n  Low: \u20b9518.46\n  Total Volume: 52,878,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 551.4421895345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9516.25\n  High: \u20b9531.08\n  Low: \u20b9502.86\n  Total Volume: 34,395,259",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 516.2495727539062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9522.33\n  High: \u20b9538.55\n  Low: \u20b9508.50\n  Total Volume: 51,961,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 522.3256622314453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9512.94\n  High: \u20b9524.21\n  Low: \u20b9502.42\n  Total Volume: 40,319,004",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 512.9421437581381,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9497.77\n  High: \u20b9515.60\n  Low: \u20b9482.65\n  Total Volume: 50,571,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 497.7748494466146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9543.04\n  High: \u20b9598.97\n  Low: \u20b9497.67\n  Total Volume: 104,703,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 543.0358805338542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9610.77\n  High: \u20b9643.14\n  Low: \u20b9585.13\n  Total Volume: 104,741,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 610.7723551432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9653.82\n  High: \u20b9674.51\n  Low: \u20b9619.01\n  Total Volume: 81,836,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 653.8190368652344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9670.13\n  High: \u20b9698.29\n  Low: \u20b9630.38\n  Total Volume: 87,790,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 670.1338907877604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9638.94\n  High: \u20b9687.66\n  Low: \u20b9583.31\n  Total Volume: 66,504,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 638.9388407389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9621.25\n  High: \u20b9640.09\n  Low: \u20b9582.03\n  Total Volume: 65,399,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 621.2451192220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9652.12\n  High: \u20b9683.72\n  Low: \u20b9628.44\n  Total Volume: 55,443,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 652.1169657389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9612.85\n  High: \u20b9642.65\n  Low: \u20b9581.95\n  Total Volume: 48,254,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 612.8525472005208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9696.27\n  High: \u20b9730.82\n  Low: \u20b9641.16\n  Total Volume: 86,383,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 696.2650817871094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9697.04\n  High: \u20b9719.09\n  Low: \u20b9680.08\n  Total Volume: 60,124,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 697.0406860351562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9713.02\n  High: \u20b9732.90\n  Low: \u20b9687.11\n  Total Volume: 63,100,827",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 713.0196919759114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9724.96\n  High: \u20b9751.85\n  Low: \u20b9703.95\n  Total Volume: 59,013,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 724.955000813802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9714.93\n  High: \u20b9735.15\n  Low: \u20b9697.40\n  Total Volume: 46,764,016",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 714.9316630045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9730.16\n  High: \u20b9760.70\n  Low: \u20b9710.65\n  Total Volume: 54,632,564",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 730.1550069173177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MARICO\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9751.08\n  High: \u20b9779.05\n  Low: \u20b9729.95\n  Total Volume: 46,952,152",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MARICO",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 751.0785675048828,
+      "data_type": "market_data"
+    }
+  }
+]

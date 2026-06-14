@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9268.43\n  High: \u20b9278.39\n  Low: \u20b9258.27\n  Total Volume: 43,558,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 268.4285939534505,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.01\n  High: \u20b9308.51\n  Low: \u20b9250.00\n  Total Volume: 51,929,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 276.01197916666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.50\n  High: \u20b9318.63\n  Low: \u20b9273.24\n  Total Volume: 67,885,497",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 296.5030141194662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.04\n  High: \u20b9285.46\n  Low: \u20b9270.58\n  Total Volume: 40,497,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 279.0362172444662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9285.90\n  High: \u20b9298.10\n  Low: \u20b9273.91\n  Total Volume: 62,558,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 285.89617614746095,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9308.16\n  High: \u20b9333.18\n  Low: \u20b9284.51\n  Total Volume: 55,689,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 308.1586201985677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.19\n  High: \u20b9391.73\n  Low: \u20b9332.13\n  Total Volume: 73,091,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 368.19227600097656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9347.00\n  High: \u20b9364.45\n  Low: \u20b9328.64\n  Total Volume: 36,750,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 347.0039774576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.31\n  High: \u20b9381.80\n  Low: \u20b9335.32\n  Total Volume: 41,384,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 364.3124491373698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.09\n  High: \u20b9423.67\n  Low: \u20b9379.18\n  Total Volume: 34,155,738",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 406.09058837890626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9450.68\n  High: \u20b9480.86\n  Low: \u20b9408.46\n  Total Volume: 44,513,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 450.6790405273438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9511.77\n  High: \u20b9531.35\n  Low: \u20b9472.97\n  Total Volume: 35,194,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 511.76800435384115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9539.35\n  High: \u20b9570.37\n  Low: \u20b9510.74\n  Total Volume: 23,900,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 539.3493774414062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9576.37\n  High: \u20b9622.92\n  Low: \u20b9513.37\n  Total Volume: 39,084,852",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 576.3715861002604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9646.53\n  High: \u20b9691.73\n  Low: \u20b9608.44\n  Total Volume: 28,764,882",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 646.5348571777344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9691.10\n  High: \u20b9729.08\n  Low: \u20b9664.57\n  Total Volume: 32,804,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 691.09521484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9722.95\n  High: \u20b9752.92\n  Low: \u20b9677.25\n  Total Volume: 25,259,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 722.9510172526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9636.65\n  High: \u20b9690.05\n  Low: \u20b9605.55\n  Total Volume: 31,868,582",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 636.6510274251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9618.14\n  High: \u20b9649.21\n  Low: \u20b9582.33\n  Total Volume: 28,052,547",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 618.1396097819011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9578.44\n  High: \u20b9641.33\n  Low: \u20b9521.36\n  Total Volume: 45,161,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 578.4398620605468,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9555.07\n  High: \u20b9574.21\n  Low: \u20b9531.26\n  Total Volume: 27,284,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 555.0664957682292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9517.10\n  High: \u20b9547.26\n  Low: \u20b9492.34\n  Total Volume: 71,600,894",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 517.0980194091796,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9535.58\n  High: \u20b9575.75\n  Low: \u20b9475.38\n  Total Volume: 46,228,825",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 535.5753479003906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.15\n  High: \u20b9539.79\n  Low: \u20b9496.14\n  Total Volume: 39,970,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 524.148984781901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.14\n  High: \u20b9559.27\n  Low: \u20b9513.46\n  Total Volume: 45,723,018",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 534.1372741699219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9476.25\n  High: \u20b9534.58\n  Low: \u20b9436.92\n  Total Volume: 52,235,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 476.2548899332682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9468.57\n  High: \u20b9500.02\n  Low: \u20b9443.87\n  Total Volume: 39,217,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 468.5746215820312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9472.90\n  High: \u20b9502.25\n  Low: \u20b9447.74\n  Total Volume: 44,523,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 472.90435689290365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9431.95\n  High: \u20b9478.59\n  Low: \u20b9397.68\n  Total Volume: 39,732,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 431.95020345052086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.42\n  High: \u20b9409.38\n  Low: \u20b9333.25\n  Total Volume: 69,592,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 360.41503092447914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9382.08\n  High: \u20b9417.41\n  Low: \u20b9341.42\n  Total Volume: 73,768,531",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 382.08033142089846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9444.90\n  High: \u20b9478.69\n  Low: \u20b9425.44\n  Total Volume: 70,901,272",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 444.90294189453124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9441.09\n  High: \u20b9462.78\n  Low: \u20b9421.86\n  Total Volume: 43,281,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 441.0883728027344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9445.38\n  High: \u20b9472.40\n  Low: \u20b9418.32\n  Total Volume: 51,348,491",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 445.37897237141925,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.04\n  High: \u20b9427.21\n  Low: \u20b9246.73\n  Total Volume: 73,272,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 349.03658599853514,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.65\n  High: \u20b9336.42\n  Low: \u20b9269.41\n  Total Volume: 131,952,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 305.6516082763672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.36\n  High: \u20b9398.21\n  Low: \u20b9324.03\n  Total Volume: 91,649,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 359.3591013590495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9397.30\n  High: \u20b9438.98\n  Low: \u20b9373.09\n  Total Volume: 84,369,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 397.30076395670574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9438.86\n  High: \u20b9468.10\n  Low: \u20b9422.20\n  Total Volume: 95,452,272",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 438.85955810546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9449.87\n  High: \u20b9469.95\n  Low: \u20b9411.96\n  Total Volume: 90,085,351",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 449.8702728271484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9473.95\n  High: \u20b9498.29\n  Low: \u20b9453.47\n  Total Volume: 82,142,757",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 473.9465362548828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.56\n  High: \u20b9638.97\n  Low: \u20b9473.07\n  Total Volume: 151,522,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 530.5554107666015,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9588.79\n  High: \u20b9625.17\n  Low: \u20b9546.30\n  Total Volume: 60,930,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 588.794873046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9570.62\n  High: \u20b9633.53\n  Low: \u20b9522.68\n  Total Volume: 98,783,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 570.624580891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9614.71\n  High: \u20b9639.07\n  Low: \u20b9591.15\n  Total Volume: 67,478,272",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 614.7139811197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9584.06\n  High: \u20b9612.44\n  Low: \u20b9551.17\n  Total Volume: 53,350,507",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 584.0626281738281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.19\n  High: \u20b9555.10\n  Low: \u20b9491.78\n  Total Volume: 52,318,869",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 526.1934661865234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9577.38\n  High: \u20b9693.13\n  Low: \u20b9526.99\n  Total Volume: 94,127,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 577.3754943847656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9682.21\n  High: \u20b9739.18\n  Low: \u20b9603.85\n  Total Volume: 99,472,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 682.2099975585937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9617.66\n  High: \u20b9647.90\n  Low: \u20b9590.51\n  Total Volume: 39,426,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 617.6585957845052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9610.98\n  High: \u20b9658.45\n  Low: \u20b9520.03\n  Total Volume: 79,117,211",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 610.9829040527344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9628.67\n  High: \u20b9677.73\n  Low: \u20b9595.21\n  Total Volume: 42,683,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 628.6731689453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.82\n  High: \u20b9754.33\n  Low: \u20b9594.47\n  Total Volume: 53,768,687",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 681.817637125651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9810.15\n  High: \u20b9874.30\n  Low: \u20b9721.21\n  Total Volume: 55,525,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 810.1460347493489,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9947.71\n  High: \u20b91040.92\n  Low: \u20b9838.87\n  Total Volume: 53,571,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 947.7085205078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91048.58\n  High: \u20b91156.31\n  Low: \u20b9982.64\n  Total Volume: 50,958,759",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1048.5846232096353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91076.78\n  High: \u20b91142.00\n  Low: \u20b91004.65\n  Total Volume: 75,337,274",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1076.7837931315105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91020.73\n  High: \u20b91086.77\n  Low: \u20b9973.90\n  Total Volume: 42,007,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1020.7309204101563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91047.93\n  High: \u20b91121.60\n  Low: \u20b9957.37\n  Total Volume: 48,868,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1047.9297241210938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91074.71\n  High: \u20b91160.73\n  Low: \u20b91024.43\n  Total Volume: 31,769,947",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1074.7067993164062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91204.43\n  High: \u20b91292.31\n  Low: \u20b91084.15\n  Total Volume: 35,622,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1204.4255655924478,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91316.61\n  High: \u20b91341.96\n  Low: \u20b91279.96\n  Total Volume: 29,582,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1316.6149373372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91339.79\n  High: \u20b91372.86\n  Low: \u20b91296.58\n  Total Volume: 35,848,091",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1339.7852213541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91477.31\n  High: \u20b91537.77\n  Low: \u20b91369.48\n  Total Volume: 35,271,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1477.3122721354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91624.42\n  High: \u20b91785.46\n  Low: \u20b91548.28\n  Total Volume: 27,770,051",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1624.4215454101563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91944.75\n  High: \u20b92032.25\n  Low: \u20b91809.41\n  Total Volume: 32,562,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1944.749825032552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92026.05\n  High: \u20b92121.53\n  Low: \u20b91925.47\n  Total Volume: 25,938,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2026.0532145182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92125.55\n  High: \u20b92262.54\n  Low: \u20b92015.09\n  Total Volume: 28,361,233",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2125.5483642578124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92051.57\n  High: \u20b92240.26\n  Low: \u20b91891.21\n  Total Volume: 36,266,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2051.569270833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92361.29\n  High: \u20b92493.51\n  Low: \u20b92170.25\n  Total Volume: 32,193,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 2361.291569010417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92513.02\n  High: \u20b92695.07\n  Low: \u20b92394.62\n  Total Volume: 32,916,896",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 2513.017439778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92786.05\n  High: \u20b92937.52\n  Low: \u20b92676.40\n  Total Volume: 25,380,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2786.0502034505207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92564.42\n  High: \u20b92821.90\n  Low: \u20b92375.90\n  Total Volume: 25,563,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2564.4242350260415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92446.80\n  High: \u20b92545.64\n  Low: \u20b92343.88\n  Total Volume: 19,259,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2446.797013346354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92392.76\n  High: \u20b92642.79\n  Low: \u20b92167.61\n  Total Volume: 27,878,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2392.7561279296874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92341.80\n  High: \u20b92483.15\n  Low: \u20b92216.31\n  Total Volume: 20,788,929",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2341.8026123046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92645.01\n  High: \u20b92806.70\n  Low: \u20b92368.15\n  Total Volume: 26,719,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2645.011678059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92787.08\n  High: \u20b92928.90\n  Low: \u20b92717.60\n  Total Volume: 22,248,698",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2787.0800048828123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92860.84\n  High: \u20b93013.40\n  Low: \u20b92754.50\n  Total Volume: 24,870,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2860.836669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93336.41\n  High: \u20b93591.30\n  Low: \u20b92963.80\n  Total Volume: 27,926,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 3336.406673177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93517.25\n  High: \u20b93658.30\n  Low: \u20b93408.40\n  Total Volume: 24,827,653",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 3517.249991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93548.15\n  High: \u20b93670.70\n  Low: \u20b93386.50\n  Total Volume: 20,177,223",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 3548.1533203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TVS_MOTOR\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93699.68\n  High: \u20b93866.10\n  Low: \u20b93549.80\n  Total Volume: 20,483,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TVS_MOTOR",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 3699.679300242457,
+      "data_type": "market_data"
+    }
+  }
+]

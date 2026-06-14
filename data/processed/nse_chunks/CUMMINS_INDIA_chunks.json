@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9787.31\n  High: \u20b9846.94\n  Low: \u20b9741.19\n  Total Volume: 6,329,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 787.3121114095052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9718.89\n  High: \u20b9745.42\n  Low: \u20b9679.20\n  Total Volume: 7,674,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 718.8857747395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9731.27\n  High: \u20b9760.57\n  Low: \u20b9703.63\n  Total Volume: 6,265,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 731.2724202473959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9680.80\n  High: \u20b9731.62\n  Low: \u20b9651.38\n  Total Volume: 14,511,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 680.8011189778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.28\n  High: \u20b9766.08\n  Low: \u20b9685.37\n  Total Volume: 11,193,823",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 720.2800944010417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9770.48\n  High: \u20b9793.35\n  Low: \u20b9744.80\n  Total Volume: 6,902,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 770.4841471354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.41\n  High: \u20b9792.54\n  Low: \u20b9682.65\n  Total Volume: 7,603,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 735.41416015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9665.47\n  High: \u20b9693.58\n  Low: \u20b9641.18\n  Total Volume: 5,170,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 665.466367594401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9712.46\n  High: \u20b9774.99\n  Low: \u20b9676.88\n  Total Volume: 7,117,937",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 712.4586059570313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9754.20\n  High: \u20b9774.43\n  Low: \u20b9722.29\n  Total Volume: 7,519,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 754.1972676595052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9835.08\n  High: \u20b9908.81\n  Low: \u20b9788.07\n  Total Volume: 9,012,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 835.0762919108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9814.65\n  High: \u20b9908.98\n  Low: \u20b9765.86\n  Total Volume: 13,207,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 814.6479858398437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9805.19\n  High: \u20b9876.53\n  Low: \u20b9769.95\n  Total Volume: 9,020,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 805.1881144205729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9784.73\n  High: \u20b9816.78\n  Low: \u20b9757.80\n  Total Volume: 9,493,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 784.7318013509115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9782.13\n  High: \u20b9811.96\n  Low: \u20b9764.94\n  Total Volume: 8,163,261",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 782.133378092448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9745.52\n  High: \u20b9778.24\n  Low: \u20b9725.79\n  Total Volume: 8,324,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 745.5245849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9782.17\n  High: \u20b9837.13\n  Low: \u20b9725.23\n  Total Volume: 11,917,208",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 782.1692240397135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.45\n  High: \u20b9783.91\n  Low: \u20b9671.84\n  Total Volume: 8,842,426",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 717.454178873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9643.36\n  High: \u20b9677.73\n  Low: \u20b9606.10\n  Total Volume: 13,212,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 643.3574340820312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9633.66\n  High: \u20b9673.53\n  Low: \u20b9585.24\n  Total Volume: 13,481,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 633.6560099283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9573.56\n  High: \u20b9598.01\n  Low: \u20b9540.45\n  Total Volume: 6,384,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 573.5649434407552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9613.47\n  High: \u20b9685.35\n  Low: \u20b9547.29\n  Total Volume: 17,666,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 613.4695292154948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9619.97\n  High: \u20b9682.67\n  Low: \u20b9575.16\n  Total Volume: 12,778,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 619.9725646972656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9667.75\n  High: \u20b9717.95\n  Low: \u20b9575.99\n  Total Volume: 19,762,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 667.7535624186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9724.35\n  High: \u20b9771.24\n  Low: \u20b9678.97\n  Total Volume: 19,249,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 724.3509094238282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9669.55\n  High: \u20b9741.93\n  Low: \u20b9588.76\n  Total Volume: 21,742,307",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 669.5477010091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9653.64\n  High: \u20b9668.51\n  Low: \u20b9625.51\n  Total Volume: 13,083,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 653.6411010742188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.16\n  High: \u20b9706.50\n  Low: \u20b9613.44\n  Total Volume: 11,946,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 650.1559305826823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9671.91\n  High: \u20b9691.32\n  Low: \u20b9653.20\n  Total Volume: 10,865,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 671.9085611979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9582.80\n  High: \u20b9667.80\n  Low: \u20b9511.60\n  Total Volume: 15,569,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 582.7967488606771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9517.20\n  High: \u20b9561.89\n  Low: \u20b9495.93\n  Total Volume: 14,807,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 517.1951100667318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9502.50\n  High: \u20b9525.20\n  Low: \u20b9486.93\n  Total Volume: 20,876,802",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 502.49779052734374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9499.18\n  High: \u20b9533.25\n  Low: \u20b9468.83\n  Total Volume: 15,610,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 499.17689615885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9512.83\n  High: \u20b9544.96\n  Low: \u20b9483.53\n  Total Volume: 36,704,552",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 512.8304392496744,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9382.68\n  High: \u20b9486.22\n  Low: \u20b9261.77\n  Total Volume: 38,033,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 382.6810658772786,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9333.86\n  High: \u20b9382.11\n  Low: \u20b9289.44\n  Total Volume: 58,225,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 333.8589263916016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.47\n  High: \u20b9393.05\n  Low: \u20b9336.98\n  Total Volume: 47,788,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 359.4725840250651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9374.72\n  High: \u20b9427.57\n  Low: \u20b9346.65\n  Total Volume: 39,676,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 374.720063273112,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9429.57\n  High: \u20b9451.74\n  Low: \u20b9408.91\n  Total Volume: 42,980,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 429.57484741210936,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9418.57\n  High: \u20b9443.17\n  Low: \u20b9399.88\n  Total Volume: 30,484,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 418.5746592203776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9518.87\n  High: \u20b9566.80\n  Low: \u20b9443.26\n  Total Volume: 51,927,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 518.8742889404297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9608.25\n  High: \u20b9742.98\n  Low: \u20b9529.39\n  Total Volume: 59,535,804",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 608.2459574381511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9775.51\n  High: \u20b9837.58\n  Low: \u20b9704.25\n  Total Volume: 50,413,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 775.5108052571615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9802.91\n  High: \u20b9859.25\n  Low: \u20b9764.70\n  Total Volume: 27,200,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 802.9052510579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9766.55\n  High: \u20b9793.15\n  Low: \u20b9721.07\n  Total Volume: 46,508,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 766.545947265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9811.94\n  High: \u20b9853.40\n  Low: \u20b9781.66\n  Total Volume: 33,977,723",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 811.9374552408855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9944.29\n  High: \u20b9987.20\n  Low: \u20b9856.74\n  Total Volume: 42,079,498",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 944.2870259602864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9868.32\n  High: \u20b9968.82\n  Low: \u20b9818.71\n  Total Volume: 44,499,464",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 868.3153991699219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9867.92\n  High: \u20b9936.87\n  Low: \u20b9823.89\n  Total Volume: 20,541,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 867.9226277669271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9887.57\n  High: \u20b9944.27\n  Low: \u20b9843.03\n  Total Volume: 15,743,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 887.5729899088542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9906.64\n  High: \u20b9980.21\n  Low: \u20b9855.75\n  Total Volume: 21,457,615",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 906.642256673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91028.25\n  High: \u20b91080.34\n  Low: \u20b9949.42\n  Total Volume: 25,040,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1028.2543294270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9958.26\n  High: \u20b9979.88\n  Low: \u20b9910.31\n  Total Volume: 11,956,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 958.2609985351562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91012.66\n  High: \u20b91160.36\n  Low: \u20b9913.35\n  Total Volume: 15,269,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1012.6595764160156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91157.65\n  High: \u20b91209.67\n  Low: \u20b91118.98\n  Total Volume: 23,922,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1157.6542561848958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91161.74\n  High: \u20b91202.53\n  Low: \u20b91128.71\n  Total Volume: 15,569,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1161.7360799153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91296.40\n  High: \u20b91389.13\n  Low: \u20b91153.97\n  Total Volume: 22,809,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1296.4035807291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91380.85\n  High: \u20b91460.02\n  Low: \u20b91316.27\n  Total Volume: 16,668,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1380.8523559570312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91455.26\n  High: \u20b91576.30\n  Low: \u20b91324.99\n  Total Volume: 21,989,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1455.2576009114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91557.31\n  High: \u20b91639.59\n  Low: \u20b91439.08\n  Total Volume: 20,896,489",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1557.3133422851563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91578.28\n  High: \u20b91699.76\n  Low: \u20b91491.72\n  Total Volume: 21,674,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1578.283133951823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91793.64\n  High: \u20b91876.70\n  Low: \u20b91693.34\n  Total Volume: 18,277,731",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1793.643400065104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91770.91\n  High: \u20b91913.83\n  Low: \u20b91667.43\n  Total Volume: 27,582,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1770.9105875651042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91673.98\n  High: \u20b91718.82\n  Low: \u20b91622.50\n  Total Volume: 39,064,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1673.9816853841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91702.10\n  High: \u20b91822.52\n  Low: \u20b91628.09\n  Total Volume: 14,775,033",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1702.0954142252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91904.30\n  High: \u20b91971.20\n  Low: \u20b91821.94\n  Total Volume: 15,756,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1904.3031616210938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92272.02\n  High: \u20b92703.16\n  Low: \u20b91954.43\n  Total Volume: 23,097,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2272.0236572265626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92785.38\n  High: \u20b92985.49\n  Low: \u20b92620.04\n  Total Volume: 19,368,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2785.378466796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93321.43\n  High: \u20b93725.74\n  Low: \u20b92938.24\n  Total Volume: 19,078,631",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3321.4300862630207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93726.16\n  High: \u20b94047.62\n  Low: \u20b93178.08\n  Total Volume: 33,779,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3726.1593994140626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93680.81\n  High: \u20b93948.48\n  Low: \u20b93442.95\n  Total Volume: 27,720,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3680.8147216796874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93730.45\n  High: \u20b93814.96\n  Low: \u20b93566.57\n  Total Volume: 14,507,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 3730.450651041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93496.88\n  High: \u20b93738.73\n  Low: \u20b93273.80\n  Total Volume: 18,243,473",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 3496.87705078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93384.82\n  High: \u20b93613.72\n  Low: \u20b93170.35\n  Total Volume: 17,474,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 3384.8173258463544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92888.59\n  High: \u20b93206.27\n  Low: \u20b92658.27\n  Total Volume: 22,067,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2888.5894368489585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92832.71\n  High: \u20b93027.69\n  Low: \u20b92665.16\n  Total Volume: 15,037,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2832.708243815104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92858.73\n  High: \u20b93023.33\n  Low: \u20b92685.91\n  Total Volume: 14,923,793",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2858.7347737630207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93183.36\n  High: \u20b93379.92\n  Low: \u20b92912.92\n  Total Volume: 22,075,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 3183.357600911458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93502.15\n  High: \u20b93674.00\n  Low: \u20b93301.75\n  Total Volume: 16,127,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 3502.147526041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93915.43\n  High: \u20b94125.40\n  Low: \u20b93752.00\n  Total Volume: 17,006,063",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 3915.4333251953126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94070.08\n  High: \u20b94384.20\n  Low: \u20b93849.00\n  Total Volume: 11,743,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 4070.0833251953127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94423.29\n  High: \u20b94600.20\n  Low: \u20b94252.40\n  Total Volume: 16,600,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 4423.293343098959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CUMMINS_INDIA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94187.37\n  High: \u20b94519.90\n  Low: \u20b93928.30\n  Total Volume: 17,736,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CUMMINS_INDIA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 4187.372398639547,
+      "data_type": "market_data"
+    }
+  }
+]

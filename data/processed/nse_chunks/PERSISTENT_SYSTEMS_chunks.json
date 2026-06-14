@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9278.36\n  High: \u20b9298.12\n  Low: \u20b9261.25\n  Total Volume: 5,077,988",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 278.3572082519531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9294.18\n  High: \u20b9342.35\n  Low: \u20b9268.00\n  Total Volume: 13,112,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 294.180083211263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.89\n  High: \u20b9346.43\n  Low: \u20b9322.11\n  Total Volume: 5,069,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 329.8940134684245,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9321.71\n  High: \u20b9330.96\n  Low: \u20b9307.85\n  Total Volume: 3,275,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 321.70762634277344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9302.02\n  High: \u20b9313.35\n  Low: \u20b9284.00\n  Total Volume: 4,702,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 302.01609497070314,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.42\n  High: \u20b9306.07\n  Low: \u20b9267.47\n  Total Volume: 5,790,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 281.42247517903644,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.63\n  High: \u20b9312.50\n  Low: \u20b9278.02\n  Total Volume: 5,491,804",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 297.6313151041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9270.38\n  High: \u20b9275.98\n  Low: \u20b9264.95\n  Total Volume: 7,228,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 270.3837565104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9278.85\n  High: \u20b9290.56\n  Low: \u20b9265.88\n  Total Volume: 4,552,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 278.85130920410154,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.86\n  High: \u20b9290.74\n  Low: \u20b9274.29\n  Total Volume: 4,996,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 283.86231791178386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9262.69\n  High: \u20b9273.36\n  Low: \u20b9255.71\n  Total Volume: 12,391,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 262.6935073852539,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9277.78\n  High: \u20b9309.39\n  Low: \u20b9261.54\n  Total Volume: 13,045,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 277.77951965332034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.31\n  High: \u20b9310.68\n  Low: \u20b9289.19\n  Total Volume: 9,365,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 299.3071309407552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.04\n  High: \u20b9290.74\n  Low: \u20b9273.33\n  Total Volume: 4,632,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 282.03858947753906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.71\n  High: \u20b9305.28\n  Low: \u20b9286.80\n  Total Volume: 4,679,104",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 296.7070302327474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.41\n  High: \u20b9302.20\n  Low: \u20b9293.02\n  Total Volume: 3,966,804",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 296.41228637695315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9325.48\n  High: \u20b9361.77\n  Low: \u20b9292.47\n  Total Volume: 13,478,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 325.48174845377605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9366.91\n  High: \u20b9399.02\n  Low: \u20b9344.66\n  Total Volume: 15,766,306",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 366.9072743733724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9338.44\n  High: \u20b9390.88\n  Low: \u20b9304.72\n  Total Volume: 17,202,834",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 338.4434753417969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9365.19\n  High: \u20b9387.86\n  Low: \u20b9348.82\n  Total Volume: 12,203,448",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 365.19176228841144,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9377.00\n  High: \u20b9394.10\n  Low: \u20b9352.66\n  Total Volume: 10,382,442",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 377.0035715738932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9390.78\n  High: \u20b9402.74\n  Low: \u20b9380.33\n  Total Volume: 11,253,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 390.78370157877606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9357.77\n  High: \u20b9408.46\n  Low: \u20b9305.01\n  Total Volume: 13,912,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 357.77037353515624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9260.29\n  High: \u20b9280.71\n  Low: \u20b9248.19\n  Total Volume: 18,871,834",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 260.2896469116211,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.70\n  High: \u20b9290.98\n  Low: \u20b9252.74\n  Total Volume: 12,931,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 276.70130310058596,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.72\n  High: \u20b9307.79\n  Low: \u20b9251.40\n  Total Volume: 19,010,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 283.7158686319987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.93\n  High: \u20b9321.98\n  Low: \u20b9283.47\n  Total Volume: 10,098,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 299.93447062174477,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9286.08\n  High: \u20b9299.56\n  Low: \u20b9269.21\n  Total Volume: 7,520,206",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 286.07985534667966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9289.69\n  High: \u20b9297.15\n  Low: \u20b9277.68\n  Total Volume: 5,520,896",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 289.688623046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.81\n  High: \u20b9287.16\n  Low: \u20b9236.68\n  Total Volume: 6,901,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 255.8060089111328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9270.00\n  High: \u20b9291.04\n  Low: \u20b9254.70\n  Total Volume: 5,050,178",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 269.99857737223306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.71\n  High: \u20b9322.99\n  Low: \u20b9281.03\n  Total Volume: 8,917,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 297.70628967285154,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9320.24\n  High: \u20b9335.21\n  Low: \u20b9314.60\n  Total Volume: 4,837,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 320.24461161295574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9335.12\n  High: \u20b9347.12\n  Low: \u20b9321.42\n  Total Volume: 5,768,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 335.1181213378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.63\n  High: \u20b9341.49\n  Low: \u20b9224.46\n  Total Volume: 4,802,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 284.63442077636716,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9240.61\n  High: \u20b9257.24\n  Low: \u20b9221.80\n  Total Volume: 10,267,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 240.60814514160157,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9291.47\n  High: \u20b9355.12\n  Low: \u20b9251.36\n  Total Volume: 5,533,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 291.4703338623047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.94\n  High: \u20b9480.79\n  Low: \u20b9341.92\n  Total Volume: 15,979,818",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 420.93511454264325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.18\n  High: \u20b9641.50\n  Low: \u20b9458.31\n  Total Volume: 14,467,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 530.1773030598958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.68\n  High: \u20b9654.82\n  Low: \u20b9533.14\n  Total Volume: 10,920,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 579.6787841796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9603.08\n  High: \u20b9712.67\n  Low: \u20b9542.28\n  Total Volume: 10,179,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 603.0787638346354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9763.86\n  High: \u20b9854.52\n  Low: \u20b9716.25\n  Total Volume: 11,498,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 763.863466389974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9847.58\n  High: \u20b9946.67\n  Low: \u20b9792.60\n  Total Volume: 8,997,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 847.5814290364583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9977.37\n  High: \u20b91113.02\n  Low: \u20b9878.19\n  Total Volume: 13,316,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 977.3669474283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91196.58\n  High: \u20b91244.87\n  Low: \u20b91098.41\n  Total Volume: 8,606,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1196.5841674804688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91414.54\n  High: \u20b91570.30\n  Low: \u20b91263.57\n  Total Volume: 18,137,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1414.5370768229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91618.58\n  High: \u20b91785.36\n  Low: \u20b91495.56\n  Total Volume: 14,104,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1618.5802734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91880.17\n  High: \u20b92041.37\n  Low: \u20b91696.49\n  Total Volume: 21,538,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1880.1697062174478,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92044.17\n  High: \u20b92241.80\n  Low: \u20b91888.61\n  Total Volume: 17,095,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2044.171700032552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92169.87\n  High: \u20b92369.44\n  Low: \u20b91964.48\n  Total Volume: 21,452,904",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 2169.870227050781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92010.18\n  High: \u20b92183.03\n  Low: \u20b91833.20\n  Total Volume: 16,893,268",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2010.1812540690105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92164.71\n  High: \u20b92386.44\n  Low: \u20b91934.98\n  Total Volume: 21,508,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2164.7075032552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91815.39\n  High: \u20b92016.66\n  Low: \u20b91614.15\n  Total Volume: 15,717,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1815.385762532552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91628.23\n  High: \u20b91769.33\n  Low: \u20b91526.74\n  Total Volume: 20,188,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1628.2346435546874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91745.31\n  High: \u20b91867.16\n  Low: \u20b91597.09\n  Total Volume: 21,842,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1745.3126342773437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91649.03\n  High: \u20b91805.30\n  Low: \u20b91533.23\n  Total Volume: 20,790,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1649.0341064453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91877.97\n  High: \u20b92116.36\n  Low: \u20b91763.85\n  Total Volume: 18,547,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1877.9721801757812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91930.73\n  High: \u20b92044.25\n  Low: \u20b91856.00\n  Total Volume: 17,082,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1930.7262044270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92323.53\n  High: \u20b92480.61\n  Low: \u20b91928.52\n  Total Volume: 29,686,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2323.526932779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92231.72\n  High: \u20b92397.11\n  Low: \u20b92060.40\n  Total Volume: 21,989,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2231.716341145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92331.67\n  High: \u20b92535.23\n  Low: \u20b92102.30\n  Total Volume: 20,397,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2331.6733235677084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92411.44\n  High: \u20b92561.20\n  Low: \u20b92311.38\n  Total Volume: 19,413,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 2411.4444905598957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92404.44\n  High: \u20b92529.89\n  Low: \u20b92296.26\n  Total Volume: 23,392,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2404.440478515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92833.21\n  High: \u20b92939.68\n  Low: \u20b92513.97\n  Total Volume: 23,069,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2833.2143310546876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93019.67\n  High: \u20b93246.37\n  Low: \u20b92811.97\n  Total Volume: 26,262,172",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3019.672257486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93409.80\n  High: \u20b93701.79\n  Low: \u20b93105.99\n  Total Volume: 36,240,854",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3409.80458984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94105.12\n  High: \u20b94382.91\n  Low: \u20b93633.98\n  Total Volume: 18,453,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 4105.122623697916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94054.34\n  High: \u20b94275.56\n  Low: \u20b93858.15\n  Total Volume: 17,442,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 4054.343741861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93506.50\n  High: \u20b93931.43\n  Low: \u20b93318.28\n  Total Volume: 18,952,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3506.5038899739584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93920.85\n  High: \u20b94715.45\n  Low: \u20b93312.65\n  Total Volume: 21,024,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3920.852058919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94704.44\n  High: \u20b94912.46\n  Low: \u20b94456.55\n  Total Volume: 15,251,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 4704.444156901041,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95194.78\n  High: \u20b95435.42\n  Low: \u20b94835.94\n  Total Volume: 13,992,251",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 5194.777197265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95478.09\n  High: \u20b95682.69\n  Low: \u20b95109.02\n  Total Volume: 13,873,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 5478.094645182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96160.52\n  High: \u20b96610.56\n  Low: \u20b95655.85\n  Total Volume: 13,818,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 6160.515120442708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96066.36\n  High: \u20b96419.35\n  Low: \u20b95628.96\n  Total Volume: 17,600,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 6066.361767578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95401.75\n  High: \u20b95880.89\n  Low: \u20b95093.70\n  Total Volume: 15,973,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 5401.748714192709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95138.26\n  High: \u20b95839.75\n  Low: \u20b94375.22\n  Total Volume: 27,520,661",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 5138.25859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95760.96\n  High: \u20b96070.30\n  Low: \u20b95450.70\n  Total Volume: 12,177,917",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 5760.96328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95511.49\n  High: \u20b96003.72\n  Low: \u20b95028.96\n  Total Volume: 16,279,207",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 5511.493098958334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95305.97\n  High: \u20b95547.60\n  Low: \u20b94993.09\n  Total Volume: 14,528,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 5305.966813151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95481.40\n  High: \u20b95940.39\n  Low: \u20b94805.26\n  Total Volume: 15,086,812",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 5481.397526041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96232.33\n  High: \u20b96497.19\n  Low: \u20b95760.34\n  Total Volume: 11,673,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 6232.327180989583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PERSISTENT_SYSTEMS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96293.30\n  High: \u20b96540.04\n  Low: \u20b96070.00\n  Total Volume: 12,003,949",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PERSISTENT_SYSTEMS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 6293.2950439453125,
+      "data_type": "market_data"
+    }
+  }
+]

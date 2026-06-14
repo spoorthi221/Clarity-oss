@@ -1,0 +1,722 @@
+[
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2018-11-05 00:00:00+05:30 to 2018-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.81\n  High: \u20b9110.90\n  Low: \u20b975.16\n  Total Volume: 85,582,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2018-11-05",
+      "end_date": "2018-12-18",
+      "rows": 30,
+      "avg_close": 91.8088996887207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2018-12-19 00:00:00+05:30 to 2019-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.50\n  High: \u20b9102.40\n  Low: \u20b988.03\n  Total Volume: 18,519,033",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2018-12-19",
+      "end_date": "2019-01-30",
+      "rows": 30,
+      "avg_close": 98.49805297851563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2019-01-31 00:00:00+05:30 to 2019-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9102.36\n  High: \u20b9119.35\n  Low: \u20b991.91\n  Total Volume: 19,857,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2019-01-31",
+      "end_date": "2019-03-15",
+      "rows": 30,
+      "avg_close": 102.35877329508463,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2019-03-18 00:00:00+05:30 to 2019-05-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.76\n  High: \u20b9150.32\n  Low: \u20b9114.68\n  Total Volume: 21,541,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2019-03-18",
+      "end_date": "2019-05-06",
+      "rows": 30,
+      "avg_close": 129.75993804931642,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2019-05-07 00:00:00+05:30 to 2019-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9148.45\n  High: \u20b9180.64\n  Low: \u20b9114.13\n  Total Volume: 47,320,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2019-05-07",
+      "end_date": "2019-06-18",
+      "rows": 30,
+      "avg_close": 148.44549280802408,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2019-06-19 00:00:00+05:30 to 2019-07-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9164.21\n  High: \u20b9174.53\n  Low: \u20b9156.88\n  Total Volume: 19,121,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2019-06-19",
+      "end_date": "2019-07-30",
+      "rows": 30,
+      "avg_close": 164.20638987223307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2019-07-31 00:00:00+05:30 to 2019-09-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.81\n  High: \u20b9160.11\n  Low: \u20b9134.22\n  Total Volume: 15,244,531",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2019-07-31",
+      "end_date": "2019-09-16",
+      "rows": 30,
+      "avg_close": 146.81195322672525,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2019-09-17 00:00:00+05:30 to 2019-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139.36\n  High: \u20b9150.90\n  Low: \u20b9127.30\n  Total Volume: 31,353,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2019-09-17",
+      "end_date": "2019-10-31",
+      "rows": 30,
+      "avg_close": 139.35726140340168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2019-11-01 00:00:00+05:30 to 2019-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.17\n  High: \u20b9163.45\n  Low: \u20b9145.58\n  Total Volume: 38,071,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2019-11-01",
+      "end_date": "2019-12-13",
+      "rows": 30,
+      "avg_close": 149.17183380126954,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2019-12-16 00:00:00+05:30 to 2020-01-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9164.33\n  High: \u20b9179.18\n  Low: \u20b9149.41\n  Total Volume: 78,581,298",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2019-12-16",
+      "end_date": "2020-01-27",
+      "rows": 30,
+      "avg_close": 164.3251693725586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2020-01-28 00:00:00+05:30 to 2020-03-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9155.60\n  High: \u20b9184.06\n  Low: \u20b9119.29\n  Total Volume: 92,003,771",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2020-01-28",
+      "end_date": "2020-03-11",
+      "rows": 30,
+      "avg_close": 155.5992645263672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2020-03-12 00:00:00+05:30 to 2020-04-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.58\n  High: \u20b9107.09\n  Low: \u20b981.40\n  Total Volume: 64,309,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2020-03-12",
+      "end_date": "2020-04-28",
+      "rows": 30,
+      "avg_close": 95.57555872599283,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2020-04-29 00:00:00+05:30 to 2020-06-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114.40\n  High: \u20b9135.77\n  Low: \u20b997.22\n  Total Volume: 95,943,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2020-04-29",
+      "end_date": "2020-06-11",
+      "rows": 30,
+      "avg_close": 114.40396626790364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2020-06-12 00:00:00+05:30 to 2020-07-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.24\n  High: \u20b9170.68\n  Low: \u20b9132.28\n  Total Volume: 76,212,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2020-06-12",
+      "end_date": "2020-07-23",
+      "rows": 30,
+      "avg_close": 151.23587799072266,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2020-07-24 00:00:00+05:30 to 2020-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9164.74\n  High: \u20b9189.70\n  Low: \u20b9144.51\n  Total Volume: 74,753,197",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2020-07-24",
+      "end_date": "2020-09-03",
+      "rows": 30,
+      "avg_close": 164.74490356445312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2020-09-04 00:00:00+05:30 to 2020-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.86\n  High: \u20b9208.03\n  Low: \u20b9175.02\n  Total Volume: 70,612,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2020-09-04",
+      "end_date": "2020-10-16",
+      "rows": 30,
+      "avg_close": 192.85653686523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2020-10-19 00:00:00+05:30 to 2020-11-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9251.40\n  High: \u20b9347.45\n  Low: \u20b9185.66\n  Total Volume: 140,796,679",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2020-10-19",
+      "end_date": "2020-11-27",
+      "rows": 30,
+      "avg_close": 251.40342712402344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2020-12-01 00:00:00+05:30 to 2021-01-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.44\n  High: \u20b9379.90\n  Low: \u20b9335.71\n  Total Volume: 76,795,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2020-12-01",
+      "end_date": "2021-01-12",
+      "rows": 30,
+      "avg_close": 364.4391805013021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2021-01-13 00:00:00+05:30 to 2021-02-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9405.52\n  High: \u20b9509.29\n  Low: \u20b9351.79\n  Total Volume: 54,165,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2021-01-13",
+      "end_date": "2021-02-24",
+      "rows": 30,
+      "avg_close": 405.5188791910807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2021-02-25 00:00:00+05:30 to 2021-04-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9821.12\n  High: \u20b91204.58\n  Low: \u20b9499.75\n  Total Volume: 88,507,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2021-02-25",
+      "end_date": "2021-04-12",
+      "rows": 30,
+      "avg_close": 821.1162536621093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2021-04-13 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91235.51\n  High: \u20b91352.43\n  Low: \u20b91037.55\n  Total Volume: 97,407,857",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2021-04-13",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 1235.5118693033853,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91306.08\n  High: \u20b91638.71\n  Low: \u20b9873.53\n  Total Volume: 24,916,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-08",
+      "rows": 30,
+      "avg_close": 1306.08203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2021-07-09 00:00:00+05:30 to 2021-08-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9918.67\n  High: \u20b91125.19\n  Low: \u20b9814.79\n  Total Volume: 7,310,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2021-07-09",
+      "end_date": "2021-08-23",
+      "rows": 30,
+      "avg_close": 918.6667073567709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2021-08-24 00:00:00+05:30 to 2021-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91391.30\n  High: \u20b91509.17\n  Low: \u20b91181.43\n  Total Volume: 13,617,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2021-08-24",
+      "end_date": "2021-10-05",
+      "rows": 30,
+      "avg_close": 1391.2960611979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2021-10-06 00:00:00+05:30 to 2021-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91487.86\n  High: \u20b91661.40\n  Low: \u20b91392.55\n  Total Volume: 11,730,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2021-10-06",
+      "end_date": "2021-11-18",
+      "rows": 30,
+      "avg_close": 1487.8599731445313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2021-11-22 00:00:00+05:30 to 2021-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91718.49\n  High: \u20b91943.08\n  Low: \u20b91559.31\n  Total Volume: 8,403,493",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2021-11-22",
+      "end_date": "2021-12-31",
+      "rows": 30,
+      "avg_close": 1718.494315592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-01-03 00:00:00+05:30 to 2022-02-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91801.46\n  High: \u20b91875.01\n  Low: \u20b91710.39\n  Total Volume: 6,243,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-01-03",
+      "end_date": "2022-02-14",
+      "rows": 30,
+      "avg_close": 1801.4601033528645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-02-15 00:00:00+05:30 to 2022-03-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91755.02\n  High: \u20b92178.37\n  Low: \u20b91563.31\n  Total Volume: 6,624,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-02-15",
+      "end_date": "2022-03-30",
+      "rows": 30,
+      "avg_close": 1755.015234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-03-31 00:00:00+05:30 to 2022-05-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92427.17\n  High: \u20b92662.03\n  Low: \u20b92147.40\n  Total Volume: 11,523,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-03-31",
+      "end_date": "2022-05-16",
+      "rows": 30,
+      "avg_close": 2427.1652994791666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-05-17 00:00:00+05:30 to 2022-06-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92364.71\n  High: \u20b92586.61\n  Low: \u20b91986.98\n  Total Volume: 14,946,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-05-17",
+      "end_date": "2022-06-27",
+      "rows": 30,
+      "avg_close": 2364.713419596354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-06-28 00:00:00+05:30 to 2022-08-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92812.25\n  High: \u20b93361.56\n  Low: \u20b92345.08\n  Total Volume: 14,166,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-06-28",
+      "end_date": "2022-08-08",
+      "rows": 30,
+      "avg_close": 2812.25380859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-08-10 00:00:00+05:30 to 2022-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93533.06\n  High: \u20b93741.13\n  Low: \u20b93347.98\n  Total Volume: 12,097,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-08-10",
+      "end_date": "2022-09-22",
+      "rows": 30,
+      "avg_close": 3533.0624186197915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-09-23 00:00:00+05:30 to 2022-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93354.29\n  High: \u20b93796.52\n  Low: \u20b93044.04\n  Total Volume: 12,521,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-09-23",
+      "end_date": "2022-11-07",
+      "rows": 30,
+      "avg_close": 3354.2868408203126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-11-09 00:00:00+05:30 to 2022-12-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93670.37\n  High: \u20b93881.33\n  Low: \u20b93514.26\n  Total Volume: 7,608,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-11-09",
+      "end_date": "2022-12-20",
+      "rows": 30,
+      "avg_close": 3670.370467122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2022-12-21 00:00:00+05:30 to 2023-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93464.33\n  High: \u20b93914.90\n  Low: \u20b91895.46\n  Total Volume: 16,535,535",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2022-12-21",
+      "end_date": "2023-02-01",
+      "rows": 30,
+      "avg_close": 3464.334354654948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2023-02-02 00:00:00+05:30 to 2023-03-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91025.40\n  High: \u20b91705.96\n  Low: \u20b9677.86\n  Total Volume: 46,971,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2023-02-02",
+      "end_date": "2023-03-16",
+      "rows": 30,
+      "avg_close": 1025.402012125651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2023-03-17 00:00:00+05:30 to 2023-05-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9915.94\n  High: \u20b91006.42\n  Low: \u20b9821.11\n  Total Volume: 36,632,917",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2023-03-17",
+      "end_date": "2023-05-04",
+      "rows": 30,
+      "avg_close": 915.9422098795573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2023-05-05 00:00:00+05:30 to 2023-06-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9734.26\n  High: \u20b9917.86\n  Low: \u20b9653.68\n  Total Volume: 112,501,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2023-05-05",
+      "end_date": "2023-06-15",
+      "rows": 30,
+      "avg_close": 734.262890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2023-06-16 00:00:00+05:30 to 2023-07-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9647.38\n  High: \u20b9670.56\n  Low: \u20b9629.85\n  Total Volume: 25,125,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2023-06-16",
+      "end_date": "2023-07-28",
+      "rows": 30,
+      "avg_close": 647.3807556152344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2023-07-31 00:00:00+05:30 to 2023-09-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9649.26\n  High: \u20b9672.12\n  Low: \u20b9632.05\n  Total Volume: 23,992,321",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2023-07-31",
+      "end_date": "2023-09-11",
+      "rows": 30,
+      "avg_close": 649.2585408528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2023-09-12 00:00:00+05:30 to 2023-10-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9610.10\n  High: \u20b9642.34\n  Low: \u20b9533.41\n  Total Volume: 22,782,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2023-09-12",
+      "end_date": "2023-10-26",
+      "rows": 30,
+      "avg_close": 610.0984741210938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2023-10-27 00:00:00+05:30 to 2023-12-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9660.21\n  High: \u20b91171.40\n  Low: \u20b9530.26\n  Total Volume: 140,873,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2023-10-27",
+      "end_date": "2023-12-11",
+      "rows": 30,
+      "avg_close": 660.211582438151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2023-12-12 00:00:00+05:30 to 2024-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91028.39\n  High: \u20b91114.39\n  Low: \u20b9960.09\n  Total Volume: 99,241,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2023-12-12",
+      "end_date": "2024-01-24",
+      "rows": 30,
+      "avg_close": 1028.3923197428385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2024-01-25 00:00:00+05:30 to 2024-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91018.41\n  High: \u20b91074.87\n  Low: \u20b9988.42\n  Total Volume: 99,489,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2024-01-25",
+      "end_date": "2024-03-07",
+      "rows": 30,
+      "avg_close": 1018.4053568522136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2024-03-11 00:00:00+05:30 to 2024-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9945.66\n  High: \u20b9999.51\n  Low: \u20b9872.44\n  Total Volume: 67,839,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2024-03-11",
+      "end_date": "2024-04-25",
+      "rows": 30,
+      "avg_close": 945.66494140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2024-04-26 00:00:00+05:30 to 2024-06-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9937.83\n  High: \u20b91118.69\n  Low: \u20b9861.30\n  Total Volume: 85,037,245",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2024-04-26",
+      "end_date": "2024-06-10",
+      "rows": 30,
+      "avg_close": 937.8316060384115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2024-06-11 00:00:00+05:30 to 2024-07-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9905.84\n  High: \u20b9956.24\n  Low: \u20b9878.82\n  Total Volume: 50,739,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2024-06-11",
+      "end_date": "2024-07-24",
+      "rows": 30,
+      "avg_close": 905.8397481282552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2024-07-25 00:00:00+05:30 to 2024-09-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9863.76\n  High: \u20b9915.21\n  Low: \u20b9830.04\n  Total Volume: 102,989,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2024-07-25",
+      "end_date": "2024-09-05",
+      "rows": 30,
+      "avg_close": 863.7605407714843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2024-09-06 00:00:00+05:30 to 2024-10-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9781.48\n  High: \u20b9835.04\n  Low: \u20b9732.33\n  Total Volume: 23,111,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2024-09-06",
+      "end_date": "2024-10-18",
+      "rows": 30,
+      "avg_close": 781.4794657389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2024-10-21 00:00:00+05:30 to 2024-12-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9704.10\n  High: \u20b9812.05\n  Low: \u20b9579.23\n  Total Volume: 87,783,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2024-10-21",
+      "end_date": "2024-12-03",
+      "rows": 30,
+      "avg_close": 704.0982299804688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2024-12-04 00:00:00+05:30 to 2025-01-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9705.90\n  High: \u20b9760.77\n  Low: \u20b9627.97\n  Total Volume: 55,081,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2024-12-04",
+      "end_date": "2025-01-15",
+      "rows": 30,
+      "avg_close": 705.9025716145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2025-01-16 00:00:00+05:30 to 2025-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9620.04\n  High: \u20b9675.50\n  Low: \u20b9573.54\n  Total Volume: 22,680,797",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2025-01-16",
+      "end_date": "2025-02-25",
+      "rows": 30,
+      "avg_close": 620.0411499023437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2025-02-27 00:00:00+05:30 to 2025-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.00\n  High: \u20b9630.47\n  Low: \u20b9546.95\n  Total Volume: 35,303,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2025-02-27",
+      "end_date": "2025-04-15",
+      "rows": 30,
+      "avg_close": 596.0017578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2025-04-16 00:00:00+05:30 to 2025-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9638.61\n  High: \u20b9681.35\n  Low: \u20b9599.58\n  Total Volume: 46,103,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2025-04-16",
+      "end_date": "2025-05-29",
+      "rows": 30,
+      "avg_close": 638.6109069824219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2025-05-30 00:00:00+05:30 to 2025-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9663.02\n  High: \u20b9712.83\n  Low: \u20b9617.10\n  Total Volume: 44,074,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2025-05-30",
+      "end_date": "2025-07-10",
+      "rows": 30,
+      "avg_close": 663.0215372721354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2025-07-11 00:00:00+05:30 to 2025-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.33\n  High: \u20b9661.65\n  Low: \u20b9584.60\n  Total Volume: 15,828,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2025-07-11",
+      "end_date": "2025-08-22",
+      "rows": 30,
+      "avg_close": 624.3349975585937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2025-08-25 00:00:00+05:30 to 2025-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9626.40\n  High: \u20b9780.75\n  Low: \u20b9590.40\n  Total Volume: 109,517,972",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2025-08-25",
+      "end_date": "2025-10-07",
+      "rows": 30,
+      "avg_close": 626.4049967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2025-10-08 00:00:00+05:30 to 2025-11-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9621.62\n  High: \u20b9638.65\n  Low: \u20b9609.05\n  Total Volume: 26,886,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2025-10-08",
+      "end_date": "2025-11-20",
+      "rows": 30,
+      "avg_close": 621.618330891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2025-11-21 00:00:00+05:30 to 2026-01-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9587.15\n  High: \u20b9608.00\n  Low: \u20b9563.40\n  Total Volume: 22,284,346",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2025-11-21",
+      "end_date": "2026-01-02",
+      "rows": 30,
+      "avg_close": 587.1516723632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_TOTAL_GAS\nPeriod: 2026-01-05 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9547.82\n  High: \u20b9577.05\n  Low: \u20b9517.45\n  Total Volume: 10,716,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_TOTAL_GAS",
+      "start_date": "2026-01-05",
+      "end_date": "2026-01-29",
+      "rows": 18,
+      "avg_close": 547.8166673448351,
+      "data_type": "market_data"
+    }
+  }
+]

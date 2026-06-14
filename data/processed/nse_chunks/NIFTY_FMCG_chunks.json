@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919019.56\n  High: \u20b920047.45\n  Low: \u20b918123.30\n  Total Volume: 433,089,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 19019.558268229168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919118.29\n  High: \u20b919992.10\n  Low: \u20b918094.75\n  Total Volume: 614,272,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 19118.286653645835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919768.30\n  High: \u20b920253.95\n  Low: \u20b919295.85\n  Total Volume: 409,637,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 19768.2982421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920797.11\n  High: \u20b921433.50\n  Low: \u20b919612.85\n  Total Volume: 496,863,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 20797.11328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922020.92\n  High: \u20b922638.85\n  Low: \u20b921608.45\n  Total Volume: 564,727,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 22020.9216796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922455.51\n  High: \u20b923186.15\n  Low: \u20b921913.15\n  Total Volume: 479,690,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 22455.508268229165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921537.74\n  High: \u20b921917.10\n  Low: \u20b920825.90\n  Total Volume: 681,346,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 21537.7400390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920139.42\n  High: \u20b920622.40\n  Low: \u20b919592.85\n  Total Volume: 499,279,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 20139.419921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921468.77\n  High: \u20b922904.40\n  Low: \u20b920150.25\n  Total Volume: 600,905,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 21468.773372395834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922693.15\n  High: \u20b923796.65\n  Low: \u20b922280.70\n  Total Volume: 593,893,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 22693.145052083335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923575.25\n  High: \u20b924304.30\n  Low: \u20b923229.80\n  Total Volume: 515,740,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 23575.248372395832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925369.67\n  High: \u20b926430.65\n  Low: \u20b923864.00\n  Total Volume: 674,882,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 25369.6716796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926566.12\n  High: \u20b927918.65\n  Low: \u20b925531.10\n  Total Volume: 910,562,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 26566.1248046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925520.14\n  High: \u20b925913.20\n  Low: \u20b924762.55\n  Total Volume: 735,735,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 25520.138346354168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925322.27\n  High: \u20b925814.70\n  Low: \u20b924480.80\n  Total Volume: 664,471,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 25322.268098958335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925844.74\n  High: \u20b926709.65\n  Low: \u20b925273.75\n  Total Volume: 717,170,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 25844.741796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926927.59\n  High: \u20b927889.05\n  Low: \u20b926159.70\n  Total Volume: 675,416,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 26927.593359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926696.61\n  High: \u20b927716.50\n  Low: \u20b925891.80\n  Total Volume: 759,709,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 26696.6099609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926859.26\n  High: \u20b928173.20\n  Low: \u20b925910.05\n  Total Volume: 606,835,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 26859.261588541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928562.93\n  High: \u20b928866.00\n  Low: \u20b928177.95\n  Total Volume: 635,092,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 28562.9349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929020.39\n  High: \u20b929932.65\n  Low: \u20b928330.50\n  Total Volume: 689,259,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 29020.3869140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931481.25\n  High: \u20b932911.55\n  Low: \u20b929281.00\n  Total Volume: 946,116,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 31481.246744791668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929578.11\n  High: \u20b931442.65\n  Low: \u20b927149.65\n  Total Volume: 875,086,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 29578.113346354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929058.84\n  High: \u20b930348.35\n  Low: \u20b928013.55\n  Total Volume: 786,134,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 29058.839908854166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930303.49\n  High: \u20b931011.05\n  Low: \u20b929211.50\n  Total Volume: 703,897,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 30303.489908854168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929710.75\n  High: \u20b930737.25\n  Low: \u20b928965.15\n  Total Volume: 940,234,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 29710.753385416665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930109.86\n  High: \u20b930742.60\n  Low: \u20b929464.90\n  Total Volume: 797,298,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 30109.86171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929949.04\n  High: \u20b930631.25\n  Low: \u20b929061.00\n  Total Volume: 915,963,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 29949.036783854168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929705.56\n  High: \u20b930379.25\n  Low: \u20b929079.90\n  Total Volume: 745,953,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 29705.56171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928895.82\n  High: \u20b929614.25\n  Low: \u20b928257.10\n  Total Volume: 765,681,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 28895.818359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929846.89\n  High: \u20b931312.40\n  Low: \u20b928575.20\n  Total Volume: 683,146,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 29846.8916015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931595.16\n  High: \u20b932535.90\n  Low: \u20b930809.55\n  Total Volume: 869,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 31595.159895833334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930321.83\n  High: \u20b931237.10\n  Low: \u20b929799.30\n  Total Volume: 764,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-15",
+      "rows": 30,
+      "avg_close": 30321.833203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2020-01-16 00:00:00+05:30 to 2020-02-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930810.25\n  High: \u20b931474.90\n  Low: \u20b929965.55\n  Total Volume: 1,120,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2020-01-16",
+      "end_date": "2020-02-27",
+      "rows": 30,
+      "avg_close": 30810.2533203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2020-02-28 00:00:00+05:30 to 2020-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927033.52\n  High: \u20b929686.95\n  Low: \u20b923184.05\n  Total Volume: 2,002,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2020-02-28",
+      "end_date": "2020-04-16",
+      "rows": 30,
+      "avg_close": 27033.519986979165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2020-04-17 00:00:00+05:30 to 2020-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927893.95\n  High: \u20b929571.30\n  Low: \u20b926254.55\n  Total Volume: 2,082,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2020-04-17",
+      "end_date": "2020-06-01",
+      "rows": 30,
+      "avg_close": 27893.9517578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2020-06-02 00:00:00+05:30 to 2020-07-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929707.48\n  High: \u20b931214.90\n  Low: \u20b928431.75\n  Total Volume: 1,710,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2020-06-02",
+      "end_date": "2020-07-13",
+      "rows": 30,
+      "avg_close": 29707.478255208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2020-07-14 00:00:00+05:30 to 2020-08-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931257.04\n  High: \u20b931767.75\n  Low: \u20b930696.40\n  Total Volume: 1,384,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2020-07-14",
+      "end_date": "2020-08-24",
+      "rows": 30,
+      "avg_close": 31257.036653645835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2020-08-25 00:00:00+05:30 to 2020-10-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930469.12\n  High: \u20b931460.30\n  Low: \u20b929044.95\n  Total Volume: 1,535,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2020-08-25",
+      "end_date": "2020-10-06",
+      "rows": 30,
+      "avg_close": 30469.121549479165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2020-10-07 00:00:00+05:30 to 2020-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930102.00\n  High: \u20b931291.45\n  Low: \u20b929428.45\n  Total Volume: 1,528,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2020-10-07",
+      "end_date": "2020-11-18",
+      "rows": 30,
+      "avg_close": 30102.004817708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2020-11-19 00:00:00+05:30 to 2021-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933086.05\n  High: \u20b934619.70\n  Low: \u20b931085.20\n  Total Volume: 1,623,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2020-11-19",
+      "end_date": "2021-01-04",
+      "rows": 30,
+      "avg_close": 33086.04837239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2021-01-05 00:00:00+05:30 to 2021-02-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934202.77\n  High: \u20b934885.70\n  Low: \u20b933121.05\n  Total Volume: 2,170,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2021-01-05",
+      "end_date": "2021-02-19",
+      "rows": 30,
+      "avg_close": 34202.7703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2021-02-22 00:00:00+05:30 to 2021-04-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933624.67\n  High: \u20b934931.70\n  Low: \u20b932443.15\n  Total Volume: 1,492,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2021-02-22",
+      "end_date": "2021-04-07",
+      "rows": 30,
+      "avg_close": 33624.6736328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2021-04-08 00:00:00+05:30 to 2021-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934411.44\n  High: \u20b935253.10\n  Low: \u20b933623.45\n  Total Volume: 1,243,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2021-04-08",
+      "end_date": "2021-05-28",
+      "rows": 30,
+      "avg_close": 34411.43671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2021-06-01 00:00:00+05:30 to 2021-07-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935939.59\n  High: \u20b936447.05\n  Low: \u20b935058.60\n  Total Volume: 1,142,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2021-06-01",
+      "end_date": "2021-07-13",
+      "rows": 30,
+      "avg_close": 35939.586588541664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2021-07-14 00:00:00+05:30 to 2021-08-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936849.98\n  High: \u20b938670.70\n  Low: \u20b935990.05\n  Total Volume: 61,528,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2021-07-14",
+      "end_date": "2021-08-26",
+      "rows": 30,
+      "avg_close": 36849.976822916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2021-08-27 00:00:00+05:30 to 2021-10-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940441.26\n  High: \u20b941619.95\n  Low: \u20b938819.50\n  Total Volume: 1,309,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2021-08-27",
+      "end_date": "2021-10-08",
+      "rows": 30,
+      "avg_close": 40441.26484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2021-10-11 00:00:00+05:30 to 2021-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939204.32\n  High: \u20b941564.15\n  Low: \u20b938178.20\n  Total Volume: 1,298,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2021-10-11",
+      "end_date": "2021-11-24",
+      "rows": 30,
+      "avg_close": 39204.32018229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2021-11-25 00:00:00+05:30 to 2022-01-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937329.10\n  High: \u20b938259.75\n  Low: \u20b936084.65\n  Total Volume: 893,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2021-11-25",
+      "end_date": "2022-01-05",
+      "rows": 30,
+      "avg_close": 37329.09518229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-01-06 00:00:00+05:30 to 2022-02-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937038.92\n  High: \u20b938087.25\n  Low: \u20b935661.25\n  Total Volume: 922,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-01-06",
+      "end_date": "2022-02-17",
+      "rows": 30,
+      "avg_close": 37038.92135416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-02-18 00:00:00+05:30 to 2022-04-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935638.45\n  High: \u20b937191.75\n  Low: \u20b933657.45\n  Total Volume: 1,351,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-02-18",
+      "end_date": "2022-04-04",
+      "rows": 30,
+      "avg_close": 35638.449869791664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-04-05 00:00:00+05:30 to 2022-05-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937603.30\n  High: \u20b938460.25\n  Low: \u20b936221.75\n  Total Volume: 1,120,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-04-05",
+      "end_date": "2022-05-19",
+      "rows": 30,
+      "avg_close": 37603.30455729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-05-20 00:00:00+05:30 to 2022-06-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937711.56\n  High: \u20b938713.45\n  Low: \u20b936264.55\n  Total Volume: 786,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-05-20",
+      "end_date": "2022-06-30",
+      "rows": 30,
+      "avg_close": 37711.555078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-07-01 00:00:00+05:30 to 2022-08-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941687.28\n  High: \u20b942978.50\n  Low: \u20b938725.85\n  Total Volume: 818,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-07-01",
+      "end_date": "2022-08-12",
+      "rows": 30,
+      "avg_close": 41687.283203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-08-16 00:00:00+05:30 to 2022-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943646.51\n  High: \u20b945080.45\n  Low: \u20b942768.95\n  Total Volume: 768,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-08-16",
+      "end_date": "2022-09-27",
+      "rows": 30,
+      "avg_close": 43646.513020833336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-09-28 00:00:00+05:30 to 2022-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944003.08\n  High: \u20b944826.55\n  Low: \u20b942564.65\n  Total Volume: 779,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-09-28",
+      "end_date": "2022-11-11",
+      "rows": 30,
+      "avg_close": 44003.078385416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-11-14 00:00:00+05:30 to 2022-12-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944933.81\n  High: \u20b946215.20\n  Low: \u20b943611.00\n  Total Volume: 711,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-11-14",
+      "end_date": "2022-12-23",
+      "rows": 30,
+      "avg_close": 44933.805078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2022-12-27 00:00:00+05:30 to 2023-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944552.77\n  High: \u20b946293.60\n  Low: \u20b943723.55\n  Total Volume: 13,072,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2022-12-27",
+      "end_date": "2023-02-07",
+      "rows": 30,
+      "avg_close": 44552.76848958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2023-02-08 00:00:00+05:30 to 2023-03-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945310.42\n  High: \u20b945976.95\n  Low: \u20b944464.35\n  Total Volume: 626,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2023-02-08",
+      "end_date": "2023-03-22",
+      "rows": 30,
+      "avg_close": 45310.420182291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2023-03-23 00:00:00+05:30 to 2023-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946713.10\n  High: \u20b948643.35\n  Low: \u20b945044.25\n  Total Volume: 674,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2023-03-23",
+      "end_date": "2023-05-10",
+      "rows": 30,
+      "avg_close": 46713.1015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2023-05-11 00:00:00+05:30 to 2023-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950553.61\n  High: \u20b952440.20\n  Low: \u20b948865.00\n  Total Volume: 682,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2023-05-11",
+      "end_date": "2023-06-21",
+      "rows": 30,
+      "avg_close": 50553.61145833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2023-06-22 00:00:00+05:30 to 2023-08-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952764.67\n  High: \u20b954239.70\n  Low: \u20b951283.75\n  Total Volume: 751,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2023-06-22",
+      "end_date": "2023-08-03",
+      "rows": 30,
+      "avg_close": 52764.67473958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2023-08-04 00:00:00+05:30 to 2023-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951746.29\n  High: \u20b952239.05\n  Low: \u20b951092.65\n  Total Volume: 23,830,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2023-08-04",
+      "end_date": "2023-09-15",
+      "rows": 30,
+      "avg_close": 51746.294661458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2023-09-18 00:00:00+05:30 to 2023-11-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951758.00\n  High: \u20b952665.30\n  Low: \u20b950941.10\n  Total Volume: 620,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2023-09-18",
+      "end_date": "2023-11-01",
+      "rows": 30,
+      "avg_close": 51758.003515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2023-11-02 00:00:00+05:30 to 2023-12-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953008.88\n  High: \u20b954662.55\n  Low: \u20b951589.00\n  Total Volume: 654,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2023-11-02",
+      "end_date": "2023-12-15",
+      "rows": 30,
+      "avg_close": 53008.88489583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2023-12-18 00:00:00+05:30 to 2024-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955947.99\n  High: \u20b957703.90\n  Low: \u20b954017.05\n  Total Volume: 882,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2023-12-18",
+      "end_date": "2024-02-01",
+      "rows": 30,
+      "avg_close": 55947.988671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2024-02-02 00:00:00+05:30 to 2024-03-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954036.48\n  High: \u20b955118.40\n  Low: \u20b953292.95\n  Total Volume: 1,066,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2024-02-02",
+      "end_date": "2024-03-18",
+      "rows": 30,
+      "avg_close": 54036.475260416664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2024-03-19 00:00:00+05:30 to 2024-05-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953780.50\n  High: \u20b954660.15\n  Low: \u20b952740.90\n  Total Volume: 991,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2024-03-19",
+      "end_date": "2024-05-06",
+      "rows": 30,
+      "avg_close": 53780.49791666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2024-05-07 00:00:00+05:30 to 2024-06-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955893.72\n  High: \u20b957991.75\n  Low: \u20b954107.35\n  Total Volume: 1,232,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2024-05-07",
+      "end_date": "2024-06-19",
+      "rows": 30,
+      "avg_close": 55893.715234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2024-06-20 00:00:00+05:30 to 2024-08-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959312.37\n  High: \u20b962728.80\n  Low: \u20b955990.10\n  Total Volume: 1,041,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2024-06-20",
+      "end_date": "2024-08-01",
+      "rows": 30,
+      "avg_close": 59312.373307291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2024-08-02 00:00:00+05:30 to 2024-09-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963010.33\n  High: \u20b965513.20\n  Low: \u20b961305.30\n  Total Volume: 917,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2024-08-02",
+      "end_date": "2024-09-13",
+      "rows": 30,
+      "avg_close": 63010.329817708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2024-09-16 00:00:00+05:30 to 2024-10-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963092.51\n  High: \u20b966305.20\n  Low: \u20b958396.90\n  Total Volume: 1,076,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2024-09-16",
+      "end_date": "2024-10-28",
+      "rows": 30,
+      "avg_close": 63092.505078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2024-10-29 00:00:00+05:30 to 2024-12-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957651.60\n  High: \u20b959748.90\n  Low: \u20b955693.70\n  Total Volume: 893,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2024-10-29",
+      "end_date": "2024-12-11",
+      "rows": 30,
+      "avg_close": 57651.59674479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2024-12-12 00:00:00+05:30 to 2025-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956368.37\n  High: \u20b957817.00\n  Low: \u20b955240.00\n  Total Volume: 1,009,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2024-12-12",
+      "end_date": "2025-01-24",
+      "rows": 30,
+      "avg_close": 56368.368359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2025-01-27 00:00:00+05:30 to 2025-03-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953582.33\n  High: \u20b957419.55\n  Low: \u20b950524.25\n  Total Volume: 1,278,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2025-01-27",
+      "end_date": "2025-03-10",
+      "rows": 30,
+      "avg_close": 53582.32994791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2025-03-11 00:00:00+05:30 to 2025-04-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954235.03\n  High: \u20b957497.90\n  Low: \u20b951773.15\n  Total Volume: 1,147,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2025-03-11",
+      "end_date": "2025-04-28",
+      "rows": 30,
+      "avg_close": 54235.033463541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2025-04-29 00:00:00+05:30 to 2025-06-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956234.81\n  High: \u20b957101.40\n  Low: \u20b955283.00\n  Total Volume: 1,489,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2025-04-29",
+      "end_date": "2025-06-10",
+      "rows": 30,
+      "avg_close": 56234.81328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2025-06-11 00:00:00+05:30 to 2025-07-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955279.51\n  High: \u20b956843.05\n  Low: \u20b954226.85\n  Total Volume: 1,023,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2025-06-11",
+      "end_date": "2025-07-22",
+      "rows": 30,
+      "avg_close": 55279.505078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2025-07-23 00:00:00+05:30 to 2025-09-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955663.94\n  High: \u20b957104.05\n  Low: \u20b954579.95\n  Total Volume: 1,075,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2025-07-23",
+      "end_date": "2025-09-04",
+      "rows": 30,
+      "avg_close": 55663.939713541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2025-09-05 00:00:00+05:30 to 2025-10-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955594.95\n  High: \u20b956960.60\n  Low: \u20b954213.75\n  Total Volume: 952,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2025-09-05",
+      "end_date": "2025-10-17",
+      "rows": 30,
+      "avg_close": 55594.951822916664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2025-10-20 00:00:00+05:30 to 2025-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955776.20\n  High: \u20b956772.45\n  Low: \u20b955052.10\n  Total Volume: 966,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2025-10-20",
+      "end_date": "2025-12-02",
+      "rows": 30,
+      "avg_close": 55776.196614583336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2025-12-03 00:00:00+05:30 to 2026-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954226.95\n  High: \u20b955475.65\n  Low: \u20b952142.50\n  Total Volume: 1,095,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2025-12-03",
+      "end_date": "2026-01-16",
+      "rows": 30,
+      "avg_close": 54226.95130208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_FMCG\nPeriod: 2026-01-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951480.02\n  High: \u20b952489.95\n  Low: \u20b950523.90\n  Total Volume: 431,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_FMCG",
+      "start_date": "2026-01-19",
+      "end_date": "2026-01-30",
+      "rows": 9,
+      "avg_close": 51480.02170138889,
+      "data_type": "market_data"
+    }
+  }
+]

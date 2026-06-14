@@ -1,0 +1,638 @@
+[
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2019-10-14 00:00:00+05:30 to 2019-11-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.30\n  High: \u20b9177.97\n  Low: \u20b9133.66\n  Total Volume: 744,335,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2019-10-14",
+      "end_date": "2019-11-26",
+      "rows": 30,
+      "avg_close": 165.30118713378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2019-11-27 00:00:00+05:30 to 2020-01-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.49\n  High: \u20b9180.16\n  Low: \u20b9164.24\n  Total Volume: 129,275,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2019-11-27",
+      "end_date": "2020-01-08",
+      "rows": 30,
+      "avg_close": 169.49213053385418,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-01-09 00:00:00+05:30 to 2020-02-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.44\n  High: \u20b9349.47\n  Low: \u20b9174.30\n  Total Volume: 503,245,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-01-09",
+      "end_date": "2020-02-19",
+      "rows": 30,
+      "avg_close": 234.43687795003254,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-02-20 00:00:00+05:30 to 2020-04-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.46\n  High: \u20b9374.32\n  Low: \u20b9156.37\n  Total Volume: 404,665,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-02-20",
+      "end_date": "2020-04-07",
+      "rows": 30,
+      "avg_close": 249.4560297648112,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-04-08 00:00:00+05:30 to 2020-05-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9253.05\n  High: \u20b9280.38\n  Low: \u20b9229.01\n  Total Volume: 203,511,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-04-08",
+      "end_date": "2020-05-22",
+      "rows": 30,
+      "avg_close": 253.0503392537435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-05-26 00:00:00+05:30 to 2020-07-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.33\n  High: \u20b9293.81\n  Low: \u20b9260.01\n  Total Volume: 184,762,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-05-26",
+      "end_date": "2020-07-06",
+      "rows": 30,
+      "avg_close": 271.329741414388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-07-07 00:00:00+05:30 to 2020-08-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.50\n  High: \u20b9268.65\n  Low: \u20b9253.85\n  Total Volume: 92,490,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-07-07",
+      "end_date": "2020-08-17",
+      "rows": 30,
+      "avg_close": 261.5036819458008,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-08-18 00:00:00+05:30 to 2020-09-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.76\n  High: \u20b9271.32\n  Low: \u20b9256.60\n  Total Volume: 108,312,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-08-18",
+      "end_date": "2020-09-28",
+      "rows": 30,
+      "avg_close": 261.7622528076172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-09-29 00:00:00+05:30 to 2020-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9256.61\n  High: \u20b9265.40\n  Low: \u20b9249.87\n  Total Volume: 41,408,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-09-29",
+      "end_date": "2020-11-10",
+      "rows": 30,
+      "avg_close": 256.6117838541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-11-11 00:00:00+05:30 to 2020-12-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.41\n  High: \u20b9324.99\n  Low: \u20b9259.35\n  Total Volume: 450,726,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-11-11",
+      "end_date": "2020-12-23",
+      "rows": 30,
+      "avg_close": 273.408241780599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2020-12-24 00:00:00+05:30 to 2021-02-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.69\n  High: \u20b9298.76\n  Low: \u20b9270.70\n  Total Volume: 228,943,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2020-12-24",
+      "end_date": "2021-02-05",
+      "rows": 30,
+      "avg_close": 279.68663126627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2021-02-08 00:00:00+05:30 to 2021-03-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9345.26\n  High: \u20b9389.38\n  Low: \u20b9310.45\n  Total Volume: 492,816,785",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2021-02-08",
+      "end_date": "2021-03-22",
+      "rows": 30,
+      "avg_close": 345.2550933837891,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2021-03-23 00:00:00+05:30 to 2021-05-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.09\n  High: \u20b9353.93\n  Low: \u20b9303.94\n  Total Volume: 198,529,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2021-03-23",
+      "end_date": "2021-05-07",
+      "rows": 30,
+      "avg_close": 330.0889027913411,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2021-05-10 00:00:00+05:30 to 2021-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9372.60\n  High: \u20b9412.08\n  Low: \u20b9335.57\n  Total Volume: 228,700,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2021-05-10",
+      "end_date": "2021-06-21",
+      "rows": 30,
+      "avg_close": 372.6024424235026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2021-06-22 00:00:00+05:30 to 2021-08-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9429.10\n  High: \u20b9474.34\n  Low: \u20b9390.76\n  Total Volume: 273,870,415",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2021-06-22",
+      "end_date": "2021-08-03",
+      "rows": 30,
+      "avg_close": 429.0961090087891,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2021-08-04 00:00:00+05:30 to 2021-09-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9549.24\n  High: \u20b9724.26\n  Low: \u20b9475.11\n  Total Volume: 545,766,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2021-08-04",
+      "end_date": "2021-09-16",
+      "rows": 30,
+      "avg_close": 549.2350260416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2021-09-17 00:00:00+05:30 to 2021-10-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9831.06\n  High: \u20b91130.79\n  Low: \u20b9697.31\n  Total Volume: 1,123,839,088",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2021-09-17",
+      "end_date": "2021-10-29",
+      "rows": 30,
+      "avg_close": 831.0557495117188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2021-11-01 00:00:00+05:30 to 2021-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9816.83\n  High: \u20b9885.99\n  Low: \u20b9746.27\n  Total Volume: 284,947,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2021-11-01",
+      "end_date": "2021-12-14",
+      "rows": 30,
+      "avg_close": 816.8310811360677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2021-12-15 00:00:00+05:30 to 2022-01-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9817.71\n  High: \u20b9868.34\n  Low: \u20b9763.87\n  Total Volume: 141,189,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2021-12-15",
+      "end_date": "2022-01-25",
+      "rows": 30,
+      "avg_close": 817.7112426757812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2022-01-27 00:00:00+05:30 to 2022-03-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9779.52\n  High: \u20b9834.96\n  Low: \u20b9692.35\n  Total Volume: 145,889,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2022-01-27",
+      "end_date": "2022-03-10",
+      "rows": 30,
+      "avg_close": 779.5154235839843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2022-03-11 00:00:00+05:30 to 2022-04-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9746.57\n  High: \u20b9802.95\n  Low: \u20b9718.96\n  Total Volume: 80,880,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2022-03-11",
+      "end_date": "2022-04-26",
+      "rows": 30,
+      "avg_close": 746.5697896321615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2022-04-27 00:00:00+05:30 to 2022-06-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9654.92\n  High: \u20b9730.34\n  Low: \u20b9598.47\n  Total Volume: 76,816,937",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2022-04-27",
+      "end_date": "2022-06-08",
+      "rows": 30,
+      "avg_close": 654.9159362792968,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2022-06-09 00:00:00+05:30 to 2022-07-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9577.58\n  High: \u20b9626.29\n  Low: \u20b9550.45\n  Total Volume: 61,753,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2022-06-09",
+      "end_date": "2022-07-20",
+      "rows": 30,
+      "avg_close": 577.5750691731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2022-07-21 00:00:00+05:30 to 2022-09-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9644.90\n  High: \u20b9710.47\n  Low: \u20b9574.75\n  Total Volume: 128,656,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2022-07-21",
+      "end_date": "2022-09-05",
+      "rows": 30,
+      "avg_close": 644.8998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2022-09-06 00:00:00+05:30 to 2022-10-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9686.79\n  High: \u20b9710.57\n  Low: \u20b9642.19\n  Total Volume: 74,310,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2022-09-06",
+      "end_date": "2022-10-18",
+      "rows": 30,
+      "avg_close": 686.7873067220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2022-10-19 00:00:00+05:30 to 2022-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9713.45\n  High: \u20b9738.25\n  Low: \u20b9691.14\n  Total Volume: 65,499,614",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2022-10-19",
+      "end_date": "2022-12-01",
+      "rows": 30,
+      "avg_close": 713.4494486490886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2022-12-02 00:00:00+05:30 to 2023-01-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9645.93\n  High: \u20b9710.23\n  Low: \u20b9586.86\n  Total Volume: 81,526,792",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2022-12-02",
+      "end_date": "2023-01-12",
+      "rows": 30,
+      "avg_close": 645.925118001302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2023-01-13 00:00:00+05:30 to 2023-02-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9614.58\n  High: \u20b9629.58\n  Low: \u20b9585.27\n  Total Volume: 36,378,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2023-01-13",
+      "end_date": "2023-02-24",
+      "rows": 30,
+      "avg_close": 614.576426188151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2023-02-27 00:00:00+05:30 to 2023-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.19\n  High: \u20b9600.77\n  Low: \u20b9544.36\n  Total Volume: 33,663,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2023-02-27",
+      "end_date": "2023-04-13",
+      "rows": 30,
+      "avg_close": 579.1862650553386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2023-04-17 00:00:00+05:30 to 2023-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.13\n  High: \u20b9627.49\n  Low: \u20b9579.78\n  Total Volume: 33,399,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2023-04-17",
+      "end_date": "2023-05-29",
+      "rows": 30,
+      "avg_close": 601.1261189778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2023-05-30 00:00:00+05:30 to 2023-07-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9623.23\n  High: \u20b9648.96\n  Low: \u20b9598.48\n  Total Volume: 54,705,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2023-05-30",
+      "end_date": "2023-07-11",
+      "rows": 30,
+      "avg_close": 623.2311197916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2023-07-12 00:00:00+05:30 to 2023-08-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9619.49\n  High: \u20b9643.77\n  Low: \u20b9600.28\n  Total Volume: 49,523,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2023-07-12",
+      "end_date": "2023-08-23",
+      "rows": 30,
+      "avg_close": 619.4923319498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2023-08-24 00:00:00+05:30 to 2023-10-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9672.16\n  High: \u20b9707.21\n  Low: \u20b9641.61\n  Total Volume: 91,719,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2023-08-24",
+      "end_date": "2023-10-06",
+      "rows": 30,
+      "avg_close": 672.1553344726562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2023-10-09 00:00:00+05:30 to 2023-11-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9665.61\n  High: \u20b9696.54\n  Low: \u20b9628.75\n  Total Volume: 43,974,137",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2023-10-09",
+      "end_date": "2023-11-21",
+      "rows": 30,
+      "avg_close": 665.6090270996094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2023-11-22 00:00:00+05:30 to 2024-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9777.34\n  High: \u20b9882.01\n  Low: \u20b9677.78\n  Total Volume: 239,115,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2023-11-22",
+      "end_date": "2024-01-04",
+      "rows": 30,
+      "avg_close": 777.33798828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-01-05 00:00:00+05:30 to 2024-02-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9926.03\n  High: \u20b9962.47\n  Low: \u20b9880.59\n  Total Volume: 160,626,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-01-05",
+      "end_date": "2024-02-19",
+      "rows": 30,
+      "avg_close": 926.0268168131511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-02-20 00:00:00+05:30 to 2024-04-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9917.58\n  High: \u20b9992.66\n  Low: \u20b9861.56\n  Total Volume: 91,564,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-02-20",
+      "end_date": "2024-04-04",
+      "rows": 30,
+      "avg_close": 917.5806335449219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-04-05 00:00:00+05:30 to 2024-05-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91006.77\n  High: \u20b91101.59\n  Low: \u20b9964.72\n  Total Volume: 89,280,195",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-04-05",
+      "end_date": "2024-05-22",
+      "rows": 30,
+      "avg_close": 1006.774336751302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-05-23 00:00:00+05:30 to 2024-07-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9993.39\n  High: \u20b91097.78\n  Low: \u20b9892.28\n  Total Volume: 112,477,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-05-23",
+      "end_date": "2024-07-04",
+      "rows": 30,
+      "avg_close": 993.3892435709636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-07-05 00:00:00+05:30 to 2024-08-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9956.34\n  High: \u20b91022.93\n  Low: \u20b9890.13\n  Total Volume: 66,713,387",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-07-05",
+      "end_date": "2024-08-19",
+      "rows": 30,
+      "avg_close": 956.3401509602865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-08-20 00:00:00+05:30 to 2024-09-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9908.73\n  High: \u20b9928.71\n  Low: \u20b9868.19\n  Total Volume: 45,967,758",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-08-20",
+      "end_date": "2024-09-30",
+      "rows": 30,
+      "avg_close": 908.7254557291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-10-01 00:00:00+05:30 to 2024-11-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9839.28\n  High: \u20b9914.86\n  Low: \u20b9797.45\n  Total Volume: 44,601,607",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-10-01",
+      "end_date": "2024-11-12",
+      "rows": 30,
+      "avg_close": 839.2784505208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-11-13 00:00:00+05:30 to 2024-12-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9804.28\n  High: \u20b9844.70\n  Low: \u20b9769.46\n  Total Volume: 31,627,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-11-13",
+      "end_date": "2024-12-27",
+      "rows": 30,
+      "avg_close": 804.2758321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2024-12-30 00:00:00+05:30 to 2025-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9767.38\n  High: \u20b9811.97\n  Low: \u20b9737.47\n  Total Volume: 46,720,829",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2024-12-30",
+      "end_date": "2025-02-06",
+      "rows": 30,
+      "avg_close": 767.3770426432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2025-02-07 00:00:00+05:30 to 2025-03-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9708.09\n  High: \u20b9764.37\n  Low: \u20b9665.26\n  Total Volume: 33,134,399",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2025-02-07",
+      "end_date": "2025-03-24",
+      "rows": 30,
+      "avg_close": 708.0906616210938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2025-03-25 00:00:00+05:30 to 2025-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.68\n  High: \u20b9778.29\n  Low: \u20b9691.49\n  Total Volume: 37,593,755",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2025-03-25",
+      "end_date": "2025-05-12",
+      "rows": 30,
+      "avg_close": 735.6842793782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2025-05-13 00:00:00+05:30 to 2025-06-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9770.40\n  High: \u20b9802.19\n  Low: \u20b9740.47\n  Total Volume: 42,456,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2025-05-13",
+      "end_date": "2025-06-23",
+      "rows": 30,
+      "avg_close": 770.40068359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2025-06-24 00:00:00+05:30 to 2025-08-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.79\n  High: \u20b9779.38\n  Low: \u20b9713.10\n  Total Volume: 21,859,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2025-06-24",
+      "end_date": "2025-08-04",
+      "rows": 30,
+      "avg_close": 757.7852416992188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2025-08-05 00:00:00+05:30 to 2025-09-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9713.92\n  High: \u20b9725.75\n  Low: \u20b9687.03\n  Total Volume: 21,116,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2025-08-05",
+      "end_date": "2025-09-17",
+      "rows": 30,
+      "avg_close": 713.9195231119792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2025-09-18 00:00:00+05:30 to 2025-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9711.20\n  High: \u20b9731.36\n  Low: \u20b9694.77\n  Total Volume: 22,450,355",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2025-09-18",
+      "end_date": "2025-10-31",
+      "rows": 30,
+      "avg_close": 711.2037495930989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2025-11-03 00:00:00+05:30 to 2025-12-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9689.14\n  High: \u20b9718.30\n  Low: \u20b9661.30\n  Total Volume: 21,872,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2025-11-03",
+      "end_date": "2025-12-15",
+      "rows": 30,
+      "avg_close": 689.1390360514323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2025-12-16 00:00:00+05:30 to 2026-01-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9655.63\n  High: \u20b9705.50\n  Low: \u20b9607.50\n  Total Volume: 46,119,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2025-12-16",
+      "end_date": "2026-01-28",
+      "rows": 30,
+      "avg_close": 655.6283325195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for IRCTC\nPeriod: 2026-01-29 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9619.20\n  High: \u20b9623.05\n  Low: \u20b9615.35\n  Total Volume: 3,172,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "IRCTC",
+      "start_date": "2026-01-29",
+      "end_date": "2026-01-30",
+      "rows": 2,
+      "avg_close": 619.1999816894531,
+      "data_type": "market_data"
+    }
+  }
+]

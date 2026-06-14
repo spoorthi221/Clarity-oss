@@ -1,0 +1,950 @@
+[
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2016-07-21 00:00:00+05:30 to 2016-09-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9588.68\n  High: \u20b9610.74\n  Low: \u20b9557.55\n  Total Volume: 18,804,555",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2016-07-21",
+      "end_date": "2016-09-01",
+      "rows": 30,
+      "avg_close": 588.6824035644531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2016-09-02 00:00:00+05:30 to 2016-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9549.14\n  High: \u20b9570.92\n  Low: \u20b9527.22\n  Total Volume: 2,701,966",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2016-09-02",
+      "end_date": "2016-10-19",
+      "rows": 30,
+      "avg_close": 549.1353271484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2016-10-20 00:00:00+05:30 to 2016-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9548.76\n  High: \u20b9572.82\n  Low: \u20b9526.00\n  Total Volume: 1,307,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2016-10-20",
+      "end_date": "2016-12-02",
+      "rows": 30,
+      "avg_close": 548.7569966634114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2016-12-05 00:00:00+05:30 to 2017-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.45\n  High: \u20b9615.12\n  Low: \u20b9564.62\n  Total Volume: 1,390,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2016-12-05",
+      "end_date": "2017-01-13",
+      "rows": 30,
+      "avg_close": 592.4542154947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2017-01-16 00:00:00+05:30 to 2017-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9607.62\n  High: \u20b9628.55\n  Low: \u20b9586.21\n  Total Volume: 1,929,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2017-01-16",
+      "end_date": "2017-02-28",
+      "rows": 30,
+      "avg_close": 607.6191385904948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2017-03-01 00:00:00+05:30 to 2017-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9622.86\n  High: \u20b9636.79\n  Low: \u20b9602.95\n  Total Volume: 2,237,541",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2017-03-01",
+      "end_date": "2017-04-13",
+      "rows": 30,
+      "avg_close": 622.8574849446615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2017-04-17 00:00:00+05:30 to 2017-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9655.67\n  High: \u20b9701.79\n  Low: \u20b9623.53\n  Total Volume: 2,085,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2017-04-17",
+      "end_date": "2017-05-29",
+      "rows": 30,
+      "avg_close": 655.6695576985677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2017-05-30 00:00:00+05:30 to 2017-07-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9701.41\n  High: \u20b9729.81\n  Low: \u20b9676.72\n  Total Volume: 1,603,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2017-05-30",
+      "end_date": "2017-07-11",
+      "rows": 30,
+      "avg_close": 701.4110168457031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2017-07-12 00:00:00+05:30 to 2017-08-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9678.38\n  High: \u20b9696.24\n  Low: \u20b9649.93\n  Total Volume: 1,014,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2017-07-12",
+      "end_date": "2017-08-23",
+      "rows": 30,
+      "avg_close": 678.3829711914062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2017-08-24 00:00:00+05:30 to 2017-10-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9689.12\n  High: \u20b9726.01\n  Low: \u20b9657.34\n  Total Volume: 1,457,551",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2017-08-24",
+      "end_date": "2017-10-06",
+      "rows": 30,
+      "avg_close": 689.1190083821615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2017-10-09 00:00:00+05:30 to 2017-11-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9762.90\n  High: \u20b9876.45\n  Low: \u20b9713.69\n  Total Volume: 2,793,631",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2017-10-09",
+      "end_date": "2017-11-20",
+      "rows": 30,
+      "avg_close": 762.8970804850261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2017-11-21 00:00:00+05:30 to 2018-01-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9927.57\n  High: \u20b91034.82\n  Low: \u20b9869.56\n  Total Volume: 2,472,992",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2017-11-21",
+      "end_date": "2018-01-02",
+      "rows": 30,
+      "avg_close": 927.5663614908855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-01-03 00:00:00+05:30 to 2018-02-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91098.15\n  High: \u20b91353.42\n  Low: \u20b9982.68\n  Total Volume: 5,276,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-01-03",
+      "end_date": "2018-02-15",
+      "rows": 30,
+      "avg_close": 1098.1469299316407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-02-16 00:00:00+05:30 to 2018-04-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91249.64\n  High: \u20b91343.20\n  Low: \u20b91161.99\n  Total Volume: 6,349,967",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-02-16",
+      "end_date": "2018-04-03",
+      "rows": 30,
+      "avg_close": 1249.6386271158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-04-04 00:00:00+05:30 to 2018-05-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91347.31\n  High: \u20b91553.31\n  Low: \u20b91248.05\n  Total Volume: 7,359,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-04-04",
+      "end_date": "2018-05-16",
+      "rows": 30,
+      "avg_close": 1347.3088053385416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-05-17 00:00:00+05:30 to 2018-06-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91487.17\n  High: \u20b91567.72\n  Low: \u20b91358.64\n  Total Volume: 3,638,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-05-17",
+      "end_date": "2018-06-27",
+      "rows": 30,
+      "avg_close": 1487.16591796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-06-28 00:00:00+05:30 to 2018-08-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91577.14\n  High: \u20b91686.79\n  Low: \u20b91478.56\n  Total Volume: 5,939,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-06-28",
+      "end_date": "2018-08-08",
+      "rows": 30,
+      "avg_close": 1577.143204752604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-08-09 00:00:00+05:30 to 2018-09-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91671.68\n  High: \u20b91783.79\n  Low: \u20b91531.16\n  Total Volume: 14,816,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-08-09",
+      "end_date": "2018-09-25",
+      "rows": 30,
+      "avg_close": 1671.6775146484374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-09-26 00:00:00+05:30 to 2018-11-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91605.00\n  High: \u20b91754.92\n  Low: \u20b91487.78\n  Total Volume: 6,941,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-09-26",
+      "end_date": "2018-11-09",
+      "rows": 30,
+      "avg_close": 1605.004532877604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-11-12 00:00:00+05:30 to 2018-12-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91484.24\n  High: \u20b91655.15\n  Low: \u20b91350.03\n  Total Volume: 7,687,541",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-11-12",
+      "end_date": "2018-12-24",
+      "rows": 30,
+      "avg_close": 1484.2448649088542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2018-12-26 00:00:00+05:30 to 2019-02-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91591.51\n  High: \u20b91659.63\n  Low: \u20b91534.35\n  Total Volume: 4,413,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2018-12-26",
+      "end_date": "2019-02-05",
+      "rows": 30,
+      "avg_close": 1591.5126505533854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2019-02-06 00:00:00+05:30 to 2019-03-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91561.92\n  High: \u20b91711.17\n  Low: \u20b91433.94\n  Total Volume: 4,838,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2019-02-06",
+      "end_date": "2019-03-22",
+      "rows": 30,
+      "avg_close": 1561.9210001627605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2019-03-25 00:00:00+05:30 to 2019-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91535.79\n  High: \u20b91574.08\n  Low: \u20b91483.96\n  Total Volume: 4,730,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2019-03-25",
+      "end_date": "2019-05-10",
+      "rows": 30,
+      "avg_close": 1535.7876139322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2019-05-13 00:00:00+05:30 to 2019-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91616.37\n  High: \u20b91669.83\n  Low: \u20b91555.34\n  Total Volume: 5,071,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2019-05-13",
+      "end_date": "2019-06-24",
+      "rows": 30,
+      "avg_close": 1616.3717895507812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2019-06-25 00:00:00+05:30 to 2019-08-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91483.58\n  High: \u20b91683.82\n  Low: \u20b91358.42\n  Total Volume: 5,394,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2019-06-25",
+      "end_date": "2019-08-05",
+      "rows": 30,
+      "avg_close": 1483.5768758138022,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2019-08-06 00:00:00+05:30 to 2019-09-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91490.75\n  High: \u20b91564.27\n  Low: \u20b91408.66\n  Total Volume: 2,437,997",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2019-08-06",
+      "end_date": "2019-09-20",
+      "rows": 30,
+      "avg_close": 1490.754707845052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2019-09-23 00:00:00+05:30 to 2019-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91452.95\n  High: \u20b91602.30\n  Low: \u20b91357.63\n  Total Volume: 4,241,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2019-09-23",
+      "end_date": "2019-11-06",
+      "rows": 30,
+      "avg_close": 1452.9530110677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2019-11-07 00:00:00+05:30 to 2019-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91545.65\n  High: \u20b91608.39\n  Low: \u20b91505.05\n  Total Volume: 4,400,671",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2019-11-07",
+      "end_date": "2019-12-19",
+      "rows": 30,
+      "avg_close": 1545.6538208007812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2019-12-20 00:00:00+05:30 to 2020-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91725.37\n  High: \u20b91824.65\n  Low: \u20b91594.29\n  Total Volume: 4,454,567",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2019-12-20",
+      "end_date": "2020-01-31",
+      "rows": 30,
+      "avg_close": 1725.3678548177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2020-02-03 00:00:00+05:30 to 2020-03-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91766.91\n  High: \u20b91891.38\n  Low: \u20b91387.15\n  Total Volume: 3,634,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2020-02-03",
+      "end_date": "2020-03-17",
+      "rows": 30,
+      "avg_close": 1766.9068522135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2020-03-18 00:00:00+05:30 to 2020-05-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91330.86\n  High: \u20b91482.35\n  Low: \u20b91203.32\n  Total Volume: 4,544,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2020-03-18",
+      "end_date": "2020-05-05",
+      "rows": 30,
+      "avg_close": 1330.8635498046874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2020-05-06 00:00:00+05:30 to 2020-06-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91644.70\n  High: \u20b91756.44\n  Low: \u20b91429.44\n  Total Volume: 4,069,091",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2020-05-06",
+      "end_date": "2020-06-17",
+      "rows": 30,
+      "avg_close": 1644.701749674479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2020-06-18 00:00:00+05:30 to 2020-07-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91965.57\n  High: \u20b92275.66\n  Low: \u20b91740.02\n  Total Volume: 5,902,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2020-06-18",
+      "end_date": "2020-07-29",
+      "rows": 30,
+      "avg_close": 1965.5690836588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2020-07-30 00:00:00+05:30 to 2020-09-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92297.67\n  High: \u20b92362.48\n  Low: \u20b92194.46\n  Total Volume: 5,118,491",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2020-07-30",
+      "end_date": "2020-09-09",
+      "rows": 30,
+      "avg_close": 2297.6722819010415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2020-09-10 00:00:00+05:30 to 2020-10-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92600.94\n  High: \u20b93122.87\n  Low: \u20b92263.84\n  Total Volume: 14,937,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2020-09-10",
+      "end_date": "2020-10-22",
+      "rows": 30,
+      "avg_close": 2600.941788736979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2020-10-23 00:00:00+05:30 to 2020-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92907.89\n  High: \u20b93198.12\n  Low: \u20b92688.64\n  Total Volume: 17,349,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2020-10-23",
+      "end_date": "2020-12-04",
+      "rows": 30,
+      "avg_close": 2907.890340169271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2020-12-07 00:00:00+05:30 to 2021-01-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93481.51\n  High: \u20b94148.68\n  Low: \u20b93048.47\n  Total Volume: 11,749,153",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2020-12-07",
+      "end_date": "2021-01-18",
+      "rows": 30,
+      "avg_close": 3481.51064453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2021-01-19 00:00:00+05:30 to 2021-03-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93719.18\n  High: \u20b94057.31\n  Low: \u20b93392.34\n  Total Volume: 5,083,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2021-01-19",
+      "end_date": "2021-03-02",
+      "rows": 30,
+      "avg_close": 3719.1838216145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2021-03-03 00:00:00+05:30 to 2021-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93839.54\n  High: \u20b94126.20\n  Low: \u20b93616.48\n  Total Volume: 8,753,877",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2021-03-03",
+      "end_date": "2021-04-19",
+      "rows": 30,
+      "avg_close": 3839.5445638020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2021-04-20 00:00:00+05:30 to 2021-06-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93583.03\n  High: \u20b93740.45\n  Low: \u20b93377.07\n  Total Volume: 10,508,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2021-04-20",
+      "end_date": "2021-06-02",
+      "rows": 30,
+      "avg_close": 3583.030615234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2021-06-03 00:00:00+05:30 to 2021-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93842.21\n  High: \u20b93996.33\n  Low: \u20b93616.29\n  Total Volume: 8,671,046",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2021-06-03",
+      "end_date": "2021-07-14",
+      "rows": 30,
+      "avg_close": 3842.2081624348957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2021-07-15 00:00:00+05:30 to 2021-08-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94473.84\n  High: \u20b94973.10\n  Low: \u20b94066.36\n  Total Volume: 13,737,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2021-07-15",
+      "end_date": "2021-08-27",
+      "rows": 30,
+      "avg_close": 4473.836824544271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2021-08-30 00:00:00+05:30 to 2021-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95376.80\n  High: \u20b95921.19\n  Low: \u20b95010.50\n  Total Volume: 10,111,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2021-08-30",
+      "end_date": "2021-10-11",
+      "rows": 30,
+      "avg_close": 5376.795784505209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2021-10-12 00:00:00+05:30 to 2021-11-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96404.79\n  High: \u20b97045.02\n  Low: \u20b95534.07\n  Total Volume: 14,935,635",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2021-10-12",
+      "end_date": "2021-11-25",
+      "rows": 30,
+      "avg_close": 6404.785221354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2021-11-26 00:00:00+05:30 to 2022-01-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96629.16\n  High: \u20b97201.88\n  Low: \u20b96244.04\n  Total Volume: 9,925,649",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2021-11-26",
+      "end_date": "2022-01-06",
+      "rows": 30,
+      "avg_close": 6629.163069661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-01-07 00:00:00+05:30 to 2022-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96105.05\n  High: \u20b96862.54\n  Low: \u20b95472.26\n  Total Volume: 10,966,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-01-07",
+      "end_date": "2022-02-18",
+      "rows": 30,
+      "avg_close": 6105.048844401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-02-21 00:00:00+05:30 to 2022-04-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95803.90\n  High: \u20b96131.38\n  Low: \u20b95334.40\n  Total Volume: 9,687,882",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-02-21",
+      "end_date": "2022-04-05",
+      "rows": 30,
+      "avg_close": 5803.901578776042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-04-06 00:00:00+05:30 to 2022-05-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94709.31\n  High: \u20b96024.47\n  Low: \u20b93801.88\n  Total Volume: 19,932,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-04-06",
+      "end_date": "2022-05-20",
+      "rows": 30,
+      "avg_close": 4709.309952799479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-05-23 00:00:00+05:30 to 2022-07-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93939.98\n  High: \u20b94162.70\n  Low: \u20b93641.73\n  Total Volume: 12,245,567",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-05-23",
+      "end_date": "2022-07-01",
+      "rows": 30,
+      "avg_close": 3939.9800048828124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-07-04 00:00:00+05:30 to 2022-08-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94257.16\n  High: \u20b94798.70\n  Low: \u20b93716.54\n  Total Volume: 15,688,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-07-04",
+      "end_date": "2022-08-16",
+      "rows": 30,
+      "avg_close": 4257.159505208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-08-17 00:00:00+05:30 to 2022-09-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94400.78\n  High: \u20b94759.89\n  Low: \u20b94177.65\n  Total Volume: 10,118,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-08-17",
+      "end_date": "2022-09-28",
+      "rows": 30,
+      "avg_close": 4400.775244140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-09-29 00:00:00+05:30 to 2022-11-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94532.27\n  High: \u20b94946.65\n  Low: \u20b94260.21\n  Total Volume: 9,034,679",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-09-29",
+      "end_date": "2022-11-14",
+      "rows": 30,
+      "avg_close": 4532.273193359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-11-15 00:00:00+05:30 to 2022-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94473.58\n  High: \u20b94927.22\n  Low: \u20b94093.55\n  Total Volume: 13,976,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-11-15",
+      "end_date": "2022-12-26",
+      "rows": 30,
+      "avg_close": 4473.5784912109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2022-12-27 00:00:00+05:30 to 2023-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94185.73\n  High: \u20b94429.60\n  Low: \u20b94027.40\n  Total Volume: 13,370,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2022-12-27",
+      "end_date": "2023-02-07",
+      "rows": 30,
+      "avg_close": 4185.729752604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2023-02-08 00:00:00+05:30 to 2023-03-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94556.42\n  High: \u20b94768.81\n  Low: \u20b94388.16\n  Total Volume: 12,780,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2023-02-08",
+      "end_date": "2023-03-22",
+      "rows": 30,
+      "avg_close": 4556.416682942709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2023-03-23 00:00:00+05:30 to 2023-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94346.54\n  High: \u20b94658.41\n  Low: \u20b94002.46\n  Total Volume: 14,784,057",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2023-03-23",
+      "end_date": "2023-05-10",
+      "rows": 30,
+      "avg_close": 4346.54130859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2023-05-11 00:00:00+05:30 to 2023-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94713.99\n  High: \u20b94867.07\n  Low: \u20b94489.50\n  Total Volume: 11,479,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2023-05-11",
+      "end_date": "2023-06-21",
+      "rows": 30,
+      "avg_close": 4713.985953776041,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2023-06-22 00:00:00+05:30 to 2023-08-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94846.33\n  High: \u20b95060.40\n  Low: \u20b94678.37\n  Total Volume: 22,845,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2023-06-22",
+      "end_date": "2023-08-03",
+      "rows": 30,
+      "avg_close": 4846.327115885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2023-08-04 00:00:00+05:30 to 2023-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95096.75\n  High: \u20b95380.58\n  Low: \u20b94799.50\n  Total Volume: 10,093,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2023-08-04",
+      "end_date": "2023-09-15",
+      "rows": 30,
+      "avg_close": 5096.75205078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2023-09-18 00:00:00+05:30 to 2023-11-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95107.28\n  High: \u20b95355.96\n  Low: \u20b94874.50\n  Total Volume: 10,003,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2023-09-18",
+      "end_date": "2023-11-01",
+      "rows": 30,
+      "avg_close": 5107.2796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2023-11-02 00:00:00+05:30 to 2023-12-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95363.63\n  High: \u20b95977.01\n  Low: \u20b94895.32\n  Total Volume: 11,821,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2023-11-02",
+      "end_date": "2023-12-15",
+      "rows": 30,
+      "avg_close": 5363.6279296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2023-12-18 00:00:00+05:30 to 2024-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95812.12\n  High: \u20b96138.55\n  Low: \u20b95219.81\n  Total Volume: 17,079,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2023-12-18",
+      "end_date": "2024-01-31",
+      "rows": 30,
+      "avg_close": 5812.120849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2024-02-01 00:00:00+05:30 to 2024-03-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95251.22\n  High: \u20b95441.75\n  Low: \u20b94995.42\n  Total Volume: 12,536,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2024-02-01",
+      "end_date": "2024-03-14",
+      "rows": 30,
+      "avg_close": 5251.223567708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2024-03-15 00:00:00+05:30 to 2024-05-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94752.74\n  High: \u20b95065.29\n  Low: \u20b94519.55\n  Total Volume: 15,853,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2024-03-15",
+      "end_date": "2024-05-02",
+      "rows": 30,
+      "avg_close": 4752.742545572916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2024-05-03 00:00:00+05:30 to 2024-06-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94659.40\n  High: \u20b94921.80\n  Low: \u20b94479.42\n  Total Volume: 13,036,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2024-05-03",
+      "end_date": "2024-06-14",
+      "rows": 30,
+      "avg_close": 4659.402392578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2024-06-18 00:00:00+05:30 to 2024-07-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95355.02\n  High: \u20b95694.98\n  Low: \u20b94938.79\n  Total Volume: 16,165,613",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2024-06-18",
+      "end_date": "2024-07-30",
+      "rows": 30,
+      "avg_close": 5355.01875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2024-07-31 00:00:00+05:30 to 2024-09-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95692.53\n  High: \u20b96240.92\n  Low: \u20b95252.10\n  Total Volume: 17,109,816",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2024-07-31",
+      "end_date": "2024-09-11",
+      "rows": 30,
+      "avg_close": 5692.5310546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2024-09-12 00:00:00+05:30 to 2024-10-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96162.27\n  High: \u20b96356.48\n  Low: \u20b95781.76\n  Total Volume: 17,721,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2024-09-12",
+      "end_date": "2024-10-24",
+      "rows": 30,
+      "avg_close": 6162.273453776042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2024-10-25 00:00:00+05:30 to 2024-12-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95939.75\n  High: \u20b96307.01\n  Low: \u20b95637.52\n  Total Volume: 6,687,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2024-10-25",
+      "end_date": "2024-12-09",
+      "rows": 30,
+      "avg_close": 5939.747965494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2024-12-10 00:00:00+05:30 to 2025-01-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95932.78\n  High: \u20b96651.93\n  Low: \u20b95514.18\n  Total Volume: 12,741,427",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2024-12-10",
+      "end_date": "2025-01-21",
+      "rows": 30,
+      "avg_close": 5932.775325520834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2025-01-22 00:00:00+05:30 to 2025-03-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95496.42\n  High: \u20b95947.34\n  Low: \u20b94606.04\n  Total Volume: 9,210,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2025-01-22",
+      "end_date": "2025-03-04",
+      "rows": 30,
+      "avg_close": 5496.417838541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2025-03-05 00:00:00+05:30 to 2025-04-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94376.64\n  High: \u20b94761.17\n  Low: \u20b94005.06\n  Total Volume: 14,318,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2025-03-05",
+      "end_date": "2025-04-22",
+      "rows": 30,
+      "avg_close": 4376.642732747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2025-04-23 00:00:00+05:30 to 2025-06-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94806.89\n  High: \u20b95132.82\n  Low: \u20b94429.09\n  Total Volume: 11,595,192",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2025-04-23",
+      "end_date": "2025-06-04",
+      "rows": 30,
+      "avg_close": 4806.891194661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2025-06-05 00:00:00+05:30 to 2025-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95314.69\n  High: \u20b95492.90\n  Low: \u20b95137.80\n  Total Volume: 7,028,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2025-06-05",
+      "end_date": "2025-07-16",
+      "rows": 30,
+      "avg_close": 5314.685546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2025-07-17 00:00:00+05:30 to 2025-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95108.96\n  High: \u20b95277.25\n  Low: \u20b94992.37\n  Total Volume: 7,970,927",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2025-07-17",
+      "end_date": "2025-08-29",
+      "rows": 30,
+      "avg_close": 5108.9611328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2025-09-01 00:00:00+05:30 to 2025-10-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95255.42\n  High: \u20b95502.86\n  Low: \u20b95055.12\n  Total Volume: 7,674,774",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2025-09-01",
+      "end_date": "2025-10-13",
+      "rows": 30,
+      "avg_close": 5255.418636067709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2025-10-14 00:00:00+05:30 to 2025-11-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95712.95\n  High: \u20b96027.00\n  Low: \u20b95447.58\n  Total Volume: 8,561,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2025-10-14",
+      "end_date": "2025-11-26",
+      "rows": 30,
+      "avg_close": 5712.947786458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2025-11-27 00:00:00+05:30 to 2026-01-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96158.03\n  High: \u20b96294.50\n  Low: \u20b95982.50\n  Total Volume: 7,696,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2025-11-27",
+      "end_date": "2026-01-08",
+      "rows": 30,
+      "avg_close": 6158.033333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LTIMINDTREE\nPeriod: 2026-01-09 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96037.57\n  High: \u20b96407.00\n  Low: \u20b95844.00\n  Total Volume: 5,673,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LTIMINDTREE",
+      "start_date": "2026-01-09",
+      "end_date": "2026-01-29",
+      "rows": 14,
+      "avg_close": 6037.571428571428,
+      "data_type": "market_data"
+    }
+  }
+]

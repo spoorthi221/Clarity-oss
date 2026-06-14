@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.42\n  High: \u20b939.11\n  Low: \u20b928.92\n  Total Volume: 526,452,849",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 32.41776885986328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.35\n  High: \u20b933.69\n  Low: \u20b926.87\n  Total Volume: 526,431,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 30.354893684387207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.93\n  High: \u20b936.29\n  Low: \u20b930.25\n  Total Volume: 496,963,638",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 32.92514890034993,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.76\n  High: \u20b936.90\n  Low: \u20b930.32\n  Total Volume: 721,098,491",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 33.76211318969727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.83\n  High: \u20b944.34\n  Low: \u20b937.03\n  Total Volume: 794,141,183",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 41.829314931233725,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.58\n  High: \u20b952.81\n  Low: \u20b943.10\n  Total Volume: 627,077,988",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 48.57534904479981,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.12\n  High: \u20b956.82\n  Low: \u20b949.15\n  Total Volume: 647,984,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 53.122548802693686,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.79\n  High: \u20b955.34\n  Low: \u20b944.72\n  Total Volume: 463,535,288",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 51.79064153035482,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.34\n  High: \u20b952.83\n  Low: \u20b944.20\n  Total Volume: 488,556,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 47.33756841023763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.76\n  High: \u20b952.75\n  Low: \u20b949.21\n  Total Volume: 322,897,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 50.76121419270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.13\n  High: \u20b968.87\n  Low: \u20b951.13\n  Total Volume: 690,904,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 57.129520924886066,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.65\n  High: \u20b965.20\n  Low: \u20b960.33\n  Total Volume: 417,391,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 62.65139668782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.31\n  High: \u20b964.92\n  Low: \u20b956.46\n  Total Volume: 376,139,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 61.31131833394368,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.12\n  High: \u20b961.65\n  Low: \u20b956.99\n  Total Volume: 232,838,055",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 59.121050643920896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.38\n  High: \u20b976.92\n  Low: \u20b952.91\n  Total Volume: 584,832,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 58.381404113769534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.12\n  High: \u20b972.13\n  Low: \u20b963.42\n  Total Volume: 413,262,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 67.12107124328614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.16\n  High: \u20b966.31\n  Low: \u20b959.36\n  Total Volume: 342,997,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 63.16025835673015,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.37\n  High: \u20b963.18\n  Low: \u20b941.17\n  Total Volume: 879,882,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 53.36999041239421,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.92\n  High: \u20b950.25\n  Low: \u20b942.80\n  Total Volume: 1,589,143,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 46.9247444152832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.29\n  High: \u20b947.61\n  Low: \u20b941.21\n  Total Volume: 1,220,673,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 44.28905970255534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.19\n  High: \u20b949.02\n  Low: \u20b938.88\n  Total Volume: 890,110,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 44.1893918355306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.63\n  High: \u20b951.75\n  Low: \u20b941.41\n  Total Volume: 1,094,197,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 48.63251889546712,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.16\n  High: \u20b947.46\n  Low: \u20b937.80\n  Total Volume: 1,075,708,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 42.15958836873372,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.15\n  High: \u20b946.78\n  Low: \u20b936.39\n  Total Volume: 1,169,937,385",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 43.14578361511231,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.06\n  High: \u20b950.34\n  Low: \u20b942.16\n  Total Volume: 760,291,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 47.06463050842285,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.54\n  High: \u20b948.16\n  Low: \u20b937.36\n  Total Volume: 734,321,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 41.53913485209147,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.80\n  High: \u20b951.84\n  Low: \u20b942.39\n  Total Volume: 855,365,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 47.79699211120605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.13\n  High: \u20b949.13\n  Low: \u20b942.45\n  Total Volume: 819,204,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 46.12652028401693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.76\n  High: \u20b950.91\n  Low: \u20b945.03\n  Total Volume: 868,329,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 47.76289405822754,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.17\n  High: \u20b949.00\n  Low: \u20b936.69\n  Total Volume: 916,289,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 41.1728094736735,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.56\n  High: \u20b938.57\n  Low: \u20b931.14\n  Total Volume: 1,397,820,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 33.55601838429769,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.20\n  High: \u20b940.59\n  Low: \u20b932.61\n  Total Volume: 1,340,112,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 36.1992805480957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.39\n  High: \u20b940.22\n  Low: \u20b936.27\n  Total Volume: 1,204,423,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 38.39257570902507,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.24\n  High: \u20b938.75\n  Low: \u20b928.48\n  Total Volume: 1,245,617,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 34.243207867940264,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918.68\n  High: \u20b927.96\n  Low: \u20b913.31\n  Total Volume: 1,569,820,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 18.682644176483155,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914.44\n  High: \u20b916.09\n  Low: \u20b913.36\n  Total Volume: 1,790,105,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 14.440310668945312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.95\n  High: \u20b919.89\n  Low: \u20b914.65\n  Total Volume: 3,338,953,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 17.9529052734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.85\n  High: \u20b918.47\n  Low: \u20b917.37\n  Total Volume: 1,546,294,195",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 17.85003089904785,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.34\n  High: \u20b920.07\n  Low: \u20b914.57\n  Total Volume: 1,516,929,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 17.34265276590983,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.70\n  High: \u20b916.84\n  Low: \u20b914.99\n  Total Volume: 1,160,338,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 15.701032543182373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919.54\n  High: \u20b923.96\n  Low: \u20b916.10\n  Total Volume: 4,496,461,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 19.539736620585124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924.46\n  High: \u20b928.35\n  Low: \u20b922.37\n  Total Volume: 5,552,958,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 24.46488831837972,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.62\n  High: \u20b929.47\n  Low: \u20b925.07\n  Total Volume: 3,385,911,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 27.618733723958332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924.82\n  High: \u20b927.34\n  Low: \u20b922.39\n  Total Volume: 2,941,456,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 24.823055267333984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.96\n  High: \u20b928.64\n  Low: \u20b925.60\n  Total Volume: 3,180,789,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 26.955732663472492,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.56\n  High: \u20b927.51\n  Low: \u20b925.05\n  Total Volume: 1,647,318,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 26.561137644449868,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.38\n  High: \u20b929.16\n  Low: \u20b926.41\n  Total Volume: 2,597,516,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 27.377430089314778,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.66\n  High: \u20b939.51\n  Low: \u20b927.43\n  Total Volume: 4,186,858,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 32.658708318074545,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.90\n  High: \u20b942.71\n  Low: \u20b934.82\n  Total Volume: 1,856,117,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 37.90443178812663,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.37\n  High: \u20b944.23\n  Low: \u20b933.37\n  Total Volume: 1,699,618,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 37.36674486796061,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.93\n  High: \u20b947.15\n  Low: \u20b935.12\n  Total Volume: 2,176,601,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 40.93441988627116,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.91\n  High: \u20b943.43\n  Low: \u20b939.24\n  Total Volume: 1,178,116,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 40.914894104003906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.65\n  High: \u20b940.17\n  Low: \u20b932.57\n  Total Volume: 1,662,662,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 35.64760449727376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.98\n  High: \u20b941.42\n  Low: \u20b931.56\n  Total Volume: 1,464,366,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 35.97906735738118,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.13\n  High: \u20b944.35\n  Low: \u20b940.01\n  Total Volume: 1,451,014,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 42.127215194702146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.71\n  High: \u20b948.56\n  Low: \u20b937.97\n  Total Volume: 1,826,581,785",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 42.71367149353027,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.60\n  High: \u20b959.41\n  Low: \u20b948.91\n  Total Volume: 1,852,075,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 55.60245107014974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.84\n  High: \u20b960.90\n  Low: \u20b952.72\n  Total Volume: 1,609,389,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 57.841592915852864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.17\n  High: \u20b958.41\n  Low: \u20b949.02\n  Total Volume: 1,380,047,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 53.17375081380208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.17\n  High: \u20b956.33\n  Low: \u20b949.51\n  Total Volume: 1,110,049,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 52.172615432739256,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.35\n  High: \u20b958.56\n  Low: \u20b953.37\n  Total Volume: 1,112,406,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 55.34629096984863,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.19\n  High: \u20b962.79\n  Low: \u20b955.22\n  Total Volume: 941,498,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 58.18916778564453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.65\n  High: \u20b964.82\n  Low: \u20b961.21\n  Total Volume: 1,231,822,545",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 62.65050557454427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.45\n  High: \u20b972.27\n  Low: \u20b960.23\n  Total Volume: 1,563,006,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 67.44813270568848,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.02\n  High: \u20b976.58\n  Low: \u20b966.50\n  Total Volume: 997,015,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 72.02049662272135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.11\n  High: \u20b987.47\n  Low: \u20b974.46\n  Total Volume: 1,117,305,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 82.11139755249023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.28\n  High: \u20b9110.36\n  Low: \u20b984.36\n  Total Volume: 1,491,567,085",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 96.28214823404947,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.64\n  High: \u20b9115.61\n  Low: \u20b9100.84\n  Total Volume: 1,148,494,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 108.63886413574218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.76\n  High: \u20b9118.17\n  Low: \u20b9102.54\n  Total Volume: 1,269,372,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 110.76400833129883,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.16\n  High: \u20b9120.54\n  Low: \u20b9103.25\n  Total Volume: 1,570,672,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 113.15619379679362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.80\n  High: \u20b9113.19\n  Low: \u20b9101.40\n  Total Volume: 858,758,018",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 107.80474624633788,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.44\n  High: \u20b9109.19\n  Low: \u20b998.23\n  Total Volume: 805,881,602",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 104.4425448099772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.62\n  High: \u20b9101.61\n  Low: \u20b990.98\n  Total Volume: 674,451,045",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 98.62176818847657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.57\n  High: \u20b9105.89\n  Low: \u20b991.19\n  Total Volume: 673,230,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 99.57012176513672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.79\n  High: \u20b997.94\n  Low: \u20b985.46\n  Total Volume: 694,357,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 91.7869873046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.46\n  High: \u20b988.16\n  Low: \u20b978.10\n  Total Volume: 684,275,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 82.45823084513346,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.47\n  High: \u20b9102.01\n  Low: \u20b984.09\n  Total Volume: 984,573,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 92.46631393432617,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.74\n  High: \u20b9113.69\n  Low: \u20b9103.14\n  Total Volume: 822,523,183",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 108.7354855855306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.73\n  High: \u20b9117.03\n  Low: \u20b9105.89\n  Total Volume: 801,016,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 111.73333333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.98\n  High: \u20b9118.87\n  Low: \u20b9103.83\n  Total Volume: 490,643,395",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 109.98166732788086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.65\n  High: \u20b9139.60\n  Low: \u20b9118.08\n  Total Volume: 1,033,665,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 127.65266799926758,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.16\n  High: \u20b9152.03\n  Low: \u20b9140.67\n  Total Volume: 782,856,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 147.1633336385091,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CANARA_BANK\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.54\n  High: \u20b9157.74\n  Low: \u20b9147.42\n  Total Volume: 769,302,771",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CANARA_BANK",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 152.54000065244477,
+      "data_type": "market_data"
+    }
+  }
+]

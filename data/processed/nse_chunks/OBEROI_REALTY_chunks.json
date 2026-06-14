@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.85\n  High: \u20b9264.53\n  Low: \u20b9212.37\n  Total Volume: 6,608,247",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 234.84545338948567,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9226.64\n  High: \u20b9238.93\n  Low: \u20b9207.87\n  Total Volume: 2,962,542",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 226.6402552286784,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9256.41\n  High: \u20b9275.83\n  Low: \u20b9223.09\n  Total Volume: 9,487,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 256.4118911743164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9266.79\n  High: \u20b9284.10\n  Low: \u20b9256.78\n  Total Volume: 4,125,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 266.79380594889324,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.83\n  High: \u20b9299.32\n  Low: \u20b9262.29\n  Total Volume: 12,666,409",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 284.8344401041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9289.90\n  High: \u20b9304.16\n  Low: \u20b9277.96\n  Total Volume: 7,249,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 289.8988932291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.33\n  High: \u20b9350.23\n  Low: \u20b9280.66\n  Total Volume: 15,421,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 316.3346425374349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.83\n  High: \u20b9318.61\n  Low: \u20b9252.97\n  Total Volume: 9,946,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 281.82765197753906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9302.42\n  High: \u20b9326.78\n  Low: \u20b9278.78\n  Total Volume: 5,091,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 302.41905212402344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.72\n  High: \u20b9372.41\n  Low: \u20b9312.71\n  Total Volume: 7,622,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 330.7207377115885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9372.74\n  High: \u20b9391.03\n  Low: \u20b9355.59\n  Total Volume: 15,309,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 372.73980916341145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9373.30\n  High: \u20b9397.99\n  Low: \u20b9358.54\n  Total Volume: 6,149,896",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 373.30055440266926,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9361.32\n  High: \u20b9378.70\n  Low: \u20b9333.07\n  Total Volume: 6,101,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 361.3234110514323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9374.32\n  High: \u20b9416.65\n  Low: \u20b9350.52\n  Total Volume: 6,046,633",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 374.3181925455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9424.02\n  High: \u20b9464.66\n  Low: \u20b9392.24\n  Total Volume: 14,630,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 424.0233093261719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9465.98\n  High: \u20b9498.37\n  Low: \u20b9438.19\n  Total Volume: 7,922,809",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 465.9768341064453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.53\n  High: \u20b9539.42\n  Low: \u20b9438.77\n  Total Volume: 9,341,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 480.53127136230466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.87\n  High: \u20b9543.35\n  Low: \u20b9441.49\n  Total Volume: 14,451,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 480.8745178222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9499.82\n  High: \u20b9560.69\n  Low: \u20b9455.29\n  Total Volume: 16,337,535",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 499.8184580485026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.97\n  High: \u20b9540.00\n  Low: \u20b9484.33\n  Total Volume: 10,100,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 506.9694854736328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9472.71\n  High: \u20b9514.37\n  Low: \u20b9446.10\n  Total Volume: 9,824,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 472.70900370279946,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9462.98\n  High: \u20b9483.85\n  Low: \u20b9429.96\n  Total Volume: 8,925,211",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 462.9804311116537,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9405.25\n  High: \u20b9458.49\n  Low: \u20b9360.71\n  Total Volume: 16,943,621",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 405.25091044108075,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9413.83\n  High: \u20b9467.85\n  Low: \u20b9370.86\n  Total Volume: 13,564,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 413.8335378011068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9448.73\n  High: \u20b9471.51\n  Low: \u20b9429.96\n  Total Volume: 8,823,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 448.73456420898435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9451.12\n  High: \u20b9490.67\n  Low: \u20b9422.60\n  Total Volume: 17,145,829",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 451.12404378255206,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.51\n  High: \u20b9583.03\n  Low: \u20b9465.22\n  Total Volume: 21,299,313",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 506.5144541422526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9521.90\n  High: \u20b9553.77\n  Low: \u20b9480.19\n  Total Volume: 14,163,008",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 521.9046579996744,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9547.15\n  High: \u20b9608.34\n  Low: \u20b9500.67\n  Total Volume: 12,224,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 547.1502268473307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.82\n  High: \u20b9555.53\n  Low: \u20b9451.05\n  Total Volume: 15,656,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 526.8208374023437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9508.23\n  High: \u20b9555.99\n  Low: \u20b9473.66\n  Total Volume: 15,444,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 508.2344146728516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9497.80\n  High: \u20b9528.68\n  Low: \u20b9481.69\n  Total Volume: 9,069,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 497.79554545084636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9515.07\n  High: \u20b9546.69\n  Low: \u20b9497.60\n  Total Volume: 8,929,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 515.0690846761067,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.15\n  High: \u20b9554.09\n  Low: \u20b9491.82\n  Total Volume: 8,672,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 524.1504842122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9413.56\n  High: \u20b9505.72\n  Low: \u20b9290.99\n  Total Volume: 14,487,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 413.55698852539064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9321.68\n  High: \u20b9383.45\n  Low: \u20b9286.73\n  Total Volume: 17,289,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 321.6810038248698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.57\n  High: \u20b9379.44\n  Low: \u20b9313.07\n  Total Volume: 10,356,358",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 359.56958821614586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.09\n  High: \u20b9398.24\n  Low: \u20b9330.00\n  Total Volume: 11,149,758",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 360.0851633707682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9386.13\n  High: \u20b9420.31\n  Low: \u20b9359.37\n  Total Volume: 16,423,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 386.1284688313802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9415.96\n  High: \u20b9473.37\n  Low: \u20b9365.44\n  Total Volume: 20,137,931",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 415.9635803222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9493.48\n  High: \u20b9547.13\n  Low: \u20b9437.00\n  Total Volume: 19,085,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 493.47837524414064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9558.04\n  High: \u20b9582.47\n  Low: \u20b9507.44\n  Total Volume: 16,583,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 558.043315633138,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9553.98\n  High: \u20b9587.52\n  Low: \u20b9519.38\n  Total Volume: 13,922,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 553.9758097330729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9541.42\n  High: \u20b9582.62\n  Low: \u20b9510.62\n  Total Volume: 8,060,387",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 541.4207600911458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.32\n  High: \u20b9649.04\n  Low: \u20b9520.90\n  Total Volume: 26,194,743",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 599.3207092285156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9664.15\n  High: \u20b9723.69\n  Low: \u20b9591.43\n  Total Volume: 23,546,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 664.1467264811198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9707.44\n  High: \u20b9800.68\n  Low: \u20b9642.53\n  Total Volume: 22,980,661",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 707.4407246907552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9902.52\n  High: \u20b91013.70\n  Low: \u20b9734.90\n  Total Volume: 94,112,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 902.5191609700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9883.03\n  High: \u20b91010.23\n  Low: \u20b9810.57\n  Total Volume: 33,554,457",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 883.0250223795573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9881.12\n  High: \u20b9955.11\n  Low: \u20b9783.84\n  Total Volume: 33,139,267",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 881.1225992838541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9881.02\n  High: \u20b9948.31\n  Low: \u20b9780.57\n  Total Volume: 28,379,493",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 881.0247192382812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9936.57\n  High: \u20b9980.12\n  Low: \u20b9891.72\n  Total Volume: 27,642,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 936.5702677408855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9796.05\n  High: \u20b9928.97\n  Low: \u20b9740.53\n  Total Volume: 25,498,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 796.051932779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9784.62\n  High: \u20b9883.26\n  Low: \u20b9722.12\n  Total Volume: 20,257,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 784.6189636230469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9936.96\n  High: \u20b91022.31\n  Low: \u20b9870.88\n  Total Volume: 23,514,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 936.9593139648438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9932.97\n  High: \u20b91058.08\n  Low: \u20b9842.77\n  Total Volume: 27,848,743",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 932.9728047688802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9892.62\n  High: \u20b9944.19\n  Low: \u20b9851.42\n  Total Volume: 17,750,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 892.6194925944011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9853.71\n  High: \u20b9902.13\n  Low: \u20b9802.78\n  Total Volume: 12,812,577",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 853.7058064778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9826.96\n  High: \u20b9868.76\n  Low: \u20b9788.38\n  Total Volume: 17,550,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 826.964658610026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9858.15\n  High: \u20b9907.73\n  Low: \u20b9804.25\n  Total Volume: 16,915,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 858.1509602864584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9909.09\n  High: \u20b9969.84\n  Low: \u20b9858.25\n  Total Volume: 22,362,488",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 909.0929748535157,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9984.66\n  High: \u20b91046.02\n  Low: \u20b9942.27\n  Total Volume: 19,103,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 984.6578837076823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91073.37\n  High: \u20b91106.84\n  Low: \u20b91039.75\n  Total Volume: 20,819,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1073.3651041666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91123.59\n  High: \u20b91180.59\n  Low: \u20b91076.41\n  Total Volume: 17,614,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1123.5884562174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91198.38\n  High: \u20b91390.02\n  Low: \u20b91055.05\n  Total Volume: 23,524,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1198.3765299479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91427.47\n  High: \u20b91516.80\n  Low: \u20b91364.87\n  Total Volume: 26,364,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1427.474540201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91361.57\n  High: \u20b91551.64\n  Low: \u20b91271.94\n  Total Volume: 30,679,182",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1361.574169921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91401.43\n  High: \u20b91538.67\n  Low: \u20b91286.49\n  Total Volume: 23,642,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1401.4260294596354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91529.53\n  High: \u20b91787.39\n  Low: \u20b91380.32\n  Total Volume: 31,365,851",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1529.5266642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91822.74\n  High: \u20b91917.24\n  Low: \u20b91703.93\n  Total Volume: 24,852,409",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1822.7446695963542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91737.60\n  High: \u20b91847.36\n  Low: \u20b91657.80\n  Total Volume: 30,997,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1737.6049438476562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91794.21\n  High: \u20b91939.51\n  Low: \u20b91691.16\n  Total Volume: 20,479,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1794.212666829427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91937.46\n  High: \u20b92020.05\n  Low: \u20b91735.85\n  Total Volume: 38,997,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1937.4637451171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92134.42\n  High: \u20b92308.71\n  Low: \u20b91905.84\n  Total Volume: 47,928,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2134.4249877929688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91919.51\n  High: \u20b92268.70\n  Low: \u20b91664.74\n  Total Volume: 28,473,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1919.5073527018228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91571.20\n  High: \u20b91666.83\n  Low: \u20b91477.21\n  Total Volume: 20,989,522",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1571.1972981770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91596.32\n  High: \u20b91697.63\n  Low: \u20b91475.97\n  Total Volume: 20,067,790",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1596.3154418945312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91826.73\n  High: \u20b91981.71\n  Low: \u20b91670.05\n  Total Volume: 24,046,246",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1826.7277425130208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91766.53\n  High: \u20b91911.76\n  Low: \u20b91585.39\n  Total Volume: 21,254,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1766.5309936523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91632.18\n  High: \u20b91669.67\n  Low: \u20b91567.33\n  Total Volume: 12,714,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1632.1837890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91658.29\n  High: \u20b91805.06\n  Low: \u20b91567.03\n  Total Volume: 18,777,377",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1658.2918334960937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91672.27\n  High: \u20b91790.48\n  Low: \u20b91604.93\n  Total Volume: 10,922,625",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1672.2674153645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for OBEROI_REALTY\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91630.04\n  High: \u20b91737.65\n  Low: \u20b91453.90\n  Total Volume: 17,761,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "OBEROI_REALTY",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1630.037100655692,
+      "data_type": "market_data"
+    }
+  }
+]

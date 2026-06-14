@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9412.90\n  High: \u20b9512.62\n  Low: \u20b9313.68\n  Total Volume: 10,466,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 412.89545084635415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.62\n  High: \u20b9345.64\n  Low: \u20b9310.89\n  Total Volume: 3,766,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 330.61875915527344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.75\n  High: \u20b9381.82\n  Low: \u20b9336.76\n  Total Volume: 4,055,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 360.75098978678386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.36\n  High: \u20b9550.36\n  Low: \u20b9354.96\n  Total Volume: 38,859,983",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 430.3550262451172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.92\n  High: \u20b9591.98\n  Low: \u20b9496.57\n  Total Volume: 31,482,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 534.9164367675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9555.43\n  High: \u20b9604.94\n  Low: \u20b9497.42\n  Total Volume: 17,777,545",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 555.4290730794271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.48\n  High: \u20b9573.20\n  Low: \u20b9538.85\n  Total Volume: 11,830,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 554.4783345540365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9538.67\n  High: \u20b9559.60\n  Low: \u20b9492.90\n  Total Volume: 6,470,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 538.6666666666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9562.16\n  High: \u20b9615.60\n  Low: \u20b9531.30\n  Total Volume: 9,346,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 562.161669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9574.43\n  High: \u20b9627.35\n  Low: \u20b9536.05\n  Total Volume: 35,615,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 574.4316630045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9625.33\n  High: \u20b9659.25\n  Low: \u20b9565.25\n  Total Volume: 30,402,004",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 625.3333353678386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9612.36\n  High: \u20b9676.70\n  Low: \u20b9537.05\n  Total Volume: 42,896,061",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 612.3566691080729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9603.78\n  High: \u20b9631.10\n  Low: \u20b9582.90\n  Total Volume: 24,811,033",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 603.7800008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9602.07\n  High: \u20b9615.75\n  Low: \u20b9587.10\n  Total Volume: 18,415,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 602.0733357747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9593.92\n  High: \u20b9646.55\n  Low: \u20b9555.00\n  Total Volume: 24,458,777",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 593.9216695149739,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9558.49\n  High: \u20b9585.55\n  Low: \u20b9529.75\n  Total Volume: 17,511,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 558.490000406901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.47\n  High: \u20b9606.60\n  Low: \u20b9520.70\n  Total Volume: 20,115,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 571.4716654459636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9508.54\n  High: \u20b9544.65\n  Low: \u20b9470.00\n  Total Volume: 18,139,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 508.538335164388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9455.81\n  High: \u20b9522.40\n  Low: \u20b9425.25\n  Total Volume: 23,344,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 455.8066670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9490.44\n  High: \u20b9523.05\n  Low: \u20b9454.05\n  Total Volume: 15,322,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 490.43833516438804,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9449.07\n  High: \u20b9488.55\n  Low: \u20b9407.95\n  Total Volume: 18,575,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 449.07000020345055,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.36\n  High: \u20b9522.40\n  Low: \u20b9448.05\n  Total Volume: 18,649,436",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 480.35833638509115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9421.63\n  High: \u20b9504.65\n  Low: \u20b9359.35\n  Total Volume: 33,320,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 421.6283345540365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.70\n  High: \u20b9447.30\n  Low: \u20b9364.40\n  Total Volume: 21,369,453",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 406.7049987792969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9439.39\n  High: \u20b9460.50\n  Low: \u20b9407.25\n  Total Volume: 18,467,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 439.39499918619794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9404.63\n  High: \u20b9457.20\n  Low: \u20b9368.00\n  Total Volume: 18,237,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 404.6266693115234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9433.25\n  High: \u20b9454.60\n  Low: \u20b9401.65\n  Total Volume: 17,770,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 433.2450012207031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9423.46\n  High: \u20b9452.45\n  Low: \u20b9399.20\n  Total Volume: 17,648,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 423.4583374023438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9421.48\n  High: \u20b9449.95\n  Low: \u20b9400.45\n  Total Volume: 15,624,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 421.48166809082034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9418.93\n  High: \u20b9449.10\n  Low: \u20b9394.60\n  Total Volume: 27,750,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 418.93333435058594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.17\n  High: \u20b9430.85\n  Low: \u20b9398.55\n  Total Volume: 25,004,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 411.1699981689453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9457.64\n  High: \u20b9511.45\n  Low: \u20b9403.60\n  Total Volume: 51,640,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 457.6383361816406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.36\n  High: \u20b9564.05\n  Low: \u20b9500.80\n  Total Volume: 68,311,029",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 526.3599975585937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9510.30\n  High: \u20b9592.20\n  Low: \u20b9477.10\n  Total Volume: 102,613,977",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 510.30333353678384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9437.82\n  High: \u20b9605.20\n  Low: \u20b9288.55\n  Total Volume: 83,414,089",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 437.81834004720054,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.06\n  High: \u20b9477.15\n  Low: \u20b9395.90\n  Total Volume: 70,615,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 442.06333719889324,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9503.90\n  High: \u20b9560.10\n  Low: \u20b9451.70\n  Total Volume: 47,162,174",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 503.89666442871095,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9549.88\n  High: \u20b9580.90\n  Low: \u20b9521.15\n  Total Volume: 31,293,304",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 549.8816670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9600.17\n  High: \u20b9621.40\n  Low: \u20b9549.45\n  Total Volume: 63,044,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 600.1683308919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9597.50\n  High: \u20b9621.40\n  Low: \u20b9574.30\n  Total Volume: 29,437,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 597.4966674804688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9641.95\n  High: \u20b9695.50\n  Low: \u20b9612.75\n  Total Volume: 69,675,047",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 641.9516662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9707.52\n  High: \u20b9776.90\n  Low: \u20b9673.65\n  Total Volume: 46,017,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 707.5183349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9869.77\n  High: \u20b9931.45\n  Low: \u20b9809.40\n  Total Volume: 51,888,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 869.7716674804688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9884.96\n  High: \u20b9931.45\n  Low: \u20b9848.40\n  Total Volume: 17,981,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 884.955000813802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9961.90\n  High: \u20b91027.95\n  Low: \u20b9881.50\n  Total Volume: 42,042,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 961.90166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91077.85\n  High: \u20b91124.70\n  Low: \u20b91031.25\n  Total Volume: 26,393,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1077.85166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91067.23\n  High: \u20b91130.85\n  Low: \u20b91019.80\n  Total Volume: 28,781,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1067.2349955240886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9999.64\n  High: \u20b91045.25\n  Low: \u20b9958.35\n  Total Volume: 25,376,230",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 999.6416646321615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9966.35\n  High: \u20b91000.75\n  Low: \u20b9923.55\n  Total Volume: 14,629,704",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 966.348329671224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9982.32\n  High: \u20b91068.80\n  Low: \u20b9884.85\n  Total Volume: 17,250,837",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 982.315000406901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9836.94\n  High: \u20b9928.85\n  Low: \u20b9773.60\n  Total Volume: 18,325,137",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 836.9449971516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9763.04\n  High: \u20b9805.10\n  Low: \u20b9703.05\n  Total Volume: 19,912,663",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 763.0449971516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9755.80\n  High: \u20b9829.55\n  Low: \u20b9702.00\n  Total Volume: 14,171,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 755.8033386230469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9819.68\n  High: \u20b9860.15\n  Low: \u20b9777.85\n  Total Volume: 14,207,461",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 819.6833312988281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9816.05\n  High: \u20b9874.60\n  Low: \u20b9779.50\n  Total Volume: 13,236,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 816.0483317057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9768.42\n  High: \u20b9849.45\n  Low: \u20b9698.50\n  Total Volume: 26,957,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 768.4150004069011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9687.61\n  High: \u20b9721.50\n  Low: \u20b9642.65\n  Total Volume: 33,413,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 687.6133341471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9719.52\n  High: \u20b9806.40\n  Low: \u20b9671.30\n  Total Volume: 39,993,238",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 719.5199991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9756.46\n  High: \u20b9853.85\n  Low: \u20b9690.05\n  Total Volume: 38,432,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 756.4649963378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9643.15\n  High: \u20b9698.25\n  Low: \u20b9608.95\n  Total Volume: 25,387,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 643.1533365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9661.72\n  High: \u20b9706.55\n  Low: \u20b9614.75\n  Total Volume: 20,754,926",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 661.721669514974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9748.91\n  High: \u20b9828.75\n  Low: \u20b9671.35\n  Total Volume: 33,049,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 748.9066670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9832.95\n  High: \u20b9927.55\n  Low: \u20b9769.60\n  Total Volume: 44,107,106",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 832.9466634114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9922.27\n  High: \u20b9954.30\n  Low: \u20b9884.30\n  Total Volume: 23,455,021",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 922.2683349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9925.10\n  High: \u20b9979.25\n  Low: \u20b9879.00\n  Total Volume: 25,910,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 925.0950032552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9981.11\n  High: \u20b91056.85\n  Low: \u20b9911.10\n  Total Volume: 23,109,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 981.1066691080729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9929.89\n  High: \u20b9996.00\n  Low: \u20b9865.00\n  Total Volume: 36,462,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 929.8866638183594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9979.58\n  High: \u20b91036.65\n  Low: \u20b9925.25\n  Total Volume: 35,933,174",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 979.5766662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91000.57\n  High: \u20b91060.30\n  Low: \u20b9957.75\n  Total Volume: 37,498,308",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1000.5683390299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9969.86\n  High: \u20b91013.40\n  Low: \u20b9902.60\n  Total Volume: 33,905,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 969.8583333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91059.77\n  High: \u20b91112.00\n  Low: \u20b9991.50\n  Total Volume: 27,739,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1059.773329671224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91136.22\n  High: \u20b91195.95\n  Low: \u20b91037.90\n  Total Volume: 49,991,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1136.2200073242188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91222.10\n  High: \u20b91287.80\n  Low: \u20b91151.65\n  Total Volume: 31,742,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1222.0966715494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91142.84\n  High: \u20b91189.60\n  Low: \u20b91100.70\n  Total Volume: 22,401,894",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1142.8366617838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91080.55\n  High: \u20b91123.25\n  Low: \u20b91034.65\n  Total Volume: 22,773,407",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1080.5516764322917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91062.98\n  High: \u20b91157.35\n  Low: \u20b9986.50\n  Total Volume: 30,829,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1062.9783345540366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91234.79\n  High: \u20b91358.40\n  Low: \u20b91128.45\n  Total Volume: 29,831,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1234.7916666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91514.64\n  High: \u20b91634.30\n  Low: \u20b91355.20\n  Total Volume: 37,830,809",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1514.6400024414063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91554.29\n  High: \u20b91653.90\n  Low: \u20b91472.50\n  Total Volume: 26,389,259",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1554.293330891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91598.01\n  High: \u20b91659.20\n  Low: \u20b91538.00\n  Total Volume: 16,901,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1598.0099934895834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91567.62\n  High: \u20b91621.90\n  Low: \u20b91513.60\n  Total Volume: 17,750,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1567.6233317057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91686.43\n  High: \u20b91736.70\n  Low: \u20b91618.10\n  Total Volume: 20,492,899",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1686.4266764322917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MAX_FINANCIAL_SERVICES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91658.44\n  High: \u20b91731.30\n  Low: \u20b91576.60\n  Total Volume: 18,292,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MAX_FINANCIAL_SERVICES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1658.4428492954798,
+      "data_type": "market_data"
+    }
+  }
+]

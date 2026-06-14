@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97505.42\n  High: \u20b98124.35\n  Low: \u20b96949.45\n  Total Volume: 10,055,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 7505.421647135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97625.88\n  High: \u20b98087.60\n  Low: \u20b97092.30\n  Total Volume: 10,214,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 7625.876627604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98203.83\n  High: \u20b98479.65\n  Low: \u20b97821.30\n  Total Volume: 9,043,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 8203.825016276041,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98583.56\n  High: \u20b98870.20\n  Low: \u20b98026.60\n  Total Volume: 12,139,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 8583.561735026042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99267.09\n  High: \u20b99797.55\n  Low: \u20b98801.45\n  Total Volume: 12,516,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 9267.091634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99925.99\n  High: \u20b910458.65\n  Low: \u20b99470.85\n  Total Volume: 10,041,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 9925.993294270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910062.70\n  High: \u20b910344.30\n  Low: \u20b99308.30\n  Total Volume: 10,673,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 10062.696614583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98993.45\n  High: \u20b99299.05\n  Low: \u20b98681.60\n  Total Volume: 9,402,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 8993.446647135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99632.76\n  High: \u20b910191.95\n  Low: \u20b98981.15\n  Total Volume: 8,372,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 9632.760026041668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99817.84\n  High: \u20b910056.50\n  Low: \u20b99523.35\n  Total Volume: 9,428,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 9817.841634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910010.38\n  High: \u20b910294.75\n  Low: \u20b99808.20\n  Total Volume: 9,285,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 10010.381640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910714.12\n  High: \u20b911047.45\n  Low: \u20b910303.90\n  Total Volume: 9,621,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 10714.121712239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910844.73\n  High: \u20b911170.90\n  Low: \u20b910540.25\n  Total Volume: 9,011,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 10844.733430989583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910767.05\n  High: \u20b911158.85\n  Low: \u20b910457.75\n  Total Volume: 10,489,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 10767.05498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911047.89\n  High: \u20b911426.50\n  Low: \u20b910646.05\n  Total Volume: 9,355,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 11047.886653645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911275.07\n  High: \u20b911463.20\n  Low: \u20b911020.75\n  Total Volume: 11,664,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 11275.068359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911787.98\n  High: \u20b912009.70\n  Low: \u20b911264.65\n  Total Volume: 10,311,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 11787.980013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911187.10\n  High: \u20b911693.60\n  Low: \u20b910788.55\n  Total Volume: 13,616,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 11187.098404947918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911187.67\n  High: \u20b911522.60\n  Low: \u20b910637.70\n  Total Volume: 12,463,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 11187.668294270834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911182.06\n  High: \u20b911625.75\n  Low: \u20b910681.60\n  Total Volume: 14,872,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 11182.06337890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911000.98\n  High: \u20b911243.40\n  Low: \u20b910632.60\n  Total Volume: 15,572,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 11000.97666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910881.56\n  High: \u20b911057.15\n  Low: \u20b910733.65\n  Total Volume: 18,004,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 10881.556705729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99849.03\n  High: \u20b911036.65\n  Low: \u20b98690.25\n  Total Volume: 18,311,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 9849.0267578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99018.59\n  High: \u20b99277.75\n  Low: \u20b98578.05\n  Total Volume: 19,124,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 9018.585091145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99060.41\n  High: \u20b99524.55\n  Low: \u20b98767.35\n  Total Volume: 16,529,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 9060.413313802082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98379.41\n  High: \u20b98878.20\n  Low: \u20b98067.70\n  Total Volume: 20,864,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 8379.414973958334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98579.82\n  High: \u20b98983.55\n  Low: \u20b98215.35\n  Total Volume: 24,219,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 8579.823209635417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98306.53\n  High: \u20b98972.65\n  Low: \u20b97856.85\n  Total Volume: 23,538,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 8306.5333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97925.68\n  High: \u20b98300.20\n  Low: \u20b97511.15\n  Total Volume: 18,438,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 7925.676708984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97024.04\n  High: \u20b97648.15\n  Low: \u20b96763.75\n  Total Volume: 32,018,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 7024.043359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97345.95\n  High: \u20b97802.65\n  Low: \u20b96782.05\n  Total Volume: 38,376,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 7345.945003255209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98149.77\n  High: \u20b98449.75\n  Low: \u20b97914.00\n  Total Volume: 32,017,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 8149.768343098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98078.46\n  High: \u20b98325.40\n  Low: \u20b97801.35\n  Total Volume: 23,996,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 8078.456640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98003.28\n  High: \u20b98427.60\n  Low: \u20b97207.95\n  Total Volume: 26,863,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 8003.278336588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95700.17\n  High: \u20b97178.85\n  Low: \u20b94517.75\n  Total Volume: 49,212,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 5700.170003255208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95629.73\n  High: \u20b96218.80\n  Low: \u20b95294.05\n  Total Volume: 48,716,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 5629.72998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96699.03\n  High: \u20b97199.55\n  Low: \u20b96373.60\n  Total Volume: 59,106,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 6699.029996744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97436.88\n  High: \u20b97941.85\n  Low: \u20b96916.00\n  Total Volume: 47,243,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 7436.876676432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97940.32\n  High: \u20b98183.00\n  Low: \u20b97418.85\n  Total Volume: 50,188,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 7940.3150390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98016.86\n  High: \u20b98425.55\n  Low: \u20b97732.25\n  Total Volume: 40,721,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-17",
+      "rows": 30,
+      "avg_close": 8016.855013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2020-11-18 00:00:00+05:30 to 2020-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99024.23\n  High: \u20b99311.10\n  Low: \u20b98628.30\n  Total Volume: 39,038,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2020-11-18",
+      "end_date": "2020-12-31",
+      "rows": 30,
+      "avg_close": 9024.228255208332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2021-01-04 00:00:00+05:30 to 2021-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910311.94\n  High: \u20b911061.15\n  Low: \u20b99379.55\n  Total Volume: 68,097,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2021-01-04",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 10311.93994140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2021-02-19 00:00:00+05:30 to 2021-04-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910244.61\n  High: \u20b910744.05\n  Low: \u20b99651.35\n  Total Volume: 36,628,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-06",
+      "rows": 30,
+      "avg_close": 10244.608268229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2021-04-07 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99879.76\n  High: \u20b910486.00\n  Low: \u20b99415.65\n  Total Volume: 34,555,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2021-04-07",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 9879.76005859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910620.79\n  High: \u20b910873.90\n  Low: \u20b910401.15\n  Total Volume: 27,186,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 10620.791731770832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910157.43\n  High: \u20b910497.80\n  Low: \u20b99759.15\n  Total Volume: 1,139,472,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 10157.428385416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910309.76\n  High: \u20b911031.80\n  Low: \u20b99763.10\n  Total Volume: 21,656,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 10309.75673828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911567.41\n  High: \u20b912061.80\n  Low: \u20b911079.35\n  Total Volume: 27,016,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 11567.408365885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910843.47\n  High: \u20b911308.85\n  Low: \u20b910405.30\n  Total Volume: 13,666,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 10843.468391927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911535.85\n  High: \u20b911881.25\n  Low: \u20b911107.15\n  Total Volume: 14,431,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 11535.848404947918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910492.81\n  High: \u20b911492.85\n  Low: \u20b99480.45\n  Total Volume: 20,180,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 10492.8099609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910794.34\n  High: \u20b911221.75\n  Low: \u20b910164.35\n  Total Volume: 13,338,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 10794.33662109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911253.49\n  High: \u20b911850.50\n  Low: \u20b910618.00\n  Total Volume: 14,015,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 11253.490071614584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912398.66\n  High: \u20b913023.65\n  Low: \u20b911649.80\n  Total Volume: 12,302,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 12398.661686197916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913096.79\n  High: \u20b913320.75\n  Low: \u20b912594.35\n  Total Volume: 12,841,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 13096.7900390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912854.65\n  High: \u20b913443.90\n  Low: \u20b912441.05\n  Total Volume: 10,939,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 12854.653352864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912928.19\n  High: \u20b913231.85\n  Low: \u20b912554.70\n  Total Volume: 12,174,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 12928.18505859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912828.44\n  High: \u20b913377.95\n  Low: \u20b912236.00\n  Total Volume: 441,869,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-06",
+      "rows": 30,
+      "avg_close": 12828.436653645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2023-02-07 00:00:00+05:30 to 2023-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912835.27\n  High: \u20b913257.35\n  Low: \u20b912131.70\n  Total Volume: 15,780,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2023-02-07",
+      "end_date": "2023-03-21",
+      "rows": 30,
+      "avg_close": 12835.2666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2023-03-22 00:00:00+05:30 to 2023-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912787.68\n  High: \u20b913648.50\n  Low: \u20b911917.95\n  Total Volume: 11,509,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2023-03-22",
+      "end_date": "2023-05-09",
+      "rows": 30,
+      "avg_close": 12787.684928385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2023-05-10 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914284.24\n  High: \u20b914819.45\n  Low: \u20b913750.85\n  Total Volume: 14,801,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2023-05-10",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 14284.23994140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915345.89\n  High: \u20b915765.60\n  Low: \u20b914550.20\n  Total Volume: 15,599,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-02",
+      "rows": 30,
+      "avg_close": 15345.890006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2023-08-03 00:00:00+05:30 to 2023-09-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915646.65\n  High: \u20b916374.95\n  Low: \u20b915327.45\n  Total Volume: 522,460,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2023-08-03",
+      "end_date": "2023-09-14",
+      "rows": 30,
+      "avg_close": 15646.65166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2023-09-15 00:00:00+05:30 to 2023-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916222.38\n  High: \u20b916618.00\n  Low: \u20b915782.60\n  Total Volume: 10,457,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2023-09-15",
+      "end_date": "2023-10-31",
+      "rows": 30,
+      "avg_close": 16222.37998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2023-11-01 00:00:00+05:30 to 2023-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917019.09\n  High: \u20b918045.05\n  Low: \u20b915835.65\n  Total Volume: 12,931,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2023-11-01",
+      "end_date": "2023-12-14",
+      "rows": 30,
+      "avg_close": 17019.091731770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2023-12-15 00:00:00+05:30 to 2024-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918403.10\n  High: \u20b919227.15\n  Low: \u20b917523.55\n  Total Volume: 17,090,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2023-12-15",
+      "end_date": "2024-01-31",
+      "rows": 30,
+      "avg_close": 18403.101497395834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2024-02-01 00:00:00+05:30 to 2024-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920282.65\n  High: \u20b921181.30\n  Low: \u20b919328.70\n  Total Volume: 22,321,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2024-02-01",
+      "end_date": "2024-03-15",
+      "rows": 30,
+      "avg_close": 20282.6466796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2024-03-18 00:00:00+05:30 to 2024-05-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921617.52\n  High: \u20b922733.50\n  Low: \u20b920354.10\n  Total Volume: 16,575,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2024-03-18",
+      "end_date": "2024-05-03",
+      "rows": 30,
+      "avg_close": 21617.518359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2024-05-06 00:00:00+05:30 to 2024-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923759.87\n  High: \u20b925722.10\n  Low: \u20b922114.00\n  Total Volume: 22,741,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2024-05-06",
+      "end_date": "2024-06-18",
+      "rows": 30,
+      "avg_close": 23759.868294270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2024-06-19 00:00:00+05:30 to 2024-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925459.99\n  High: \u20b926685.25\n  Low: \u20b924963.35\n  Total Volume: 15,870,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2024-06-19",
+      "end_date": "2024-07-31",
+      "rows": 30,
+      "avg_close": 25459.988346354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2024-08-01 00:00:00+05:30 to 2024-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925565.08\n  High: \u20b926487.45\n  Low: \u20b924520.05\n  Total Volume: 14,769,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2024-08-01",
+      "end_date": "2024-09-12",
+      "rows": 30,
+      "avg_close": 25565.0783203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2024-09-13 00:00:00+05:30 to 2024-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926012.67\n  High: \u20b927610.75\n  Low: \u20b923799.30\n  Total Volume: 17,116,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2024-09-13",
+      "end_date": "2024-10-25",
+      "rows": 30,
+      "avg_close": 26012.673307291665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2024-10-28 00:00:00+05:30 to 2024-12-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923558.07\n  High: \u20b924137.90\n  Low: \u20b922765.20\n  Total Volume: 15,018,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2024-10-28",
+      "end_date": "2024-12-10",
+      "rows": 30,
+      "avg_close": 23558.066471354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2024-12-11 00:00:00+05:30 to 2025-01-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923074.46\n  High: \u20b924016.20\n  Low: \u20b922274.35\n  Total Volume: 11,652,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2024-12-11",
+      "end_date": "2025-01-23",
+      "rows": 30,
+      "avg_close": 23074.456640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2025-01-24 00:00:00+05:30 to 2025-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922059.47\n  High: \u20b923535.05\n  Low: \u20b920269.20\n  Total Volume: 16,265,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2025-01-24",
+      "end_date": "2025-03-07",
+      "rows": 30,
+      "avg_close": 22059.471614583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2025-03-10 00:00:00+05:30 to 2025-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921233.82\n  High: \u20b922424.45\n  Low: \u20b919815.55\n  Total Volume: 16,032,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2025-03-10",
+      "end_date": "2025-04-25",
+      "rows": 30,
+      "avg_close": 21233.816731770832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2025-04-28 00:00:00+05:30 to 2025-06-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923246.43\n  High: \u20b924052.60\n  Low: \u20b922286.50\n  Total Volume: 14,895,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2025-04-28",
+      "end_date": "2025-06-09",
+      "rows": 30,
+      "avg_close": 23246.426627604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2025-06-10 00:00:00+05:30 to 2025-07-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923744.53\n  High: \u20b924055.00\n  Low: \u20b923227.30\n  Total Volume: 10,835,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2025-06-10",
+      "end_date": "2025-07-21",
+      "rows": 30,
+      "avg_close": 23744.5333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2025-07-22 00:00:00+05:30 to 2025-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924446.79\n  High: \u20b925775.45\n  Low: \u20b923410.95\n  Total Volume: 15,621,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2025-07-22",
+      "end_date": "2025-09-03",
+      "rows": 30,
+      "avg_close": 24446.793294270832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2025-09-04 00:00:00+05:30 to 2025-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926827.59\n  High: \u20b927329.35\n  Low: \u20b925994.85\n  Total Volume: 19,621,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2025-09-04",
+      "end_date": "2025-10-16",
+      "rows": 30,
+      "avg_close": 26827.593359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2025-10-17 00:00:00+05:30 to 2025-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927240.04\n  High: \u20b927993.00\n  Low: \u20b926610.05\n  Total Volume: 17,042,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2025-10-17",
+      "end_date": "2025-12-01",
+      "rows": 30,
+      "avg_close": 27240.038346354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2025-12-02 00:00:00+05:30 to 2026-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927908.28\n  High: \u20b928922.35\n  Low: \u20b927321.90\n  Total Volume: 14,177,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2025-12-02",
+      "end_date": "2026-01-14",
+      "rows": 30,
+      "avg_close": 27908.280013020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_AUTO\nPeriod: 2026-01-16 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926956.01\n  High: \u20b927632.45\n  Low: \u20b926554.00\n  Total Volume: 5,555,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_AUTO",
+      "start_date": "2026-01-16",
+      "end_date": "2026-01-30",
+      "rows": 10,
+      "avg_close": 26956.01484375,
+      "data_type": "market_data"
+    }
+  }
+]

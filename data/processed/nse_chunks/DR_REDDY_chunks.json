@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9552.27\n  High: \u20b9581.43\n  Low: \u20b9515.60\n  Total Volume: 68,463,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 552.2740112304688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9578.35\n  High: \u20b9608.29\n  Low: \u20b9550.05\n  Total Volume: 67,402,355",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 578.3482116699219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9564.63\n  High: \u20b9587.57\n  Low: \u20b9531.11\n  Total Volume: 55,207,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 564.634619140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9582.73\n  High: \u20b9612.39\n  Low: \u20b9561.58\n  Total Volume: 53,771,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 582.728574625651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9622.52\n  High: \u20b9691.42\n  Low: \u20b9552.01\n  Total Volume: 84,413,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 622.516514078776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9583.57\n  High: \u20b9601.71\n  Low: \u20b9565.04\n  Total Volume: 34,086,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 583.5684407552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9593.58\n  High: \u20b9632.52\n  Low: \u20b9569.61\n  Total Volume: 51,871,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 593.577089436849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9591.49\n  High: \u20b9622.60\n  Low: \u20b9561.54\n  Total Volume: 34,505,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 591.4903198242188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9570.64\n  High: \u20b9594.10\n  Low: \u20b9549.81\n  Total Volume: 37,157,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 570.6398681640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.02\n  High: \u20b9568.51\n  Low: \u20b9493.32\n  Total Volume: 91,879,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 534.0240905761718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.87\n  High: \u20b9516.11\n  Low: \u20b9485.40\n  Total Volume: 42,530,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 494.87330220540366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.94\n  High: \u20b9514.69\n  Low: \u20b9454.04\n  Total Volume: 66,469,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 487.93653767903646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9500.19\n  High: \u20b9525.56\n  Low: \u20b9450.64\n  Total Volume: 61,022,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 500.1872873942057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9399.56\n  High: \u20b9440.29\n  Low: \u20b9365.86\n  Total Volume: 138,261,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 399.5638102213542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9449.54\n  High: \u20b9471.10\n  Low: \u20b9424.68\n  Total Volume: 135,598,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 449.53526102701824,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9436.66\n  High: \u20b9458.32\n  Low: \u20b9414.05\n  Total Volume: 84,047,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 436.6641153971354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9458.32\n  High: \u20b9484.90\n  Low: \u20b9428.31\n  Total Volume: 72,645,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 458.31695861816405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9415.37\n  High: \u20b9475.11\n  Low: \u20b9397.05\n  Total Volume: 114,366,230",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 415.36618855794273,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.74\n  High: \u20b9413.54\n  Low: \u20b9390.38\n  Total Volume: 59,728,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 401.742583211263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9380.79\n  High: \u20b9401.86\n  Low: \u20b9358.65\n  Total Volume: 85,560,405",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 380.7869425455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9427.85\n  High: \u20b9453.37\n  Low: \u20b9387.79\n  Total Volume: 211,762,155",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 427.85134073893227,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9434.40\n  High: \u20b9495.61\n  Low: \u20b9390.18\n  Total Volume: 136,476,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 434.40244649251304,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9483.34\n  High: \u20b9503.09\n  Low: \u20b9447.21\n  Total Volume: 137,801,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 483.3382293701172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.28\n  High: \u20b9520.23\n  Low: \u20b9456.84\n  Total Volume: 148,210,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 480.27894490559896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9499.64\n  High: \u20b9519.07\n  Low: \u20b9488.97\n  Total Volume: 108,584,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 499.6414520263672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9508.31\n  High: \u20b9539.26\n  Low: \u20b9482.57\n  Total Volume: 194,505,545",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 508.3106313069662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9521.56\n  High: \u20b9539.89\n  Low: \u20b9499.75\n  Total Volume: 106,482,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 521.5590464274088,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9532.27\n  High: \u20b9562.32\n  Low: \u20b9494.85\n  Total Volume: 110,874,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 532.2670043945312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9496.41\n  High: \u20b9515.42\n  Low: \u20b9480.32\n  Total Volume: 97,284,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 496.4080454508464,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.98\n  High: \u20b9520.89\n  Low: \u20b9479.99\n  Total Volume: 95,619,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 494.9810719807943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9520.08\n  High: \u20b9546.48\n  Low: \u20b9487.74\n  Total Volume: 87,067,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 520.083940633138,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9543.24\n  High: \u20b9573.24\n  Low: \u20b9524.73\n  Total Volume: 98,288,195",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 543.2364400227865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9555.05\n  High: \u20b9568.99\n  Low: \u20b9542.35\n  Total Volume: 68,518,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 555.0451863606771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9604.92\n  High: \u20b9640.22\n  Low: \u20b9562.05\n  Total Volume: 128,713,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 604.9216654459635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9587.63\n  High: \u20b9721.49\n  Low: \u20b9505.30\n  Total Volume: 180,081,395",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 587.6310404459635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9746.44\n  High: \u20b9781.22\n  Low: \u20b9708.50\n  Total Volume: 205,181,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 746.4441670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9767.41\n  High: \u20b9794.12\n  Low: \u20b9736.29\n  Total Volume: 139,671,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 767.4067932128906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9837.34\n  High: \u20b9909.15\n  Low: \u20b9752.08\n  Total Volume: 202,953,250",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 837.3416381835938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9904.50\n  High: \u20b91033.66\n  Low: \u20b9826.55\n  Total Volume: 487,177,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 904.4992309570313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9970.02\n  High: \u20b91011.79\n  Low: \u20b9910.53\n  Total Volume: 287,533,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 970.0223592122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9963.38\n  High: \u20b91013.39\n  Low: \u20b9905.28\n  Total Volume: 208,289,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 963.3807576497396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9975.45\n  High: \u20b91049.84\n  Low: \u20b9858.23\n  Total Volume: 184,193,055",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 975.4548950195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9869.68\n  High: \u20b9935.15\n  Low: \u20b9816.48\n  Total Volume: 147,761,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 869.6771362304687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9958.50\n  High: \u20b91032.54\n  Low: \u20b9853.93\n  Total Volume: 207,376,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 958.502197265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91024.87\n  High: \u20b91058.47\n  Low: \u20b91006.76\n  Total Volume: 114,685,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1024.865175374349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91017.92\n  High: \u20b91080.63\n  Low: \u20b9909.77\n  Total Volume: 117,180,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1017.9212768554687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9927.25\n  High: \u20b9966.23\n  Low: \u20b9876.84\n  Total Volume: 78,907,795",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 927.2470133463542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9937.93\n  High: \u20b9981.82\n  Low: \u20b9889.78\n  Total Volume: 69,435,345",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 937.9309590657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9909.42\n  High: \u20b9948.91\n  Low: \u20b9875.91\n  Total Volume: 51,780,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 909.4168701171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9904.56\n  High: \u20b9955.40\n  Low: \u20b9821.37\n  Total Volume: 63,124,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 904.5610046386719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9806.80\n  High: \u20b9859.68\n  Low: \u20b9724.07\n  Total Volume: 84,597,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 806.7966796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9824.25\n  High: \u20b9862.60\n  Low: \u20b9767.87\n  Total Volume: 76,983,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 824.2549255371093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9806.99\n  High: \u20b9854.84\n  Low: \u20b9755.44\n  Total Volume: 75,848,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 806.9894185384114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9853.31\n  High: \u20b9896.95\n  Low: \u20b9807.37\n  Total Volume: 63,563,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 853.3069681803386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9825.88\n  High: \u20b9846.07\n  Low: \u20b9800.89\n  Total Volume: 66,287,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 825.8820983886719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9836.82\n  High: \u20b9866.41\n  Low: \u20b9799.31\n  Total Volume: 55,679,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 836.8170043945313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9874.06\n  High: \u20b9899.79\n  Low: \u20b9852.73\n  Total Volume: 75,734,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 874.0577473958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9848.78\n  High: \u20b9883.06\n  Low: \u20b9830.22\n  Total Volume: 55,220,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 848.7778523763021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9864.02\n  High: \u20b9889.69\n  Low: \u20b9823.54\n  Total Volume: 48,629,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 864.018387858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9894.07\n  High: \u20b9963.01\n  Low: \u20b9852.67\n  Total Volume: 53,743,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 894.07275390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9918.17\n  High: \u20b9973.91\n  Low: \u20b9860.98\n  Total Volume: 64,725,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 918.1666341145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9969.33\n  High: \u20b91025.62\n  Low: \u20b9902.46\n  Total Volume: 59,148,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 969.3289876302083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91115.95\n  High: \u20b91176.20\n  Low: \u20b91025.58\n  Total Volume: 89,729,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1115.948828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91102.25\n  High: \u20b91149.76\n  Low: \u20b91068.31\n  Total Volume: 61,653,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1102.2506958007812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91084.87\n  High: \u20b91121.69\n  Low: \u20b91039.82\n  Total Volume: 58,525,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1084.8652099609376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91128.64\n  High: \u20b91171.96\n  Low: \u20b91081.40\n  Total Volume: 71,364,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1128.6367553710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91190.08\n  High: \u20b91267.83\n  Low: \u20b91116.26\n  Total Volume: 66,332,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1190.0828979492187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91236.47\n  High: \u20b91274.24\n  Low: \u20b91194.13\n  Total Volume: 50,506,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1236.4728759765626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91190.21\n  High: \u20b91254.48\n  Low: \u20b91141.91\n  Total Volume: 68,025,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1190.2119791666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91207.45\n  High: \u20b91300.57\n  Low: \u20b91132.23\n  Total Volume: 87,784,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1207.4548624674478,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91356.49\n  High: \u20b91403.59\n  Low: \u20b91302.49\n  Total Volume: 57,248,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1356.490010579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91339.65\n  High: \u20b91397.41\n  Low: \u20b91292.31\n  Total Volume: 59,410,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1339.653055826823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91289.21\n  High: \u20b91339.72\n  Low: \u20b91186.03\n  Total Volume: 47,736,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1289.212276204427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91260.34\n  High: \u20b91380.69\n  Low: \u20b91184.44\n  Total Volume: 73,211,137",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1260.340067545573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91268.12\n  High: \u20b91366.38\n  Low: \u20b91173.76\n  Total Volume: 60,473,854",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1268.122383626302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91150.09\n  High: \u20b91215.89\n  Low: \u20b91098.19\n  Total Volume: 68,111,146",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1150.0892944335938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91155.66\n  High: \u20b91228.51\n  Low: \u20b91081.04\n  Total Volume: 79,968,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1155.6573201497397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91279.53\n  High: \u20b91354.11\n  Low: \u20b91211.32\n  Total Volume: 48,919,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1279.5250651041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91260.92\n  High: \u20b91302.24\n  Low: \u20b91196.70\n  Total Volume: 44,784,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1260.921036783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91272.99\n  High: \u20b91322.70\n  Low: \u20b91211.40\n  Total Volume: 41,158,577",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1272.9899943033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91250.52\n  High: \u20b91308.40\n  Low: \u20b91196.00\n  Total Volume: 64,453,393",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1250.5166585286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91252.33\n  High: \u20b91280.70\n  Low: \u20b91198.70\n  Total Volume: 49,892,502",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1252.3333292643229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DR_REDDY\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91229.72\n  High: \u20b91283.50\n  Low: \u20b91157.20\n  Total Volume: 45,237,531",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DR_REDDY",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1229.721431187221,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,830 @@
+[
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2017-10-03 00:00:00+05:30 to 2017-11-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9659.53\n  High: \u20b9695.63\n  Low: \u20b9620.96\n  Total Volume: 59,903,101",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2017-10-03",
+      "end_date": "2017-11-14",
+      "rows": 30,
+      "avg_close": 659.5302368164063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2017-11-15 00:00:00+05:30 to 2017-12-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9662.53\n  High: \u20b9691.01\n  Low: \u20b9638.41\n  Total Volume: 14,568,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2017-11-15",
+      "end_date": "2017-12-27",
+      "rows": 30,
+      "avg_close": 662.5271931966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2017-12-28 00:00:00+05:30 to 2018-02-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9689.06\n  High: \u20b9706.20\n  Low: \u20b9649.52\n  Total Volume: 12,394,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2017-12-28",
+      "end_date": "2018-02-08",
+      "rows": 30,
+      "avg_close": 689.0623474121094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2018-02-09 00:00:00+05:30 to 2018-03-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9664.82\n  High: \u20b9697.94\n  Low: \u20b9641.60\n  Total Volume: 7,776,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2018-02-09",
+      "end_date": "2018-03-26",
+      "rows": 30,
+      "avg_close": 664.824473063151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2018-03-27 00:00:00+05:30 to 2018-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9701.82\n  High: \u20b9755.40\n  Low: \u20b9661.61\n  Total Volume: 18,810,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2018-03-27",
+      "end_date": "2018-05-10",
+      "rows": 30,
+      "avg_close": 701.8162556966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2018-05-11 00:00:00+05:30 to 2018-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9672.27\n  High: \u20b9709.84\n  Low: \u20b9646.05\n  Total Volume: 15,393,545",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2018-05-11",
+      "end_date": "2018-06-21",
+      "rows": 30,
+      "avg_close": 672.269862874349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2018-06-22 00:00:00+05:30 to 2018-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9659.53\n  High: \u20b9685.64\n  Low: \u20b9624.21\n  Total Volume: 5,596,811",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2018-06-22",
+      "end_date": "2018-08-02",
+      "rows": 30,
+      "avg_close": 659.5270243326823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2018-08-03 00:00:00+05:30 to 2018-09-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9657.19\n  High: \u20b9680.16\n  Low: \u20b9614.30\n  Total Volume: 8,789,104",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2018-08-03",
+      "end_date": "2018-09-18",
+      "rows": 30,
+      "avg_close": 657.1934448242188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2018-09-19 00:00:00+05:30 to 2018-11-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9552.84\n  High: \u20b9604.78\n  Low: \u20b9504.45\n  Total Volume: 14,805,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2018-09-19",
+      "end_date": "2018-11-02",
+      "rows": 30,
+      "avg_close": 552.8417063395183,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2018-11-05 00:00:00+05:30 to 2018-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9564.26\n  High: \u20b9581.56\n  Low: \u20b9552.37\n  Total Volume: 5,834,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2018-11-05",
+      "end_date": "2018-12-18",
+      "rows": 30,
+      "avg_close": 564.2632344563802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2018-12-19 00:00:00+05:30 to 2019-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9600.13\n  High: \u20b9633.97\n  Low: \u20b9566.82\n  Total Volume: 9,262,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2018-12-19",
+      "end_date": "2019-01-30",
+      "rows": 30,
+      "avg_close": 600.1252075195313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2019-01-31 00:00:00+05:30 to 2019-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9576.56\n  High: \u20b9614.20\n  Low: \u20b9551.59\n  Total Volume: 21,697,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2019-01-31",
+      "end_date": "2019-03-15",
+      "rows": 30,
+      "avg_close": 576.5606872558594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2019-03-18 00:00:00+05:30 to 2019-05-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9611.82\n  High: \u20b9657.06\n  Low: \u20b9588.35\n  Total Volume: 20,027,459",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2019-03-18",
+      "end_date": "2019-05-06",
+      "rows": 30,
+      "avg_close": 611.821708170573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2019-05-07 00:00:00+05:30 to 2019-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9666.08\n  High: \u20b9696.53\n  Low: \u20b9609.03\n  Total Volume: 18,218,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2019-05-07",
+      "end_date": "2019-06-18",
+      "rows": 30,
+      "avg_close": 666.0832702636719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2019-06-19 00:00:00+05:30 to 2019-07-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9742.14\n  High: \u20b9788.89\n  Low: \u20b9667.15\n  Total Volume: 43,931,321",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2019-06-19",
+      "end_date": "2019-07-30",
+      "rows": 30,
+      "avg_close": 742.1391194661459,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2019-07-31 00:00:00+05:30 to 2019-09-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9804.50\n  High: \u20b9844.73\n  Low: \u20b9763.02\n  Total Volume: 33,553,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2019-07-31",
+      "end_date": "2019-09-16",
+      "rows": 30,
+      "avg_close": 804.4978108723958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2019-09-17 00:00:00+05:30 to 2019-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9864.73\n  High: \u20b91003.52\n  Low: \u20b9783.25\n  Total Volume: 45,384,549",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2019-09-17",
+      "end_date": "2019-10-31",
+      "rows": 30,
+      "avg_close": 864.7278096516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2019-11-01 00:00:00+05:30 to 2019-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9956.57\n  High: \u20b9992.14\n  Low: \u20b9919.67\n  Total Volume: 157,850,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2019-11-01",
+      "end_date": "2019-12-13",
+      "rows": 30,
+      "avg_close": 956.5683390299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2019-12-16 00:00:00+05:30 to 2020-01-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9973.44\n  High: \u20b9989.22\n  Low: \u20b9951.33\n  Total Volume: 28,022,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2019-12-16",
+      "end_date": "2020-01-27",
+      "rows": 30,
+      "avg_close": 973.444521077474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2020-01-28 00:00:00+05:30 to 2020-03-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9907.24\n  High: \u20b9997.04\n  Low: \u20b9800.31\n  Total Volume: 29,447,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2020-01-28",
+      "end_date": "2020-03-11",
+      "rows": 30,
+      "avg_close": 907.2373555501302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2020-03-12 00:00:00+05:30 to 2020-04-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9663.93\n  High: \u20b9753.81\n  Low: \u20b9533.44\n  Total Volume: 44,923,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2020-03-12",
+      "end_date": "2020-04-28",
+      "rows": 30,
+      "avg_close": 663.933115641276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2020-04-29 00:00:00+05:30 to 2020-06-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9738.28\n  High: \u20b9798.48\n  Low: \u20b9680.31\n  Total Volume: 53,812,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2020-04-29",
+      "end_date": "2020-06-11",
+      "rows": 30,
+      "avg_close": 738.2840616861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2020-06-12 00:00:00+05:30 to 2020-07-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9812.70\n  High: \u20b9878.87\n  Low: \u20b9737.34\n  Total Volume: 50,115,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2020-06-12",
+      "end_date": "2020-07-23",
+      "rows": 30,
+      "avg_close": 812.6960042317709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2020-07-24 00:00:00+05:30 to 2020-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9852.57\n  High: \u20b9903.80\n  Low: \u20b9818.91\n  Total Volume: 40,501,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2020-07-24",
+      "end_date": "2020-09-03",
+      "rows": 30,
+      "avg_close": 852.5690185546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2020-09-04 00:00:00+05:30 to 2020-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9818.29\n  High: \u20b9858.39\n  Low: \u20b9778.15\n  Total Volume: 48,337,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2020-09-04",
+      "end_date": "2020-10-16",
+      "rows": 30,
+      "avg_close": 818.2906392415365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2020-10-19 00:00:00+05:30 to 2020-11-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9803.35\n  High: \u20b9853.93\n  Low: \u20b9753.37\n  Total Volume: 44,438,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2020-10-19",
+      "end_date": "2020-11-27",
+      "rows": 30,
+      "avg_close": 803.3518493652343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2020-12-01 00:00:00+05:30 to 2021-01-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9869.29\n  High: \u20b9926.25\n  Low: \u20b9831.87\n  Total Volume: 58,565,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2020-12-01",
+      "end_date": "2021-01-12",
+      "rows": 30,
+      "avg_close": 869.2885864257812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2021-01-13 00:00:00+05:30 to 2021-02-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9872.83\n  High: \u20b9916.66\n  Low: \u20b9839.98\n  Total Volume: 60,042,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2021-01-13",
+      "end_date": "2021-02-24",
+      "rows": 30,
+      "avg_close": 872.8336547851562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2021-02-25 00:00:00+05:30 to 2021-04-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9888.42\n  High: \u20b9960.93\n  Low: \u20b9854.87\n  Total Volume: 97,355,828",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2021-02-25",
+      "end_date": "2021-04-12",
+      "rows": 30,
+      "avg_close": 888.4193400065104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2021-04-13 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9945.61\n  High: \u20b9997.09\n  Low: \u20b9890.73\n  Total Volume: 81,754,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2021-04-13",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 945.61298828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9987.59\n  High: \u20b91015.10\n  Low: \u20b9958.70\n  Total Volume: 39,991,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-08",
+      "rows": 30,
+      "avg_close": 987.586728922526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2021-07-09 00:00:00+05:30 to 2021-08-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91088.53\n  High: \u20b91141.64\n  Low: \u20b91006.76\n  Total Volume: 55,548,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2021-07-09",
+      "end_date": "2021-08-23",
+      "rows": 30,
+      "avg_close": 1088.5327128092447,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2021-08-24 00:00:00+05:30 to 2021-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91192.27\n  High: \u20b91252.02\n  Low: \u20b91142.74\n  Total Volume: 61,594,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2021-08-24",
+      "end_date": "2021-10-05",
+      "rows": 30,
+      "avg_close": 1192.269921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2021-10-06 00:00:00+05:30 to 2021-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91170.38\n  High: \u20b91205.49\n  Low: \u20b91120.81\n  Total Volume: 46,011,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2021-10-06",
+      "end_date": "2021-11-18",
+      "rows": 30,
+      "avg_close": 1170.3835123697916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2021-11-22 00:00:00+05:30 to 2021-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91151.50\n  High: \u20b91186.59\n  Low: \u20b91115.45\n  Total Volume: 37,583,754",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2021-11-22",
+      "end_date": "2021-12-31",
+      "rows": 30,
+      "avg_close": 1151.4999593098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-01-03 00:00:00+05:30 to 2022-02-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91199.18\n  High: \u20b91277.81\n  Low: \u20b91087.67\n  Total Volume: 38,952,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-01-03",
+      "end_date": "2022-02-14",
+      "rows": 30,
+      "avg_close": 1199.1833821614584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-02-15 00:00:00+05:30 to 2022-03-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91078.34\n  High: \u20b91141.45\n  Low: \u20b91017.13\n  Total Volume: 42,922,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-02-15",
+      "end_date": "2022-03-30",
+      "rows": 30,
+      "avg_close": 1078.3381266276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-03-31 00:00:00+05:30 to 2022-05-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91099.00\n  High: \u20b91166.33\n  Low: \u20b91038.36\n  Total Volume: 39,461,457",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-03-31",
+      "end_date": "2022-05-16",
+      "rows": 30,
+      "avg_close": 1099.0000406901042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-05-17 00:00:00+05:30 to 2022-06-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91103.13\n  High: \u20b91167.08\n  Low: \u20b91050.29\n  Total Volume: 30,404,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-05-17",
+      "end_date": "2022-06-27",
+      "rows": 30,
+      "avg_close": 1103.125048828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-06-28 00:00:00+05:30 to 2022-08-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91164.52\n  High: \u20b91305.39\n  Low: \u20b91061.22\n  Total Volume: 38,012,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-06-28",
+      "end_date": "2022-08-08",
+      "rows": 30,
+      "avg_close": 1164.5163533528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-08-10 00:00:00+05:30 to 2022-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91291.50\n  High: \u20b91323.53\n  Low: \u20b91253.90\n  Total Volume: 32,569,893",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-08-10",
+      "end_date": "2022-09-22",
+      "rows": 30,
+      "avg_close": 1291.4951619466146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-09-23 00:00:00+05:30 to 2022-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91234.75\n  High: \u20b91270.95\n  Low: \u20b91172.69\n  Total Volume: 25,071,589",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-09-23",
+      "end_date": "2022-11-07",
+      "rows": 30,
+      "avg_close": 1234.7507242838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-11-09 00:00:00+05:30 to 2022-12-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91250.96\n  High: \u20b91287.35\n  Low: \u20b91218.91\n  Total Volume: 29,620,851",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-11-09",
+      "end_date": "2022-12-20",
+      "rows": 30,
+      "avg_close": 1250.9591756184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2022-12-21 00:00:00+05:30 to 2023-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91256.42\n  High: \u20b91315.13\n  Low: \u20b91102.72\n  Total Volume: 38,808,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2022-12-21",
+      "end_date": "2023-02-01",
+      "rows": 30,
+      "avg_close": 1256.4210856119792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2023-02-02 00:00:00+05:30 to 2023-03-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91123.77\n  High: \u20b91177.37\n  Low: \u20b91058.73\n  Total Volume: 45,349,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2023-02-02",
+      "end_date": "2023-03-16",
+      "rows": 30,
+      "avg_close": 1123.771435546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2023-03-17 00:00:00+05:30 to 2023-05-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91112.26\n  High: \u20b91163.14\n  Low: \u20b91067.65\n  Total Volume: 31,992,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2023-03-17",
+      "end_date": "2023-05-04",
+      "rows": 30,
+      "avg_close": 1112.2580444335938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2023-05-05 00:00:00+05:30 to 2023-06-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91195.75\n  High: \u20b91241.20\n  Low: \u20b91146.55\n  Total Volume: 31,836,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2023-05-05",
+      "end_date": "2023-06-15",
+      "rows": 30,
+      "avg_close": 1195.748885091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2023-06-16 00:00:00+05:30 to 2023-07-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91291.26\n  High: \u20b91315.43\n  Low: \u20b91258.04\n  Total Volume: 34,440,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2023-06-16",
+      "end_date": "2023-07-28",
+      "rows": 30,
+      "avg_close": 1291.2568725585938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2023-07-31 00:00:00+05:30 to 2023-09-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91298.63\n  High: \u20b91345.17\n  Low: \u20b91249.12\n  Total Volume: 33,313,564",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2023-07-31",
+      "end_date": "2023-09-11",
+      "rows": 30,
+      "avg_close": 1298.6328898111979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2023-09-12 00:00:00+05:30 to 2023-10-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91315.26\n  High: \u20b91368.63\n  Low: \u20b91265.86\n  Total Volume: 28,171,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2023-09-12",
+      "end_date": "2023-10-26",
+      "rows": 30,
+      "avg_close": 1315.2629923502604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2023-10-27 00:00:00+05:30 to 2023-12-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91384.06\n  High: \u20b91459.79\n  Low: \u20b91298.09\n  Total Volume: 34,167,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2023-10-27",
+      "end_date": "2023-12-11",
+      "rows": 30,
+      "avg_close": 1384.0615478515624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2023-12-12 00:00:00+05:30 to 2024-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91424.35\n  High: \u20b91475.98\n  Low: \u20b91370.43\n  Total Volume: 41,355,181",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2023-12-12",
+      "end_date": "2024-01-24",
+      "rows": 30,
+      "avg_close": 1424.3474161783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2024-01-25 00:00:00+05:30 to 2024-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91472.83\n  High: \u20b91546.82\n  Low: \u20b91375.81\n  Total Volume: 42,555,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2024-01-25",
+      "end_date": "2024-03-07",
+      "rows": 30,
+      "avg_close": 1472.8278686523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2024-03-11 00:00:00+05:30 to 2024-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91479.05\n  High: \u20b91526.45\n  Low: \u20b91441.71\n  Total Volume: 34,433,243",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2024-03-11",
+      "end_date": "2024-04-25",
+      "rows": 30,
+      "avg_close": 1479.045536295573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2024-04-26 00:00:00+05:30 to 2024-06-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91421.51\n  High: \u20b91458.12\n  Low: \u20b91336.31\n  Total Volume: 48,816,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2024-04-26",
+      "end_date": "2024-06-10",
+      "rows": 30,
+      "avg_close": 1421.5061482747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2024-06-11 00:00:00+05:30 to 2024-07-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91517.30\n  High: \u20b91656.65\n  Low: \u20b91425.34\n  Total Volume: 39,478,011",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2024-06-11",
+      "end_date": "2024-07-24",
+      "rows": 30,
+      "avg_close": 1517.3004842122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2024-07-25 00:00:00+05:30 to 2024-09-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91766.32\n  High: \u20b91924.99\n  Low: \u20b91668.37\n  Total Volume: 48,207,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2024-07-25",
+      "end_date": "2024-09-05",
+      "rows": 30,
+      "avg_close": 1766.3198689778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2024-09-06 00:00:00+05:30 to 2024-10-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91812.05\n  High: \u20b91916.50\n  Low: \u20b91698.77\n  Total Volume: 41,091,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2024-09-06",
+      "end_date": "2024-10-18",
+      "rows": 30,
+      "avg_close": 1812.0461873372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2024-10-21 00:00:00+05:30 to 2024-12-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91565.32\n  High: \u20b91712.74\n  Low: \u20b91419.35\n  Total Volume: 61,238,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2024-10-21",
+      "end_date": "2024-12-03",
+      "rows": 30,
+      "avg_close": 1565.319091796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2024-12-04 00:00:00+05:30 to 2025-01-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91432.29\n  High: \u20b91496.40\n  Low: \u20b91384.37\n  Total Volume: 48,813,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2024-12-04",
+      "end_date": "2025-01-15",
+      "rows": 30,
+      "avg_close": 1432.2873046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2025-01-16 00:00:00+05:30 to 2025-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91464.87\n  High: \u20b91537.57\n  Low: \u20b91416.30\n  Total Volume: 38,616,738",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2025-01-16",
+      "end_date": "2025-02-25",
+      "rows": 30,
+      "avg_close": 1464.8702799479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2025-02-27 00:00:00+05:30 to 2025-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91480.15\n  High: \u20b91569.80\n  Low: \u20b91385.55\n  Total Volume: 34,678,262",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2025-02-27",
+      "end_date": "2025-04-15",
+      "rows": 30,
+      "avg_close": 1480.1523274739584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2025-04-16 00:00:00+05:30 to 2025-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91729.92\n  High: \u20b91825.00\n  Low: \u20b91565.40\n  Total Volume: 40,126,707",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2025-04-16",
+      "end_date": "2025-05-29",
+      "rows": 30,
+      "avg_close": 1729.9166666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2025-05-30 00:00:00+05:30 to 2025-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91808.24\n  High: \u20b91862.50\n  Low: \u20b91755.20\n  Total Volume: 35,718,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2025-05-30",
+      "end_date": "2025-07-10",
+      "rows": 30,
+      "avg_close": 1808.236669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2025-07-11 00:00:00+05:30 to 2025-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91835.32\n  High: \u20b91877.30\n  Low: \u20b91788.40\n  Total Volume: 26,669,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2025-07-11",
+      "end_date": "2025-08-22",
+      "rows": 30,
+      "avg_close": 1835.323331705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2025-08-25 00:00:00+05:30 to 2025-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91810.45\n  High: \u20b91857.70\n  Low: \u20b91770.90\n  Total Volume: 28,078,536",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2025-08-25",
+      "end_date": "2025-10-07",
+      "rows": 30,
+      "avg_close": 1810.4533284505208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2025-10-08 00:00:00+05:30 to 2025-11-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91918.56\n  High: \u20b92027.10\n  Low: \u20b91772.90\n  Total Volume: 29,830,356",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2025-10-08",
+      "end_date": "2025-11-20",
+      "rows": 30,
+      "avg_close": 1918.5566731770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2025-11-21 00:00:00+05:30 to 2026-01-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92015.27\n  High: \u20b92067.40\n  Low: \u20b91966.00\n  Total Volume: 23,132,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2025-11-21",
+      "end_date": "2026-01-02",
+      "rows": 30,
+      "avg_close": 2015.2700032552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SBI_LIFE\nPeriod: 2026-01-05 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92057.01\n  High: \u20b92098.00\n  Low: \u20b91996.30\n  Total Volume: 20,544,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SBI_LIFE",
+      "start_date": "2026-01-05",
+      "end_date": "2026-01-30",
+      "rows": 19,
+      "avg_close": 2057.005261872944,
+      "data_type": "market_data"
+    }
+  }
+]

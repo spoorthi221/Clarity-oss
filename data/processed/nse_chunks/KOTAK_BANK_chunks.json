@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9133.78\n  High: \u20b9140.63\n  Low: \u20b9123.25\n  Total Volume: 144,546,595",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 133.77900365193685,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.93\n  High: \u20b9135.89\n  Low: \u20b9120.58\n  Total Volume: 277,082,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 128.93256225585938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.62\n  High: \u20b9145.36\n  Low: \u20b9131.64\n  Total Volume: 271,166,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 138.6194859822591,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.57\n  High: \u20b9153.41\n  Low: \u20b9138.78\n  Total Volume: 202,633,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 147.56756846110025,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.39\n  High: \u20b9155.53\n  Low: \u20b9147.12\n  Total Volume: 261,655,850",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 151.38878987630207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.71\n  High: \u20b9162.99\n  Low: \u20b9151.69\n  Total Volume: 232,779,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 157.71358642578124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.51\n  High: \u20b9163.46\n  Low: \u20b9152.95\n  Total Volume: 514,547,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 157.50978037516276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.44\n  High: \u20b9156.99\n  Low: \u20b9141.38\n  Total Volume: 241,050,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 147.44279073079426,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.48\n  High: \u20b9158.11\n  Low: \u20b9138.31\n  Total Volume: 312,213,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 146.47943267822265,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.16\n  High: \u20b9172.62\n  Low: \u20b9152.63\n  Total Volume: 349,871,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 162.16085306803384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9176.60\n  High: \u20b9182.51\n  Low: \u20b9170.52\n  Total Volume: 297,009,915",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 176.60054524739584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.20\n  High: \u20b9196.36\n  Low: \u20b9184.45\n  Total Volume: 265,901,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 191.19964599609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9194.90\n  High: \u20b9203.27\n  Low: \u20b9188.56\n  Total Volume: 320,877,155",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 194.8951644897461,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.06\n  High: \u20b9203.29\n  Low: \u20b9191.88\n  Total Volume: 240,028,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 197.05536244710285,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.11\n  High: \u20b9218.04\n  Low: \u20b9194.90\n  Total Volume: 311,302,775",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 206.11065622965495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.63\n  High: \u20b9207.03\n  Low: \u20b9197.65\n  Total Volume: 257,830,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 201.62976684570313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9203.56\n  High: \u20b9214.90\n  Low: \u20b9198.95\n  Total Volume: 308,843,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 203.5613235473633,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9213.77\n  High: \u20b9223.02\n  Low: \u20b9205.33\n  Total Volume: 332,078,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 213.76792602539064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9219.82\n  High: \u20b9233.20\n  Low: \u20b9206.68\n  Total Volume: 283,210,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 219.82423706054686,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9252.69\n  High: \u20b9265.53\n  Low: \u20b9235.91\n  Total Volume: 358,515,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 252.6929443359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9268.61\n  High: \u20b9280.37\n  Low: \u20b9259.29\n  Total Volume: 256,927,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 268.6131164550781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9256.55\n  High: \u20b9266.15\n  Low: \u20b9247.91\n  Total Volume: 334,912,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 256.5496607462565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.84\n  High: \u20b9251.00\n  Low: \u20b9209.45\n  Total Volume: 501,424,825",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 233.83584849039713,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.47\n  High: \u20b9245.63\n  Low: \u20b9220.87\n  Total Volume: 371,589,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 231.4666946411133,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9245.36\n  High: \u20b9254.73\n  Low: \u20b9234.94\n  Total Volume: 654,496,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 245.3624526977539,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9251.76\n  High: \u20b9259.09\n  Low: \u20b9241.48\n  Total Volume: 869,029,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 251.75528564453126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.50\n  High: \u20b9275.98\n  Low: \u20b9244.04\n  Total Volume: 429,265,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 261.4986414591471,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9285.88\n  High: \u20b9305.63\n  Low: \u20b9269.80\n  Total Volume: 439,502,525",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 285.8819071451823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.59\n  High: \u20b9304.83\n  Low: \u20b9290.70\n  Total Volume: 316,303,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 296.5888600667318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9298.10\n  High: \u20b9306.37\n  Low: \u20b9288.96\n  Total Volume: 420,743,530",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 298.0979512532552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.33\n  High: \u20b9328.27\n  Low: \u20b9280.86\n  Total Volume: 453,768,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 306.32724812825523,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9318.40\n  High: \u20b9324.41\n  Low: \u20b9309.49\n  Total Volume: 336,800,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 318.4044565836588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9334.79\n  High: \u20b9344.46\n  Low: \u20b9325.24\n  Total Volume: 358,865,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 334.78668111165365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9331.82\n  High: \u20b9341.55\n  Low: \u20b9315.78\n  Total Volume: 445,356,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 331.82139994303384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.67\n  High: \u20b9335.15\n  Low: \u20b9218.74\n  Total Volume: 987,297,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 276.67379099527994,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.89\n  High: \u20b9270.31\n  Low: \u20b9221.80\n  Total Volume: 1,058,936,395",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 239.88681233723958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9264.55\n  High: \u20b9276.82\n  Low: \u20b9243.78\n  Total Volume: 947,510,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 264.54612019856773,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9267.27\n  High: \u20b9276.73\n  Low: \u20b9256.93\n  Total Volume: 593,461,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 267.27240702311195,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9266.64\n  High: \u20b9292.20\n  Low: \u20b9248.18\n  Total Volume: 628,734,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 266.6370615641276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.88\n  High: \u20b9360.07\n  Low: \u20b9260.82\n  Total Volume: 906,749,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 297.8848459879557,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9376.86\n  High: \u20b9398.20\n  Low: \u20b9352.64\n  Total Volume: 1,140,563,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 376.85924072265624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9377.56\n  High: \u20b9401.91\n  Low: \u20b9341.16\n  Total Volume: 718,708,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 377.56496378580727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9378.02\n  High: \u20b9402.25\n  Low: \u20b9351.11\n  Total Volume: 583,204,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 378.0203857421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9351.15\n  High: \u20b9360.78\n  Low: \u20b9338.13\n  Total Volume: 494,169,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 351.1499847412109,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9352.24\n  High: \u20b9361.47\n  Low: \u20b9339.91\n  Total Volume: 426,711,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 352.2397694905599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9342.78\n  High: \u20b9353.96\n  Low: \u20b9326.96\n  Total Volume: 548,303,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 342.7779602050781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9358.59\n  High: \u20b9400.72\n  Low: \u20b9338.20\n  Total Volume: 661,646,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 358.5893971761068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.74\n  High: \u20b9440.57\n  Low: \u20b9385.85\n  Total Volume: 500,479,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 406.7421162923177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9393.81\n  High: \u20b9422.22\n  Low: \u20b9357.44\n  Total Volume: 475,372,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 393.8136871337891,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.52\n  High: \u20b9389.89\n  Low: \u20b9346.04\n  Total Volume: 367,599,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 369.52405904134116,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9361.62\n  High: \u20b9387.10\n  Low: \u20b9341.12\n  Total Volume: 469,925,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 361.61814676920574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9351.32\n  High: \u20b9365.86\n  Low: \u20b9340.25\n  Total Volume: 493,965,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 351.3150563557943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.98\n  High: \u20b9387.81\n  Low: \u20b9346.20\n  Total Volume: 514,542,085",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 364.9801096598307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9343.96\n  High: \u20b9367.78\n  Low: \u20b9327.29\n  Total Volume: 403,358,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 343.9581268310547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9371.15\n  High: \u20b9386.39\n  Low: \u20b9349.53\n  Total Volume: 405,386,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 371.14995829264325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.77\n  High: \u20b9389.74\n  Low: \u20b9351.98\n  Total Volume: 317,189,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 370.77435201009115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9382.57\n  High: \u20b9391.97\n  Low: \u20b9368.19\n  Total Volume: 354,015,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 382.5654266357422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.97\n  High: \u20b9381.12\n  Low: \u20b9354.81\n  Total Volume: 433,755,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 364.966884358724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.33\n  High: \u20b9358.72\n  Low: \u20b9338.42\n  Total Volume: 525,126,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 349.3289805094401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9347.65\n  High: \u20b9377.87\n  Low: \u20b9328.64\n  Total Volume: 706,141,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 347.6544596354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9385.65\n  High: \u20b9401.63\n  Low: \u20b9374.57\n  Total Volume: 1,024,032,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 385.6529307047526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9372.17\n  High: \u20b9390.61\n  Low: \u20b9363.47\n  Total Volume: 680,245,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 372.1664072672526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9366.14\n  High: \u20b9392.83\n  Low: \u20b9349.37\n  Total Volume: 649,111,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 366.138340250651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.27\n  High: \u20b9364.10\n  Low: \u20b9343.09\n  Total Volume: 592,001,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 353.26706848144534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9348.40\n  High: \u20b9353.77\n  Low: \u20b9338.21\n  Total Volume: 446,753,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 348.3970245361328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.11\n  High: \u20b9383.41\n  Low: \u20b9347.67\n  Total Volume: 618,548,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 367.1092488606771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9355.54\n  High: \u20b9369.47\n  Low: \u20b9341.14\n  Total Volume: 728,978,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 355.5436116536458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9348.20\n  High: \u20b9357.34\n  Low: \u20b9335.96\n  Total Volume: 864,079,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 348.2004699707031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9338.76\n  High: \u20b9367.73\n  Low: \u20b9308.65\n  Total Volume: 1,588,243,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 338.7603769938151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9350.67\n  High: \u20b9369.81\n  Low: \u20b9326.85\n  Total Volume: 1,092,047,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 350.67157491048175,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9358.07\n  High: \u20b9368.07\n  Low: \u20b9348.84\n  Total Volume: 715,825,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 358.0699991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9365.40\n  High: \u20b9386.49\n  Low: \u20b9352.42\n  Total Volume: 695,652,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 365.4007130940755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9356.04\n  High: \u20b9381.72\n  Low: \u20b9337.18\n  Total Volume: 621,434,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 356.03917134602864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.38\n  High: \u20b9360.71\n  Low: \u20b9345.15\n  Total Volume: 563,055,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 353.38023783365884,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9371.18\n  High: \u20b9391.58\n  Low: \u20b9347.28\n  Total Volume: 618,007,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 371.1837117513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9397.21\n  High: \u20b9434.73\n  Low: \u20b9380.15\n  Total Volume: 738,391,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 397.20570983886716,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9428.43\n  High: \u20b9453.24\n  Low: \u20b9407.10\n  Total Volume: 621,838,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 428.43104044596356,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9422.28\n  High: \u20b9444.21\n  Low: \u20b9407.51\n  Total Volume: 546,759,195",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 422.2831278483073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9423.20\n  High: \u20b9445.35\n  Low: \u20b9391.94\n  Total Volume: 593,775,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 423.2025594075521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9396.70\n  High: \u20b9410.92\n  Low: \u20b9388.50\n  Total Volume: 462,204,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 396.7046681722005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9424.01\n  High: \u20b9445.12\n  Low: \u20b9398.32\n  Total Volume: 495,794,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 424.0100036621094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9424.43\n  High: \u20b9436.48\n  Low: \u20b9413.98\n  Total Volume: 463,833,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 424.4320027669271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for KOTAK_BANK\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9426.52\n  High: \u20b9443.56\n  Low: \u20b9408.00\n  Total Volume: 417,909,682",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "KOTAK_BANK",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 426.52482552363955,
+      "data_type": "market_data"
+    }
+  }
+]

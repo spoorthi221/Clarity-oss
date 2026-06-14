@@ -1,0 +1,123 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* ── iOS Safe Areas ──────────────────────────────────────── */
+.safe-area-inset {
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+
+/* ── Scrollbar (light mode) ───────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* ── Focus ring ──────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* ── Smooth number transitions ───────────────────────────── */
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+/* ── Page transition ─────────────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.page-enter {
+  animation: fadeUp 180ms var(--ease-out-expo) both;
+}
+
+/* ── Subtle pulse for live indicators ────────────────────── */
+@keyframes subtle-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+.animate-subtle-pulse {
+  animation: subtle-pulse 2s ease-in-out infinite;
+}
+
+/* ── Shimmer sweep for skeleton loaders ──────────────── */
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.animate-shimmer {
+  animation: shimmer 1.8s ease-in-out infinite;
+}
+
+/* ── Prose / Markdown styles ──────────────────────────────── */
+.prose table {
+  @apply w-full border-collapse text-sm;
+}
+.prose th {
+  @apply border border-border bg-surface-2 px-3 py-2 text-left text-xs font-semibold text-muted-foreground;
+}
+.prose td {
+  @apply border border-border px-3 py-2 text-sm text-foreground;
+}
+.prose thead {
+  @apply bg-surface-2;
+}
+
+.prose ul {
+  @apply space-y-1;
+}
+.prose ol {
+  @apply space-y-1;
+}
+.prose li {
+  @apply text-sm text-foreground;
+}
+
+.prose h2, .prose h3, .prose h4 {
+  @apply text-foreground font-semibold mt-4 mb-2;
+}
+.prose h2 { @apply text-base; }
+.prose h3 { @apply text-sm; }
+
+.prose strong {
+  @apply text-foreground font-semibold;
+}
+
+.prose code {
+  @apply bg-surface-2 px-1.5 py-0.5 rounded text-xs text-foreground;
+}
+.prose pre {
+  @apply bg-surface-2 border border-border rounded-lg p-3 overflow-x-auto;
+}
+
+/* ── Selection — warm gold tint ────────────────────────────── */
+::selection {
+  background: rgba(200, 169, 110, 0.25);
+  color: #1C1917;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(200,169,111,0.15) 25%,
+    rgba(200,169,111,0.35) 50%,
+    rgba(200,169,111,0.15) 75%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+}

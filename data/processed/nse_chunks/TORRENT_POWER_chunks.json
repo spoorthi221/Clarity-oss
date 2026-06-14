@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.30\n  High: \u20b9189.49\n  Low: \u20b9154.10\n  Total Volume: 47,290,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 174.29745330810547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.30\n  High: \u20b9199.68\n  Low: \u20b9172.63\n  Total Volume: 27,989,747",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 183.3005854288737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.58\n  High: \u20b9200.25\n  Low: \u20b9181.73\n  Total Volume: 10,596,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 187.5774185180664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.51\n  High: \u20b9163.29\n  Low: \u20b9139.01\n  Total Volume: 21,698,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 146.50686543782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.34\n  High: \u20b9151.98\n  Low: \u20b9136.21\n  Total Volume: 21,072,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 141.3423100789388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9148.65\n  High: \u20b9156.92\n  Low: \u20b9142.21\n  Total Volume: 14,124,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 148.65482228597006,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.71\n  High: \u20b9148.37\n  Low: \u20b9137.06\n  Total Volume: 19,535,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 142.7148468017578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.96\n  High: \u20b9152.46\n  Low: \u20b9131.43\n  Total Volume: 13,855,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 141.95968170166014,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.38\n  High: \u20b9169.81\n  Low: \u20b9140.59\n  Total Volume: 35,400,399",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 152.3792953491211,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.88\n  High: \u20b9177.23\n  Low: \u20b9154.98\n  Total Volume: 29,301,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 165.87765248616537,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.54\n  High: \u20b9191.69\n  Low: \u20b9172.49\n  Total Volume: 30,685,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 181.54287618001302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.23\n  High: \u20b9183.59\n  Low: \u20b9148.88\n  Total Volume: 23,857,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 159.23079579671224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.04\n  High: \u20b9155.77\n  Low: \u20b9142.85\n  Total Volume: 25,554,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 149.0431884765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9172.34\n  High: \u20b9186.89\n  Low: \u20b9150.64\n  Total Volume: 52,657,299",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 172.34361928304037,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.48\n  High: \u20b9226.79\n  Low: \u20b9171.23\n  Total Volume: 41,856,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 191.4822764078776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9221.48\n  High: \u20b9234.86\n  Low: \u20b9204.11\n  Total Volume: 39,656,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 221.47980041503905,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9230.98\n  High: \u20b9250.61\n  Low: \u20b9211.29\n  Total Volume: 44,594,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 230.98147379557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9216.60\n  High: \u20b9234.08\n  Low: \u20b9198.90\n  Total Volume: 40,477,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 216.6004852294922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.39\n  High: \u20b9208.83\n  Low: \u20b9183.69\n  Total Volume: 26,187,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 197.3880193074544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.55\n  High: \u20b9220.10\n  Low: \u20b9175.49\n  Total Volume: 28,803,357",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 196.55019887288412,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.70\n  High: \u20b9220.96\n  Low: \u20b9182.43\n  Total Volume: 23,509,937",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 195.70398610432943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9200.23\n  High: \u20b9220.75\n  Low: \u20b9185.52\n  Total Volume: 34,680,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 200.23023122151693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.14\n  High: \u20b9225.35\n  Low: \u20b9184.23\n  Total Volume: 39,251,406",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 198.1377680460612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.10\n  High: \u20b9226.44\n  Low: \u20b9184.81\n  Total Volume: 42,586,841",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 212.0996103922526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9216.85\n  High: \u20b9225.06\n  Low: \u20b9205.29\n  Total Volume: 47,666,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 216.85013936360676,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.06\n  High: \u20b9221.46\n  Low: \u20b9194.51\n  Total Volume: 37,186,852",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 205.05878499348958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9214.28\n  High: \u20b9220.75\n  Low: \u20b9205.16\n  Total Volume: 27,311,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 214.28123118082684,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9208.40\n  High: \u20b9216.74\n  Low: \u20b9196.47\n  Total Volume: 21,614,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 208.4022684733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.12\n  High: \u20b9265.32\n  Low: \u20b9204.41\n  Total Volume: 59,268,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 232.117995707194,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9251.17\n  High: \u20b9264.93\n  Low: \u20b9236.27\n  Total Volume: 35,179,139",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 251.16681620279948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.63\n  High: \u20b9249.02\n  Low: \u20b9230.85\n  Total Volume: 27,487,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 239.6327860514323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9243.11\n  High: \u20b9256.06\n  Low: \u20b9235.24\n  Total Volume: 37,067,004",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 243.10777231852214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.49\n  High: \u20b9257.38\n  Low: \u20b9230.55\n  Total Volume: 25,668,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 239.4934285481771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9269.07\n  High: \u20b9280.80\n  Low: \u20b9255.89\n  Total Volume: 48,773,887",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 269.0661829630534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9257.03\n  High: \u20b9281.73\n  Low: \u20b9220.63\n  Total Volume: 40,939,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 257.03321380615233,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.79\n  High: \u20b9292.61\n  Low: \u20b9257.81\n  Total Volume: 51,953,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 271.79173075358074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9288.19\n  High: \u20b9304.68\n  Low: \u20b9281.11\n  Total Volume: 37,391,498",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 288.18763834635416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9291.79\n  High: \u20b9318.29\n  Low: \u20b9280.36\n  Total Volume: 50,310,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 291.7939900716146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9292.30\n  High: \u20b9314.27\n  Low: \u20b9271.47\n  Total Volume: 31,225,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 292.3039255777995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9272.75\n  High: \u20b9284.96\n  Low: \u20b9260.82\n  Total Volume: 31,315,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 272.7482218424479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.57\n  High: \u20b9296.85\n  Low: \u20b9269.44\n  Total Volume: 45,422,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 281.5673787434896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9286.18\n  High: \u20b9299.86\n  Low: \u20b9269.79\n  Total Volume: 50,006,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 286.17591756184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9351.97\n  High: \u20b9384.32\n  Low: \u20b9291.24\n  Total Volume: 79,394,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 351.9679799397787,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.51\n  High: \u20b9405.68\n  Low: \u20b9339.64\n  Total Volume: 32,167,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 367.5118418375651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.04\n  High: \u20b9426.81\n  Low: \u20b9381.99\n  Total Volume: 76,688,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 402.0359252929687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.33\n  High: \u20b9437.82\n  Low: \u20b9411.34\n  Total Volume: 25,391,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 425.3292948404948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9431.55\n  High: \u20b9450.47\n  Low: \u20b9412.34\n  Total Volume: 34,550,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 431.55250651041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9460.60\n  High: \u20b9490.79\n  Low: \u20b9444.83\n  Total Volume: 48,973,979",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 460.59972330729164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9501.58\n  High: \u20b9544.75\n  Low: \u20b9465.99\n  Total Volume: 33,592,287",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 501.58374938964846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9505.59\n  High: \u20b9528.69\n  Low: \u20b9485.42\n  Total Volume: 18,708,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 505.59100952148435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9452.69\n  High: \u20b9528.15\n  Low: \u20b9411.33\n  Total Volume: 32,641,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 452.6896647135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9483.65\n  High: \u20b9528.47\n  Low: \u20b9446.67\n  Total Volume: 20,522,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 483.64720865885414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9424.84\n  High: \u20b9497.16\n  Low: \u20b9388.87\n  Total Volume: 21,450,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 424.84131876627606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.71\n  High: \u20b9484.74\n  Low: \u20b9418.37\n  Total Volume: 17,296,307",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 443.7058390299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9518.39\n  High: \u20b9544.21\n  Low: \u20b9464.69\n  Total Volume: 18,182,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 518.3873189290365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9471.44\n  High: \u20b9524.02\n  Low: \u20b9442.78\n  Total Volume: 12,404,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 471.444492594401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.78\n  High: \u20b9509.20\n  Low: \u20b9449.96\n  Total Volume: 12,925,383",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 482.7826619466146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9464.59\n  High: \u20b9503.32\n  Low: \u20b9442.23\n  Total Volume: 7,812,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 464.5866404215495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.53\n  High: \u20b9490.04\n  Low: \u20b9403.18\n  Total Volume: 32,771,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 442.5318532307943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9507.49\n  High: \u20b9527.82\n  Low: \u20b9471.32\n  Total Volume: 26,996,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 507.4909912109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.93\n  High: \u20b9548.04\n  Low: \u20b9509.97\n  Total Volume: 6,573,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 524.9334259033203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9618.33\n  High: \u20b9665.34\n  Low: \u20b9545.43\n  Total Volume: 35,951,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 618.3275187174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9628.54\n  High: \u20b9659.73\n  Low: \u20b9587.76\n  Total Volume: 15,355,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 628.5434733072917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9696.78\n  High: \u20b9728.26\n  Low: \u20b9639.39\n  Total Volume: 12,656,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 696.7783223470052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.65\n  High: \u20b9811.77\n  Low: \u20b9687.82\n  Total Volume: 13,002,341",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 739.6526265462239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9917.59\n  High: \u20b91010.53\n  Low: \u20b9821.55\n  Total Volume: 32,149,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 917.5933654785156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91052.04\n  High: \u20b91176.24\n  Low: \u20b9957.87\n  Total Volume: 20,814,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1052.0402201334634,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91244.63\n  High: \u20b91569.58\n  Low: \u20b91059.64\n  Total Volume: 75,091,524",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1244.634033203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91418.74\n  High: \u20b91554.30\n  Low: \u20b91292.94\n  Total Volume: 23,211,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1418.7426432291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91487.73\n  High: \u20b91581.82\n  Low: \u20b91375.22\n  Total Volume: 37,954,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1487.7297648111978,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91630.63\n  High: \u20b91839.53\n  Low: \u20b91471.47\n  Total Volume: 40,217,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1630.6278645833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91753.72\n  High: \u20b91905.02\n  Low: \u20b91604.17\n  Total Volume: 29,442,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1753.719775390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91802.02\n  High: \u20b91945.18\n  Low: \u20b91536.51\n  Total Volume: 22,919,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1802.0228678385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91554.09\n  High: \u20b91664.74\n  Low: \u20b91388.97\n  Total Volume: 30,274,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1554.0912841796876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91400.31\n  High: \u20b91516.31\n  Low: \u20b91263.85\n  Total Volume: 17,785,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1400.3085123697917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91332.09\n  High: \u20b91524.68\n  Low: \u20b91230.77\n  Total Volume: 18,204,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1332.0861409505208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91514.12\n  High: \u20b91617.84\n  Low: \u20b91366.84\n  Total Volume: 13,879,052",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1514.1168904622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91410.13\n  High: \u20b91461.90\n  Low: \u20b91366.80\n  Total Volume: 17,808,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1410.1329467773437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91382.33\n  High: \u20b91473.20\n  Low: \u20b91288.20\n  Total Volume: 11,497,313",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1382.3266642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91285.69\n  High: \u20b91362.10\n  Low: \u20b91227.30\n  Total Volume: 17,451,112",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1285.690010579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91277.96\n  High: \u20b91344.80\n  Low: \u20b91200.00\n  Total Volume: 16,769,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1277.9600016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91295.13\n  High: \u20b91336.80\n  Low: \u20b91252.70\n  Total Volume: 12,184,613",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1295.1266642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_POWER\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91329.29\n  High: \u20b91409.00\n  Low: \u20b91266.60\n  Total Volume: 9,649,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_POWER",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1329.2928510393415,
+      "data_type": "market_data"
+    }
+  }
+]

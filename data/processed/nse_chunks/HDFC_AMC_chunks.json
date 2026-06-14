@@ -1,0 +1,746 @@
+[
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2018-08-06 00:00:00+05:30 to 2018-09-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9766.33\n  High: \u20b9861.60\n  Low: \u20b9625.06\n  Total Volume: 104,052,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2018-08-06",
+      "end_date": "2018-09-19",
+      "rows": 30,
+      "avg_close": 766.327587890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2018-09-21 00:00:00+05:30 to 2018-11-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.91\n  High: \u20b9638.46\n  Low: \u20b9562.97\n  Total Volume: 24,975,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2018-09-21",
+      "end_date": "2018-11-05",
+      "rows": 30,
+      "avg_close": 601.9105448404948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2018-11-06 00:00:00+05:30 to 2018-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9658.66\n  High: \u20b9706.89\n  Low: \u20b9618.22\n  Total Volume: 10,221,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2018-11-06",
+      "end_date": "2018-12-19",
+      "rows": 30,
+      "avg_close": 658.6552978515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2018-12-20 00:00:00+05:30 to 2019-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9655.41\n  High: \u20b9687.15\n  Low: \u20b9604.54\n  Total Volume: 6,297,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2018-12-20",
+      "end_date": "2019-01-31",
+      "rows": 30,
+      "avg_close": 655.4061971028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2019-02-01 00:00:00+05:30 to 2019-03-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9621.02\n  High: \u20b9677.76\n  Low: \u20b9581.82\n  Total Volume: 6,136,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2019-02-01",
+      "end_date": "2019-03-18",
+      "rows": 30,
+      "avg_close": 621.0208312988282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2019-03-19 00:00:00+05:30 to 2019-05-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9701.10\n  High: \u20b9759.33\n  Low: \u20b9657.19\n  Total Volume: 7,277,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2019-03-19",
+      "end_date": "2019-05-07",
+      "rows": 30,
+      "avg_close": 701.0967264811198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2019-05-08 00:00:00+05:30 to 2019-06-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9779.89\n  High: \u20b9866.19\n  Low: \u20b9708.22\n  Total Volume: 10,437,746",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2019-05-08",
+      "end_date": "2019-06-19",
+      "rows": 30,
+      "avg_close": 779.8885803222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2019-06-20 00:00:00+05:30 to 2019-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9914.05\n  High: \u20b91043.23\n  Low: \u20b9814.64\n  Total Volume: 27,234,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2019-06-20",
+      "end_date": "2019-07-31",
+      "rows": 30,
+      "avg_close": 914.0548848470052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2019-08-01 00:00:00+05:30 to 2019-09-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91065.63\n  High: \u20b91199.28\n  Low: \u20b9925.06\n  Total Volume: 26,726,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2019-08-01",
+      "end_date": "2019-09-17",
+      "rows": 30,
+      "avg_close": 1065.6259643554688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2019-09-18 00:00:00+05:30 to 2019-11-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91275.11\n  High: \u20b91388.65\n  Low: \u20b91173.36\n  Total Volume: 21,705,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2019-09-18",
+      "end_date": "2019-11-01",
+      "rows": 30,
+      "avg_close": 1275.1070922851563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2019-11-04 00:00:00+05:30 to 2019-12-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91501.22\n  High: \u20b91696.30\n  Low: \u20b91300.48\n  Total Volume: 85,198,676",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2019-11-04",
+      "end_date": "2019-12-16",
+      "rows": 30,
+      "avg_close": 1501.2201538085938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2019-12-17 00:00:00+05:30 to 2020-01-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91430.16\n  High: \u20b91468.39\n  Low: \u20b91377.88\n  Total Volume: 24,516,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2019-12-17",
+      "end_date": "2020-01-28",
+      "rows": 30,
+      "avg_close": 1430.1619099934896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2020-01-29 00:00:00+05:30 to 2020-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91426.40\n  High: \u20b91522.63\n  Low: \u20b91114.73\n  Total Volume: 22,087,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2020-01-29",
+      "end_date": "2020-03-12",
+      "rows": 30,
+      "avg_close": 1426.398592122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2020-03-13 00:00:00+05:30 to 2020-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91075.05\n  High: \u20b91256.72\n  Low: \u20b9911.72\n  Total Volume: 34,694,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2020-03-13",
+      "end_date": "2020-04-29",
+      "rows": 30,
+      "avg_close": 1075.0477600097656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2020-04-30 00:00:00+05:30 to 2020-06-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91155.71\n  High: \u20b91234.54\n  Low: \u20b91097.29\n  Total Volume: 16,939,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2020-04-30",
+      "end_date": "2020-06-12",
+      "rows": 30,
+      "avg_close": 1155.7130045572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2020-06-15 00:00:00+05:30 to 2020-07-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91125.00\n  High: \u20b91178.58\n  Low: \u20b91087.12\n  Total Volume: 36,521,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2020-06-15",
+      "end_date": "2020-07-24",
+      "rows": 30,
+      "avg_close": 1124.9951212565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2020-07-27 00:00:00+05:30 to 2020-09-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91097.14\n  High: \u20b91137.97\n  Low: \u20b91058.90\n  Total Volume: 21,485,298",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2020-07-27",
+      "end_date": "2020-09-04",
+      "rows": 30,
+      "avg_close": 1097.1367513020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2020-09-07 00:00:00+05:30 to 2020-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91040.32\n  High: \u20b91103.37\n  Low: \u20b9956.89\n  Total Volume: 19,883,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2020-09-07",
+      "end_date": "2020-10-19",
+      "rows": 30,
+      "avg_close": 1040.3213928222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2020-10-20 00:00:00+05:30 to 2020-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91087.66\n  High: \u20b91159.56\n  Low: \u20b91023.75\n  Total Volume: 18,225,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2020-10-20",
+      "end_date": "2020-12-01",
+      "rows": 30,
+      "avg_close": 1087.6637390136718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2020-12-02 00:00:00+05:30 to 2021-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91321.22\n  High: \u20b91476.75\n  Low: \u20b91162.44\n  Total Volume: 26,547,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2020-12-02",
+      "end_date": "2021-01-13",
+      "rows": 30,
+      "avg_close": 1321.2172810872396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2021-01-14 00:00:00+05:30 to 2021-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91373.65\n  High: \u20b91508.28\n  Low: \u20b91305.30\n  Total Volume: 17,096,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2021-01-14",
+      "end_date": "2021-02-25",
+      "rows": 30,
+      "avg_close": 1373.650614420573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2021-02-26 00:00:00+05:30 to 2021-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91346.83\n  High: \u20b91450.82\n  Low: \u20b91277.53\n  Total Volume: 17,631,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2021-02-26",
+      "end_date": "2021-04-13",
+      "rows": 30,
+      "avg_close": 1346.8269612630208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2021-04-15 00:00:00+05:30 to 2021-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91280.61\n  High: \u20b91351.12\n  Low: \u20b91236.88\n  Total Volume: 15,900,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2021-04-15",
+      "end_date": "2021-05-28",
+      "rows": 30,
+      "avg_close": 1280.6098347981772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2021-05-31 00:00:00+05:30 to 2021-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91361.70\n  High: \u20b91407.19\n  Low: \u20b91323.42\n  Total Volume: 12,860,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2021-05-31",
+      "end_date": "2021-07-09",
+      "rows": 30,
+      "avg_close": 1361.7041625976562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2021-07-12 00:00:00+05:30 to 2021-08-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91349.20\n  High: \u20b91424.14\n  Low: \u20b91300.89\n  Total Volume: 23,849,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2021-07-12",
+      "end_date": "2021-08-24",
+      "rows": 30,
+      "avg_close": 1349.2040079752603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2021-08-25 00:00:00+05:30 to 2021-10-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91433.94\n  High: \u20b91519.68\n  Low: \u20b91332.11\n  Total Volume: 41,663,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2021-08-25",
+      "end_date": "2021-10-06",
+      "rows": 30,
+      "avg_close": 1433.9394124348958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2021-10-07 00:00:00+05:30 to 2021-11-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91263.07\n  High: \u20b91357.73\n  Low: \u20b91155.39\n  Total Volume: 18,694,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2021-10-07",
+      "end_date": "2021-11-22",
+      "rows": 30,
+      "avg_close": 1263.0710205078126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2021-11-23 00:00:00+05:30 to 2022-01-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91137.33\n  High: \u20b91187.08\n  Low: \u20b91064.77\n  Total Volume: 18,235,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2021-11-23",
+      "end_date": "2022-01-03",
+      "rows": 30,
+      "avg_close": 1137.3305297851562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-01-04 00:00:00+05:30 to 2022-02-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91073.56\n  High: \u20b91158.96\n  Low: \u20b9985.22\n  Total Volume: 19,409,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-01-04",
+      "end_date": "2022-02-15",
+      "rows": 30,
+      "avg_close": 1073.5636291503906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-02-16 00:00:00+05:30 to 2022-03-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9986.84\n  High: \u20b91029.98\n  Low: \u20b9930.13\n  Total Volume: 19,455,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-02-16",
+      "end_date": "2022-03-31",
+      "rows": 30,
+      "avg_close": 986.8361857096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-04-01 00:00:00+05:30 to 2022-05-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9953.64\n  High: \u20b91083.82\n  Low: \u20b9810.45\n  Total Volume: 24,625,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-04-01",
+      "end_date": "2022-05-17",
+      "rows": 30,
+      "avg_close": 953.638818359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-05-18 00:00:00+05:30 to 2022-06-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9840.51\n  High: \u20b9885.29\n  Low: \u20b9783.46\n  Total Volume: 46,342,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-05-18",
+      "end_date": "2022-06-28",
+      "rows": 30,
+      "avg_close": 840.5112121582031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-06-29 00:00:00+05:30 to 2022-08-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9903.25\n  High: \u20b9945.76\n  Low: \u20b9821.16\n  Total Volume: 20,734,812",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-06-29",
+      "end_date": "2022-08-10",
+      "rows": 30,
+      "avg_close": 903.2522583007812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-08-11 00:00:00+05:30 to 2022-09-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9959.27\n  High: \u20b91026.59\n  Low: \u20b9887.97\n  Total Volume: 30,998,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-08-11",
+      "end_date": "2022-09-23",
+      "rows": 30,
+      "avg_close": 959.2703145345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-09-26 00:00:00+05:30 to 2022-11-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9929.97\n  High: \u20b9991.06\n  Low: \u20b9865.19\n  Total Volume: 14,677,944",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-09-26",
+      "end_date": "2022-11-09",
+      "rows": 30,
+      "avg_close": 929.9686442057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-11-10 00:00:00+05:30 to 2022-12-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91023.94\n  High: \u20b91080.24\n  Low: \u20b9963.50\n  Total Volume: 18,505,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-11-10",
+      "end_date": "2022-12-21",
+      "rows": 30,
+      "avg_close": 1023.9383483886719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2022-12-22 00:00:00+05:30 to 2023-02-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9978.64\n  High: \u20b91035.08\n  Low: \u20b9869.68\n  Total Volume: 15,485,064",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2022-12-22",
+      "end_date": "2023-02-02",
+      "rows": 30,
+      "avg_close": 978.6402811686198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2023-02-03 00:00:00+05:30 to 2023-03-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9856.12\n  High: \u20b9906.60\n  Low: \u20b9789.11\n  Total Volume: 21,663,206",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2023-02-03",
+      "end_date": "2023-03-17",
+      "rows": 30,
+      "avg_close": 856.1171997070312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2023-03-20 00:00:00+05:30 to 2023-05-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9825.90\n  High: \u20b9858.67\n  Low: \u20b9787.28\n  Total Volume: 40,368,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2023-03-20",
+      "end_date": "2023-05-05",
+      "rows": 30,
+      "avg_close": 825.9017456054687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2023-05-08 00:00:00+05:30 to 2023-06-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9889.94\n  High: \u20b9952.99\n  Low: \u20b9819.80\n  Total Volume: 27,335,718",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2023-05-08",
+      "end_date": "2023-06-16",
+      "rows": 30,
+      "avg_close": 889.9360534667969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2023-06-19 00:00:00+05:30 to 2023-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91103.50\n  High: \u20b91224.02\n  Low: \u20b9912.60\n  Total Volume: 71,516,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2023-06-19",
+      "end_date": "2023-07-31",
+      "rows": 30,
+      "avg_close": 1103.497823079427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2023-08-01 00:00:00+05:30 to 2023-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91209.44\n  High: \u20b91284.62\n  Low: \u20b91157.33\n  Total Volume: 59,544,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2023-08-01",
+      "end_date": "2023-09-12",
+      "rows": 30,
+      "avg_close": 1209.4417236328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2023-09-13 00:00:00+05:30 to 2023-10-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91316.29\n  High: \u20b91398.16\n  Low: \u20b91243.51\n  Total Volume: 41,017,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2023-09-13",
+      "end_date": "2023-10-27",
+      "rows": 30,
+      "avg_close": 1316.2913818359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2023-10-30 00:00:00+05:30 to 2023-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91377.94\n  High: \u20b91460.99\n  Low: \u20b91305.79\n  Total Volume: 26,584,392",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2023-10-30",
+      "end_date": "2023-12-12",
+      "rows": 30,
+      "avg_close": 1377.9446940104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2023-12-13 00:00:00+05:30 to 2024-01-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91582.14\n  High: \u20b91688.82\n  Low: \u20b91452.07\n  Total Volume: 31,431,284",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2023-12-13",
+      "end_date": "2024-01-25",
+      "rows": 30,
+      "avg_close": 1582.1416625976562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2024-01-29 00:00:00+05:30 to 2024-03-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91794.52\n  High: \u20b91882.56\n  Low: \u20b91692.68\n  Total Volume: 30,447,766",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2024-01-29",
+      "end_date": "2024-03-11",
+      "rows": 30,
+      "avg_close": 1794.5213053385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2024-03-12 00:00:00+05:30 to 2024-04-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91789.86\n  High: \u20b91841.47\n  Low: \u20b91741.53\n  Total Volume: 28,817,828",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2024-03-12",
+      "end_date": "2024-04-26",
+      "rows": 30,
+      "avg_close": 1789.8573079427083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2024-04-29 00:00:00+05:30 to 2024-06-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91833.12\n  High: \u20b91972.42\n  Low: \u20b91667.27\n  Total Volume: 31,767,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2024-04-29",
+      "end_date": "2024-06-11",
+      "rows": 30,
+      "avg_close": 1833.118290201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2024-06-12 00:00:00+05:30 to 2024-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91994.59\n  High: \u20b92078.35\n  Low: \u20b91910.25\n  Total Volume: 34,141,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2024-06-12",
+      "end_date": "2024-07-25",
+      "rows": 30,
+      "avg_close": 1994.590262858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2024-07-26 00:00:00+05:30 to 2024-09-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92095.20\n  High: \u20b92215.60\n  Low: \u20b91955.35\n  Total Volume: 33,439,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2024-07-26",
+      "end_date": "2024-09-06",
+      "rows": 30,
+      "avg_close": 2095.1988810221355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2024-09-09 00:00:00+05:30 to 2024-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92174.56\n  High: \u20b92369.48\n  Low: \u20b92028.34\n  Total Volume: 33,301,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2024-09-09",
+      "end_date": "2024-10-21",
+      "rows": 30,
+      "avg_close": 2174.555460611979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2024-10-22 00:00:00+05:30 to 2024-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92125.47\n  High: \u20b92216.97\n  Low: \u20b92052.65\n  Total Volume: 27,270,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2024-10-22",
+      "end_date": "2024-12-04",
+      "rows": 30,
+      "avg_close": 2125.4724365234374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2024-12-05 00:00:00+05:30 to 2025-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92081.49\n  High: \u20b92230.07\n  Low: \u20b91881.96\n  Total Volume: 24,423,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2024-12-05",
+      "end_date": "2025-01-16",
+      "rows": 30,
+      "avg_close": 2081.4919555664064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2025-01-17 00:00:00+05:30 to 2025-02-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91883.60\n  High: \u20b91982.99\n  Low: \u20b91808.29\n  Total Volume: 24,562,250",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2025-01-17",
+      "end_date": "2025-02-27",
+      "rows": 30,
+      "avg_close": 1883.5965861002603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2025-02-28 00:00:00+05:30 to 2025-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91914.44\n  High: \u20b92028.48\n  Low: \u20b91780.73\n  Total Volume: 27,656,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2025-02-28",
+      "end_date": "2025-04-16",
+      "rows": 30,
+      "avg_close": 1914.4361775716145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2025-04-17 00:00:00+05:30 to 2025-05-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92244.55\n  High: \u20b92377.83\n  Low: \u20b92070.15\n  Total Volume: 32,220,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2025-04-17",
+      "end_date": "2025-05-30",
+      "rows": 30,
+      "avg_close": 2244.5543701171873,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2025-06-02 00:00:00+05:30 to 2025-07-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92509.07\n  High: \u20b92608.60\n  Low: \u20b92326.15\n  Total Volume: 28,481,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2025-06-02",
+      "end_date": "2025-07-11",
+      "rows": 30,
+      "avg_close": 2509.0742757161456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2025-07-14 00:00:00+05:30 to 2025-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92795.79\n  High: \u20b92946.00\n  Low: \u20b92545.75\n  Total Volume: 33,014,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2025-07-14",
+      "end_date": "2025-08-25",
+      "rows": 30,
+      "avg_close": 2795.7916666666665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2025-08-26 00:00:00+05:30 to 2025-10-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92838.78\n  High: \u20b92941.75\n  Low: \u20b92731.50\n  Total Volume: 18,436,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2025-08-26",
+      "end_date": "2025-10-08",
+      "rows": 30,
+      "avg_close": 2838.7833333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2025-10-09 00:00:00+05:30 to 2025-11-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92757.84\n  High: \u20b92901.75\n  Low: \u20b92682.25\n  Total Volume: 31,500,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2025-10-09",
+      "end_date": "2025-11-21",
+      "rows": 30,
+      "avg_close": 2757.8416666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2025-11-24 00:00:00+05:30 to 2026-01-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92639.35\n  High: \u20b92722.90\n  Low: \u20b92541.20\n  Total Volume: 23,751,969",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2025-11-24",
+      "end_date": "2026-01-05",
+      "rows": 30,
+      "avg_close": 2639.3516438802085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_AMC\nPeriod: 2026-01-06 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92529.45\n  High: \u20b92624.60\n  Low: \u20b92429.70\n  Total Volume: 18,587,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_AMC",
+      "start_date": "2026-01-06",
+      "end_date": "2026-01-29",
+      "rows": 17,
+      "avg_close": 2529.447064568015,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.52\n  High: \u20b996.61\n  Low: \u20b987.95\n  Total Volume: 187,079,961",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 92.51721954345703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.35\n  High: \u20b995.95\n  Low: \u20b988.47\n  Total Volume: 240,134,355",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 92.34647674560547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.17\n  High: \u20b9102.24\n  Low: \u20b990.65\n  Total Volume: 247,987,458",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 94.16516647338867,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.07\n  High: \u20b995.86\n  Low: \u20b990.99\n  Total Volume: 199,314,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 93.07202351888021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.21\n  High: \u20b997.77\n  Low: \u20b991.61\n  Total Volume: 243,394,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 94.21051813761393,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.24\n  High: \u20b992.63\n  Low: \u20b980.74\n  Total Volume: 322,367,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 84.24164377848307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.18\n  High: \u20b985.04\n  Low: \u20b975.36\n  Total Volume: 273,040,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 80.1812624613444,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.86\n  High: \u20b979.78\n  Low: \u20b974.47\n  Total Volume: 203,353,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 77.86303278605143,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.45\n  High: \u20b982.58\n  Low: \u20b977.68\n  Total Volume: 175,070,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 80.44545720418294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.28\n  High: \u20b987.26\n  Low: \u20b978.79\n  Total Volume: 183,713,293",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 83.28384653727214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.94\n  High: \u20b988.28\n  Low: \u20b983.99\n  Total Volume: 286,437,857",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 85.94052327473959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b990.06\n  High: \u20b995.91\n  Low: \u20b985.49\n  Total Volume: 242,820,308",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 90.06071523030599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.41\n  High: \u20b9100.88\n  Low: \u20b987.28\n  Total Volume: 267,873,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 92.40541076660156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.86\n  High: \u20b9103.06\n  Low: \u20b997.00\n  Total Volume: 280,254,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 99.85643081665039,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.53\n  High: \u20b9103.45\n  Low: \u20b995.90\n  Total Volume: 154,051,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 99.53247426350912,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.53\n  High: \u20b9103.57\n  Low: \u20b996.23\n  Total Volume: 151,294,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 100.5305793762207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.32\n  High: \u20b9113.60\n  Low: \u20b998.28\n  Total Volume: 224,068,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 106.31675593058269,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.83\n  High: \u20b9106.75\n  Low: \u20b997.85\n  Total Volume: 265,317,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 100.83444290161133,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.01\n  High: \u20b9102.33\n  Low: \u20b994.07\n  Total Volume: 241,615,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 99.01227213541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.13\n  High: \u20b996.59\n  Low: \u20b987.63\n  Total Volume: 211,085,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 92.13031005859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.63\n  High: \u20b998.12\n  Low: \u20b987.91\n  Total Volume: 272,038,646",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 91.63305867513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b997.35\n  High: \u20b9105.86\n  Low: \u20b993.18\n  Total Volume: 299,000,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 97.35114873250326,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.21\n  High: \u20b9115.08\n  Low: \u20b9107.48\n  Total Volume: 435,145,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 111.21349614461263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.52\n  High: \u20b9115.00\n  Low: \u20b9105.44\n  Total Volume: 302,248,403",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 110.51711552937826,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.11\n  High: \u20b9116.97\n  Low: \u20b9107.31\n  Total Volume: 331,375,395",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 113.11437708536783,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9125.92\n  High: \u20b9133.47\n  Low: \u20b9115.15\n  Total Volume: 409,842,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 125.91652374267578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.01\n  High: \u20b9132.07\n  Low: \u20b9116.85\n  Total Volume: 519,259,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 122.01243286132812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.45\n  High: \u20b9137.05\n  Low: \u20b9128.77\n  Total Volume: 468,730,008",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 132.45260620117188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.11\n  High: \u20b9137.33\n  Low: \u20b9118.87\n  Total Volume: 320,271,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 130.11293106079103,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.85\n  High: \u20b9124.13\n  Low: \u20b9114.21\n  Total Volume: 292,940,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 118.84683024088541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.97\n  High: \u20b9117.54\n  Low: \u20b9107.19\n  Total Volume: 291,712,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 111.9678133646647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.21\n  High: \u20b9119.19\n  Low: \u20b9109.05\n  Total Volume: 164,717,648",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 115.21031087239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.38\n  High: \u20b9117.15\n  Low: \u20b9108.71\n  Total Volume: 170,323,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 113.38095550537109,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.77\n  High: \u20b9118.07\n  Low: \u20b9109.14\n  Total Volume: 192,118,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 112.771240234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b990.90\n  High: \u20b9110.57\n  Low: \u20b974.83\n  Total Volume: 333,818,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 90.89519017537435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.59\n  High: \u20b992.76\n  Low: \u20b981.93\n  Total Volume: 446,435,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 85.58854420979817,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.74\n  High: \u20b9104.37\n  Low: \u20b995.82\n  Total Volume: 545,349,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 100.74030151367188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.38\n  High: \u20b9130.95\n  Low: \u20b9102.37\n  Total Volume: 1,084,825,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 124.3782465616862,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.08\n  High: \u20b9145.88\n  Low: \u20b9124.42\n  Total Volume: 1,021,811,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 135.0791135152181,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.18\n  High: \u20b9173.99\n  Low: \u20b9152.12\n  Total Volume: 1,296,674,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 159.18488616943358,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.22\n  High: \u20b9177.71\n  Low: \u20b9157.91\n  Total Volume: 613,052,462",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 165.21670583089193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.53\n  High: \u20b9211.56\n  Low: \u20b9177.18\n  Total Volume: 1,175,950,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 197.53378397623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.60\n  High: \u20b9204.18\n  Low: \u20b9184.62\n  Total Volume: 698,956,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 195.60101064046225,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9215.09\n  High: \u20b9242.96\n  Low: \u20b9186.58\n  Total Volume: 1,106,500,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 215.09375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.01\n  High: \u20b9259.43\n  Low: \u20b9230.26\n  Total Volume: 429,917,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 248.00611470540363,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9260.99\n  High: \u20b9277.59\n  Low: \u20b9242.45\n  Total Volume: 519,366,528",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 260.98767140706383,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.70\n  High: \u20b9317.11\n  Low: \u20b9275.69\n  Total Volume: 342,871,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 296.69944254557294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.71\n  High: \u20b9328.70\n  Low: \u20b9292.92\n  Total Volume: 524,402,304",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 306.7091389973958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9298.02\n  High: \u20b9309.88\n  Low: \u20b9287.08\n  Total Volume: 397,649,754",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 298.0206309000651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.58\n  High: \u20b9333.30\n  Low: \u20b9252.06\n  Total Volume: 598,739,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 305.5789301554362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9263.55\n  High: \u20b9276.77\n  Low: \u20b9248.54\n  Total Volume: 508,939,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 263.5495101928711,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9266.09\n  High: \u20b9282.80\n  Low: \u20b9237.38\n  Total Volume: 384,676,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 266.09490356445315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.12\n  High: \u20b9233.81\n  Low: \u20b9207.55\n  Total Volume: 461,802,772",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 220.1192621866862,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9194.21\n  High: \u20b9208.04\n  Low: \u20b9183.75\n  Total Volume: 478,073,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 194.20531514485677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.85\n  High: \u20b9206.71\n  Low: \u20b9188.65\n  Total Volume: 399,049,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 196.8498957316081,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.12\n  High: \u20b9197.19\n  Low: \u20b9175.00\n  Total Volume: 498,892,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 186.12071584065754,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.69\n  High: \u20b9193.01\n  Low: \u20b9178.53\n  Total Volume: 311,661,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 184.68606516520182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.99\n  High: \u20b9189.56\n  Low: \u20b9176.19\n  Total Volume: 296,025,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 182.9854751586914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.95\n  High: \u20b9191.71\n  Low: \u20b9181.02\n  Total Volume: 223,833,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 187.94916381835938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.26\n  High: \u20b9184.16\n  Low: \u20b9166.60\n  Total Volume: 207,374,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 174.2567357381185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9180.77\n  High: \u20b9190.43\n  Low: \u20b9169.71\n  Total Volume: 249,544,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 180.76871643066406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.31\n  High: \u20b9189.44\n  Low: \u20b9177.70\n  Total Volume: 363,925,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 183.30912017822266,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.06\n  High: \u20b9195.80\n  Low: \u20b9186.50\n  Total Volume: 296,874,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 192.0606201171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.57\n  High: \u20b9206.28\n  Low: \u20b9189.37\n  Total Volume: 332,167,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 196.5661600748698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.30\n  High: \u20b9195.08\n  Low: \u20b9176.91\n  Total Volume: 238,260,168",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 183.302104695638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9204.94\n  High: \u20b9223.16\n  Low: \u20b9185.61\n  Total Volume: 564,823,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 204.93648173014324,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9230.44\n  High: \u20b9254.50\n  Low: \u20b9209.62\n  Total Volume: 647,727,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 230.4422866821289,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9235.58\n  High: \u20b9251.29\n  Low: \u20b9221.37\n  Total Volume: 379,941,996",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 235.58362274169923,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9215.48\n  High: \u20b9223.71\n  Low: \u20b9208.27\n  Total Volume: 366,434,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 215.48028462727865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9229.33\n  High: \u20b9253.66\n  Low: \u20b9204.80\n  Total Volume: 645,518,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 229.33428497314452,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.79\n  High: \u20b9268.66\n  Low: \u20b9227.32\n  Total Volume: 519,410,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 242.79457448323566,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.83\n  High: \u20b9258.68\n  Low: \u20b9240.16\n  Total Volume: 460,617,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 249.82664744059244,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9257.30\n  High: \u20b9268.80\n  Low: \u20b9246.07\n  Total Volume: 486,451,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 257.2961690266927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.03\n  High: \u20b9293.17\n  Low: \u20b9261.14\n  Total Volume: 354,222,906",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 281.0288126627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9287.76\n  High: \u20b9305.02\n  Low: \u20b9264.30\n  Total Volume: 416,994,493",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 287.7553965250651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9272.31\n  High: \u20b9300.29\n  Low: \u20b9248.42\n  Total Volume: 327,800,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 272.305332438151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9235.24\n  High: \u20b9252.01\n  Low: \u20b9223.85\n  Total Volume: 462,268,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 235.24237670898438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9243.90\n  High: \u20b9257.56\n  Low: \u20b9235.13\n  Total Volume: 258,869,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 243.90047963460287,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.37\n  High: \u20b9258.18\n  Low: \u20b9233.92\n  Total Volume: 267,493,534",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 248.36589711507162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.85\n  High: \u20b9250.46\n  Low: \u20b9233.03\n  Total Volume: 252,717,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 242.8528055826823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9237.08\n  High: \u20b9247.42\n  Low: \u20b9229.82\n  Total Volume: 288,242,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 237.08049977620442,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.73\n  High: \u20b9257.21\n  Low: \u20b9230.54\n  Total Volume: 240,152,457",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 244.73000946044922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for WIPRO\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9251.68\n  High: \u20b9265.81\n  Low: \u20b9232.40\n  Total Volume: 301,306,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "WIPRO",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 251.68141437398975,
+      "data_type": "market_data"
+    }
+  }
+]

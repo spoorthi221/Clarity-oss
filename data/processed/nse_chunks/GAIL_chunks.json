@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.24\n  High: \u20b948.86\n  Low: \u20b942.55\n  Total Volume: 260,464,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 46.24069175720215,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.57\n  High: \u20b948.06\n  Low: \u20b940.12\n  Total Volume: 239,560,577",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 44.574989573160806,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.42\n  High: \u20b951.65\n  Low: \u20b944.79\n  Total Volume: 206,082,881",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 48.41945355733235,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.66\n  High: \u20b951.08\n  Low: \u20b948.67\n  Total Volume: 262,848,919",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 49.65967966715495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.72\n  High: \u20b952.34\n  Low: \u20b948.93\n  Total Volume: 228,088,863",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 50.71896502176921,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.49\n  High: \u20b953.19\n  Low: \u20b948.00\n  Total Volume: 362,550,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 50.488993072509764,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.09\n  High: \u20b959.72\n  Low: \u20b948.31\n  Total Volume: 408,385,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 56.08613344828288,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.53\n  High: \u20b958.44\n  Low: \u20b953.51\n  Total Volume: 275,370,085",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 56.53253389994303,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.58\n  High: \u20b965.27\n  Low: \u20b956.37\n  Total Volume: 464,685,423",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 60.582676823933916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.36\n  High: \u20b971.02\n  Low: \u20b965.18\n  Total Volume: 712,032,639",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 68.36083958943685,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.77\n  High: \u20b977.48\n  Low: \u20b967.37\n  Total Volume: 414,290,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 71.7703976949056,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.53\n  High: \u20b975.31\n  Low: \u20b967.68\n  Total Volume: 366,750,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 71.53137741088867,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.78\n  High: \u20b970.42\n  Low: \u20b963.89\n  Total Volume: 310,339,647",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 66.77743301391601,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.20\n  High: \u20b974.42\n  Low: \u20b965.84\n  Total Volume: 372,240,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 69.196115620931,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.68\n  High: \u20b986.43\n  Low: \u20b971.99\n  Total Volume: 559,183,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 78.67626368204752,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.31\n  High: \u20b989.49\n  Low: \u20b980.80\n  Total Volume: 464,198,236",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 84.31016642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.58\n  High: \u20b992.87\n  Low: \u20b984.44\n  Total Volume: 423,241,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 89.57811279296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.21\n  High: \u20b991.16\n  Low: \u20b980.58\n  Total Volume: 379,637,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 85.21310246785482,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.27\n  High: \u20b984.56\n  Low: \u20b978.49\n  Total Volume: 357,471,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 81.26839243570963,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.99\n  High: \u20b986.38\n  Low: \u20b976.19\n  Total Volume: 391,451,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 81.98727264404297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.02\n  High: \u20b989.59\n  Low: \u20b978.66\n  Total Volume: 364,614,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 85.01625467936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.33\n  High: \u20b996.94\n  Low: \u20b988.32\n  Total Volume: 449,397,606",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 92.3349105834961,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b990.10\n  High: \u20b996.42\n  Low: \u20b982.06\n  Total Volume: 513,546,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 90.10134404500326,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.14\n  High: \u20b992.71\n  Low: \u20b982.71\n  Total Volume: 527,813,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 87.1424062093099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.71\n  High: \u20b989.50\n  Low: \u20b980.21\n  Total Volume: 368,033,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 85.70659866333008,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.05\n  High: \u20b986.16\n  Low: \u20b977.58\n  Total Volume: 444,134,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 82.05393727620442,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.54\n  High: \u20b991.35\n  Low: \u20b985.07\n  Total Volume: 346,680,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 88.53703689575195,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.78\n  High: \u20b990.94\n  Low: \u20b982.93\n  Total Volume: 375,973,392",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 86.7849230448405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.43\n  High: \u20b990.25\n  Low: \u20b973.03\n  Total Volume: 495,367,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 77.43022918701172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.40\n  High: \u20b972.25\n  Low: \u20b961.23\n  Total Volume: 394,468,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 65.3991803487142,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.67\n  High: \u20b971.71\n  Low: \u20b963.42\n  Total Volume: 456,270,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 66.67222849527995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.82\n  High: \u20b969.74\n  Low: \u20b961.82\n  Total Volume: 490,120,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 64.82310905456544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.39\n  High: \u20b965.42\n  Low: \u20b956.36\n  Total Volume: 446,022,389",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 61.38879318237305,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.63\n  High: \u20b966.82\n  Low: \u20b958.11\n  Total Volume: 598,201,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 63.62665952046712,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.29\n  High: \u20b957.86\n  Low: \u20b937.16\n  Total Volume: 954,924,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 46.286824544270836,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.93\n  High: \u20b951.25\n  Low: \u20b943.38\n  Total Volume: 658,342,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 46.92853177388509,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.50\n  High: \u20b956.52\n  Low: \u20b949.24\n  Total Volume: 920,437,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 53.50000826517741,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.63\n  High: \u20b955.58\n  Low: \u20b949.88\n  Total Volume: 570,351,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 52.62981974283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.72\n  High: \u20b954.49\n  Low: \u20b944.45\n  Total Volume: 583,751,451",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 49.72116419474284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.14\n  High: \u20b949.83\n  Low: \u20b944.07\n  Total Volume: 611,009,377",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 46.14223912556966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.71\n  High: \u20b967.39\n  Low: \u20b950.07\n  Total Volume: 1,275,265,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 60.70872713724772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.33\n  High: \u20b977.11\n  Low: \u20b965.92\n  Total Volume: 1,081,927,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 71.32933502197265,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.37\n  High: \u20b984.13\n  Low: \u20b971.14\n  Total Volume: 1,270,604,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 77.36539789835612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.49\n  High: \u20b989.98\n  Low: \u20b971.92\n  Total Volume: 871,915,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 77.48613713582357,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.39\n  High: \u20b993.57\n  Low: \u20b981.01\n  Total Volume: 782,814,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 87.38762334187825,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.18\n  High: \u20b985.23\n  Low: \u20b976.42\n  Total Volume: 520,273,678",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 81.17753931681315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.82\n  High: \u20b987.34\n  Low: \u20b978.01\n  Total Volume: 532,390,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 81.82226206461588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.35\n  High: \u20b992.48\n  Low: \u20b981.95\n  Total Volume: 750,586,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 86.35013987223307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.93\n  High: \u20b984.54\n  Low: \u20b971.61\n  Total Volume: 473,869,227",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 76.93127034505208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.41\n  High: \u20b984.79\n  Low: \u20b970.00\n  Total Volume: 382,686,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 78.40894470214843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.32\n  High: \u20b992.65\n  Low: \u20b974.36\n  Total Volume: 665,618,257",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 83.32253468831381,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.30\n  High: \u20b9100.76\n  Low: \u20b985.03\n  Total Volume: 676,405,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 93.30381266276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.81\n  High: \u20b995.63\n  Low: \u20b984.64\n  Total Volume: 404,669,772",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 89.80750096638998,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.91\n  High: \u20b987.46\n  Low: \u20b977.73\n  Total Volume: 394,083,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 81.9085568745931,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.60\n  High: \u20b987.91\n  Low: \u20b976.78\n  Total Volume: 613,561,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 81.6002326965332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.60\n  High: \u20b983.03\n  Low: \u20b975.91\n  Total Volume: 312,457,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 78.59696833292644,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.20\n  High: \u20b984.82\n  Low: \u20b977.48\n  Total Volume: 333,536,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 81.20045649210611,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.66\n  High: \u20b988.13\n  Low: \u20b981.33\n  Total Volume: 378,487,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 85.6569699605306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.31\n  High: \u20b993.23\n  Low: \u20b983.07\n  Total Volume: 458,530,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 87.3100705464681,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.17\n  High: \u20b9102.29\n  Low: \u20b992.25\n  Total Volume: 508,096,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 98.17125956217448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.24\n  High: \u20b9103.82\n  Low: \u20b997.36\n  Total Volume: 280,494,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 100.2357302347819,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.17\n  High: \u20b9102.94\n  Low: \u20b996.43\n  Total Volume: 318,333,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 99.16889902750651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.84\n  High: \u20b9111.81\n  Low: \u20b9100.89\n  Total Volume: 448,429,874",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 106.83955917358398,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114.00\n  High: \u20b9119.38\n  Low: \u20b9106.84\n  Total Volume: 452,064,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 114.00080184936523,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.64\n  High: \u20b9122.07\n  Low: \u20b9109.25\n  Total Volume: 428,527,279",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 115.64208145141602,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136.94\n  High: \u20b9154.40\n  Low: \u20b9116.41\n  Total Volume: 928,732,795",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 136.94000676472982,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.42\n  High: \u20b9176.52\n  Low: \u20b9146.04\n  Total Volume: 853,680,345",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 162.4183832804362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9175.14\n  High: \u20b9195.30\n  Low: \u20b9161.62\n  Total Volume: 604,087,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 175.14280548095704,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.23\n  High: \u20b9200.76\n  Low: \u20b9184.47\n  Total Volume: 696,345,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 193.22584126790363,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.53\n  High: \u20b9221.12\n  Low: \u20b9182.32\n  Total Volume: 973,505,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 205.53443756103516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.82\n  High: \u20b9230.86\n  Low: \u20b9210.54\n  Total Volume: 561,519,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 220.82286834716797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9217.59\n  High: \u20b9230.22\n  Low: \u20b9202.07\n  Total Volume: 461,753,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 217.58596598307292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.70\n  High: \u20b9222.13\n  Low: \u20b9177.68\n  Total Volume: 391,381,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 201.70354970296225,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.83\n  High: \u20b9201.58\n  Low: \u20b9178.85\n  Total Volume: 364,052,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 189.83341318766276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.42\n  High: \u20b9183.08\n  Low: \u20b9158.29\n  Total Volume: 430,416,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 170.41668599446615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.27\n  High: \u20b9180.52\n  Low: \u20b9152.29\n  Total Volume: 420,843,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 162.27477467854817,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.62\n  High: \u20b9194.20\n  Low: \u20b9167.89\n  Total Volume: 395,617,853",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 183.6163584391276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.02\n  High: \u20b9198.94\n  Low: \u20b9179.38\n  Total Volume: 395,178,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 189.02118326822918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.99\n  High: \u20b9192.30\n  Low: \u20b9169.49\n  Total Volume: 344,349,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 182.99335683186848,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9176.16\n  High: \u20b9182.24\n  Low: \u20b9171.15\n  Total Volume: 242,106,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 176.16099955240887,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.62\n  High: \u20b9184.64\n  Low: \u20b9172.02\n  Total Volume: 279,783,996",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 178.61899973551434,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9176.66\n  High: \u20b9185.30\n  Low: \u20b9166.81\n  Total Volume: 291,746,251",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 176.65500132242838,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GAIL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9167.48\n  High: \u20b9175.38\n  Low: \u20b9159.98\n  Total Volume: 254,760,453",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GAIL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 167.47862085802802,
+      "data_type": "market_data"
+    }
+  }
+]

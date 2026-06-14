@@ -1,0 +1,1010 @@
+[
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-01-05 00:00:00-05:00 to 2016-02-17 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9416.33\n  High: \u20b9439.54\n  Low: \u20b9391.17\n  Total Volume: 12,297,828",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-17",
+      "rows": 30,
+      "avg_close": 416.33253275553386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-02-18 00:00:00-05:00 to 2016-03-31 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9431.68\n  High: \u20b9453.71\n  Low: \u20b9403.72\n  Total Volume: 10,135,612",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-02-18",
+      "end_date": "2016-03-31",
+      "rows": 30,
+      "avg_close": 431.68161824544273,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-04-01 00:00:00-04:00 to 2016-05-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9448.79\n  High: \u20b9463.25\n  Low: \u20b9434.86\n  Total Volume: 22,128,702",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-04-01",
+      "end_date": "2016-05-12",
+      "rows": 30,
+      "avg_close": 448.7902313232422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-05-13 00:00:00-04:00 to 2016-06-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9454.18\n  High: \u20b9472.02\n  Low: \u20b9442.63\n  Total Volume: 7,745,912",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-05-13",
+      "end_date": "2016-06-24",
+      "rows": 30,
+      "avg_close": 454.1798472086588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-06-27 00:00:00-04:00 to 2016-08-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9421.98\n  High: \u20b9449.65\n  Low: \u20b9402.26\n  Total Volume: 24,472,506",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-06-27",
+      "end_date": "2016-08-08",
+      "rows": 30,
+      "avg_close": 421.9839182535807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-08-09 00:00:00-04:00 to 2016-09-20 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9394.14\n  High: \u20b9407.57\n  Low: \u20b9382.66\n  Total Volume: 14,908,922",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-20",
+      "rows": 30,
+      "avg_close": 394.13543497721355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-09-21 00:00:00-04:00 to 2016-11-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9389.30\n  High: \u20b9398.90\n  Low: \u20b9376.65\n  Total Volume: 13,396,544",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-09-21",
+      "end_date": "2016-11-01",
+      "rows": 30,
+      "avg_close": 389.3045155843099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-11-02 00:00:00-04:00 to 2016-12-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9365.12\n  High: \u20b9380.54\n  Low: \u20b9347.05\n  Total Volume: 10,442,220",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-11-02",
+      "end_date": "2016-12-14",
+      "rows": 30,
+      "avg_close": 365.11777852376304,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2016-12-15 00:00:00-05:00 to 2017-01-30 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9372.17\n  High: \u20b9384.97\n  Low: \u20b9356.77\n  Total Volume: 17,581,880",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2016-12-15",
+      "end_date": "2017-01-30",
+      "rows": 30,
+      "avg_close": 372.16945393880206,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2017-01-31 00:00:00-05:00 to 2017-03-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9376.90\n  High: \u20b9394.23\n  Low: \u20b9349.11\n  Total Volume: 16,174,718",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2017-01-31",
+      "end_date": "2017-03-14",
+      "rows": 30,
+      "avg_close": 376.8989318847656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2017-03-15 00:00:00-04:00 to 2017-04-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9375.51\n  High: \u20b9396.36\n  Low: \u20b9348.16\n  Total Volume: 13,493,586",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2017-03-15",
+      "end_date": "2017-04-26",
+      "rows": 30,
+      "avg_close": 375.5067555745443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2017-04-27 00:00:00-04:00 to 2017-06-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9364.64\n  High: \u20b9379.55\n  Low: \u20b9350.20\n  Total Volume: 17,181,024",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2017-04-27",
+      "end_date": "2017-06-08",
+      "rows": 30,
+      "avg_close": 364.63946940104165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2017-06-09 00:00:00-04:00 to 2017-07-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9369.01\n  High: \u20b9381.09\n  Low: \u20b9357.50\n  Total Volume: 14,634,546",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2017-06-09",
+      "end_date": "2017-07-21",
+      "rows": 30,
+      "avg_close": 369.00738932291665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2017-07-24 00:00:00-04:00 to 2017-09-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9371.01\n  High: \u20b9394.92\n  Low: \u20b9337.81\n  Total Volume: 52,518,842",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2017-07-24",
+      "end_date": "2017-09-01",
+      "rows": 30,
+      "avg_close": 371.01263122558595,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2017-09-05 00:00:00-04:00 to 2017-10-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9350.29\n  High: \u20b9363.26\n  Low: \u20b9339.77\n  Total Volume: 16,552,170",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2017-09-05",
+      "end_date": "2017-10-16",
+      "rows": 30,
+      "avg_close": 350.285492960612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2017-10-17 00:00:00-04:00 to 2017-11-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9370.83\n  High: \u20b9396.03\n  Low: \u20b9357.52\n  Total Volume: 16,041,620",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2017-10-17",
+      "end_date": "2017-11-28",
+      "rows": 30,
+      "avg_close": 370.83318888346355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2017-11-29 00:00:00-05:00 to 2018-01-11 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9397.98\n  High: \u20b9421.78\n  Low: \u20b9375.86\n  Total Volume: 19,797,426",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2017-11-29",
+      "end_date": "2018-01-11",
+      "rows": 30,
+      "avg_close": 397.979828898112,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-01-12 00:00:00-05:00 to 2018-02-26 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9446.73\n  High: \u20b9464.74\n  Low: \u20b9422.88\n  Total Volume: 20,028,926",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-01-12",
+      "end_date": "2018-02-26",
+      "rows": 30,
+      "avg_close": 446.73047993977866,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-02-27 00:00:00-05:00 to 2018-04-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9452.11\n  High: \u20b9465.01\n  Low: \u20b9435.64\n  Total Volume: 12,242,222",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-02-27",
+      "end_date": "2018-04-10",
+      "rows": 30,
+      "avg_close": 452.11183878580727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-04-11 00:00:00-04:00 to 2018-05-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9459.39\n  High: \u20b9470.32\n  Low: \u20b9440.72\n  Total Volume: 10,967,166",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-04-11",
+      "end_date": "2018-05-22",
+      "rows": 30,
+      "avg_close": 459.3865570068359,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-05-23 00:00:00-04:00 to 2018-07-05 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9498.61\n  High: \u20b9543.81\n  Low: \u20b9464.78\n  Total Volume: 8,488,388",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-05-23",
+      "end_date": "2018-07-05",
+      "rows": 30,
+      "avg_close": 498.6063171386719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-07-06 00:00:00-04:00 to 2018-08-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9544.02\n  High: \u20b9572.59\n  Low: \u20b9516.03\n  Total Volume: 31,345,306",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-07-06",
+      "end_date": "2018-08-16",
+      "rows": 30,
+      "avg_close": 544.0214111328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-08-17 00:00:00-04:00 to 2018-09-28 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9577.31\n  High: \u20b9596.74\n  Low: \u20b9554.37\n  Total Volume: 16,433,929",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-08-17",
+      "end_date": "2018-09-28",
+      "rows": 30,
+      "avg_close": 577.305165608724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-10-01 00:00:00-04:00 to 2018-11-09 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9552.65\n  High: \u20b9598.14\n  Low: \u20b9514.54\n  Total Volume: 18,478,281",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-10-01",
+      "end_date": "2018-11-09",
+      "rows": 30,
+      "avg_close": 552.6523742675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-11-12 00:00:00-05:00 to 2018-12-26 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9537.23\n  High: \u20b9573.10\n  Low: \u20b9503.94\n  Total Volume: 19,396,652",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-11-12",
+      "end_date": "2018-12-26",
+      "rows": 30,
+      "avg_close": 537.2327209472656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2018-12-27 00:00:00-05:00 to 2019-02-08 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9580.77\n  High: \u20b9623.41\n  Low: \u20b9533.91\n  Total Volume: 16,039,486",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2018-12-27",
+      "end_date": "2019-02-08",
+      "rows": 30,
+      "avg_close": 580.7711730957031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2019-02-11 00:00:00-05:00 to 2019-03-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9598.07\n  High: \u20b9621.98\n  Low: \u20b9577.31\n  Total Volume: 14,272,155",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2019-02-11",
+      "end_date": "2019-03-25",
+      "rows": 30,
+      "avg_close": 598.0731099446615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2019-03-26 00:00:00-04:00 to 2019-05-07 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9603.08\n  High: \u20b9626.52\n  Low: \u20b9585.07\n  Total Volume: 15,926,196",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2019-03-26",
+      "end_date": "2019-05-07",
+      "rows": 30,
+      "avg_close": 603.0779947916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2019-05-08 00:00:00-04:00 to 2019-06-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9598.13\n  High: \u20b9622.69\n  Low: \u20b9572.70\n  Total Volume: 12,173,007",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2019-05-08",
+      "end_date": "2019-06-19",
+      "rows": 30,
+      "avg_close": 598.1268534342448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2019-06-20 00:00:00-04:00 to 2019-08-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9628.01\n  High: \u20b9658.47\n  Low: \u20b9592.51\n  Total Volume: 10,023,180",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2019-06-20",
+      "end_date": "2019-08-01",
+      "rows": 30,
+      "avg_close": 628.0121012369792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2019-08-02 00:00:00-04:00 to 2019-09-13 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9661.85\n  High: \u20b9695.82\n  Low: \u20b9632.84\n  Total Volume: 8,240,953",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2019-08-02",
+      "end_date": "2019-09-13",
+      "rows": 30,
+      "avg_close": 661.8543518066406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2019-09-16 00:00:00-04:00 to 2019-10-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9640.79\n  High: \u20b9688.29\n  Low: \u20b9538.40\n  Total Volume: 27,193,325",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2019-09-16",
+      "end_date": "2019-10-25",
+      "rows": 30,
+      "avg_close": 640.7917175292969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2019-10-28 00:00:00-04:00 to 2019-12-09 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9591.60\n  High: \u20b9610.14\n  Low: \u20b9540.31\n  Total Volume: 17,295,741",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2019-10-28",
+      "end_date": "2019-12-09",
+      "rows": 30,
+      "avg_close": 591.5956013997396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2019-12-10 00:00:00-05:00 to 2020-01-23 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9626.72\n  High: \u20b9664.89\n  Low: \u20b9594.80\n  Total Volume: 9,983,601",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2019-12-10",
+      "end_date": "2020-01-23",
+      "rows": 30,
+      "avg_close": 626.7234436035156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2020-01-24 00:00:00-05:00 to 2020-03-06 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9658.18\n  High: \u20b9678.57\n  Low: \u20b9619.80\n  Total Volume: 11,618,584",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2020-01-24",
+      "end_date": "2020-03-06",
+      "rows": 30,
+      "avg_close": 658.1788838704427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2020-03-09 00:00:00-04:00 to 2020-04-20 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9526.68\n  High: \u20b9626.50\n  Low: \u20b9446.37\n  Total Volume: 20,014,873",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2020-03-09",
+      "end_date": "2020-04-20",
+      "rows": 30,
+      "avg_close": 526.6789876302083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2020-04-21 00:00:00-04:00 to 2020-06-02 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9575.24\n  High: \u20b9608.22\n  Low: \u20b9536.49\n  Total Volume: 9,724,039",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2020-04-21",
+      "end_date": "2020-06-02",
+      "rows": 30,
+      "avg_close": 575.2414957682291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2020-06-03 00:00:00-04:00 to 2020-07-15 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9630.62\n  High: \u20b9714.23\n  Low: \u20b9590.36\n  Total Volume: 13,876,527",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2020-06-03",
+      "end_date": "2020-07-15",
+      "rows": 30,
+      "avg_close": 630.6220316569011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2020-07-16 00:00:00-04:00 to 2020-08-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9812.75\n  High: \u20b9832.56\n  Low: \u20b9776.55\n  Total Volume: 17,903,270",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2020-07-16",
+      "end_date": "2020-08-26",
+      "rows": 30,
+      "avg_close": 812.7486796061198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2020-08-27 00:00:00-04:00 to 2020-10-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9847.01\n  High: \u20b9939.76\n  Low: \u20b9785.40\n  Total Volume: 13,732,399",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2020-08-27",
+      "end_date": "2020-10-08",
+      "rows": 30,
+      "avg_close": 847.0090189615886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2020-10-09 00:00:00-04:00 to 2020-11-19 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9961.43\n  High: \u20b9994.74\n  Low: \u20b9920.85\n  Total Volume: 18,592,859",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2020-10-09",
+      "end_date": "2020-11-19",
+      "rows": 30,
+      "avg_close": 961.4288513183594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2020-11-20 00:00:00-05:00 to 2021-01-05 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91022.69\n  High: \u20b91123.06\n  Low: \u20b9955.53\n  Total Volume: 14,713,631",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2020-11-20",
+      "end_date": "2021-01-05",
+      "rows": 30,
+      "avg_close": 1022.6941589355469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-01-06 00:00:00-05:00 to 2021-02-18 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91135.87\n  High: \u20b91204.85\n  Low: \u20b91076.30\n  Total Volume: 20,036,323",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-01-06",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 1135.8696899414062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-02-19 00:00:00-05:00 to 2021-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91158.90\n  High: \u20b91204.41\n  Low: \u20b91087.33\n  Total Volume: 12,255,644",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-01",
+      "rows": 30,
+      "avg_close": 1158.901017252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-04-05 00:00:00-04:00 to 2021-05-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91185.21\n  High: \u20b91250.91\n  Low: \u20b91143.29\n  Total Volume: 12,933,430",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-04-05",
+      "end_date": "2021-05-14",
+      "rows": 30,
+      "avg_close": 1185.2128295898438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-05-17 00:00:00-04:00 to 2021-06-28 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91250.23\n  High: \u20b91381.74\n  Low: \u20b91154.01\n  Total Volume: 17,489,482",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-05-17",
+      "end_date": "2021-06-28",
+      "rows": 30,
+      "avg_close": 1250.2281941731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-06-29 00:00:00-04:00 to 2021-08-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91397.33\n  High: \u20b91471.17\n  Low: \u20b91353.09\n  Total Volume: 13,960,528",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-06-29",
+      "end_date": "2021-08-10",
+      "rows": 30,
+      "avg_close": 1397.3275065104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-08-11 00:00:00-04:00 to 2021-09-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91498.16\n  High: \u20b91528.30\n  Low: \u20b91472.05\n  Total Volume: 5,155,408",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-08-11",
+      "end_date": "2021-09-22",
+      "rows": 30,
+      "avg_close": 1498.1597249348958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-09-23 00:00:00-04:00 to 2021-11-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91507.45\n  High: \u20b91598.51\n  Low: \u20b91461.17\n  Total Volume: 15,256,428",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-09-23",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1507.4493286132813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-11-04 00:00:00-04:00 to 2021-12-16 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91541.92\n  High: \u20b91585.36\n  Low: \u20b91496.69\n  Total Volume: 6,060,328",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-16",
+      "rows": 30,
+      "avg_close": 1541.9179768880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2021-12-17 00:00:00-05:00 to 2022-01-31 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91620.11\n  High: \u20b91707.19\n  Low: \u20b91486.11\n  Total Volume: 7,895,306",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2021-12-17",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1620.1059936523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2022-02-01 00:00:00-05:00 to 2022-03-15 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91547.18\n  High: \u20b91674.08\n  Low: \u20b91485.23\n  Total Volume: 13,130,549",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1547.1815836588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2022-03-16 00:00:00-04:00 to 2022-04-27 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91574.06\n  High: \u20b91697.89\n  Low: \u20b91375.17\n  Total Volume: 9,746,248",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-27",
+      "rows": 30,
+      "avg_close": 1574.0558471679688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2022-04-28 00:00:00-04:00 to 2022-06-09 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91338.89\n  High: \u20b91403.55\n  Low: \u20b91249.67\n  Total Volume: 14,102,946",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2022-04-28",
+      "end_date": "2022-06-09",
+      "rows": 30,
+      "avg_close": 1338.8945231119792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2022-06-10 00:00:00-04:00 to 2022-07-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91310.47\n  High: \u20b91372.18\n  Low: \u20b91242.20\n  Total Volume: 12,506,756",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2022-06-10",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1310.4672078450521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2022-07-26 00:00:00-04:00 to 2022-09-06 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91384.94\n  High: \u20b91449.93\n  Low: \u20b91299.63\n  Total Volume: 11,308,700",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-06",
+      "rows": 30,
+      "avg_close": 1384.9376220703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2022-09-07 00:00:00-04:00 to 2022-10-18 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91284.32\n  High: \u20b91383.06\n  Low: \u20b91222.15\n  Total Volume: 21,382,748",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2022-09-07",
+      "end_date": "2022-10-18",
+      "rows": 30,
+      "avg_close": 1284.321866861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2022-10-19 00:00:00-04:00 to 2022-11-30 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91402.90\n  High: \u20b91477.28\n  Low: \u20b91329.35\n  Total Volume: 11,571,967",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2022-10-19",
+      "end_date": "2022-11-30",
+      "rows": 30,
+      "avg_close": 1402.8955891927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2022-12-01 00:00:00-05:00 to 2023-01-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91389.22\n  High: \u20b91500.08\n  Low: \u20b91311.17\n  Total Volume: 7,197,877",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2022-12-01",
+      "end_date": "2023-01-13",
+      "rows": 30,
+      "avg_close": 1389.2249471028647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-01-17 00:00:00-05:00 to 2023-02-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91411.51\n  High: \u20b91463.97\n  Low: \u20b91345.96\n  Total Volume: 7,818,632",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-01-17",
+      "end_date": "2023-02-28",
+      "rows": 30,
+      "avg_close": 1411.5099283854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-03-01 00:00:00-05:00 to 2023-04-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91292.33\n  High: \u20b91364.29\n  Low: \u20b91243.88\n  Total Volume: 6,600,824",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-03-01",
+      "end_date": "2023-04-12",
+      "rows": 30,
+      "avg_close": 1292.326680501302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-04-13 00:00:00-04:00 to 2023-05-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91145.31\n  High: \u20b91256.64\n  Low: \u20b91107.55\n  Total Volume: 13,732,471",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-04-13",
+      "end_date": "2023-05-24",
+      "rows": 30,
+      "avg_close": 1145.3064819335937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-05-25 00:00:00-04:00 to 2023-07-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91206.34\n  High: \u20b91251.58\n  Low: \u20b91176.34\n  Total Volume: 9,766,574",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-05-25",
+      "end_date": "2023-07-10",
+      "rows": 30,
+      "avg_close": 1206.3366536458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-07-11 00:00:00-04:00 to 2023-08-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91285.99\n  High: \u20b91370.92\n  Low: \u20b91236.52\n  Total Volume: 13,476,866",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-07-11",
+      "end_date": "2023-08-21",
+      "rows": 30,
+      "avg_close": 1285.9862426757813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-08-22 00:00:00-04:00 to 2023-10-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91357.06\n  High: \u20b91405.54\n  Low: \u20b91304.75\n  Total Volume: 7,351,943",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-08-22",
+      "end_date": "2023-10-03",
+      "rows": 30,
+      "avg_close": 1357.0603841145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-10-04 00:00:00-04:00 to 2023-11-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91321.97\n  High: \u20b91389.51\n  Low: \u20b91274.32\n  Total Volume: 11,968,139",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-10-04",
+      "end_date": "2023-11-14",
+      "rows": 30,
+      "avg_close": 1321.9666300455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-11-15 00:00:00-05:00 to 2023-12-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91399.07\n  High: \u20b91486.81\n  Low: \u20b91328.55\n  Total Volume: 8,638,572",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-11-15",
+      "end_date": "2023-12-28",
+      "rows": 30,
+      "avg_close": 1399.0654378255208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2023-12-29 00:00:00-05:00 to 2024-02-12 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91526.84\n  High: \u20b91628.03\n  Low: \u20b91402.97\n  Total Volume: 12,615,137",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2023-12-29",
+      "end_date": "2024-02-12",
+      "rows": 30,
+      "avg_close": 1526.8427490234376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2024-02-13 00:00:00-05:00 to 2024-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91520.77\n  High: \u20b91602.75\n  Low: \u20b91397.23\n  Total Volume: 12,304,656",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2024-02-13",
+      "end_date": "2024-04-01",
+      "rows": 30,
+      "avg_close": 1520.7749837239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2024-04-02 00:00:00-04:00 to 2024-05-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91360.43\n  High: \u20b91418.51\n  Low: \u20b91328.97\n  Total Volume: 10,689,963",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2024-04-02",
+      "end_date": "2024-05-16",
+      "rows": 30,
+      "avg_close": 1360.4276692708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2024-05-17 00:00:00-04:00 to 2024-07-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91428.50\n  High: \u20b91563.03\n  Low: \u20b91339.08\n  Total Volume: 13,347,757",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2024-05-17",
+      "end_date": "2024-07-03",
+      "rows": 30,
+      "avg_close": 1428.5005167643228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2024-07-05 00:00:00-04:00 to 2024-08-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91708.84\n  High: \u20b91804.21\n  Low: \u20b91581.85\n  Total Volume: 9,815,613",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2024-07-05",
+      "end_date": "2024-08-19",
+      "rows": 30,
+      "avg_close": 1708.8401041666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2024-08-20 00:00:00-04:00 to 2024-10-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91833.01\n  High: \u20b91875.18\n  Low: \u20b91788.46\n  Total Volume: 5,944,632",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2024-08-20",
+      "end_date": "2024-10-01",
+      "rows": 30,
+      "avg_close": 1833.0069661458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2024-10-03 00:00:00-04:00 to 2024-11-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91803.09\n  High: \u20b91891.36\n  Low: \u20b91703.39\n  Total Volume: 7,697,678",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2024-10-03",
+      "end_date": "2024-11-13",
+      "rows": 30,
+      "avg_close": 1803.0888305664062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2024-11-14 00:00:00-05:00 to 2024-12-31 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91859.23\n  High: \u20b91942.36\n  Low: \u20b91759.33\n  Total Volume: 4,653,082",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2024-11-14",
+      "end_date": "2024-12-31",
+      "rows": 30,
+      "avg_close": 1859.2322347005208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-01-02 00:00:00-05:00 to 2025-02-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91836.48\n  High: \u20b91910.17\n  Low: \u20b91748.06\n  Total Volume: 7,000,052",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-14",
+      "rows": 30,
+      "avg_close": 1836.4789794921876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-02-18 00:00:00-05:00 to 2025-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91624.59\n  High: \u20b91798.28\n  Low: \u20b91483.59\n  Total Volume: 5,468,582",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-02-18",
+      "end_date": "2025-04-01",
+      "rows": 30,
+      "avg_close": 1624.585225423177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-04-02 00:00:00-04:00 to 2025-05-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91449.84\n  High: \u20b91579.94\n  Low: \u20b91357.62\n  Total Volume: 9,835,731",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-04-02",
+      "end_date": "2025-05-19",
+      "rows": 30,
+      "avg_close": 1449.8370768229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-05-20 00:00:00-04:00 to 2025-07-02 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91559.41\n  High: \u20b91615.42\n  Low: \u20b91504.67\n  Total Volume: 12,722,111",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-05-20",
+      "end_date": "2025-07-02",
+      "rows": 30,
+      "avg_close": 1559.4145670572916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-07-03 00:00:00-04:00 to 2025-08-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91508.64\n  High: \u20b91613.94\n  Low: \u20b91402.18\n  Total Volume: 11,454,044",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-07-03",
+      "end_date": "2025-08-14",
+      "rows": 30,
+      "avg_close": 1508.6411417643228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-08-18 00:00:00-04:00 to 2025-09-29 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91470.66\n  High: \u20b91517.08\n  Low: \u20b91411.05\n  Total Volume: 11,682,618",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-08-18",
+      "end_date": "2025-09-29",
+      "rows": 30,
+      "avg_close": 1470.659248860677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-09-30 00:00:00-04:00 to 2025-11-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91476.05\n  High: \u20b91551.40\n  Low: \u20b91419.57\n  Total Volume: 13,394,842",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-09-30",
+      "end_date": "2025-11-13",
+      "rows": 30,
+      "avg_close": 1476.0452677408855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-11-14 00:00:00-05:00 to 2025-12-29 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91587.02\n  High: \u20b91689.70\n  Low: \u20b91485.65\n  Total Volume: 13,310,254",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-11-14",
+      "end_date": "2025-12-29",
+      "rows": 30,
+      "avg_close": 1587.0150024414063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INFOSYS_BSE\nPeriod: 2025-12-30 00:00:00-05:00 to 2026-01-29 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91636.94\n  High: \u20b91689.40\n  Low: \u20b91595.95\n  Total Volume: 6,804,401",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "INFOSYS_BSE",
+      "start_date": "2025-12-30",
+      "end_date": "2026-01-29",
+      "rows": 19,
+      "avg_close": 1636.944734272204,
+      "data_type": "market_data"
+    }
+  }
+]

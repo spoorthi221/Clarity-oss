@@ -1,0 +1,74 @@
+# =============================================================================
+# Cloud Build pipeline: backend → Artifact Registry → Cloud Run
+# -----------------------------------------------------------------------------
+# Trigger:
+#   gcloud builds submit --config cloudbuild.yaml \
+#     --substitutions=_REGION=asia-south1,SHORT_SHA=$(git rev-parse --short HEAD)
+#
+# Pre-reqs (one-time, see docs/deploy.md):
+#   - Artifact Registry repo "clarity" in $_REGION
+#   - Cloud Run service "clarity-api" (created on first deploy)
+#   - Secret Manager secrets created and granted to Cloud Run runtime SA
+# =============================================================================
+
+substitutions:
+  _REGION: asia-south1
+  _REPO: clarity
+  _SERVICE: clarity-api
+  _IMAGE: asia-south1-docker.pkg.dev/${PROJECT_ID}/${_REPO}/api
+
+steps:
+  # ---- Build ----
+  - id: build
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - --tag=${_IMAGE}:${SHORT_SHA}
+      - --tag=${_IMAGE}:latest
+      - --cache-from=${_IMAGE}:latest
+      - .
+
+  # ---- Push ----
+  - id: push
+    name: gcr.io/cloud-builders/docker
+    args: [push, --all-tags, "${_IMAGE}"]
+
+  # ---- Deploy ----
+  # Secrets are injected as env vars from Secret Manager. The Cloud Run runtime
+  # service account needs roles/secretmanager.secretAccessor on each secret.
+  - id: deploy
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - ${_SERVICE}
+      - --image=${_IMAGE}:${SHORT_SHA}
+      - --region=${_REGION}
+      - --platform=managed
+      - --allow-unauthenticated
+      - --port=8080
+      - --memory=2Gi
+      - --cpu=1
+      - --timeout=300
+      - --min-instances=1
+      - --max-instances=10
+      - --concurrency=40
+      # APP_ENV: production | LLM_PROVIDER=deepseek (V4 by default; flip to 'anthropic' for emergency fallback)
+      # LLM_DAILY_TOKEN_QUOTA: hard per-user token cap (50K = ~50 chat queries on Flash)
+      # LLM_AUTO_FAILOVER: opt-in (set to 'true') for transparent Anthropic failover when DeepSeek breaker opens
+      - --set-env-vars=APP_ENV=production,AGENT_ARCHITECTURE=v1,FIREBASE_PROJECT_ID=${PROJECT_ID},LLM_PROVIDER=deepseek,LLM_DAILY_TOKEN_QUOTA=50000
+      # Secrets:
+      # - DEEPSEEK_API_KEY: primary LLM (DeepSeek V4 via Anthropic-compat endpoint)
+      # - ANTHROPIC_API_KEY: vision OCR fallback only (kept for scanned-PDF + image-chat path)
+      - --set-secrets=DEEPSEEK_API_KEY=deepseek-api-key:latest,ANTHROPIC_API_KEY=anthropic-api-key:latest,JWT_SECRET_KEY=jwt-secret-key:latest,PINECONE_API_KEY=pinecone-api-key:latest,FIREBASE_PRIVATE_KEY=firebase-private-key:latest,FIREBASE_CLIENT_EMAIL=firebase-client-email:latest,REDIS_URL=redis-url:latest,TAVILY_API_KEY=tavily-api-key:latest
+
+images:
+  - "${_IMAGE}:${SHORT_SHA}"
+  - "${_IMAGE}:latest"
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+  machineType: E2_HIGHCPU_8
+
+timeout: 1800s

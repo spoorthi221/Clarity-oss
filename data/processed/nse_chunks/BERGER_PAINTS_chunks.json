@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.43\n  High: \u20b9157.58\n  Low: \u20b9130.67\n  Total Volume: 18,211,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 144.43429311116537,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.75\n  High: \u20b9138.33\n  Low: \u20b9126.75\n  Total Volume: 13,529,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 132.75337041219075,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9148.66\n  High: \u20b9167.18\n  Low: \u20b9137.54\n  Total Volume: 21,267,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 148.66297607421876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9160.91\n  High: \u20b9166.61\n  Low: \u20b9154.86\n  Total Volume: 11,081,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 160.90997670491535,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.68\n  High: \u20b9193.25\n  Low: \u20b9156.07\n  Total Volume: 24,435,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 179.67655181884766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9203.31\n  High: \u20b9213.35\n  Low: \u20b9179.66\n  Total Volume: 17,666,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 203.30938313802082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.10\n  High: \u20b9213.35\n  Low: \u20b9170.93\n  Total Volume: 15,070,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 205.09688262939454,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.29\n  High: \u20b9191.58\n  Low: \u20b9143.20\n  Total Volume: 35,045,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 165.2924779256185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.90\n  High: \u20b9179.19\n  Low: \u20b9155.51\n  Total Volume: 15,809,359",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 169.8962890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9180.44\n  High: \u20b9185.11\n  Low: \u20b9175.61\n  Total Volume: 24,646,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 180.43594563802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.26\n  High: \u20b9208.66\n  Low: \u20b9181.53\n  Total Volume: 22,110,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 195.25899149576824,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9200.78\n  High: \u20b9207.75\n  Low: \u20b9192.61\n  Total Volume: 21,081,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 200.77509256998698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.49\n  High: \u20b9204.33\n  Low: \u20b9187.77\n  Total Volume: 14,001,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 198.48863372802734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9200.03\n  High: \u20b9217.50\n  Low: \u20b9189.70\n  Total Volume: 34,476,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 200.03248189290363,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.86\n  High: \u20b9224.10\n  Low: \u20b9191.98\n  Total Volume: 23,033,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 207.8611063639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9203.45\n  High: \u20b9213.82\n  Low: \u20b9197.82\n  Total Volume: 18,648,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 203.4455113728841,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.39\n  High: \u20b9218.98\n  Low: \u20b9196.02\n  Total Volume: 32,710,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 207.38914947509767,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.61\n  High: \u20b9208.10\n  Low: \u20b9192.46\n  Total Volume: 19,036,128",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 197.61404062906902,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.56\n  High: \u20b9221.38\n  Low: \u20b9194.22\n  Total Volume: 21,225,973",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 207.5637995402018,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9226.95\n  High: \u20b9240.98\n  Low: \u20b9213.38\n  Total Volume: 41,243,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 226.95003458658854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.68\n  High: \u20b9251.18\n  Low: \u20b9224.42\n  Total Volume: 25,120,038",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 232.6815205891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9260.28\n  High: \u20b9276.35\n  Low: \u20b9247.94\n  Total Volume: 39,685,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 260.27921600341796,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9236.15\n  High: \u20b9260.30\n  Low: \u20b9215.53\n  Total Volume: 32,092,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 236.1537129720052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.17\n  High: \u20b9259.73\n  Low: \u20b9214.24\n  Total Volume: 36,143,259",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 244.1665506998698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9260.41\n  High: \u20b9274.13\n  Low: \u20b9245.74\n  Total Volume: 33,460,012",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 260.4054433186849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.92\n  High: \u20b9262.39\n  Low: \u20b9232.34\n  Total Volume: 31,982,869",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 247.91822255452473,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.64\n  High: \u20b9269.19\n  Low: \u20b9241.55\n  Total Volume: 23,675,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 255.63741455078124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.98\n  High: \u20b9265.73\n  Low: \u20b9238.25\n  Total Volume: 31,291,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 249.9777399698893,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.82\n  High: \u20b9265.93\n  Low: \u20b9244.17\n  Total Volume: 27,767,406",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 255.8157491048177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9278.29\n  High: \u20b9299.53\n  Low: \u20b9247.83\n  Total Volume: 48,070,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 278.2853230794271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9331.72\n  High: \u20b9387.00\n  Low: \u20b9291.19\n  Total Volume: 63,574,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 331.7222646077474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.22\n  High: \u20b9426.41\n  Low: \u20b9385.91\n  Total Volume: 114,350,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 398.21722920735675,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9407.97\n  High: \u20b9420.95\n  Low: \u20b9396.67\n  Total Volume: 48,516,239",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 407.97083943684896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.30\n  High: \u20b9476.34\n  Low: \u20b9428.64\n  Total Volume: 50,022,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 459.2959238688151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9395.63\n  High: \u20b9467.15\n  Low: \u20b9328.06\n  Total Volume: 59,378,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 395.63458964029945,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9391.18\n  High: \u20b9431.30\n  Low: \u20b9356.68\n  Total Volume: 57,928,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 391.1835418701172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9408.50\n  High: \u20b9439.09\n  Low: \u20b9397.19\n  Total Volume: 59,111,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 408.499228922526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.19\n  High: \u20b9456.91\n  Low: \u20b9404.79\n  Total Volume: 59,845,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 430.1912048339844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9461.88\n  High: \u20b9479.73\n  Low: \u20b9436.57\n  Total Volume: 54,513,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 461.883750406901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9503.62\n  High: \u20b9530.87\n  Low: \u20b9480.01\n  Total Volume: 52,117,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 503.6245381673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9549.92\n  High: \u20b9604.42\n  Low: \u20b9516.69\n  Total Volume: 38,144,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 549.9200134277344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9622.52\n  High: \u20b9658.65\n  Low: \u20b9574.21\n  Total Volume: 53,972,721",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 622.5191528320313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9594.07\n  High: \u20b9626.93\n  Low: \u20b9552.27\n  Total Volume: 43,725,622",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 594.0735799153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9593.14\n  High: \u20b9621.44\n  Low: \u20b9571.89\n  Total Volume: 26,565,556",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 593.1420878092448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9653.00\n  High: \u20b9676.15\n  Low: \u20b9611.49\n  Total Volume: 47,837,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 653.0023396809896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9677.97\n  High: \u20b9702.64\n  Low: \u20b9653.41\n  Total Volume: 31,675,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 677.973779296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9665.97\n  High: \u20b9684.15\n  Low: \u20b9639.48\n  Total Volume: 29,165,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 665.973388671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9648.98\n  High: \u20b9684.80\n  Low: \u20b9585.07\n  Total Volume: 32,189,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 648.9797383626302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9620.87\n  High: \u20b9651.14\n  Low: \u20b9591.63\n  Total Volume: 32,397,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 620.866776529948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9617.22\n  High: \u20b9644.58\n  Low: \u20b9581.56\n  Total Volume: 16,132,765",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 617.216298421224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.91\n  High: \u20b9605.37\n  Low: \u20b9512.52\n  Total Volume: 27,622,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 571.9119486490886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.29\n  High: \u20b9598.80\n  Low: \u20b9554.26\n  Total Volume: 18,792,811",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 579.2930745442708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9508.99\n  High: \u20b9581.48\n  Low: \u20b9461.49\n  Total Volume: 33,867,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 508.98553365071615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9474.63\n  High: \u20b9489.09\n  Low: \u20b9457.09\n  Total Volume: 34,996,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 474.6299224853516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9539.62\n  High: \u20b9578.98\n  Low: \u20b9477.72\n  Total Volume: 40,544,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 539.6160837809244,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9514.05\n  High: \u20b9544.26\n  Low: \u20b9479.25\n  Total Volume: 31,006,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 514.0472625732422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.57\n  High: \u20b9509.59\n  Low: \u20b9469.92\n  Total Volume: 27,077,901",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 494.5707021077474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.15\n  High: \u20b9509.59\n  Low: \u20b9458.50\n  Total Volume: 19,862,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 480.1457855224609,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.54\n  High: \u20b9475.44\n  Low: \u20b9441.71\n  Total Volume: 23,777,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 459.5379872639974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9478.79\n  High: \u20b9494.28\n  Low: \u20b9469.35\n  Total Volume: 24,011,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 478.793500773112,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.19\n  High: \u20b9532.59\n  Low: \u20b9472.25\n  Total Volume: 27,289,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 509.1893768310547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9547.01\n  High: \u20b9559.61\n  Low: \u20b9530.30\n  Total Volume: 24,054,894",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 547.0126281738281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9570.63\n  High: \u20b9586.74\n  Low: \u20b9551.06\n  Total Volume: 32,016,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 570.6288167317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9585.65\n  High: \u20b9660.61\n  Low: \u20b9552.98\n  Total Volume: 45,316,874",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 585.6538208007812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9561.31\n  High: \u20b9580.17\n  Low: \u20b9530.57\n  Total Volume: 28,814,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 561.3137756347656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9578.09\n  High: \u20b9596.80\n  Low: \u20b9563.63\n  Total Volume: 35,230,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 578.0880818684896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9561.24\n  High: \u20b9596.60\n  Low: \u20b9539.90\n  Total Volume: 29,459,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 561.2413899739583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9558.97\n  High: \u20b9598.82\n  Low: \u20b9541.58\n  Total Volume: 33,646,673",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 558.971260579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9500.07\n  High: \u20b9554.41\n  Low: \u20b9475.00\n  Total Volume: 37,875,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 500.0744344075521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9489.30\n  High: \u20b9507.72\n  Low: \u20b9449.78\n  Total Volume: 104,456,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 489.2995107014974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9533.84\n  High: \u20b9578.17\n  Low: \u20b9513.74\n  Total Volume: 52,010,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 533.83525390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9597.61\n  High: \u20b9620.98\n  Low: \u20b9561.93\n  Total Volume: 50,542,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 597.609200032552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.34\n  High: \u20b9577.38\n  Low: \u20b9476.15\n  Total Volume: 27,313,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 534.3404937744141,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9465.42\n  High: \u20b9490.41\n  Low: \u20b9438.06\n  Total Volume: 32,958,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 465.4230244954427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9467.53\n  High: \u20b9488.87\n  Low: \u20b9444.62\n  Total Volume: 31,027,008",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 467.5288879394531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9492.10\n  High: \u20b9508.19\n  Low: \u20b9475.11\n  Total Volume: 22,656,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 492.09568481445314,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9537.22\n  High: \u20b9585.17\n  Low: \u20b9490.21\n  Total Volume: 26,804,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 537.2161926269531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9558.24\n  High: \u20b9578.12\n  Low: \u20b9532.18\n  Total Volume: 17,381,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 558.2434061686198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.36\n  High: \u20b9596.15\n  Low: \u20b9545.95\n  Total Volume: 17,093,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 571.3602071126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9538.28\n  High: \u20b9551.35\n  Low: \u20b9525.10\n  Total Volume: 14,664,254",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 538.2799926757813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9535.60\n  High: \u20b9545.65\n  Low: \u20b9515.20\n  Total Volume: 12,444,452",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 535.6000040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9558.72\n  High: \u20b9590.10\n  Low: \u20b9531.05\n  Total Volume: 9,960,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 558.7216593424479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BERGER_PAINTS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9519.47\n  High: \u20b9555.15\n  Low: \u20b9462.90\n  Total Volume: 9,496,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BERGER_PAINTS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 519.4724131617053,
+      "data_type": "market_data"
+    }
+  }
+]

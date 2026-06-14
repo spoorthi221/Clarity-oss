@@ -1,0 +1,926 @@
+[
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2016-09-29 00:00:00+05:30 to 2016-11-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.53\n  High: \u20b9315.44\n  Low: \u20b9283.65\n  Total Volume: 155,855,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2016-09-29",
+      "end_date": "2016-11-15",
+      "rows": 30,
+      "avg_close": 299.53309936523436,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2016-11-16 00:00:00+05:30 to 2016-12-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9288.09\n  High: \u20b9305.10\n  Low: \u20b9272.41\n  Total Volume: 29,378,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2016-11-16",
+      "end_date": "2016-12-27",
+      "rows": 30,
+      "avg_close": 288.08580729166664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2016-12-28 00:00:00+05:30 to 2017-02-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9324.95\n  High: \u20b9352.26\n  Low: \u20b9282.90\n  Total Volume: 47,646,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2016-12-28",
+      "end_date": "2017-02-08",
+      "rows": 30,
+      "avg_close": 324.9531534830729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2017-02-09 00:00:00+05:30 to 2017-03-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9348.86\n  High: \u20b9361.18\n  Low: \u20b9334.72\n  Total Volume: 38,525,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2017-02-09",
+      "end_date": "2017-03-24",
+      "rows": 30,
+      "avg_close": 348.8608439127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2017-03-27 00:00:00+05:30 to 2017-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9380.23\n  High: \u20b9402.55\n  Low: \u20b9355.57\n  Total Volume: 21,201,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2017-03-27",
+      "end_date": "2017-05-10",
+      "rows": 30,
+      "avg_close": 380.23179728190104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2017-05-11 00:00:00+05:30 to 2017-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9399.92\n  High: \u20b9425.70\n  Low: \u20b9378.48\n  Total Volume: 17,744,549",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2017-05-11",
+      "end_date": "2017-06-21",
+      "rows": 30,
+      "avg_close": 399.9245198567708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2017-06-22 00:00:00+05:30 to 2017-08-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9449.49\n  High: \u20b9474.02\n  Low: \u20b9421.77\n  Total Volume: 36,614,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2017-06-22",
+      "end_date": "2017-08-03",
+      "rows": 30,
+      "avg_close": 449.486967976888,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2017-08-04 00:00:00+05:30 to 2017-09-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9415.47\n  High: \u20b9430.84\n  Low: \u20b9399.55\n  Total Volume: 26,542,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2017-08-04",
+      "end_date": "2017-09-18",
+      "rows": 30,
+      "avg_close": 415.4698506673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2017-09-19 00:00:00+05:30 to 2017-11-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9385.73\n  High: \u20b9409.50\n  Low: \u20b9368.22\n  Total Volume: 41,981,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2017-09-19",
+      "end_date": "2017-11-01",
+      "rows": 30,
+      "avg_close": 385.7270009358724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2017-11-02 00:00:00+05:30 to 2017-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.65\n  High: \u20b9387.43\n  Low: \u20b9357.68\n  Total Volume: 34,630,692",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2017-11-02",
+      "end_date": "2017-12-13",
+      "rows": 30,
+      "avg_close": 369.65131225585935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2017-12-14 00:00:00+05:30 to 2018-01-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9391.56\n  High: \u20b9427.26\n  Low: \u20b9365.37\n  Total Volume: 52,057,159",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2017-12-14",
+      "end_date": "2018-01-25",
+      "rows": 30,
+      "avg_close": 391.5588633219401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2018-01-29 00:00:00+05:30 to 2018-03-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9396.39\n  High: \u20b9413.77\n  Low: \u20b9371.66\n  Total Volume: 32,077,931",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2018-01-29",
+      "end_date": "2018-03-13",
+      "rows": 30,
+      "avg_close": 396.3905965169271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2018-03-14 00:00:00+05:30 to 2018-04-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9380.60\n  High: \u20b9426.87\n  Low: \u20b9361.48\n  Total Volume: 61,498,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2018-03-14",
+      "end_date": "2018-04-26",
+      "rows": 30,
+      "avg_close": 380.59697265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2018-04-27 00:00:00+05:30 to 2018-06-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9415.35\n  High: \u20b9443.52\n  Low: \u20b9392.06\n  Total Volume: 41,547,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2018-04-27",
+      "end_date": "2018-06-08",
+      "rows": 30,
+      "avg_close": 415.3474822998047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2018-06-11 00:00:00+05:30 to 2018-07-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.90\n  High: \u20b9410.95\n  Low: \u20b9342.88\n  Total Volume: 44,178,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2018-06-11",
+      "end_date": "2018-07-20",
+      "rows": 30,
+      "avg_close": 370.9024943033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2018-07-23 00:00:00+05:30 to 2018-09-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.74\n  High: \u20b9413.62\n  Low: \u20b9362.27\n  Total Volume: 51,329,641",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2018-07-23",
+      "end_date": "2018-09-04",
+      "rows": 30,
+      "avg_close": 389.7397186279297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2018-09-05 00:00:00+05:30 to 2018-10-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9335.58\n  High: \u20b9371.99\n  Low: \u20b9310.77\n  Total Volume: 46,338,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2018-09-05",
+      "end_date": "2018-10-22",
+      "rows": 30,
+      "avg_close": 335.57542521158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2018-10-23 00:00:00+05:30 to 2018-12-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9327.71\n  High: \u20b9355.04\n  Low: \u20b9311.95\n  Total Volume: 38,350,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2018-10-23",
+      "end_date": "2018-12-05",
+      "rows": 30,
+      "avg_close": 327.7064707438151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2018-12-06 00:00:00+05:30 to 2019-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9321.39\n  High: \u20b9351.78\n  Low: \u20b9302.50\n  Total Volume: 36,436,269",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2018-12-06",
+      "end_date": "2019-01-17",
+      "rows": 30,
+      "avg_close": 321.3876698811849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2019-01-18 00:00:00+05:30 to 2019-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9303.47\n  High: \u20b9346.95\n  Low: \u20b9280.94\n  Total Volume: 65,899,828",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2019-01-18",
+      "end_date": "2019-03-01",
+      "rows": 30,
+      "avg_close": 303.4703867594401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2019-03-05 00:00:00+05:30 to 2019-04-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9344.80\n  High: \u20b9364.22\n  Low: \u20b9315.97\n  Total Volume: 110,931,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2019-03-05",
+      "end_date": "2019-04-18",
+      "rows": 30,
+      "avg_close": 344.80210673014324,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2019-04-22 00:00:00+05:30 to 2019-06-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.83\n  High: \u20b9392.88\n  Low: \u20b9329.68\n  Total Volume: 62,386,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2019-04-22",
+      "end_date": "2019-06-04",
+      "rows": 30,
+      "avg_close": 359.8318237304687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2019-06-06 00:00:00+05:30 to 2019-07-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9373.49\n  High: \u20b9393.12\n  Low: \u20b9347.99\n  Total Volume: 47,751,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2019-06-06",
+      "end_date": "2019-07-17",
+      "rows": 30,
+      "avg_close": 373.4939849853516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2019-07-18 00:00:00+05:30 to 2019-08-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.90\n  High: \u20b9420.63\n  Low: \u20b9371.60\n  Total Volume: 81,233,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2019-07-18",
+      "end_date": "2019-08-30",
+      "rows": 30,
+      "avg_close": 389.90357666015626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2019-09-03 00:00:00+05:30 to 2019-10-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9436.43\n  High: \u20b9468.19\n  Low: \u20b9410.63\n  Total Volume: 82,401,618",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2019-09-03",
+      "end_date": "2019-10-17",
+      "rows": 30,
+      "avg_close": 436.43482767740886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2019-10-18 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9500.29\n  High: \u20b9525.08\n  Low: \u20b9472.30\n  Total Volume: 107,471,349",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2019-10-18",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 500.29222819010414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.27\n  High: \u20b9500.87\n  Low: \u20b9471.79\n  Total Volume: 48,652,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 487.2677001953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.70\n  High: \u20b9522.89\n  Low: \u20b9442.87\n  Total Volume: 73,278,625",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 487.6993153889974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9358.35\n  High: \u20b9477.50\n  Low: \u20b9236.94\n  Total Volume: 96,074,949",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 358.34863637288413,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9372.75\n  High: \u20b9408.74\n  Low: \u20b9332.24\n  Total Volume: 118,816,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 372.7505198160807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9405.19\n  High: \u20b9431.81\n  Low: \u20b9377.44\n  Total Volume: 89,197,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 405.19237365722654,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9447.32\n  High: \u20b9478.49\n  Low: \u20b9417.62\n  Total Volume: 72,388,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 447.32146504720055,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9426.01\n  High: \u20b9447.78\n  Low: \u20b9400.11\n  Total Volume: 57,953,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 426.00721130371096,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9415.37\n  High: \u20b9430.27\n  Low: \u20b9400.21\n  Total Volume: 60,636,506",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-14",
+      "rows": 30,
+      "avg_close": 415.36744791666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-11-17 00:00:00+05:30 to 2020-12-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9470.48\n  High: \u20b9497.05\n  Low: \u20b9437.86\n  Total Volume: 65,503,036",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-11-17",
+      "end_date": "2020-12-30",
+      "rows": 30,
+      "avg_close": 470.4779083251953,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2020-12-31 00:00:00+05:30 to 2021-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.54\n  High: \u20b9522.05\n  Low: \u20b9468.67\n  Total Volume: 86,990,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2020-12-31",
+      "end_date": "2021-02-11",
+      "rows": 30,
+      "avg_close": 494.5356150309245,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2021-02-12 00:00:00+05:30 to 2021-03-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9461.26\n  High: \u20b9493.77\n  Low: \u20b9418.76\n  Total Volume: 85,585,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2021-02-12",
+      "end_date": "2021-03-26",
+      "rows": 30,
+      "avg_close": 461.25864868164064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2021-03-30 00:00:00+05:30 to 2021-05-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.84\n  High: \u20b9568.14\n  Low: \u20b9428.39\n  Total Volume: 124,466,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2021-03-30",
+      "end_date": "2021-05-14",
+      "rows": 30,
+      "avg_close": 495.83705749511716,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2021-05-17 00:00:00+05:30 to 2021-06-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9564.40\n  High: \u20b9613.54\n  Low: \u20b9521.80\n  Total Volume: 64,778,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2021-05-17",
+      "end_date": "2021-06-25",
+      "rows": 30,
+      "avg_close": 564.4028340657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2021-06-28 00:00:00+05:30 to 2021-08-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9629.45\n  High: \u20b9666.80\n  Low: \u20b9602.14\n  Total Volume: 48,134,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2021-06-28",
+      "end_date": "2021-08-09",
+      "rows": 30,
+      "avg_close": 629.4501729329427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2021-08-10 00:00:00+05:30 to 2021-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9675.88\n  High: \u20b9713.99\n  Low: \u20b9648.98\n  Total Volume: 62,835,854",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2021-08-10",
+      "end_date": "2021-09-22",
+      "rows": 30,
+      "avg_close": 675.8764465332031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2021-09-23 00:00:00+05:30 to 2021-11-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9648.52\n  High: \u20b9682.73\n  Low: \u20b9614.78\n  Total Volume: 35,723,979",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2021-09-23",
+      "end_date": "2021-11-04",
+      "rows": 30,
+      "avg_close": 648.5241231282552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2021-11-08 00:00:00+05:30 to 2021-12-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9603.77\n  High: \u20b9669.64\n  Low: \u20b9539.07\n  Total Volume: 38,921,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2021-11-08",
+      "end_date": "2021-12-20",
+      "rows": 30,
+      "avg_close": 603.7704447428385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2021-12-21 00:00:00+05:30 to 2022-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9568.57\n  High: \u20b9612.94\n  Low: \u20b9540.96\n  Total Volume: 34,010,046",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2021-12-21",
+      "end_date": "2022-02-01",
+      "rows": 30,
+      "avg_close": 568.5744893391927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2022-02-02 00:00:00+05:30 to 2022-03-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9490.89\n  High: \u20b9551.31\n  Low: \u20b9444.83\n  Total Volume: 59,281,813",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2022-02-02",
+      "end_date": "2022-03-16",
+      "rows": 30,
+      "avg_close": 490.8898620605469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2022-03-17 00:00:00+05:30 to 2022-05-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.91\n  High: \u20b9539.76\n  Low: \u20b9475.35\n  Total Volume: 46,020,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2022-03-17",
+      "end_date": "2022-05-02",
+      "rows": 30,
+      "avg_close": 509.91236470540366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2022-05-04 00:00:00+05:30 to 2022-06-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9520.66\n  High: \u20b9562.56\n  Low: \u20b9486.70\n  Total Volume: 46,434,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2022-05-04",
+      "end_date": "2022-06-14",
+      "rows": 30,
+      "avg_close": 520.6631378173828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2022-06-15 00:00:00+05:30 to 2022-07-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.69\n  High: \u20b9530.46\n  Low: \u20b9481.03\n  Total Volume: 35,470,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2022-06-15",
+      "end_date": "2022-07-26",
+      "rows": 30,
+      "avg_close": 509.6885243733724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2022-07-27 00:00:00+05:30 to 2022-09-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.52\n  High: \u20b9592.60\n  Low: \u20b9527.17\n  Total Volume: 38,001,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2022-07-27",
+      "end_date": "2022-09-09",
+      "rows": 30,
+      "avg_close": 571.5184448242187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2022-09-12 00:00:00+05:30 to 2022-10-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9532.16\n  High: \u20b9586.97\n  Low: \u20b9499.17\n  Total Volume: 28,695,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2022-09-12",
+      "end_date": "2022-10-24",
+      "rows": 30,
+      "avg_close": 532.1644327799479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2022-10-25 00:00:00+05:30 to 2022-12-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9483.09\n  High: \u20b9518.50\n  Low: \u20b9450.58\n  Total Volume: 68,606,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2022-10-25",
+      "end_date": "2022-12-07",
+      "rows": 30,
+      "avg_close": 483.08819376627605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2022-12-08 00:00:00+05:30 to 2023-01-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9457.77\n  High: \u20b9485.71\n  Low: \u20b9438.17\n  Total Volume: 50,831,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2022-12-08",
+      "end_date": "2023-01-18",
+      "rows": 30,
+      "avg_close": 457.7735331217448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2023-01-19 00:00:00+05:30 to 2023-03-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.61\n  High: \u20b9481.83\n  Low: \u20b9397.11\n  Total Volume: 61,753,016",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2023-01-19",
+      "end_date": "2023-03-02",
+      "rows": 30,
+      "avg_close": 430.61176045735675,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2023-03-03 00:00:00+05:30 to 2023-04-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.39\n  High: \u20b9454.17\n  Low: \u20b9382.76\n  Total Volume: 63,874,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2023-03-03",
+      "end_date": "2023-04-20",
+      "rows": 30,
+      "avg_close": 420.3862294514974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2023-04-21 00:00:00+05:30 to 2023-06-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9440.76\n  High: \u20b9476.39\n  Low: \u20b9422.82\n  Total Volume: 55,507,983",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2023-04-21",
+      "end_date": "2023-06-02",
+      "rows": 30,
+      "avg_close": 440.75921834309895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2023-06-05 00:00:00+05:30 to 2023-07-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9550.90\n  High: \u20b9596.79\n  Low: \u20b9484.12\n  Total Volume: 70,771,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2023-06-05",
+      "end_date": "2023-07-17",
+      "rows": 30,
+      "avg_close": 550.8955871582032,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2023-07-18 00:00:00+05:30 to 2023-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9561.01\n  High: \u20b9579.78\n  Low: \u20b9536.23\n  Total Volume: 48,911,393",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2023-07-18",
+      "end_date": "2023-08-29",
+      "rows": 30,
+      "avg_close": 561.0144836425782,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2023-08-30 00:00:00+05:30 to 2023-10-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9560.15\n  High: \u20b9601.18\n  Low: \u20b9523.61\n  Total Volume: 60,060,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2023-08-30",
+      "end_date": "2023-10-12",
+      "rows": 30,
+      "avg_close": 560.1498677571615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2023-10-13 00:00:00+05:30 to 2023-11-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9531.57\n  High: \u20b9558.53\n  Low: \u20b9509.65\n  Total Volume: 43,524,511",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2023-10-13",
+      "end_date": "2023-11-28",
+      "rows": 30,
+      "avg_close": 531.5657307942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2023-11-29 00:00:00+05:30 to 2024-01-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9535.89\n  High: \u20b9561.97\n  Low: \u20b9508.10\n  Total Volume: 68,084,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2023-11-29",
+      "end_date": "2024-01-10",
+      "rows": 30,
+      "avg_close": 535.892177327474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2024-01-11 00:00:00+05:30 to 2024-02-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.39\n  High: \u20b9540.32\n  Low: \u20b9478.32\n  Total Volume: 74,038,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2024-01-11",
+      "end_date": "2024-02-23",
+      "rows": 30,
+      "avg_close": 509.3864725748698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2024-02-26 00:00:00+05:30 to 2024-04-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.50\n  High: \u20b9627.22\n  Low: \u20b9517.63\n  Total Volume: 79,711,677",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2024-02-26",
+      "end_date": "2024-04-10",
+      "rows": 30,
+      "avg_close": 579.497481282552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2024-04-12 00:00:00+05:30 to 2024-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9583.60\n  High: \u20b9627.52\n  Low: \u20b9558.58\n  Total Volume: 54,269,113",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2024-04-12",
+      "end_date": "2024-05-28",
+      "rows": 30,
+      "avg_close": 583.5961364746094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2024-05-29 00:00:00+05:30 to 2024-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.10\n  High: \u20b9659.88\n  Low: \u20b9541.62\n  Total Volume: 65,582,914",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2024-05-29",
+      "end_date": "2024-07-10",
+      "rows": 30,
+      "avg_close": 596.0982604980469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2024-07-11 00:00:00+05:30 to 2024-08-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9703.23\n  High: \u20b9741.52\n  Low: \u20b9632.96\n  Total Volume: 58,527,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2024-07-11",
+      "end_date": "2024-08-23",
+      "rows": 30,
+      "avg_close": 703.2329772949219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2024-08-26 00:00:00+05:30 to 2024-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.66\n  High: \u20b9790.00\n  Low: \u20b9722.29\n  Total Volume: 38,000,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2024-08-26",
+      "end_date": "2024-10-07",
+      "rows": 30,
+      "avg_close": 757.6575276692708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2024-10-08 00:00:00+05:30 to 2024-11-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9730.69\n  High: \u20b9767.38\n  Low: \u20b9684.29\n  Total Volume: 29,555,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2024-10-08",
+      "end_date": "2024-11-19",
+      "rows": 30,
+      "avg_close": 730.6882629394531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2024-11-21 00:00:00+05:30 to 2025-01-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.57\n  High: \u20b9698.72\n  Low: \u20b9646.14\n  Total Volume: 31,425,069",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2024-11-21",
+      "end_date": "2025-01-02",
+      "rows": 30,
+      "avg_close": 673.5739542643229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-01-03 00:00:00+05:30 to 2025-02-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9619.19\n  High: \u20b9672.71\n  Low: \u20b9574.04\n  Total Volume: 44,406,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-01-03",
+      "end_date": "2025-02-12",
+      "rows": 30,
+      "avg_close": 619.1893717447916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-02-13 00:00:00+05:30 to 2025-03-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9564.87\n  High: \u20b9596.06\n  Low: \u20b9535.89\n  Total Volume: 35,744,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-02-13",
+      "end_date": "2025-03-28",
+      "rows": 30,
+      "avg_close": 564.8680318196615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-04-01 00:00:00+05:30 to 2025-05-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9587.90\n  High: \u20b9614.79\n  Low: \u20b9536.19\n  Total Volume: 46,897,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-04-01",
+      "end_date": "2025-05-16",
+      "rows": 30,
+      "avg_close": 587.9024963378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-05-19 00:00:00+05:30 to 2025-06-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9638.46\n  High: \u20b9667.57\n  Low: \u20b9612.19\n  Total Volume: 31,737,893",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-05-19",
+      "end_date": "2025-06-27",
+      "rows": 30,
+      "avg_close": 638.4621907552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-06-30 00:00:00+05:30 to 2025-08-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9638.48\n  High: \u20b9680.35\n  Low: \u20b9601.05\n  Total Volume: 39,740,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-06-30",
+      "end_date": "2025-08-08",
+      "rows": 30,
+      "avg_close": 638.4833353678385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-08-11 00:00:00+05:30 to 2025-09-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9611.06\n  High: \u20b9636.40\n  Low: \u20b9593.15\n  Total Volume: 28,215,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-08-11",
+      "end_date": "2025-09-23",
+      "rows": 30,
+      "avg_close": 611.0633321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-09-24 00:00:00+05:30 to 2025-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9597.68\n  High: \u20b9615.35\n  Low: \u20b9585.50\n  Total Volume: 49,102,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-09-24",
+      "end_date": "2025-11-07",
+      "rows": 30,
+      "avg_close": 597.6800028483073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-11-10 00:00:00+05:30 to 2025-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9626.30\n  High: \u20b9650.40\n  Low: \u20b9607.35\n  Total Volume: 34,521,621",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-11-10",
+      "end_date": "2025-12-19",
+      "rows": 30,
+      "avg_close": 626.2999979654948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_PRUDENTIAL\nPeriod: 2025-12-22 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9661.89\n  High: \u20b9688.45\n  Low: \u20b9625.30\n  Total Volume: 37,108,567",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_PRUDENTIAL",
+      "start_date": "2025-12-22",
+      "end_date": "2026-01-30",
+      "rows": 28,
+      "avg_close": 661.8857116699219,
+      "data_type": "market_data"
+    }
+  }
+]

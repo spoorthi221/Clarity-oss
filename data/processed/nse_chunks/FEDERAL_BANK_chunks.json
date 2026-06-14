@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.67\n  High: \u20b951.02\n  Low: \u20b939.40\n  Total Volume: 158,005,933",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 43.66500256856283,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.03\n  High: \u20b946.22\n  Low: \u20b941.09\n  Total Volume: 138,027,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 44.034126408894856,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.93\n  High: \u20b946.54\n  Low: \u20b939.12\n  Total Volume: 260,412,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 42.92522684733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.93\n  High: \u20b954.09\n  Low: \u20b945.26\n  Total Volume: 228,658,931",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 49.9340202331543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.27\n  High: \u20b960.49\n  Low: \u20b952.71\n  Total Volume: 265,222,553",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 57.27182070414225,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.49\n  High: \u20b968.83\n  Low: \u20b958.84\n  Total Volume: 236,531,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 64.49424298604329,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.89\n  High: \u20b975.86\n  Low: \u20b964.86\n  Total Volume: 333,095,406",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 69.88958079020182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.05\n  High: \u20b968.28\n  Low: \u20b957.73\n  Total Volume: 244,703,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 64.04861539204916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.33\n  High: \u20b978.22\n  Low: \u20b959.49\n  Total Volume: 286,273,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 68.32602666219076,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.93\n  High: \u20b982.11\n  Low: \u20b974.99\n  Total Volume: 281,080,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 78.93474756876627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.54\n  High: \u20b9109.68\n  Low: \u20b981.28\n  Total Volume: 429,661,536",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 89.54192733764648,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.68\n  High: \u20b9111.85\n  Low: \u20b999.27\n  Total Volume: 270,302,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 105.68168182373047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.98\n  High: \u20b9111.31\n  Low: \u20b9103.57\n  Total Volume: 315,112,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 106.98119837443033,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9102.85\n  High: \u20b9107.67\n  Low: \u20b997.64\n  Total Volume: 210,519,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 102.85366363525391,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.26\n  High: \u20b9117.93\n  Low: \u20b9103.10\n  Total Volume: 336,388,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 110.26175053914388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.52\n  High: \u20b9112.43\n  Low: \u20b999.23\n  Total Volume: 223,456,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 104.51683095296224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.01\n  High: \u20b9107.76\n  Low: \u20b994.75\n  Total Volume: 300,986,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 101.00863596598307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.40\n  High: \u20b994.33\n  Low: \u20b983.70\n  Total Volume: 278,486,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 88.40121078491211,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.36\n  High: \u20b992.66\n  Low: \u20b983.19\n  Total Volume: 279,152,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 88.3592404683431,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.11\n  High: \u20b996.48\n  Low: \u20b975.45\n  Total Volume: 509,150,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 83.11171849568684,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.66\n  High: \u20b982.49\n  Low: \u20b969.15\n  Total Volume: 417,486,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 77.65901667277018,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.64\n  High: \u20b984.68\n  Low: \u20b975.14\n  Total Volume: 453,226,328",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 80.64016520182291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.13\n  High: \u20b977.03\n  Low: \u20b964.20\n  Total Volume: 444,387,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 70.13290583292643,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.75\n  High: \u20b980.47\n  Low: \u20b973.91\n  Total Volume: 314,823,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 76.75390599568685,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.37\n  High: \u20b991.41\n  Low: \u20b977.74\n  Total Volume: 397,133,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 86.37487360636393,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.67\n  High: \u20b984.90\n  Low: \u20b974.81\n  Total Volume: 329,405,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 79.66896845499674,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.75\n  High: \u20b993.16\n  Low: \u20b980.85\n  Total Volume: 375,140,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 87.74907455444335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.31\n  High: \u20b9101.98\n  Low: \u20b987.50\n  Total Volume: 445,310,755",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 94.31189320882162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.16\n  High: \u20b9103.58\n  Low: \u20b997.03\n  Total Volume: 295,312,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 100.16403249104818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.71\n  High: \u20b998.60\n  Low: \u20b976.85\n  Total Volume: 373,745,322",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 84.71234995524088,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.82\n  High: \u20b991.67\n  Low: \u20b977.43\n  Total Volume: 419,565,552",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 82.81654103597005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.33\n  High: \u20b986.89\n  Low: \u20b976.71\n  Total Volume: 420,763,233",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 81.33335138956706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.20\n  High: \u20b988.18\n  Low: \u20b979.91\n  Total Volume: 242,424,799",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 83.2020741780599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.69\n  High: \u20b991.76\n  Low: \u20b978.24\n  Total Volume: 321,936,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 86.69259287516276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.11\n  High: \u20b984.93\n  Low: \u20b936.13\n  Total Volume: 604,977,835",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 56.11273066202799,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.01\n  High: \u20b946.65\n  Low: \u20b935.70\n  Total Volume: 896,867,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 41.00521240234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.20\n  High: \u20b953.96\n  Low: \u20b942.92\n  Total Volume: 1,209,441,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 48.2029104868571,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.48\n  High: \u20b955.01\n  Low: \u20b947.60\n  Total Volume: 1,039,572,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 51.48313585917155,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.41\n  High: \u20b957.78\n  Low: \u20b943.73\n  Total Volume: 1,155,037,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 50.4061892191569,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.51\n  High: \u20b956.06\n  Low: \u20b948.22\n  Total Volume: 1,169,206,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 51.51499938964844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.80\n  High: \u20b965.38\n  Low: \u20b954.10\n  Total Volume: 1,189,318,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 60.79808464050293,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.96\n  High: \u20b981.77\n  Low: \u20b963.76\n  Total Volume: 1,060,689,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 71.9578628540039,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.52\n  High: \u20b986.70\n  Low: \u20b972.31\n  Total Volume: 690,026,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 79.52357279459635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.49\n  High: \u20b978.19\n  Low: \u20b968.06\n  Total Volume: 731,575,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 73.48884887695313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.83\n  High: \u20b985.07\n  Low: \u20b976.14\n  Total Volume: 724,316,613",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 81.8256238301595,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.53\n  High: \u20b986.58\n  Low: \u20b980.70\n  Total Volume: 555,254,178",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 83.53291600545248,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.45\n  High: \u20b984.56\n  Low: \u20b975.11\n  Total Volume: 358,830,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 79.45157190958659,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.55\n  High: \u20b9100.12\n  Low: \u20b977.91\n  Total Volume: 806,687,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 87.55235214233399,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.64\n  High: \u20b998.34\n  Low: \u20b982.10\n  Total Volume: 408,174,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 89.63697026570638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.74\n  High: \u20b996.94\n  Low: \u20b977.62\n  Total Volume: 527,218,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 87.73544006347656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.86\n  High: \u20b9100.65\n  Low: \u20b984.22\n  Total Volume: 599,082,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 93.86402231852213,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.45\n  High: \u20b998.77\n  Low: \u20b991.93\n  Total Volume: 414,839,966",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 94.44540379842122,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.67\n  High: \u20b991.11\n  Low: \u20b980.41\n  Total Volume: 401,420,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 85.67491175333659,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.04\n  High: \u20b9105.28\n  Low: \u20b981.71\n  Total Volume: 376,824,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 92.04430694580078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.81\n  High: \u20b9121.17\n  Low: \u20b9103.67\n  Total Volume: 469,111,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 109.81004028320312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.77\n  High: \u20b9130.05\n  Low: \u20b9108.86\n  Total Volume: 512,706,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 119.7695915222168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9131.61\n  High: \u20b9135.44\n  Low: \u20b9128.63\n  Total Volume: 311,704,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 131.6121856689453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.41\n  High: \u20b9137.60\n  Low: \u20b9120.09\n  Total Volume: 496,233,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 132.40986506144205,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.72\n  High: \u20b9134.07\n  Low: \u20b9122.79\n  Total Volume: 305,251,291",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 128.71569264729817,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.23\n  High: \u20b9133.28\n  Low: \u20b9123.04\n  Total Volume: 266,815,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 127.23148905436197,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9126.68\n  High: \u20b9136.72\n  Low: \u20b9120.88\n  Total Volume: 367,262,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 126.67572733561198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.49\n  High: \u20b9132.79\n  Low: \u20b9118.97\n  Total Volume: 454,169,823",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 124.49355087280273,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9133.00\n  High: \u20b9142.19\n  Low: \u20b9129.61\n  Total Volume: 524,487,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 133.00141296386718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.43\n  High: \u20b9148.91\n  Low: \u20b9140.91\n  Total Volume: 439,126,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 144.42802022298176,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.14\n  High: \u20b9151.08\n  Low: \u20b9136.51\n  Total Volume: 379,874,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 144.13817291259767,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.71\n  High: \u20b9155.53\n  Low: \u20b9145.60\n  Total Volume: 349,559,498",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 151.70714213053387,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.46\n  High: \u20b9162.74\n  Low: \u20b9138.58\n  Total Volume: 532,908,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 147.46153717041017,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9150.05\n  High: \u20b9155.38\n  Low: \u20b9144.31\n  Total Volume: 414,945,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 150.05369720458984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.67\n  High: \u20b9166.00\n  Low: \u20b9150.05\n  Total Volume: 501,844,101",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 157.66712951660156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.45\n  High: \u20b9185.83\n  Low: \u20b9152.81\n  Total Volume: 434,672,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 170.4490763346354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.76\n  High: \u20b9202.24\n  Low: \u20b9186.42\n  Total Volume: 457,203,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 195.76296946207682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.53\n  High: \u20b9198.36\n  Low: \u20b9182.08\n  Total Volume: 282,606,146",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 189.52635345458984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.18\n  High: \u20b9206.48\n  Low: \u20b9183.09\n  Total Volume: 398,322,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 195.18344268798828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.37\n  High: \u20b9214.14\n  Low: \u20b9193.29\n  Total Volume: 300,361,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 206.36607971191407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.07\n  High: \u20b9204.90\n  Low: \u20b9179.47\n  Total Volume: 242,778,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 189.06746775309244,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.53\n  High: \u20b9196.39\n  Low: \u20b9175.45\n  Total Volume: 204,788,695",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 181.52578887939453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.32\n  High: \u20b9202.20\n  Low: \u20b9185.61\n  Total Volume: 266,485,697",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 193.32303619384766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9204.30\n  High: \u20b9211.42\n  Low: \u20b9196.97\n  Total Volume: 283,493,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 204.29992167154947,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.90\n  High: \u20b9217.40\n  Low: \u20b9194.86\n  Total Volume: 268,584,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 207.9011220296224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9194.86\n  High: \u20b9198.97\n  Low: \u20b9189.90\n  Total Volume: 161,388,469",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 194.8591069539388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9214.11\n  High: \u20b9237.89\n  Low: \u20b9190.08\n  Total Volume: 324,694,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 214.10833384195965,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9252.11\n  High: \u20b9265.40\n  Low: \u20b9235.79\n  Total Volume: 242,203,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 252.10833485921225,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for FEDERAL_BANK\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9267.16\n  High: \u20b9287.75\n  Low: \u20b9246.85\n  Total Volume: 347,584,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "FEDERAL_BANK",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 267.16379626043914,
+      "data_type": "market_data"
+    }
+  }
+]

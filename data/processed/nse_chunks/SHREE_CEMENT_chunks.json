@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99935.15\n  High: \u20b910981.30\n  Low: \u20b99133.51\n  Total Volume: 350,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 9935.149641927082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910878.35\n  High: \u20b912138.07\n  Low: \u20b99603.42\n  Total Volume: 462,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 10878.352799479168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912245.66\n  High: \u20b913137.26\n  Low: \u20b911673.24\n  Total Volume: 286,901",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 12245.66328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913112.01\n  High: \u20b913878.71\n  Low: \u20b912441.60\n  Total Volume: 311,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 13112.010514322918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915414.26\n  High: \u20b916467.00\n  Low: \u20b913978.99\n  Total Volume: 426,602",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 15414.259049479168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916419.20\n  High: \u20b917300.75\n  Low: \u20b916044.09\n  Total Volume: 441,507",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 16419.1962890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916360.91\n  High: \u20b917211.11\n  Low: \u20b914687.52\n  Total Volume: 418,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 16360.910123697917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914092.23\n  High: \u20b914999.37\n  Low: \u20b912884.79\n  Total Volume: 546,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 14092.23212890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914451.55\n  High: \u20b915479.63\n  Low: \u20b913012.43\n  Total Volume: 524,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 14451.547428385416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915474.69\n  High: \u20b915970.47\n  Low: \u20b914714.14\n  Total Volume: 421,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 15474.69453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917465.00\n  High: \u20b919008.79\n  Low: \u20b915787.62\n  Total Volume: 564,743",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 17465.002018229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917748.63\n  High: \u20b919585.05\n  Low: \u20b916846.73\n  Total Volume: 492,559",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 17748.630859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917251.65\n  High: \u20b918215.82\n  Low: \u20b916064.64\n  Total Volume: 488,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 17251.654264322915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917338.51\n  High: \u20b918357.88\n  Low: \u20b916469.24\n  Total Volume: 543,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 17338.512369791668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918002.37\n  High: \u20b918780.46\n  Low: \u20b917015.73\n  Total Volume: 453,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 18002.374348958332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917176.11\n  High: \u20b918682.96\n  Low: \u20b916412.54\n  Total Volume: 647,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 17176.112955729168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917788.33\n  High: \u20b918934.96\n  Low: \u20b917010.55\n  Total Volume: 1,026,931",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 17788.329752604168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916388.54\n  High: \u20b917621.57\n  Low: \u20b915524.76\n  Total Volume: 596,423",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 16388.540364583332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916215.99\n  High: \u20b916892.86\n  Low: \u20b915539.07\n  Total Volume: 611,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 16215.992545572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915988.72\n  High: \u20b916714.87\n  Low: \u20b915566.72\n  Total Volume: 526,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 15988.719401041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915674.35\n  High: \u20b916619.97\n  Low: \u20b914850.97\n  Total Volume: 678,055",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 15674.34970703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917178.98\n  High: \u20b918514.18\n  Low: \u20b916074.34\n  Total Volume: 632,763",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 17178.98056640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916186.07\n  High: \u20b917859.12\n  Low: \u20b914129.62\n  Total Volume: 754,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 16186.06533203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914755.22\n  High: \u20b916323.87\n  Low: \u20b913133.37\n  Total Volume: 1,095,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 14755.224186197916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916179.60\n  High: \u20b917008.68\n  Low: \u20b915063.37\n  Total Volume: 658,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 16179.600065104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915460.94\n  High: \u20b916279.32\n  Low: \u20b914631.63\n  Total Volume: 770,151",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 15460.94462890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917769.03\n  High: \u20b919079.43\n  Low: \u20b916247.87\n  Total Volume: 735,242",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 17769.031575520832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919573.68\n  High: \u20b921301.47\n  Low: \u20b918321.58\n  Total Volume: 993,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 19573.675130208332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920576.69\n  High: \u20b921311.46\n  Low: \u20b919465.25\n  Total Volume: 725,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 20576.686783854166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919498.89\n  High: \u20b920942.73\n  Low: \u20b917954.77\n  Total Volume: 862,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 19498.8927734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918129.60\n  High: \u20b919438.85\n  Low: \u20b917168.09\n  Total Volume: 861,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 18129.599283854168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919560.33\n  High: \u20b920811.06\n  Low: \u20b917741.18\n  Total Volume: 836,406",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 19560.327669270835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920349.76\n  High: \u20b923240.79\n  Low: \u20b919476.50\n  Total Volume: 707,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 20349.7640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923300.66\n  High: \u20b924395.07\n  Low: \u20b922386.72\n  Total Volume: 986,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 23300.656119791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919195.84\n  High: \u20b923329.70\n  Low: \u20b915463.75\n  Total Volume: 2,488,749",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 19195.837467447916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918730.34\n  High: \u20b920386.96\n  Low: \u20b917770.75\n  Total Volume: 1,935,928",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 18730.33984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921612.82\n  High: \u20b922642.52\n  Low: \u20b920434.38\n  Total Volume: 1,967,411",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 21612.824088541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921380.55\n  High: \u20b921985.71\n  Low: \u20b920685.72\n  Total Volume: 1,890,807",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 21380.553125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919739.36\n  High: \u20b921865.21\n  Low: \u20b917970.03\n  Total Volume: 1,866,998",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 19739.363606770832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921056.74\n  High: \u20b922966.27\n  Low: \u20b919723.58\n  Total Volume: 2,398,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 21056.744986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923691.00\n  High: \u20b924448.15\n  Low: \u20b922889.51\n  Total Volume: 1,967,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 23690.999348958332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924424.61\n  High: \u20b927720.04\n  Low: \u20b922311.57\n  Total Volume: 2,221,197",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 24424.606119791668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927049.94\n  High: \u20b928095.12\n  Low: \u20b925964.32\n  Total Volume: 1,615,114",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 27049.9361328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928413.79\n  High: \u20b931104.97\n  Low: \u20b926289.15\n  Total Volume: 1,948,687",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 28413.7935546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927425.42\n  High: \u20b928646.17\n  Low: \u20b926171.92\n  Total Volume: 1,487,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 27425.421809895834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927509.10\n  High: \u20b928761.70\n  Low: \u20b926440.37\n  Total Volume: 1,337,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 27509.100846354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927915.69\n  High: \u20b930476.15\n  Low: \u20b925506.28\n  Total Volume: 1,911,238",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 27915.685416666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927962.06\n  High: \u20b929375.33\n  Low: \u20b926779.15\n  Total Volume: 1,027,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 27962.058138020835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926591.39\n  High: \u20b928989.77\n  Low: \u20b925101.32\n  Total Volume: 891,622",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 26591.394140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925729.75\n  High: \u20b927044.59\n  Low: \u20b923526.19\n  Total Volume: 998,336",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 25729.753776041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923557.23\n  High: \u20b925026.26\n  Low: \u20b921603.52\n  Total Volume: 1,919,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 23557.230403645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924308.12\n  High: \u20b925741.01\n  Low: \u20b922816.15\n  Total Volume: 1,035,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 24308.121875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921708.51\n  High: \u20b925798.93\n  Low: \u20b918821.03\n  Total Volume: 1,437,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 21708.5099609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919155.55\n  High: \u20b920484.52\n  Low: \u20b917749.05\n  Total Volume: 973,723",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 19155.548307291665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921113.10\n  High: \u20b924110.67\n  Low: \u20b920125.16\n  Total Volume: 1,672,005",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 21113.102278645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921558.78\n  High: \u20b924157.14\n  Low: \u20b920424.44\n  Total Volume: 3,910,766",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 21558.775455729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922650.41\n  High: \u20b923752.24\n  Low: \u20b920745.21\n  Total Volume: 1,297,002",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 22650.4095703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923567.63\n  High: \u20b924135.85\n  Low: \u20b922926.06\n  Total Volume: 972,171",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 23567.632942708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924150.58\n  High: \u20b926201.02\n  Low: \u20b921589.78\n  Total Volume: 2,055,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 24150.5755859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925366.23\n  High: \u20b926246.35\n  Low: \u20b924451.10\n  Total Volume: 1,162,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 25366.228841145832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924158.54\n  High: \u20b925268.80\n  Low: \u20b923450.55\n  Total Volume: 1,157,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 24158.540169270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924694.94\n  High: \u20b925966.63\n  Low: \u20b923458.71\n  Total Volume: 1,672,327",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 24694.943424479166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923663.84\n  High: \u20b924081.15\n  Low: \u20b922851.61\n  Total Volume: 945,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 23663.8365234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925448.31\n  High: \u20b926519.05\n  Low: \u20b923556.70\n  Total Volume: 1,000,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 25448.313411458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925835.70\n  High: \u20b926575.37\n  Low: \u20b925159.56\n  Total Volume: 708,837",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 25835.698893229168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927685.70\n  High: \u20b928463.53\n  Low: \u20b925799.72\n  Total Volume: 621,997",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 27685.695833333335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927002.33\n  High: \u20b929309.40\n  Low: \u20b925868.55\n  Total Volume: 1,094,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 27002.331315104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925339.98\n  High: \u20b926307.17\n  Low: \u20b924153.10\n  Total Volume: 1,189,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 25339.979036458335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924990.18\n  High: \u20b926082.00\n  Low: \u20b923767.66\n  Total Volume: 1,562,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 24990.17578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926641.38\n  High: \u20b928112.13\n  Low: \u20b924470.63\n  Total Volume: 1,305,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 26641.381315104165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926269.71\n  High: \u20b927977.72\n  Low: \u20b923985.25\n  Total Volume: 2,002,467",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 26269.712174479166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925429.55\n  High: \u20b926349.51\n  Low: \u20b924530.45\n  Total Volume: 979,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 25429.548111979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924554.09\n  High: \u20b925415.32\n  Low: \u20b923778.26\n  Total Volume: 827,174",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 24554.091145833332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926285.18\n  High: \u20b928166.48\n  Low: \u20b923895.29\n  Total Volume: 995,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 26285.1798828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926218.72\n  High: \u20b928266.65\n  Low: \u20b924711.56\n  Total Volume: 943,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 26218.7150390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928201.31\n  High: \u20b930002.68\n  Low: \u20b927153.88\n  Total Volume: 1,017,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 28201.305338541668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930147.61\n  High: \u20b931250.25\n  Low: \u20b929090.60\n  Total Volume: 1,158,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 30147.608268229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929852.78\n  High: \u20b931464.23\n  Low: \u20b928369.06\n  Total Volume: 1,310,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 29852.781119791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930971.16\n  High: \u20b932253.60\n  Low: \u20b930119.64\n  Total Volume: 1,058,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 30971.164908854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930006.30\n  High: \u20b931251.44\n  Low: \u20b929192.27\n  Total Volume: 936,816",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 30006.299739583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929032.73\n  High: \u20b929925.20\n  Low: \u20b927450.00\n  Total Volume: 818,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 29032.7345703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926482.33\n  High: \u20b927375.00\n  Low: \u20b925645.00\n  Total Volume: 930,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 26482.333333333332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHREE_CEMENT\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926960.52\n  High: \u20b927840.00\n  Low: \u20b925600.00\n  Total Volume: 917,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHREE_CEMENT",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 26960.51724137931,
+      "data_type": "market_data"
+    }
+  }
+]

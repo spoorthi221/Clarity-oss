@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9547.12\n  High: \u20b9610.73\n  Low: \u20b9490.80\n  Total Volume: 44,722,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 547.1153869628906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9491.58\n  High: \u20b9503.59\n  Low: \u20b9471.56\n  Total Volume: 77,630,524",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 491.57733256022135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9492.45\n  High: \u20b9507.43\n  Low: \u20b9470.11\n  Total Volume: 49,509,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 492.45458068847654,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9450.78\n  High: \u20b9480.17\n  Low: \u20b9435.41\n  Total Volume: 63,487,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 450.777631632487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9486.18\n  High: \u20b9501.43\n  Low: \u20b9469.22\n  Total Volume: 41,002,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 486.1811930338542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9541.11\n  High: \u20b9574.73\n  Low: \u20b9483.22\n  Total Volume: 59,267,704",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 541.1052632649739,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9541.44\n  High: \u20b9569.33\n  Low: \u20b9494.62\n  Total Volume: 48,669,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 541.4415171305338,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.20\n  High: \u20b9547.67\n  Low: \u20b9505.75\n  Total Volume: 34,213,733",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 530.2046681722005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9544.64\n  High: \u20b9571.30\n  Low: \u20b9528.54\n  Total Volume: 26,648,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 544.6415384928385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.77\n  High: \u20b9566.89\n  Low: \u20b9539.68\n  Total Volume: 36,087,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 554.7694295247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9539.60\n  High: \u20b9562.33\n  Low: \u20b9516.84\n  Total Volume: 38,081,474",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 539.5979573567708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9508.40\n  High: \u20b9534.75\n  Low: \u20b9459.47\n  Total Volume: 43,742,307",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 508.4029032389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9520.51\n  High: \u20b9542.73\n  Low: \u20b9502.46\n  Total Volume: 25,216,993",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 520.5058186848959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9531.53\n  High: \u20b9556.88\n  Low: \u20b9510.62\n  Total Volume: 40,673,782",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 531.5274291992188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9559.27\n  High: \u20b9596.16\n  Low: \u20b9537.31\n  Total Volume: 39,928,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 559.2699361165364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9575.29\n  High: \u20b9617.57\n  Low: \u20b9558.01\n  Total Volume: 49,891,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 575.2876017252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.58\n  High: \u20b9586.96\n  Low: \u20b9543.67\n  Total Volume: 37,204,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 571.5763529459635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9560.00\n  High: \u20b9586.30\n  Low: \u20b9532.17\n  Total Volume: 52,076,671",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 559.9961547851562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.58\n  High: \u20b9567.68\n  Low: \u20b9507.79\n  Total Volume: 69,222,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 534.5753692626953,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9527.51\n  High: \u20b9577.20\n  Low: \u20b9490.86\n  Total Volume: 61,344,616",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 527.5096547444662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9575.07\n  High: \u20b9603.99\n  Low: \u20b9527.83\n  Total Volume: 94,248,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 575.0659525553385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9604.72\n  High: \u20b9627.53\n  Low: \u20b9583.95\n  Total Volume: 80,986,407",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 604.7240214029948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9616.06\n  High: \u20b9637.63\n  Low: \u20b9583.98\n  Total Volume: 66,462,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 616.064609781901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9529.41\n  High: \u20b9601.94\n  Low: \u20b9488.36\n  Total Volume: 101,788,835",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 529.4131123860677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9490.66\n  High: \u20b9503.52\n  Low: \u20b9483.43\n  Total Volume: 52,874,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 490.6593048095703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9499.08\n  High: \u20b9525.56\n  Low: \u20b9466.42\n  Total Volume: 69,447,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 499.0766184488932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9508.37\n  High: \u20b9536.69\n  Low: \u20b9493.24\n  Total Volume: 80,681,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 508.3737365722656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9531.67\n  High: \u20b9548.44\n  Low: \u20b9515.70\n  Total Volume: 69,670,415",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 531.6734212239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9523.48\n  High: \u20b9535.08\n  Low: \u20b9505.80\n  Total Volume: 39,086,649",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 523.4819681803385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9477.20\n  High: \u20b9528.40\n  Low: \u20b9442.29\n  Total Volume: 70,740,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 477.2015096028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9428.03\n  High: \u20b9456.02\n  Low: \u20b9389.15\n  Total Volume: 91,018,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 428.0267283121745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.37\n  High: \u20b9462.79\n  Low: \u20b9423.37\n  Total Volume: 113,221,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 443.3719553629557,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9445.23\n  High: \u20b9458.59\n  Low: \u20b9426.95\n  Total Volume: 57,056,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 445.23232116699216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9433.07\n  High: \u20b9461.60\n  Low: \u20b9405.88\n  Total Volume: 86,272,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 433.0692494710286,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.80\n  High: \u20b9571.03\n  Low: \u20b9360.91\n  Total Volume: 243,452,739",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 409.8046152750651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9576.13\n  High: \u20b9615.82\n  Low: \u20b9548.78\n  Total Volume: 298,258,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 576.1265299479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9617.61\n  High: \u20b9636.24\n  Low: \u20b9604.02\n  Total Volume: 195,386,875",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 617.6115417480469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9680.07\n  High: \u20b9766.32\n  Low: \u20b9609.03\n  Total Volume: 292,593,098",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 680.0670043945313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.66\n  High: \u20b9776.58\n  Low: \u20b9682.14\n  Total Volume: 245,049,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 720.6594380696614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9740.78\n  High: \u20b9783.71\n  Low: \u20b9690.90\n  Total Volume: 261,320,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 740.7774800618489,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9742.02\n  High: \u20b9802.54\n  Low: \u20b9704.72\n  Total Volume: 193,553,344",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 742.0167928059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9801.48\n  High: \u20b9831.63\n  Low: \u20b9772.25\n  Total Volume: 161,147,569",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 801.4831115722657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9773.89\n  High: \u20b9828.16\n  Low: \u20b9727.36\n  Total Volume: 109,278,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 773.8874572753906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9852.41\n  High: \u20b9914.37\n  Low: \u20b9758.47\n  Total Volume: 251,875,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 852.4106872558593,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9908.36\n  High: \u20b9940.23\n  Low: \u20b9848.77\n  Total Volume: 136,830,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 908.3581359863281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9916.04\n  High: \u20b9943.55\n  Low: \u20b9850.60\n  Total Volume: 80,943,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 916.0380289713542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9899.41\n  High: \u20b9926.00\n  Low: \u20b9860.28\n  Total Volume: 72,225,331",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 899.4099833170573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9899.46\n  High: \u20b9956.50\n  Low: \u20b9863.67\n  Total Volume: 68,601,154",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 899.4648518880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9880.95\n  High: \u20b9940.72\n  Low: \u20b9833.12\n  Total Volume: 74,631,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 880.9468892415365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9886.14\n  High: \u20b9922.75\n  Low: \u20b9840.14\n  Total Volume: 73,272,259",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 886.1445658365885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9921.27\n  High: \u20b91034.42\n  Low: \u20b9867.59\n  Total Volume: 95,126,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 921.2677103678385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9982.57\n  High: \u20b91022.56\n  Low: \u20b9923.14\n  Total Volume: 68,222,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 982.5665364583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9929.11\n  High: \u20b9961.69\n  Low: \u20b9891.76\n  Total Volume: 60,906,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 929.107822672526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9916.11\n  High: \u20b9950.60\n  Low: \u20b9885.95\n  Total Volume: 39,950,595",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 916.1136108398438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9992.75\n  High: \u20b91027.77\n  Low: \u20b9925.61\n  Total Volume: 47,698,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 992.7499186197916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91065.93\n  High: \u20b91113.99\n  Low: \u20b91005.63\n  Total Volume: 51,145,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1065.9290181477866,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91098.84\n  High: \u20b91141.97\n  Low: \u20b91066.02\n  Total Volume: 49,796,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1098.8448486328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91060.16\n  High: \u20b91097.79\n  Low: \u20b91019.54\n  Total Volume: 37,682,896",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1060.1643005371093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9985.84\n  High: \u20b91036.33\n  Low: \u20b9875.51\n  Total Volume: 50,901,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 985.836356608073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9864.22\n  High: \u20b9899.50\n  Low: \u20b9839.26\n  Total Volume: 68,935,607",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 864.2229675292969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9904.54\n  High: \u20b9938.91\n  Low: \u20b9878.82\n  Total Volume: 70,797,181",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 904.5434122721355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9972.95\n  High: \u20b91003.29\n  Low: \u20b9934.24\n  Total Volume: 44,639,275",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 972.9541910807292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91149.74\n  High: \u20b91242.53\n  Low: \u20b91003.19\n  Total Volume: 70,988,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1149.735906982422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91186.78\n  High: \u20b91233.85\n  Low: \u20b91133.23\n  Total Volume: 45,995,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1186.7837890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91184.56\n  High: \u20b91247.48\n  Low: \u20b91129.11\n  Total Volume: 54,829,169",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1184.5615600585938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91211.54\n  High: \u20b91275.59\n  Low: \u20b91169.78\n  Total Volume: 51,522,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1211.5356079101562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91362.63\n  High: \u20b91442.58\n  Low: \u20b91269.56\n  Total Volume: 51,532,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1362.6349731445312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91444.73\n  High: \u20b91475.69\n  Low: \u20b91390.63\n  Total Volume: 46,456,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1444.7327392578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91377.11\n  High: \u20b91461.02\n  Low: \u20b91314.25\n  Total Volume: 74,925,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1377.1112752278646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91474.77\n  High: \u20b91545.05\n  Low: \u20b91419.86\n  Total Volume: 53,344,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1474.7678629557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91516.76\n  High: \u20b91577.75\n  Low: \u20b91457.44\n  Total Volume: 51,540,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1516.7614135742188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91620.60\n  High: \u20b91654.82\n  Low: \u20b91557.91\n  Total Volume: 45,323,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1620.5998494466146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91534.00\n  High: \u20b91662.74\n  Low: \u20b91403.26\n  Total Volume: 74,865,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1533.9999186197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91471.12\n  High: \u20b91517.69\n  Low: \u20b91430.12\n  Total Volume: 68,684,239",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1471.1249226888021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91440.10\n  High: \u20b91521.65\n  Low: \u20b91381.34\n  Total Volume: 47,708,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1440.0963745117188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91452.30\n  High: \u20b91507.94\n  Low: \u20b91386.98\n  Total Volume: 40,947,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1452.30263671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91477.86\n  High: \u20b91538.66\n  Low: \u20b91370.06\n  Total Volume: 53,460,793",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1477.8612752278646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91475.93\n  High: \u20b91510.86\n  Low: \u20b91439.03\n  Total Volume: 46,010,273",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1475.926953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91503.33\n  High: \u20b91574.00\n  Low: \u20b91464.40\n  Total Volume: 48,523,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1503.330008951823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91561.83\n  High: \u20b91601.20\n  Low: \u20b91485.80\n  Total Volume: 34,541,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1561.8266723632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91544.56\n  High: \u20b91663.60\n  Low: \u20b91488.00\n  Total Volume: 47,992,331",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1544.5599975585938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91514.02\n  High: \u20b91535.60\n  Low: \u20b91490.60\n  Total Volume: 32,545,545",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1514.02333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for CIPLA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91444.86\n  High: \u20b91530.80\n  Low: \u20b91313.00\n  Total Volume: 54,424,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "CIPLA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1444.8607221330915,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,21 @@
+/Users/spoorthiv/Desktop/Clarity/backend/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Testing FII/DII Provisional...
+{
+  "fii_net": 4361.57,
+  "dii_net": 21098.73,
+  "date": "Month till date",
+  "source": "moneycontrol.com",
+  "fii_gross_buy": 288008.39,
+  "fii_gross_sell": 283646.82,
+  "dii_gross_buy": 302611.78,
+  "dii_gross_sell": 281513.05
+}
+
+Testing GIFT Nifty Live...
+{
+  "value": 84240.04,
+  "change": null,
+  "change_percent": null,
+  "source": "moneycontrol.com"
+}

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9337.88\n  High: \u20b9357.24\n  Low: \u20b9321.33\n  Total Volume: 37,766,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 337.880571492513,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9324.40\n  High: \u20b9346.97\n  Low: \u20b9304.55\n  Total Volume: 40,604,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 324.4005554199219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.47\n  High: \u20b9361.87\n  Low: \u20b9324.96\n  Total Volume: 45,655,663",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 349.47063496907555,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9357.19\n  High: \u20b9383.64\n  Low: \u20b9341.55\n  Total Volume: 59,607,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 357.19020589192706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.10\n  High: \u20b9412.76\n  Low: \u20b9387.37\n  Total Volume: 31,300,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 398.10377502441406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9396.45\n  High: \u20b9423.26\n  Low: \u20b9382.29\n  Total Volume: 29,195,761",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 396.4508412679036,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.69\n  High: \u20b9396.41\n  Low: \u20b9324.09\n  Total Volume: 58,301,171",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 369.6863321940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.79\n  High: \u20b9318.72\n  Low: \u20b9293.46\n  Total Volume: 53,527,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 306.7896402994792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9347.86\n  High: \u20b9380.69\n  Low: \u20b9304.06\n  Total Volume: 34,070,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 347.8612579345703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9427.07\n  High: \u20b9450.69\n  Low: \u20b9399.07\n  Total Volume: 50,274,912",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 427.0711191813151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9460.14\n  High: \u20b9476.67\n  Low: \u20b9433.42\n  Total Volume: 37,395,553",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 460.14093119303385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.66\n  High: \u20b9533.95\n  Low: \u20b9448.85\n  Total Volume: 84,444,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 480.65818277994794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9514.14\n  High: \u20b9537.44\n  Low: \u20b9490.85\n  Total Volume: 35,598,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 514.1448710123698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.55\n  High: \u20b9623.00\n  Low: \u20b9542.55\n  Total Volume: 65,113,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 601.5467386881511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.10\n  High: \u20b9628.15\n  Low: \u20b9559.66\n  Total Volume: 38,270,057",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 592.1000040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9759.11\n  High: \u20b9809.47\n  Low: \u20b9619.74\n  Total Volume: 90,863,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 759.1144978841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9852.08\n  High: \u20b9907.03\n  Low: \u20b9793.57\n  Total Volume: 56,172,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 852.0765889485677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9798.87\n  High: \u20b9871.30\n  Low: \u20b9760.91\n  Total Volume: 70,940,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 798.87021484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9905.63\n  High: \u20b9969.89\n  Low: \u20b9828.28\n  Total Volume: 95,845,107",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 905.626454671224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9907.47\n  High: \u20b9958.32\n  Low: \u20b9839.95\n  Total Volume: 67,905,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 907.4704406738281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9843.27\n  High: \u20b9892.64\n  Low: \u20b9785.99\n  Total Volume: 91,165,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 843.2731201171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9879.60\n  High: \u20b9919.40\n  Low: \u20b9834.40\n  Total Volume: 76,413,507",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 879.6032572428386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9795.64\n  High: \u20b9860.18\n  Low: \u20b9731.87\n  Total Volume: 120,565,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 795.6425699869792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9854.67\n  High: \u20b9914.23\n  Low: \u20b9756.57\n  Total Volume: 82,604,233",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 854.6738199869792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9908.09\n  High: \u20b9945.52\n  Low: \u20b9859.15\n  Total Volume: 82,307,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 908.0919494628906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9990.15\n  High: \u20b91041.61\n  Low: \u20b9936.10\n  Total Volume: 70,300,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 990.1452453613281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91066.55\n  High: \u20b91107.57\n  Low: \u20b9997.32\n  Total Volume: 61,310,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1066.5512471516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91145.39\n  High: \u20b91236.46\n  Low: \u20b91057.38\n  Total Volume: 67,230,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1145.3870768229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91223.60\n  High: \u20b91303.30\n  Low: \u20b91063.77\n  Total Volume: 86,340,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1223.601143391927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91056.48\n  High: \u20b91102.25\n  Low: \u20b91008.82\n  Total Volume: 74,396,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1056.4802103678385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91174.19\n  High: \u20b91286.76\n  Low: \u20b91017.40\n  Total Volume: 75,160,109",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1174.193973795573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91205.43\n  High: \u20b91348.31\n  Low: \u20b91113.92\n  Total Volume: 79,865,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1205.4310017903647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91149.76\n  High: \u20b91186.02\n  Low: \u20b91117.94\n  Total Volume: 62,225,123",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1149.7611694335938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91214.81\n  High: \u20b91304.22\n  Low: \u20b91144.82\n  Total Volume: 64,549,877",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1214.8085083007813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91020.67\n  High: \u20b91253.50\n  Low: \u20b9785.66\n  Total Volume: 112,000,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1020.6702453613282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9875.85\n  High: \u20b9966.44\n  Low: \u20b9801.70\n  Total Volume: 119,273,462",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 875.8455647786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9957.71\n  High: \u20b91005.43\n  Low: \u20b9873.01\n  Total Volume: 129,617,882",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 957.7122416178386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91038.32\n  High: \u20b91130.81\n  Low: \u20b9943.00\n  Total Volume: 126,475,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1038.323203531901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91130.79\n  High: \u20b91182.95\n  Low: \u20b91079.36\n  Total Volume: 79,504,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1130.788749186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91214.49\n  High: \u20b91285.41\n  Low: \u20b91147.90\n  Total Volume: 86,966,849",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 1214.4852864583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91392.58\n  High: \u20b91519.91\n  Low: \u20b91260.49\n  Total Volume: 88,419,168",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1392.5802815755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91496.78\n  High: \u20b91548.52\n  Low: \u20b91398.55\n  Total Volume: 63,119,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1496.7828938802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91441.61\n  High: \u20b91501.35\n  Low: \u20b91383.73\n  Total Volume: 63,427,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1441.6093668619792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91477.02\n  High: \u20b91567.62\n  Low: \u20b91381.41\n  Total Volume: 57,629,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1477.0153564453126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91618.06\n  High: \u20b91755.25\n  Low: \u20b91433.55\n  Total Volume: 58,577,661",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1618.0648600260417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91710.45\n  High: \u20b91816.36\n  Low: \u20b91645.80\n  Total Volume: 40,218,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1710.4545125325521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91913.65\n  High: \u20b92092.39\n  Low: \u20b91766.22\n  Total Volume: 33,627,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1913.6484008789062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92295.90\n  High: \u20b92555.27\n  Low: \u20b92054.09\n  Total Volume: 59,709,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 2295.8953776041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92376.55\n  High: \u20b92506.61\n  Low: \u20b92250.86\n  Total Volume: 37,351,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2376.550325520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92440.69\n  High: \u20b92623.08\n  Low: \u20b92210.34\n  Total Volume: 39,387,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 2440.686946614583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92439.96\n  High: \u20b92559.07\n  Low: \u20b92340.53\n  Total Volume: 45,669,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2439.958186848958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92505.12\n  High: \u20b92677.61\n  Low: \u20b92420.83\n  Total Volume: 39,409,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2505.11806640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92139.52\n  High: \u20b92355.64\n  Low: \u20b92022.01\n  Total Volume: 48,614,727",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2139.520890299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92069.67\n  High: \u20b92306.82\n  Low: \u20b91911.07\n  Total Volume: 58,194,949",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2069.671105957031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92453.23\n  High: \u20b92612.79\n  Low: \u20b92271.50\n  Total Volume: 32,958,463",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 2453.2323649088544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92612.49\n  High: \u20b92711.70\n  Low: \u20b92507.55\n  Total Volume: 37,954,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 2612.4895751953127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92632.81\n  High: \u20b92743.49\n  Low: \u20b92541.52\n  Total Volume: 29,477,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 2632.812117513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92499.43\n  High: \u20b92590.70\n  Low: \u20b92383.09\n  Total Volume: 30,568,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 2499.429484049479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92398.04\n  High: \u20b92500.42\n  Low: \u20b92286.26\n  Total Volume: 31,903,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2398.037939453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92461.81\n  High: \u20b92580.95\n  Low: \u20b92309.94\n  Total Volume: 28,382,064",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2461.8088623046874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92688.59\n  High: \u20b92800.50\n  Low: \u20b92544.00\n  Total Volume: 26,310,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2688.5942952473956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92954.90\n  High: \u20b93114.25\n  Low: \u20b92825.61\n  Total Volume: 30,232,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 2954.8971272786457,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92985.18\n  High: \u20b93059.05\n  Low: \u20b92883.96\n  Total Volume: 26,133,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2985.177294921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93191.19\n  High: \u20b93318.62\n  Low: \u20b93060.15\n  Total Volume: 27,506,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 3191.1944905598957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93252.77\n  High: \u20b93408.41\n  Low: \u20b93081.41\n  Total Volume: 23,849,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3252.7687255859373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93586.68\n  High: \u20b93696.44\n  Low: \u20b93407.86\n  Total Volume: 23,417,582",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3586.681298828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93658.24\n  High: \u20b93842.48\n  Low: \u20b93526.91\n  Total Volume: 29,905,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3658.244384765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93675.27\n  High: \u20b93786.92\n  Low: \u20b93557.32\n  Total Volume: 27,519,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3675.2656005859376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93439.64\n  High: \u20b93688.00\n  Low: \u20b93225.41\n  Total Volume: 41,710,647",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3439.6364013671873,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93353.24\n  High: \u20b93566.56\n  Low: \u20b93146.73\n  Total Volume: 51,876,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3353.235302734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93368.97\n  High: \u20b93593.59\n  Low: \u20b93214.53\n  Total Volume: 45,964,944",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3368.9744954427083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93686.88\n  High: \u20b93812.48\n  Low: \u20b93516.92\n  Total Volume: 35,546,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 3686.8827555338544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93312.03\n  High: \u20b93578.48\n  Low: \u20b93111.49\n  Total Volume: 33,503,785",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 3312.027579752604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93339.77\n  High: \u20b93498.32\n  Low: \u20b93168.91\n  Total Volume: 32,449,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 3339.7674072265627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93401.88\n  High: \u20b93586.91\n  Low: \u20b93271.95\n  Total Volume: 33,416,451",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 3401.882145182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93113.08\n  High: \u20b93245.68\n  Low: \u20b93001.12\n  Total Volume: 24,774,988",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 3113.0846028645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93297.32\n  High: \u20b93625.89\n  Low: \u20b92977.99\n  Total Volume: 31,067,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 3297.315185546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93531.00\n  High: \u20b93683.61\n  Low: \u20b93395.48\n  Total Volume: 25,392,857",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 3531.000211588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93473.04\n  High: \u20b93696.87\n  Low: \u20b93316.00\n  Total Volume: 24,301,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 3473.03662109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93574.64\n  High: \u20b93691.10\n  Low: \u20b93457.50\n  Total Volume: 22,223,549",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 3574.636686197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93586.27\n  High: \u20b93813.50\n  Low: \u20b93327.30\n  Total Volume: 41,658,914",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 3586.273331705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93861.72\n  High: \u20b93933.10\n  Low: \u20b93767.00\n  Total Volume: 21,375,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 3861.7199951171874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TITAN\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94070.90\n  High: \u20b94273.20\n  Low: \u20b93909.30\n  Total Volume: 26,471,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TITAN",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 4070.8965601427803,
+      "data_type": "market_data"
+    }
+  }
+]

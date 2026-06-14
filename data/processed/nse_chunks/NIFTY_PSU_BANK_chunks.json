@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92310.07\n  High: \u20b92767.65\n  Low: \u20b91968.00\n  Total Volume: 23,366,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 2310.070003255208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92272.53\n  High: \u20b92500.50\n  Low: \u20b91983.80\n  Total Volume: 23,937,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 2272.529988606771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92398.86\n  High: \u20b92566.45\n  Low: \u20b92241.20\n  Total Volume: 19,865,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 2398.8583251953123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92486.93\n  High: \u20b92705.05\n  Low: \u20b92138.90\n  Total Volume: 26,680,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 2486.931673177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92858.48\n  High: \u20b92958.05\n  Low: \u20b92725.00\n  Total Volume: 27,320,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 2858.481656901042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93129.74\n  High: \u20b93323.35\n  Low: \u20b92960.70\n  Total Volume: 22,730,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 3129.739990234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93160.88\n  High: \u20b93411.65\n  Low: \u20b92961.20\n  Total Volume: 22,445,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 3160.8783203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93164.33\n  High: \u20b93395.35\n  Low: \u20b92910.65\n  Total Volume: 17,780,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 3164.3266764322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93103.85\n  High: \u20b93450.45\n  Low: \u20b92916.15\n  Total Volume: 17,843,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 3103.845011393229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93303.34\n  High: \u20b93439.60\n  Low: \u20b93223.95\n  Total Volume: 16,794,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 3303.335001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93560.17\n  High: \u20b93817.50\n  Low: \u20b93359.85\n  Total Volume: 24,208,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 3560.1650146484376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93575.26\n  High: \u20b93841.30\n  Low: \u20b93446.40\n  Total Volume: 21,663,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 3575.263321940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93477.16\n  High: \u20b93722.55\n  Low: \u20b93279.90\n  Total Volume: 17,031,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 3477.164990234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93338.74\n  High: \u20b93657.10\n  Low: \u20b93218.90\n  Total Volume: 17,488,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 3338.7383382161456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93219.61\n  High: \u20b94009.80\n  Low: \u20b92942.70\n  Total Volume: 28,518,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 3219.6050048828124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93913.34\n  High: \u20b94068.85\n  Low: \u20b93751.75\n  Total Volume: 26,476,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 3913.3416829427083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93717.61\n  High: \u20b93965.60\n  Low: \u20b93543.30\n  Total Volume: 21,745,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 3717.610009765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93268.60\n  High: \u20b93757.70\n  Low: \u20b92831.40\n  Total Volume: 55,874,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 3268.6049967447916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92894.55\n  High: \u20b93064.80\n  Low: \u20b92715.90\n  Total Volume: 49,482,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 2894.548347981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92853.21\n  High: \u20b93029.45\n  Low: \u20b92656.75\n  Total Volume: 34,386,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 2853.2083333333335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92877.88\n  High: \u20b93145.70\n  Low: \u20b92695.40\n  Total Volume: 35,573,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 2877.87666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93185.84\n  High: \u20b93379.20\n  Low: \u20b92802.35\n  Total Volume: 45,770,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 3185.8400065104165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92856.90\n  High: \u20b93167.05\n  Low: \u20b92656.00\n  Total Volume: 42,735,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 2856.9033203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92874.82\n  High: \u20b93008.25\n  Low: \u20b92572.85\n  Total Volume: 34,326,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 2874.818326822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93044.25\n  High: \u20b93195.30\n  Low: \u20b92806.55\n  Total Volume: 29,263,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 3044.2549967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92875.93\n  High: \u20b93120.40\n  Low: \u20b92660.80\n  Total Volume: 28,226,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 2875.931648763021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93164.14\n  High: \u20b93425.10\n  Low: \u20b92832.00\n  Total Volume: 40,868,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 3164.1400065104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93114.93\n  High: \u20b93394.95\n  Low: \u20b92871.45\n  Total Volume: 37,669,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 3114.9333333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93136.05\n  High: \u20b93303.35\n  Low: \u20b92985.15\n  Total Volume: 34,500,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 3136.0533365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92680.35\n  High: \u20b93177.55\n  Low: \u20b92354.70\n  Total Volume: 33,169,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 2680.349991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92345.55\n  High: \u20b92583.35\n  Low: \u20b92150.35\n  Total Volume: 38,666,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 2345.546671549479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92472.97\n  High: \u20b92716.95\n  Low: \u20b92216.85\n  Total Volume: 42,467,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 2472.9716634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92506.35\n  High: \u20b92621.15\n  Low: \u20b92401.85\n  Total Volume: 31,175,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 2506.349991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92296.89\n  High: \u20b92465.80\n  Low: \u20b92096.60\n  Total Volume: 26,993,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 2296.889990234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91502.31\n  High: \u20b92049.10\n  Low: \u20b91232.30\n  Total Volume: 47,185,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 1502.308329264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91210.17\n  High: \u20b91370.15\n  Low: \u20b91087.20\n  Total Volume: 43,840,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 1210.1666666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91412.86\n  High: \u20b91530.55\n  Low: \u20b91215.40\n  Total Volume: 81,831,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 1412.860001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91433.12\n  High: \u20b91483.75\n  Low: \u20b91391.85\n  Total Volume: 46,669,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 1433.1233235677084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91411.27\n  High: \u20b91601.80\n  Low: \u20b91240.25\n  Total Volume: 43,942,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 1411.2683430989584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91328.04\n  High: \u20b91449.05\n  Low: \u20b91260.50\n  Total Volume: 43,764,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-17",
+      "rows": 30,
+      "avg_close": 1328.0399943033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2020-11-18 00:00:00+05:30 to 2020-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91679.72\n  High: \u20b91860.75\n  Low: \u20b91454.30\n  Total Volume: 85,690,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2020-11-18",
+      "end_date": "2020-12-31",
+      "rows": 30,
+      "avg_close": 1679.7150024414063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2021-01-04 00:00:00+05:30 to 2021-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92012.39\n  High: \u20b92588.20\n  Low: \u20b91783.85\n  Total Volume: 130,287,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2021-01-04",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 2012.3916625976562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2021-02-19 00:00:00+05:30 to 2021-04-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92288.32\n  High: \u20b92491.20\n  Low: \u20b92097.70\n  Total Volume: 102,406,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-06",
+      "rows": 30,
+      "avg_close": 2288.324991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2021-04-07 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92135.02\n  High: \u20b92427.00\n  Low: \u20b91946.70\n  Total Volume: 117,849,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2021-04-07",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 2135.023311360677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92480.43\n  High: \u20b92567.35\n  Low: \u20b92379.45\n  Total Volume: 114,652,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 2480.433308919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92397.33\n  High: \u20b92497.70\n  Low: \u20b92236.70\n  Total Volume: 3,159,072,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 2397.32666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92396.62\n  High: \u20b92553.40\n  Low: \u20b92258.45\n  Total Volume: 53,972,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 2396.616666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92821.52\n  High: \u20b93040.60\n  Low: \u20b92550.00\n  Total Volume: 91,461,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 2821.5199951171876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92611.93\n  High: \u20b92796.45\n  Low: \u20b92463.90\n  Total Volume: 41,109,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 2611.9266438802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92853.59\n  High: \u20b93066.10\n  Low: \u20b92654.60\n  Total Volume: 60,305,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 2853.5866861979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92688.87\n  High: \u20b92834.50\n  Low: \u20b92460.95\n  Total Volume: 51,381,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 2688.8733072916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92731.34\n  High: \u20b92945.15\n  Low: \u20b92403.45\n  Total Volume: 35,061,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 2731.343326822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92490.07\n  High: \u20b92620.00\n  Low: \u20b92309.30\n  Total Volume: 26,068,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 2490.0716959635415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92704.62\n  High: \u20b92906.95\n  Low: \u20b92434.75\n  Total Volume: 29,713,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 2704.624991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93033.68\n  High: \u20b93231.45\n  Low: \u20b92788.60\n  Total Volume: 39,439,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 3033.6833333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93220.30\n  High: \u20b93835.20\n  Low: \u20b92874.15\n  Total Volume: 63,276,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 3220.304996744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94112.68\n  High: \u20b94550.15\n  Low: \u20b93738.40\n  Total Volume: 168,083,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 4112.681632486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94152.15\n  High: \u20b94380.20\n  Low: \u20b93772.65\n  Total Volume: 3,275,938,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-06",
+      "rows": 30,
+      "avg_close": 4152.150048828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2023-02-07 00:00:00+05:30 to 2023-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93782.29\n  High: \u20b93988.70\n  Low: \u20b93617.55\n  Total Volume: 51,192,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2023-02-07",
+      "end_date": "2023-03-21",
+      "rows": 30,
+      "avg_close": 3782.286661783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2023-03-22 00:00:00+05:30 to 2023-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93880.79\n  High: \u20b94194.35\n  Low: \u20b93565.65\n  Total Volume: 50,061,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2023-03-22",
+      "end_date": "2023-05-09",
+      "rows": 30,
+      "avg_close": 3880.7883463541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2023-05-10 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94030.24\n  High: \u20b94096.90\n  Low: \u20b93959.15\n  Total Volume: 38,114,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2023-05-10",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 4030.2416748046876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94376.82\n  High: \u20b94620.55\n  Low: \u20b93984.90\n  Total Volume: 69,409,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-02",
+      "rows": 30,
+      "avg_close": 4376.819995117187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2023-08-03 00:00:00+05:30 to 2023-09-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94602.97\n  High: \u20b95019.65\n  Low: \u20b94392.80\n  Total Volume: 3,515,087,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2023-08-03",
+      "end_date": "2023-09-14",
+      "rows": 30,
+      "avg_close": 4602.968343098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2023-09-15 00:00:00+05:30 to 2023-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95085.08\n  High: \u20b95383.25\n  Low: \u20b94726.25\n  Total Volume: 142,854,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2023-09-15",
+      "end_date": "2023-10-31",
+      "rows": 30,
+      "avg_close": 5085.081591796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2023-11-01 00:00:00+05:30 to 2023-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95187.14\n  High: \u20b95628.00\n  Low: \u20b94950.05\n  Total Volume: 61,392,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2023-11-01",
+      "end_date": "2023-12-14",
+      "rows": 30,
+      "avg_close": 5187.141682942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2023-12-15 00:00:00+05:30 to 2024-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95806.82\n  High: \u20b96271.65\n  Low: \u20b95532.85\n  Total Volume: 91,454,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2023-12-15",
+      "end_date": "2024-01-31",
+      "rows": 30,
+      "avg_close": 5806.818375651042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2024-02-01 00:00:00+05:30 to 2024-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96947.09\n  High: \u20b97341.25\n  Low: \u20b96466.45\n  Total Volume: 127,215,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2024-02-01",
+      "end_date": "2024-03-15",
+      "rows": 30,
+      "avg_close": 6947.091650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2024-03-18 00:00:00+05:30 to 2024-05-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97135.22\n  High: \u20b97605.60\n  Low: \u20b96676.50\n  Total Volume: 57,966,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2024-03-18",
+      "end_date": "2024-05-03",
+      "rows": 30,
+      "avg_close": 7135.216650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2024-05-06 00:00:00+05:30 to 2024-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97262.21\n  High: \u20b98006.15\n  Low: \u20b96794.25\n  Total Volume: 88,274,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2024-05-06",
+      "end_date": "2024-06-18",
+      "rows": 30,
+      "avg_close": 7262.214990234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2024-06-19 00:00:00+05:30 to 2024-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97320.79\n  High: \u20b97489.95\n  Low: \u20b97151.65\n  Total Volume: 57,024,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2024-06-19",
+      "end_date": "2024-07-31",
+      "rows": 30,
+      "avg_close": 7320.790006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2024-08-01 00:00:00+05:30 to 2024-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96905.50\n  High: \u20b97323.50\n  Low: \u20b96522.05\n  Total Volume: 36,732,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2024-08-01",
+      "end_date": "2024-09-12",
+      "rows": 30,
+      "avg_close": 6905.501708984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2024-09-13 00:00:00+05:30 to 2024-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96634.05\n  High: \u20b96853.80\n  Low: \u20b96283.90\n  Total Volume: 42,871,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2024-09-13",
+      "end_date": "2024-10-25",
+      "rows": 30,
+      "avg_close": 6634.054996744791,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2024-10-28 00:00:00+05:30 to 2024-12-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96799.01\n  High: \u20b97155.25\n  Low: \u20b96318.90\n  Total Volume: 49,558,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2024-10-28",
+      "end_date": "2024-12-10",
+      "rows": 30,
+      "avg_close": 6799.008333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2024-12-11 00:00:00+05:30 to 2025-01-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96512.76\n  High: \u20b97089.05\n  Low: \u20b95897.25\n  Total Volume: 38,022,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2024-12-11",
+      "end_date": "2025-01-23",
+      "rows": 30,
+      "avg_close": 6512.761653645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2025-01-24 00:00:00+05:30 to 2025-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96021.43\n  High: \u20b96329.35\n  Low: \u20b95631.25\n  Total Volume: 36,372,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2025-01-24",
+      "end_date": "2025-03-07",
+      "rows": 30,
+      "avg_close": 6021.428369140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2025-03-10 00:00:00+05:30 to 2025-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96223.04\n  High: \u20b96734.30\n  Low: \u20b95759.20\n  Total Volume: 45,385,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2025-03-10",
+      "end_date": "2025-04-25",
+      "rows": 30,
+      "avg_close": 6223.043343098959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2025-04-28 00:00:00+05:30 to 2025-06-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96700.22\n  High: \u20b97208.45\n  Low: \u20b96168.45\n  Total Volume: 57,222,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2025-04-28",
+      "end_date": "2025-06-09",
+      "rows": 30,
+      "avg_close": 6700.221695963542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2025-06-10 00:00:00+05:30 to 2025-07-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97053.13\n  High: \u20b97267.20\n  Low: \u20b96734.30\n  Total Volume: 42,334,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2025-06-10",
+      "end_date": "2025-07-21",
+      "rows": 30,
+      "avg_close": 7053.126692708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2025-07-22 00:00:00+05:30 to 2025-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96946.29\n  High: \u20b97124.80\n  Low: \u20b96756.05\n  Total Volume: 27,028,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2025-07-22",
+      "end_date": "2025-09-03",
+      "rows": 30,
+      "avg_close": 6946.286653645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2025-09-04 00:00:00+05:30 to 2025-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97349.71\n  High: \u20b97723.10\n  Low: \u20b96844.25\n  Total Volume: 37,016,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2025-09-04",
+      "end_date": "2025-10-16",
+      "rows": 30,
+      "avg_close": 7349.708349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2025-10-17 00:00:00+05:30 to 2025-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98261.74\n  High: \u20b98576.40\n  Low: \u20b97638.75\n  Total Volume: 43,167,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2025-10-17",
+      "end_date": "2025-12-01",
+      "rows": 30,
+      "avg_close": 8261.743391927082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2025-12-02 00:00:00+05:30 to 2026-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98434.47\n  High: \u20b98910.65\n  Low: \u20b98146.10\n  Total Volume: 39,777,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2025-12-02",
+      "end_date": "2026-01-14",
+      "rows": 30,
+      "avg_close": 8434.470035807291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PSU_BANK\nPeriod: 2026-01-16 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98947.01\n  High: \u20b99085.80\n  Low: \u20b98779.40\n  Total Volume: 17,911,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PSU_BANK",
+      "start_date": "2026-01-16",
+      "end_date": "2026-01-30",
+      "rows": 10,
+      "avg_close": 8947.01494140625,
+      "data_type": "market_data"
+    }
+  }
+]

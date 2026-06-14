@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9392.57\n  High: \u20b9425.89\n  Low: \u20b9364.17\n  Total Volume: 378,220,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 392.5728454589844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9404.20\n  High: \u20b9439.01\n  Low: \u20b9366.66\n  Total Volume: 359,732,573",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 404.2044321695964,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9452.89\n  High: \u20b9491.17\n  Low: \u20b9411.40\n  Total Volume: 299,681,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 452.88572285970054,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.35\n  High: \u20b9529.52\n  Low: \u20b9474.73\n  Total Volume: 215,488,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 506.34682108561196,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9543.83\n  High: \u20b9565.45\n  Low: \u20b9520.59\n  Total Volume: 214,985,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 543.8318888346354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9582.74\n  High: \u20b9626.32\n  Low: \u20b9532.85\n  Total Volume: 430,368,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 582.74189453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.88\n  High: \u20b9542.60\n  Low: \u20b9468.63\n  Total Volume: 303,731,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 506.88259073893227,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9455.68\n  High: \u20b9473.26\n  Low: \u20b9425.49\n  Total Volume: 246,558,682",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 455.6810312906901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9457.06\n  High: \u20b9490.79\n  Low: \u20b9431.05\n  Total Volume: 241,901,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 457.0599294026693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.34\n  High: \u20b9520.19\n  Low: \u20b9473.80\n  Total Volume: 259,225,344",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 495.3408650716146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9496.34\n  High: \u20b9511.03\n  Low: \u20b9478.92\n  Total Volume: 264,190,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 496.3405741373698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9500.98\n  High: \u20b9518.42\n  Low: \u20b9484.59\n  Total Volume: 182,548,988",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 500.9828755696615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9511.08\n  High: \u20b9542.01\n  Low: \u20b9484.59\n  Total Volume: 209,986,677",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 511.0796844482422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9497.44\n  High: \u20b9516.95\n  Low: \u20b9482.88\n  Total Volume: 178,492,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 497.4360046386719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9498.80\n  High: \u20b9526.59\n  Low: \u20b9447.52\n  Total Volume: 356,948,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 498.7969594319662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9538.11\n  High: \u20b9559.52\n  Low: \u20b9524.31\n  Total Volume: 263,241,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 538.1054728190104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9561.77\n  High: \u20b9616.76\n  Low: \u20b9532.86\n  Total Volume: 177,479,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 561.7704854329427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9546.75\n  High: \u20b9612.78\n  Low: \u20b9502.62\n  Total Volume: 208,742,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 546.7502675374349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9515.48\n  High: \u20b9545.79\n  Low: \u20b9489.60\n  Total Volume: 242,172,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 515.4798329671224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9533.20\n  High: \u20b9550.32\n  Low: \u20b9491.09\n  Total Volume: 299,620,797",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 533.1970926920573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9520.46\n  High: \u20b9537.73\n  Low: \u20b9501.88\n  Total Volume: 151,579,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 520.4578460693359,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9595.46\n  High: \u20b9656.49\n  Low: \u20b9529.38\n  Total Volume: 343,340,459",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 595.4594787597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9600.44\n  High: \u20b9648.23\n  Low: \u20b9549.87\n  Total Volume: 391,743,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 600.4391337076823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9600.32\n  High: \u20b9627.99\n  Low: \u20b9534.80\n  Total Volume: 324,200,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 600.324766031901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.90\n  High: \u20b9666.49\n  Low: \u20b9587.12\n  Total Volume: 293,431,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 624.9014912923177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9691.48\n  High: \u20b9726.21\n  Low: \u20b9652.76\n  Total Volume: 345,030,099",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 691.4837890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9746.78\n  High: \u20b9776.49\n  Low: \u20b9698.61\n  Total Volume: 243,338,036",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 746.7756368001302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9760.10\n  High: \u20b9809.51\n  Low: \u20b9718.06\n  Total Volume: 247,742,389",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 760.1033548990886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9786.44\n  High: \u20b9818.36\n  Low: \u20b9746.63\n  Total Volume: 241,498,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 786.4447509765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9685.53\n  High: \u20b9749.47\n  Low: \u20b9646.75\n  Total Volume: 334,226,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 685.5309936523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9671.63\n  High: \u20b9722.48\n  Low: \u20b9635.55\n  Total Volume: 445,857,979",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 671.6273763020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9728.58\n  High: \u20b9751.61\n  Low: \u20b9704.76\n  Total Volume: 268,679,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 728.58291015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.29\n  High: \u20b9756.99\n  Low: \u20b9712.72\n  Total Volume: 241,490,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 735.2948689778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9731.52\n  High: \u20b9752.11\n  Low: \u20b9706.00\n  Total Volume: 241,749,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 731.5239562988281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.39\n  High: \u20b9732.79\n  Low: \u20b9301.89\n  Total Volume: 948,804,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 495.3882242838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9399.91\n  High: \u20b9476.81\n  Low: \u20b9335.55\n  Total Volume: 1,273,290,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 399.9069020589193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9415.07\n  High: \u20b9451.86\n  Low: \u20b9379.96\n  Total Volume: 1,307,969,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 415.0735819498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9436.47\n  High: \u20b9476.96\n  Low: \u20b9415.61\n  Total Volume: 895,784,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 436.4675821940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9446.08\n  High: \u20b9507.08\n  Low: \u20b9400.78\n  Total Volume: 735,097,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 446.0841033935547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9505.60\n  High: \u20b9607.81\n  Low: \u20b9442.30\n  Total Volume: 792,839,512",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 505.5956227620443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9608.69\n  High: \u20b9633.65\n  Low: \u20b9580.08\n  Total Volume: 612,091,405",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 608.6901652018229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9674.45\n  High: \u20b9740.81\n  Low: \u20b9617.87\n  Total Volume: 588,876,109",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 674.4539001464843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9737.87\n  High: \u20b9790.70\n  Low: \u20b9691.71\n  Total Volume: 511,927,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 737.8658040364584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9686.43\n  High: \u20b9716.41\n  Low: \u20b9632.96\n  Total Volume: 510,657,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 686.4322245279948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9732.35\n  High: \u20b9747.98\n  Low: \u20b9682.15\n  Total Volume: 313,735,246",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 732.3488403320313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9746.48\n  High: \u20b9770.93\n  Low: \u20b9705.95\n  Total Volume: 208,974,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 746.4831583658854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9771.70\n  High: \u20b9803.99\n  Low: \u20b9733.04\n  Total Volume: 217,445,428",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 771.7011881510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9785.39\n  High: \u20b9841.59\n  Low: \u20b9738.91\n  Total Volume: 319,034,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 785.3873840332031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9698.42\n  High: \u20b9749.82\n  Low: \u20b9648.39\n  Total Volume: 334,931,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 698.4188415527344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9709.94\n  High: \u20b9770.63\n  Low: \u20b9663.08\n  Total Volume: 340,983,996",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 709.9423950195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9753.93\n  High: \u20b9806.43\n  Low: \u20b9664.77\n  Total Volume: 355,133,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 753.9270853678386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9762.14\n  High: \u20b9798.47\n  Low: \u20b9718.25\n  Total Volume: 304,661,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 762.1444417317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.73\n  High: \u20b9724.33\n  Low: \u20b9633.31\n  Total Volume: 274,612,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 668.7294637044271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9658.74\n  High: \u20b9728.82\n  Low: \u20b9622.95\n  Total Volume: 248,450,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 658.7373779296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9742.18\n  High: \u20b9777.69\n  Low: \u20b9704.58\n  Total Volume: 232,784,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 742.1755228678386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9782.40\n  High: \u20b9898.02\n  Low: \u20b9714.56\n  Total Volume: 363,628,959",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 782.402284749349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9877.90\n  High: \u20b9912.73\n  Low: \u20b9841.47\n  Total Volume: 274,026,262",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 877.9042907714844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9934.42\n  High: \u20b9959.76\n  Low: \u20b9904.20\n  Total Volume: 229,676,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 934.4212341308594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9871.48\n  High: \u20b9930.24\n  Low: \u20b9831.15\n  Total Volume: 277,834,099",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 871.4829650878906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9847.36\n  High: \u20b9871.09\n  Low: \u20b9821.87\n  Total Volume: 396,495,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 847.3635233561198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9895.49\n  High: \u20b9934.97\n  Low: \u20b9857.58\n  Total Volume: 406,183,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 895.4926920572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9965.89\n  High: \u20b9984.84\n  Low: \u20b9923.65\n  Total Volume: 292,289,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 965.8888326009114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9956.21\n  High: \u20b9988.59\n  Low: \u20b9931.53\n  Total Volume: 303,907,327",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 956.2075398763021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91003.66\n  High: \u20b91039.36\n  Low: \u20b9963.48\n  Total Volume: 290,241,322",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1003.6603474934896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9997.57\n  High: \u20b91039.66\n  Low: \u20b9953.90\n  Total Volume: 211,566,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 997.5702392578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91105.39\n  High: \u20b91135.10\n  Low: \u20b91019.49\n  Total Volume: 284,885,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1105.3914611816406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91077.35\n  High: \u20b91123.92\n  Low: \u20b91034.22\n  Total Volume: 329,376,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1077.3454467773438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91069.55\n  High: \u20b91123.17\n  Low: \u20b91031.62\n  Total Volume: 289,745,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1069.553125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91113.53\n  High: \u20b91185.07\n  Low: \u20b91022.34\n  Total Volume: 340,275,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1113.5265808105469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91220.81\n  High: \u20b91287.31\n  Low: \u20b91129.41\n  Total Volume: 340,581,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1220.8136881510416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91201.68\n  High: \u20b91316.18\n  Low: \u20b91125.14\n  Total Volume: 308,817,852",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1201.679813639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91205.98\n  High: \u20b91276.01\n  Low: \u20b91157.76\n  Total Volume: 247,871,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1205.9826578776042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91162.36\n  High: \u20b91195.83\n  Low: \u20b91125.24\n  Total Volume: 261,060,627",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1162.358292643229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91126.02\n  High: \u20b91183.54\n  Low: \u20b91063.79\n  Total Volume: 244,106,677",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1126.017683919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91013.13\n  High: \u20b91085.67\n  Low: \u20b9947.29\n  Total Volume: 342,833,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1013.1308207194011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91029.87\n  High: \u20b91117.59\n  Low: \u20b9992.10\n  Total Volume: 193,272,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1029.873183186849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91151.13\n  High: \u20b91221.96\n  Low: \u20b91047.06\n  Total Volume: 234,548,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1151.132881673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91204.91\n  High: \u20b91232.45\n  Low: \u20b91158.01\n  Total Volume: 171,643,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1204.9135823567708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91127.93\n  High: \u20b91224.05\n  Low: \u20b91062.40\n  Total Volume: 247,489,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1127.934151204427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91078.76\n  High: \u20b91144.40\n  Low: \u20b91045.20\n  Total Volume: 167,175,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1078.756660970052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91199.62\n  High: \u20b91258.80\n  Low: \u20b91131.60\n  Total Volume: 241,743,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1199.6166748046876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91260.08\n  High: \u20b91290.20\n  Low: \u20b91217.00\n  Total Volume: 145,473,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1260.0833292643229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AXIS_BANK\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91279.39\n  High: \u20b91370.40\n  Low: \u20b91225.00\n  Total Volume: 189,934,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AXIS_BANK",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1279.3896652747844,
+      "data_type": "market_data"
+    }
+  }
+]

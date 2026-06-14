@@ -1,0 +1,100 @@
+# Backend Requirements for Clarity
+# Versions pinned to match working development environment
+# Last updated: 2026-04-08
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.10.3
+pydantic-settings>=2.10.1,<3.0.0
+python-multipart==0.0.6
+
+# Database & Storage
+firebase-admin==6.2.0
+pinecone-client>=5.0.0  # pip package renamed to 'pinecone'; accept 5.x+
+redis==5.2.1
+sqlalchemy==2.0.30
+aiosqlite==0.22.1
+
+# LLM & Embeddings
+anthropic==0.75.0
+openai==1.109.1
+sentence-transformers==3.4.1
+
+# Vision APIs
+google-generativeai==0.8.5
+pillow==10.4.0
+
+# Google APIs
+google-api-python-client==2.169.0
+isodate==0.6.1
+
+# LangChain (ReAct Agent)
+# Pin transitive langgraph-sdk/langsmith ranges — without these pip
+# backtracks through 25+ versions trying to satisfy langchain-core==1.0.3
+# and langgraph==1.0.2.
+langchain==1.0.3
+langchain-anthropic==1.0.1
+langchain-core==1.0.3
+langchain-community==0.3.30
+langgraph==1.0.2
+langgraph-sdk>=0.2.2,<0.3.0
+langsmith>=0.3.45,<1.0.0
+
+# Web Search
+duckduckgo-search>=6.0.0
+tavily-python==0.7.21
+
+# Data Processing
+numpy==1.26.3
+pandas>=2.0.0
+scikit-learn==1.4.2
+rank-bm25==0.2.2
+yfinance==1.2.0
+
+# PDF Processing
+PyMuPDF==1.26.7
+pypdf==6.9.0
+docling>=2.0.0
+weasyprint==68.1
+markdown==3.10.2
+reportlab==4.4.10
+python-docx>=1.1.2,<2.0.0  # docling>=2.0.0 requires >=1.1.2
+openpyxl==3.1.2
+python-pptx==1.0.2
+beautifulsoup4==4.12.3
+
+# HTTP & APIs
+httpx==0.25.2
+aiohttp==3.11.11
+requests==2.32.5
+
+# Task Scheduling
+APScheduler>=3.10.0
+
+# Utilities
+python-dotenv==1.2.2
+pyyaml==6.0.1
+pytz==2024.1
+
+# Logging & Monitoring
+python-json-logger>=2.0.0
+sentry-sdk[fastapi]>=2.0.0
+
+# Testing (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Email & OTP
+python-jose[cryptography]==3.3.0
+email-validator==2.2.0
+sendgrid==6.11.0
+twilio==8.10.3
+
+# Development
+black==23.11.0
+flake8==7.0.0
+isort==5.12.0
+
+jinja2==3.1.4
+bcrypt==4.0.1

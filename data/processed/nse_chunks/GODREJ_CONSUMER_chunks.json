@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9375.51\n  High: \u20b9403.40\n  Low: \u20b9346.11\n  Total Volume: 24,038,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 375.5051534016927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.68\n  High: \u20b9425.89\n  Low: \u20b9360.64\n  Total Volume: 24,865,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 388.6834187825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9419.29\n  High: \u20b9442.47\n  Low: \u20b9405.49\n  Total Volume: 22,689,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 419.293120320638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9461.46\n  High: \u20b9483.90\n  Low: \u20b9418.56\n  Total Volume: 23,141,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 461.45655415852866,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9492.18\n  High: \u20b9510.88\n  Low: \u20b9462.03\n  Total Volume: 18,257,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 492.1841725667318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.79\n  High: \u20b9519.05\n  Low: \u20b9461.17\n  Total Volume: 21,972,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 487.7925659179688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9485.12\n  High: \u20b9505.71\n  Low: \u20b9445.78\n  Total Volume: 18,182,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 485.1172231038411,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.68\n  High: \u20b9460.70\n  Low: \u20b9416.72\n  Total Volume: 20,465,154",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 443.68238118489586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9477.46\n  High: \u20b9498.41\n  Low: \u20b9447.65\n  Total Volume: 17,769,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 477.4638203938802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9504.30\n  High: \u20b9527.17\n  Low: \u20b9478.69\n  Total Volume: 19,803,747",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 504.29693908691405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9527.62\n  High: \u20b9594.32\n  Low: \u20b9506.80\n  Total Volume: 20,603,850",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 527.6203491210938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9573.00\n  High: \u20b9600.47\n  Low: \u20b9545.03\n  Total Volume: 29,003,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 573.0010274251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9606.67\n  High: \u20b9665.81\n  Low: \u20b9570.49\n  Total Volume: 35,785,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 606.673905436198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9574.73\n  High: \u20b9601.43\n  Low: \u20b9549.96\n  Total Volume: 36,803,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 574.7326049804688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9587.13\n  High: \u20b9615.49\n  Low: \u20b9558.80\n  Total Volume: 20,316,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 587.1299275716145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.56\n  High: \u20b9637.86\n  Low: \u20b9568.78\n  Total Volume: 27,315,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 601.5622497558594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9623.70\n  High: \u20b9694.27\n  Low: \u20b9607.64\n  Total Volume: 21,609,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 623.7005187988282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9654.41\n  High: \u20b9678.61\n  Low: \u20b9627.16\n  Total Volume: 26,624,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 654.4102600097656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9677.40\n  High: \u20b9703.45\n  Low: \u20b9651.22\n  Total Volume: 25,098,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 677.4040303548177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9694.13\n  High: \u20b9728.57\n  Low: \u20b9670.53\n  Total Volume: 22,531,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 694.1251892089844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9767.00\n  High: \u20b9830.61\n  Low: \u20b9713.14\n  Total Volume: 22,244,403",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 766.997011311849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9847.79\n  High: \u20b9910.22\n  Low: \u20b9805.52\n  Total Volume: 28,938,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 847.7870178222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9744.28\n  High: \u20b9877.00\n  Low: \u20b9629.09\n  Total Volume: 39,020,504",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 744.2779032389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.98\n  High: \u20b9729.49\n  Low: \u20b9645.99\n  Total Volume: 30,372,254",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 681.979189046224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9750.49\n  High: \u20b9797.15\n  Low: \u20b9697.71\n  Total Volume: 22,968,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 750.4865804036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.61\n  High: \u20b9750.20\n  Low: \u20b9620.62\n  Total Volume: 40,344,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 673.6113789876302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9654.17\n  High: \u20b9687.67\n  Low: \u20b9622.90\n  Total Volume: 42,781,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 654.1675984700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.57\n  High: \u20b9672.46\n  Low: \u20b9603.17\n  Total Volume: 42,988,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 624.5743611653646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9633.84\n  High: \u20b9666.32\n  Low: \u20b9590.50\n  Total Volume: 29,159,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 633.839121500651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9590.34\n  High: \u20b9623.57\n  Low: \u20b9569.29\n  Total Volume: 26,479,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 590.3369506835937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9623.20\n  High: \u20b9674.20\n  Low: \u20b9556.29\n  Total Volume: 37,403,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 623.1954915364583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9688.39\n  High: \u20b9718.29\n  Low: \u20b9667.95\n  Total Volume: 25,602,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 688.3906494140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9661.62\n  High: \u20b9710.84\n  Low: \u20b9618.49\n  Total Volume: 29,805,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 661.6235026041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9652.77\n  High: \u20b9729.65\n  Low: \u20b9590.20\n  Total Volume: 40,818,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 652.765059407552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9528.07\n  High: \u20b9624.57\n  Low: \u20b9416.65\n  Total Volume: 72,533,091",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 528.0736287434896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9520.83\n  High: \u20b9580.17\n  Low: \u20b9466.80\n  Total Volume: 62,900,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 520.8327168782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9635.63\n  High: \u20b9688.54\n  Low: \u20b9582.47\n  Total Volume: 60,967,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 635.6283548990885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9661.16\n  High: \u20b9680.77\n  Low: \u20b9640.16\n  Total Volume: 36,431,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 661.1603617350261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9658.34\n  High: \u20b9704.62\n  Low: \u20b9625.19\n  Total Volume: 41,929,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 658.3398050944011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9662.85\n  High: \u20b9722.38\n  Low: \u20b9629.75\n  Total Volume: 44,264,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 662.8529622395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.42\n  High: \u20b9711.44\n  Low: \u20b9651.83\n  Total Volume: 52,196,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 681.4192281087239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9731.59\n  High: \u20b9768.94\n  Low: \u20b9703.95\n  Total Volume: 53,736,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 731.5889282226562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.61\n  High: \u20b9728.33\n  Low: \u20b9633.97\n  Total Volume: 42,629,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 668.6140401204427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9692.74\n  High: \u20b9837.86\n  Low: \u20b9664.02\n  Total Volume: 60,695,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 692.741357421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9825.01\n  High: \u20b9896.27\n  Low: \u20b9774.41\n  Total Volume: 63,184,910",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 825.0121663411459,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9912.79\n  High: \u20b9976.32\n  Low: \u20b9834.88\n  Total Volume: 45,566,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 912.7927205403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91018.19\n  High: \u20b91081.72\n  Low: \u20b9936.15\n  Total Volume: 40,469,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1018.1924194335937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9969.93\n  High: \u20b91015.92\n  Low: \u20b9904.67\n  Total Volume: 37,255,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 969.9313537597657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9888.50\n  High: \u20b9937.54\n  Low: \u20b9851.15\n  Total Volume: 32,493,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 888.5037862141927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9892.42\n  High: \u20b9929.53\n  Low: \u20b9826.29\n  Total Volume: 25,388,556",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 892.4218221028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9764.58\n  High: \u20b9886.28\n  Low: \u20b9638.05\n  Total Volume: 45,488,944",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 764.5842264811198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9729.30\n  High: \u20b9779.69\n  Low: \u20b9657.39\n  Total Volume: 54,023,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 729.3011271158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9740.09\n  High: \u20b9797.11\n  Low: \u20b9708.70\n  Total Volume: 45,006,692",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 740.0937072753907,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9783.64\n  High: \u20b9847.94\n  Low: \u20b9696.22\n  Total Volume: 42,887,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 783.6448465983073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9851.88\n  High: \u20b9907.98\n  Low: \u20b9808.92\n  Total Volume: 47,402,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 851.8768351236979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9843.55\n  High: \u20b9909.99\n  Low: \u20b9787.37\n  Total Volume: 36,668,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 843.5480122884114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9811.01\n  High: \u20b9850.24\n  Low: \u20b9782.18\n  Total Volume: 29,416,207",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 811.0118591308594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9863.15\n  High: \u20b9892.04\n  Low: \u20b9838.39\n  Total Volume: 31,704,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 863.1493611653646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9891.45\n  High: \u20b9904.33\n  Low: \u20b9867.57\n  Total Volume: 26,637,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 891.4459126790365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9908.75\n  High: \u20b9935.67\n  Low: \u20b9868.29\n  Total Volume: 30,971,249",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 908.7515055338541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9951.04\n  High: \u20b91015.92\n  Low: \u20b9871.12\n  Total Volume: 43,576,906",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 951.0355204264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91017.71\n  High: \u20b91052.97\n  Low: \u20b9990.92\n  Total Volume: 27,247,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1017.7108418782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9990.92\n  High: \u20b91018.56\n  Low: \u20b9968.98\n  Total Volume: 28,408,267",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 990.9229939778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9957.12\n  High: \u20b9992.45\n  Low: \u20b9927.70\n  Total Volume: 23,833,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 957.1213623046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9954.76\n  High: \u20b9984.10\n  Low: \u20b9925.16\n  Total Volume: 23,912,829",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 954.7600606282552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91040.60\n  High: \u20b91176.74\n  Low: \u20b9965.72\n  Total Volume: 41,381,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1040.5992045084636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91146.63\n  High: \u20b91211.95\n  Low: \u20b91061.61\n  Total Volume: 47,301,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1146.6329996744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91186.12\n  High: \u20b91222.66\n  Low: \u20b91135.93\n  Total Volume: 28,513,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1186.1164794921874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91214.34\n  High: \u20b91302.58\n  Low: \u20b91121.66\n  Total Volume: 35,842,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1214.3381062825522,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91337.78\n  High: \u20b91389.07\n  Low: \u20b91234.68\n  Total Volume: 38,483,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1337.777685546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91405.47\n  High: \u20b91474.11\n  Low: \u20b91332.60\n  Total Volume: 34,669,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1405.4735310872395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91412.52\n  High: \u20b91476.34\n  Low: \u20b91310.31\n  Total Volume: 38,600,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1412.5167317708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91252.04\n  High: \u20b91327.63\n  Low: \u20b91150.71\n  Total Volume: 37,366,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1252.037862141927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91126.54\n  High: \u20b91235.42\n  Low: \u20b91038.54\n  Total Volume: 53,323,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1126.543546549479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91115.38\n  High: \u20b91166.97\n  Low: \u20b91053.44\n  Total Volume: 46,010,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1115.3754760742188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91037.79\n  High: \u20b91125.52\n  Low: \u20b9973.78\n  Total Volume: 40,518,791",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1037.7862080891928,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91212.45\n  High: \u20b91273.88\n  Low: \u20b91124.58\n  Total Volume: 41,673,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1212.4507120768228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91212.50\n  High: \u20b91282.87\n  Low: \u20b91156.01\n  Total Volume: 30,867,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1212.4977661132812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91218.16\n  High: \u20b91277.24\n  Low: \u20b91153.64\n  Total Volume: 40,188,426",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1218.1577067057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91226.87\n  High: \u20b91272.67\n  Low: \u20b91170.92\n  Total Volume: 41,019,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1226.866280110677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91131.37\n  High: \u20b91181.86\n  Low: \u20b91091.85\n  Total Volume: 51,248,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1131.3662882486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91136.33\n  High: \u20b91181.66\n  Low: \u20b91106.59\n  Total Volume: 38,264,661",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1136.3340291341146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GODREJ_CONSUMER\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91214.27\n  High: \u20b91248.57\n  Low: \u20b91150.30\n  Total Volume: 27,702,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GODREJ_CONSUMER",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1214.268354143415,
+      "data_type": "market_data"
+    }
+  }
+]

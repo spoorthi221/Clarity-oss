@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.16\n  High: \u20b9201.32\n  Low: \u20b9171.72\n  Total Volume: 546,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 185.15833282470703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9180.99\n  High: \u20b9189.55\n  Low: \u20b9171.85\n  Total Volume: 355,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 180.99100036621093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.80\n  High: \u20b9198.50\n  Low: \u20b9186.74\n  Total Volume: 283,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 193.8030008951823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.23\n  High: \u20b9203.67\n  Low: \u20b9191.58\n  Total Volume: 186,304",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 198.22633209228516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9218.91\n  High: \u20b9227.56\n  Low: \u20b9205.93\n  Total Volume: 456,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 218.91266682942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.19\n  High: \u20b9235.87\n  Low: \u20b9225.20\n  Total Volume: 298,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 231.19266662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.93\n  High: \u20b9239.50\n  Low: \u20b9225.54\n  Total Volume: 328,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 234.92733306884764,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9217.95\n  High: \u20b9225.30\n  Low: \u20b9206.85\n  Total Volume: 279,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 217.95099995930988,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.09\n  High: \u20b9243.06\n  Low: \u20b9210.18\n  Total Volume: 289,229",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 228.09399973551433,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9246.06\n  High: \u20b9251.56\n  Low: \u20b9239.72\n  Total Volume: 550,399",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 246.05966542561848,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9260.85\n  High: \u20b9269.03\n  Low: \u20b9250.03\n  Total Volume: 379,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 260.84966532389325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9266.81\n  High: \u20b9272.72\n  Low: \u20b9255.53\n  Total Volume: 291,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 266.80933532714846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9274.65\n  High: \u20b9282.97\n  Low: \u20b9262.68\n  Total Volume: 460,064",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 274.6470021565755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.21\n  High: \u20b9293.41\n  Low: \u20b9272.58\n  Total Volume: 483,043",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 284.2063303629557,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9289.06\n  High: \u20b9301.45\n  Low: \u20b9276.20\n  Total Volume: 541,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 289.06299947102866,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9302.92\n  High: \u20b9307.98\n  Low: \u20b9296.02\n  Total Volume: 344,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 302.91566670735676,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9315.18\n  High: \u20b9324.59\n  Low: \u20b9299.62\n  Total Volume: 420,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 315.1766662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9301.05\n  High: \u20b9316.35\n  Low: \u20b9289.05\n  Total Volume: 479,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 301.0486694335938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9300.57\n  High: \u20b9310.96\n  Low: \u20b9288.11\n  Total Volume: 435,279",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 300.5710001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.47\n  High: \u20b9313.80\n  Low: \u20b9288.57\n  Total Volume: 700,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 299.4703369140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9291.66\n  High: \u20b9302.15\n  Low: \u20b9281.45\n  Total Volume: 724,836",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 291.6600006103516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.61\n  High: \u20b9321.09\n  Low: \u20b9281.44\n  Total Volume: 854,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 306.60666707356773,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9287.11\n  High: \u20b9312.19\n  Low: \u20b9262.93\n  Total Volume: 2,019,467",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 287.11366678873696,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.94\n  High: \u20b9285.12\n  Low: \u20b9261.03\n  Total Volume: 2,221,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 276.93633321126305,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9285.46\n  High: \u20b9294.80\n  Low: \u20b9272.71\n  Total Volume: 1,690,757",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 285.4596669514974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.03\n  High: \u20b9286.01\n  Low: \u20b9260.27\n  Total Volume: 1,364,357",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 273.0293334960937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9287.91\n  High: \u20b9294.04\n  Low: \u20b9276.86\n  Total Volume: 1,795,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 287.9146697998047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9280.84\n  High: \u20b9292.32\n  Low: \u20b9267.77\n  Total Volume: 2,128,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 280.84099833170575,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9280.68\n  High: \u20b9287.66\n  Low: \u20b9274.40\n  Total Volume: 1,810,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 280.68333231608074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9269.90\n  High: \u20b9282.45\n  Low: \u20b9261.10\n  Total Volume: 2,147,738",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 269.9030019124349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9277.03\n  High: \u20b9288.91\n  Low: \u20b9267.70\n  Total Volume: 3,331,341",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 277.0313344319662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.45\n  High: \u20b9297.75\n  Low: \u20b9285.71\n  Total Volume: 4,639,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 293.44700215657554,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9292.98\n  High: \u20b9298.42\n  Low: \u20b9285.74\n  Total Volume: 1,591,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 292.9796671549479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.75\n  High: \u20b9303.96\n  Low: \u20b9286.70\n  Total Volume: 2,138,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 297.7483327229818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.93\n  High: \u20b9286.48\n  Low: \u20b9199.05\n  Total Volume: 6,452,512",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 239.9346664428711,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.29\n  High: \u20b9250.47\n  Low: \u20b9235.94\n  Total Volume: 2,828,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 242.28599904378254,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9265.17\n  High: \u20b9275.57\n  Low: \u20b9251.79\n  Total Volume: 2,409,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 265.16966908772787,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.67\n  High: \u20b9289.62\n  Low: \u20b9269.79\n  Total Volume: 3,586,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 279.6720021565755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9284.03\n  High: \u20b9292.86\n  Low: \u20b9271.05\n  Total Volume: 1,986,113",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 284.03200073242186,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9288.52\n  High: \u20b9304.98\n  Low: \u20b9282.04\n  Total Volume: 2,629,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 288.517002360026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9325.30\n  High: \u20b9338.36\n  Low: \u20b9308.95\n  Total Volume: 2,179,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 325.3036661783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9350.09\n  High: \u20b9359.83\n  Low: \u20b9332.79\n  Total Volume: 3,619,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 350.0866658528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9363.55\n  High: \u20b9374.71\n  Low: \u20b9351.50\n  Total Volume: 1,866,181",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 363.5510009765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.17\n  High: \u20b9380.03\n  Low: \u20b9353.62\n  Total Volume: 2,293,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 364.16766560872395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.10\n  High: \u20b9410.87\n  Low: \u20b9374.84\n  Total Volume: 2,592,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 398.0950002034505,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.02\n  High: \u20b9418.20\n  Low: \u20b9403.25\n  Total Volume: 3,450,447",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 409.01500040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.85\n  High: \u20b9455.26\n  Low: \u20b9410.30\n  Total Volume: 3,161,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 430.84966735839845,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9450.79\n  High: \u20b9468.13\n  Low: \u20b9440.17\n  Total Volume: 3,442,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 450.7936655680339,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9450.87\n  High: \u20b9465.75\n  Low: \u20b9434.83\n  Total Volume: 2,849,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 450.871001180013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.36\n  High: \u20b9459.07\n  Low: \u20b9422.66\n  Total Volume: 5,360,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 442.3646687825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.65\n  High: \u20b9444.11\n  Low: \u20b9403.30\n  Total Volume: 6,067,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 425.64833374023436,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.85\n  High: \u20b9463.53\n  Low: \u20b9426.20\n  Total Volume: 4,764,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 443.8499989827474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9407.80\n  High: \u20b9446.39\n  Low: \u20b9389.31\n  Total Volume: 5,030,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 407.79566853841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.74\n  High: \u20b9425.15\n  Low: \u20b9374.26\n  Total Volume: 4,212,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 398.7393341064453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9448.13\n  High: \u20b9467.07\n  Low: \u20b9418.35\n  Total Volume: 4,646,447",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 448.1289978027344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9454.17\n  High: \u20b9480.38\n  Low: \u20b9437.14\n  Total Volume: 4,430,837",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 454.16900024414065,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9454.65\n  High: \u20b9463.99\n  Low: \u20b9443.65\n  Total Volume: 3,050,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 454.65399881998695,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9450.72\n  High: \u20b9466.47\n  Low: \u20b9431.86\n  Total Volume: 3,129,746",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 450.7203318277995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9412.89\n  High: \u20b9445.49\n  Low: \u20b9393.96\n  Total Volume: 9,134,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 412.8886688232422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.03\n  High: \u20b9411.36\n  Low: \u20b9392.12\n  Total Volume: 4,226,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 402.0279978434245,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9427.22\n  High: \u20b9446.35\n  Low: \u20b9406.29\n  Total Volume: 3,235,312",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 427.2210001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9460.29\n  High: \u20b9470.51\n  Low: \u20b9447.99\n  Total Volume: 4,127,307",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 460.2883310953776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9471.52\n  High: \u20b9480.26\n  Low: \u20b9464.31\n  Total Volume: 3,383,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 471.5183339436849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.31\n  High: \u20b9494.22\n  Low: \u20b9470.57\n  Total Volume: 4,020,931",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 480.3093322753906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.74\n  High: \u20b9498.20\n  Low: \u20b9457.29\n  Total Volume: 3,185,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 480.73900146484374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9548.12\n  High: \u20b9576.93\n  Low: \u20b9500.08\n  Total Volume: 4,161,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 548.1186655680339,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9595.78\n  High: \u20b9627.92\n  Low: \u20b9566.94\n  Total Volume: 3,726,014",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 595.7823303222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9637.12\n  High: \u20b9670.34\n  Low: \u20b9609.59\n  Total Volume: 5,044,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 637.1213297526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9690.21\n  High: \u20b9736.19\n  Low: \u20b9659.43\n  Total Volume: 7,386,553",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 690.2066670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9753.45\n  High: \u20b9787.07\n  Low: \u20b9712.35\n  Total Volume: 9,418,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 753.448329671224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9778.34\n  High: \u20b9796.83\n  Low: \u20b9749.82\n  Total Volume: 8,332,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 778.3356648763021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9805.17\n  High: \u20b9825.86\n  Low: \u20b9793.81\n  Total Volume: 6,723,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 805.167333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9764.11\n  High: \u20b9809.45\n  Low: \u20b9717.16\n  Total Volume: 9,803,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 764.1103312174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9752.66\n  High: \u20b9782.16\n  Low: \u20b9713.25\n  Total Volume: 7,266,663",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 752.6570007324219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9683.44\n  High: \u20b9739.84\n  Low: \u20b9649.72\n  Total Volume: 12,957,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 683.4353312174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9644.36\n  High: \u20b9680.56\n  Low: \u20b9612.08\n  Total Volume: 15,186,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 644.3610046386718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9682.07\n  High: \u20b9708.01\n  Low: \u20b9640.00\n  Total Volume: 14,442,739",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 682.069999186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9719.75\n  High: \u20b9737.41\n  Low: \u20b9705.55\n  Total Volume: 11,084,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 719.7513326009115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9728.70\n  High: \u20b9737.36\n  Low: \u20b9711.08\n  Total Volume: 9,652,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 728.7000020345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9725.56\n  High: \u20b9749.89\n  Low: \u20b9704.13\n  Total Volume: 6,796,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 725.5606628417969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9741.42\n  High: \u20b9757.68\n  Low: \u20b9722.59\n  Total Volume: 8,555,542",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-07",
+      "rows": 30,
+      "avg_close": 741.4169982910156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-11-10 00:00:00+05:30 to 2025-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9740.31\n  High: \u20b9754.51\n  Low: \u20b9724.49\n  Total Volume: 8,417,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-11-10",
+      "end_date": "2025-12-19",
+      "rows": 30,
+      "avg_close": 740.3149393717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUNIOR_BEES\nPeriod: 2025-12-22 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9738.66\n  High: \u20b9760.84\n  Low: \u20b9713.30\n  Total Volume: 12,869,747",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUNIOR_BEES",
+      "start_date": "2025-12-22",
+      "end_date": "2026-01-30",
+      "rows": 28,
+      "avg_close": 738.6614292689732,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98396.63\n  High: \u20b98770.07\n  Low: \u20b97888.15\n  Total Volume: 14,689",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 8396.629296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98355.85\n  High: \u20b98579.32\n  Low: \u20b97847.43\n  Total Volume: 14,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 8355.849755859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98972.17\n  High: \u20b99403.24\n  Low: \u20b98404.91\n  Total Volume: 50,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 8972.165266927082,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98965.18\n  High: \u20b99372.14\n  Low: \u20b98495.22\n  Total Volume: 14,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 8965.17724609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99643.14\n  High: \u20b99820.31\n  Low: \u20b99350.94\n  Total Volume: 15,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 9643.136881510416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99438.59\n  High: \u20b99788.15\n  Low: \u20b98779.52\n  Total Volume: 11,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 9438.589322916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98840.84\n  High: \u20b99106.75\n  Low: \u20b98414.88\n  Total Volume: 17,983",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 8840.841341145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98346.32\n  High: \u20b98469.93\n  Low: \u20b98180.38\n  Total Volume: 8,818",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 8346.319026692709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99098.59\n  High: \u20b99876.94\n  Low: \u20b98347.70\n  Total Volume: 34,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 9098.594466145832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99711.10\n  High: \u20b99861.18\n  Low: \u20b99412.70\n  Total Volume: 35,611",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 9711.102994791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910581.87\n  High: \u20b911235.14\n  Low: \u20b99745.08\n  Total Volume: 26,593",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 10581.868717447916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911296.71\n  High: \u20b912084.75\n  Low: \u20b910631.08\n  Total Volume: 29,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 11296.706510416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911796.99\n  High: \u20b912295.49\n  Low: \u20b911289.21\n  Total Volume: 16,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 11796.990657552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912925.50\n  High: \u20b914223.97\n  Low: \u20b912163.62\n  Total Volume: 23,051",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 12925.502669270832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915619.63\n  High: \u20b916715.52\n  Low: \u20b915118.55\n  Total Volume: 33,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 15619.62568359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916372.46\n  High: \u20b919602.13\n  Low: \u20b914749.48\n  Total Volume: 48,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 16372.464225260417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918665.40\n  High: \u20b920117.66\n  Low: \u20b917197.14\n  Total Volume: 69,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 18665.39921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916380.05\n  High: \u20b917519.31\n  Low: \u20b915591.71\n  Total Volume: 38,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 16380.05341796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917069.97\n  High: \u20b918838.59\n  Low: \u20b914914.97\n  Total Volume: 32,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 17069.974934895832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918316.07\n  High: \u20b918733.41\n  Low: \u20b918005.06\n  Total Volume: 23,678",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 18316.065169270834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918164.11\n  High: \u20b918476.85\n  Low: \u20b917930.30\n  Total Volume: 101,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 18164.107682291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920915.26\n  High: \u20b922634.39\n  Low: \u20b918846.36\n  Total Volume: 77,351",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 20915.255208333332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920309.72\n  High: \u20b922025.32\n  Low: \u20b917801.37\n  Total Volume: 26,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 20309.71875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920298.44\n  High: \u20b923052.11\n  Low: \u20b918240.70\n  Total Volume: 21,126",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 20298.4390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921901.28\n  High: \u20b922925.83\n  Low: \u20b921047.51\n  Total Volume: 27,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 21901.2751953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921291.60\n  High: \u20b921823.82\n  Low: \u20b920790.23\n  Total Volume: 28,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 21291.596158854165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922299.74\n  High: \u20b923748.46\n  Low: \u20b921540.59\n  Total Volume: 43,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 22299.738671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923971.53\n  High: \u20b926282.59\n  Low: \u20b923292.70\n  Total Volume: 32,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 23971.53203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924309.09\n  High: \u20b926000.60\n  Low: \u20b922576.35\n  Total Volume: 34,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 24309.091861979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922754.65\n  High: \u20b924381.05\n  Low: \u20b921948.52\n  Total Volume: 98,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 22754.651888020835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926829.56\n  High: \u20b928608.29\n  Low: \u20b924236.48\n  Total Volume: 116,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 26829.560546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927671.92\n  High: \u20b928544.22\n  Low: \u20b926590.07\n  Total Volume: 64,446",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 27671.9203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926526.51\n  High: \u20b927364.09\n  Low: \u20b924852.11\n  Total Volume: 54,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 26526.511263020835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930922.33\n  High: \u20b937346.34\n  Low: \u20b926438.74\n  Total Volume: 132,841",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 30922.326106770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928189.45\n  High: \u20b934242.46\n  Low: \u20b919877.00\n  Total Volume: 144,528",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 28189.452604166665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926909.75\n  High: \u20b928257.98\n  Low: \u20b926003.19\n  Total Volume: 125,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 26909.746614583335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928300.66\n  High: \u20b930676.83\n  Low: \u20b926647.48\n  Total Volume: 173,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 28300.657291666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928589.35\n  High: \u20b932084.00\n  Low: \u20b926630.96\n  Total Volume: 128,853",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 28589.345052083332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932681.55\n  High: \u20b935232.10\n  Low: \u20b930880.44\n  Total Volume: 144,426",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 32681.547330729165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929552.82\n  High: \u20b931924.73\n  Low: \u20b927627.67\n  Total Volume: 117,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 29552.820768229165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932012.62\n  High: \u20b937826.21\n  Low: \u20b929376.01\n  Total Volume: 198,673",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 32012.616861979168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939403.57\n  High: \u20b942184.14\n  Low: \u20b936443.76\n  Total Volume: 220,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 39403.56653645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945055.69\n  High: \u20b948505.96\n  Low: \u20b941169.03\n  Total Volume: 432,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 45055.687109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943182.33\n  High: \u20b946953.37\n  Low: \u20b941221.64\n  Total Volume: 115,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 43182.325911458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941189.51\n  High: \u20b943223.70\n  Low: \u20b939729.47\n  Total Volume: 142,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 41189.51354166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941789.00\n  High: \u20b943706.08\n  Low: \u20b939254.35\n  Total Volume: 157,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 41789.003515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940360.22\n  High: \u20b943086.02\n  Low: \u20b937865.64\n  Total Volume: 102,614",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 40360.222265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943656.06\n  High: \u20b946276.64\n  Low: \u20b941505.77\n  Total Volume: 102,816",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 43656.06171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940101.33\n  High: \u20b944788.26\n  Low: \u20b938036.63\n  Total Volume: 120,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 40101.331640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942126.40\n  High: \u20b945602.88\n  Low: \u20b938665.65\n  Total Volume: 192,618",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 42126.396223958334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941388.69\n  High: \u20b945669.93\n  Low: \u20b938701.28\n  Total Volume: 155,005",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 41388.689192708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939630.96\n  High: \u20b941034.86\n  Low: \u20b938066.46\n  Total Volume: 157,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 39630.95807291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933602.84\n  High: \u20b939935.88\n  Low: \u20b930169.33\n  Total Volume: 204,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 33602.83509114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934556.89\n  High: \u20b938957.14\n  Low: \u20b932535.27\n  Total Volume: 158,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 34556.88977864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941241.84\n  High: \u20b943235.00\n  Low: \u20b938833.52\n  Total Volume: 208,547",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 41241.84296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939615.90\n  High: \u20b942325.65\n  Low: \u20b937549.25\n  Total Volume: 130,669",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 39615.9,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940026.56\n  High: \u20b942107.35\n  Low: \u20b937621.75\n  Total Volume: 205,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 40026.56041666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940690.52\n  High: \u20b943095.41\n  Low: \u20b939051.04\n  Total Volume: 174,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 40690.5234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937884.22\n  High: \u20b940429.12\n  Low: \u20b934252.00\n  Total Volume: 204,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 37884.219140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935478.74\n  High: \u20b936749.74\n  Low: \u20b934531.09\n  Total Volume: 188,317",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 35478.73932291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937430.86\n  High: \u20b940012.34\n  Low: \u20b935109.86\n  Total Volume: 176,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 37430.857682291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941770.17\n  High: \u20b943622.59\n  Low: \u20b940565.39\n  Total Volume: 121,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 41770.165625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941584.20\n  High: \u20b943016.95\n  Low: \u20b939998.27\n  Total Volume: 64,581",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 41584.19830729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939446.14\n  High: \u20b940661.34\n  Low: \u20b938256.05\n  Total Volume: 150,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 39446.13854166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936864.03\n  High: \u20b938203.64\n  Low: \u20b935735.84\n  Total Volume: 102,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 36864.03372395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936145.47\n  High: \u20b937636.32\n  Low: \u20b934947.20\n  Total Volume: 210,451",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 36145.47057291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937760.80\n  High: \u20b938627.77\n  Low: \u20b936563.90\n  Total Volume: 207,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 37760.80364583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938376.88\n  High: \u20b942846.00\n  Low: \u20b936274.29\n  Total Volume: 165,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 38376.876171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946692.33\n  High: \u20b955480.08\n  Low: \u20b943055.53\n  Total Volume: 434,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 46692.326822916664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954718.21\n  High: \u20b958357.33\n  Low: \u20b949566.17\n  Total Volume: 271,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 54718.212239583336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953307.69\n  High: \u20b956755.27\n  Low: \u20b950866.86\n  Total Volume: 211,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 53307.690755208336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949952.63\n  High: \u20b952200.07\n  Low: \u20b948090.17\n  Total Volume: 164,729",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 49952.62799479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947236.56\n  High: \u20b951535.11\n  Low: \u20b941500.48\n  Total Volume: 217,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 47236.56484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941022.41\n  High: \u20b942111.93\n  Low: \u20b939704.29\n  Total Volume: 259,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 41022.40859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940106.96\n  High: \u20b942964.13\n  Low: \u20b936219.21\n  Total Volume: 203,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 40106.958984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933925.00\n  High: \u20b935714.16\n  Low: \u20b932559.87\n  Total Volume: 181,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 33925.002669270834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934415.52\n  High: \u20b937790.62\n  Low: \u20b932607.34\n  Total Volume: 184,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 34415.52428385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938178.25\n  High: \u20b939206.71\n  Low: \u20b936898.09\n  Total Volume: 139,791",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 38178.24921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939605.17\n  High: \u20b941200.00\n  Low: \u20b936845.00\n  Total Volume: 152,453",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 39605.166666666664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937145.17\n  High: \u20b939015.00\n  Low: \u20b935400.00\n  Total Volume: 100,915",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 37145.166666666664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936364.17\n  High: \u20b937395.00\n  Low: \u20b935500.00\n  Total Volume: 127,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 36364.166666666664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934906.50\n  High: \u20b936265.00\n  Low: \u20b933625.00\n  Total Volume: 334,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 34906.5,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HONEYWELL_AUTOMATION\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933158.33\n  High: \u20b934330.00\n  Low: \u20b930790.00\n  Total Volume: 190,533",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HONEYWELL_AUTOMATION",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 27,
+      "avg_close": 33158.333333333336,
+      "data_type": "market_data"
+    }
+  }
+]

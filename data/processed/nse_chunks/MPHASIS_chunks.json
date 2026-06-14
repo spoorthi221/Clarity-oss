@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9346.92\n  High: \u20b9377.95\n  Low: \u20b9319.60\n  Total Volume: 5,462,859",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 346.9185801188151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.61\n  High: \u20b9392.97\n  Low: \u20b9323.33\n  Total Volume: 7,075,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 349.6129659016927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.43\n  High: \u20b9389.55\n  Low: \u20b9349.54\n  Total Volume: 7,315,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 368.4327433268229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.70\n  High: \u20b9457.28\n  Low: \u20b9357.54\n  Total Volume: 7,389,201",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 406.696250406901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.92\n  High: \u20b9440.83\n  Low: \u20b9399.82\n  Total Volume: 3,137,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 420.92413940429685,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.84\n  High: \u20b9436.18\n  Low: \u20b9387.75\n  Total Volume: 3,360,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 411.8416046142578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.08\n  High: \u20b9421.30\n  Low: \u20b9398.01\n  Total Volume: 3,584,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 411.08055419921874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9419.76\n  High: \u20b9451.81\n  Low: \u20b9395.75\n  Total Volume: 3,475,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 419.75731404622394,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9433.96\n  High: \u20b9461.71\n  Low: \u20b9414.70\n  Total Volume: 4,090,771",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 433.96116943359374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9465.10\n  High: \u20b9478.38\n  Low: \u20b9446.03\n  Total Volume: 4,665,704",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 465.09527587890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9447.29\n  High: \u20b9481.18\n  Low: \u20b9422.05\n  Total Volume: 3,727,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 447.2912577311198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9475.87\n  High: \u20b9514.01\n  Low: \u20b9453.37\n  Total Volume: 2,532,448",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 475.871869913737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9478.66\n  High: \u20b9496.44\n  Low: \u20b9467.30\n  Total Volume: 2,936,068",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 478.6646413167318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9492.01\n  High: \u20b9515.37\n  Low: \u20b9469.23\n  Total Volume: 1,599,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 492.0123036702474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.66\n  High: \u20b9578.80\n  Low: \u20b9488.73\n  Total Volume: 3,848,074",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 524.6556508382162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9588.51\n  High: \u20b9606.39\n  Low: \u20b9566.20\n  Total Volume: 5,122,117",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 588.5095174153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9605.85\n  High: \u20b9658.98\n  Low: \u20b9578.72\n  Total Volume: 5,658,081",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 605.8473205566406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9710.77\n  High: \u20b9744.59\n  Low: \u20b9676.43\n  Total Volume: 11,158,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 710.7718770345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9724.69\n  High: \u20b9822.10\n  Low: \u20b9666.25\n  Total Volume: 12,202,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 724.6869913736979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9856.59\n  High: \u20b9927.24\n  Low: \u20b9796.11\n  Total Volume: 33,849,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 856.591971842448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9914.93\n  High: \u20b9997.08\n  Low: \u20b9869.19\n  Total Volume: 11,006,064",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 914.9320536295573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9990.57\n  High: \u20b91059.91\n  Low: \u20b9925.72\n  Total Volume: 11,421,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 990.5691731770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9974.47\n  High: \u20b91059.37\n  Low: \u20b9842.22\n  Total Volume: 15,565,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 974.4656473795573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9806.27\n  High: \u20b9898.52\n  Low: \u20b9755.97\n  Total Volume: 14,366,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 806.2730773925781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9802.43\n  High: \u20b9850.74\n  Low: \u20b9721.06\n  Total Volume: 9,098,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 802.4277465820312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9827.35\n  High: \u20b9880.23\n  Low: \u20b9727.74\n  Total Volume: 9,149,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 827.3512532552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9821.25\n  High: \u20b9863.11\n  Low: \u20b9793.73\n  Total Volume: 6,928,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 821.2477722167969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9804.21\n  High: \u20b9836.25\n  Low: \u20b9782.16\n  Total Volume: 5,740,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 804.208408610026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9809.47\n  High: \u20b9838.76\n  Low: \u20b9785.55\n  Total Volume: 5,601,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 809.4665140787761,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9818.04\n  High: \u20b9847.24\n  Low: \u20b9783.95\n  Total Volume: 6,417,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 818.0442403157552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9822.36\n  High: \u20b9858.12\n  Low: \u20b9760.26\n  Total Volume: 5,287,904",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 822.3581909179687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9780.20\n  High: \u20b9818.52\n  Low: \u20b9717.01\n  Total Volume: 5,871,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 780.1989074707031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9754.02\n  High: \u20b9794.40\n  Low: \u20b9725.30\n  Total Volume: 5,296,602",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 754.0227864583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9779.20\n  High: \u20b9810.87\n  Low: \u20b9756.73\n  Total Volume: 7,155,106",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 779.199961344401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9634.35\n  High: \u20b9771.10\n  Low: \u20b9551.56\n  Total Volume: 15,145,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 634.3526875813802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9652.68\n  High: \u20b9743.92\n  Low: \u20b9576.84\n  Total Volume: 9,824,207",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 652.6819946289063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9760.01\n  High: \u20b9826.20\n  Low: \u20b9722.47\n  Total Volume: 6,111,114",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 760.0124715169271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9988.02\n  High: \u20b91087.63\n  Low: \u20b9823.06\n  Total Volume: 18,967,246",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 988.023280843099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91112.66\n  High: \u20b91251.36\n  Low: \u20b9988.23\n  Total Volume: 13,780,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1112.6563028971354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91212.41\n  High: \u20b91276.75\n  Low: \u20b91165.26\n  Total Volume: 12,671,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 1212.4060384114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91220.22\n  High: \u20b91410.93\n  Low: \u20b91164.77\n  Total Volume: 13,260,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1220.22490234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91438.39\n  High: \u20b91521.52\n  Low: \u20b91360.52\n  Total Volume: 13,522,513",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1438.393172200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91490.97\n  High: \u20b91562.58\n  Low: \u20b91426.38\n  Total Volume: 11,824,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1490.973055013021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91565.55\n  High: \u20b91655.44\n  Low: \u20b91464.30\n  Total Volume: 18,216,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1565.5543823242188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91728.31\n  High: \u20b91879.35\n  Low: \u20b91578.16\n  Total Volume: 19,646,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1728.3131469726563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92121.32\n  High: \u20b92412.95\n  Low: \u20b91835.15\n  Total Volume: 26,838,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2121.319921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92620.03\n  High: \u20b92926.28\n  Low: \u20b92393.56\n  Total Volume: 24,083,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 2620.0332926432293,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92969.35\n  High: \u20b93246.19\n  Low: \u20b92770.03\n  Total Volume: 29,354,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 2969.3500406901044,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92944.97\n  High: \u20b93161.89\n  Low: \u20b92650.03\n  Total Volume: 29,020,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2944.968570963542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92927.72\n  High: \u20b93132.87\n  Low: \u20b92685.59\n  Total Volume: 19,092,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 2927.7237060546877,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92831.25\n  High: \u20b93032.64\n  Low: \u20b92654.42\n  Total Volume: 14,389,269",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2831.251944986979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92838.38\n  High: \u20b93138.68\n  Low: \u20b92533.19\n  Total Volume: 15,831,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2838.380924479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92332.00\n  High: \u20b92508.11\n  Low: \u20b92146.14\n  Total Volume: 13,367,245",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2331.999479166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92073.46\n  High: \u20b92170.53\n  Low: \u20b91973.18\n  Total Volume: 18,089,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2073.4564982096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92107.10\n  High: \u20b92266.23\n  Low: \u20b91926.31\n  Total Volume: 16,966,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 2107.1003865559896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91949.84\n  High: \u20b92019.35\n  Low: \u20b91875.14\n  Total Volume: 16,704,451",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1949.8404459635417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91872.50\n  High: \u20b92016.31\n  Low: \u20b91775.46\n  Total Volume: 16,663,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1872.497159830729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91856.06\n  High: \u20b91944.44\n  Low: \u20b91788.08\n  Total Volume: 13,387,208",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1856.0649007161458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91981.93\n  High: \u20b92114.64\n  Low: \u20b91892.29\n  Total Volume: 14,225,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1981.9339477539063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91740.27\n  High: \u20b92004.68\n  Low: \u20b91559.98\n  Total Volume: 18,453,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1740.274239095052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91747.35\n  High: \u20b91848.08\n  Low: \u20b91643.07\n  Total Volume: 13,669,513",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1747.3493408203126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91782.79\n  High: \u20b91986.09\n  Low: \u20b91695.41\n  Total Volume: 17,207,393",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1782.785986328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92202.04\n  High: \u20b92364.54\n  Low: \u20b92037.77\n  Total Volume: 22,150,427",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2202.041369628906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92354.56\n  High: \u20b92420.20\n  Low: \u20b92217.81\n  Total Volume: 12,060,971",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2354.559220377604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92150.87\n  High: \u20b92356.82\n  Low: \u20b92020.45\n  Total Volume: 14,738,143",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2150.868298339844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92446.94\n  High: \u20b92629.27\n  Low: \u20b92207.06\n  Total Volume: 17,301,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2446.940641276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92506.60\n  High: \u20b92688.96\n  Low: \u20b92399.81\n  Total Volume: 21,015,063",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2506.5955891927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92398.18\n  High: \u20b92617.61\n  Low: \u20b92279.51\n  Total Volume: 14,054,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2398.176375325521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92225.11\n  High: \u20b92347.51\n  Low: \u20b92139.40\n  Total Volume: 14,987,162",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2225.107145182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92336.48\n  High: \u20b92522.89\n  Low: \u20b92183.74\n  Total Volume: 59,730,156",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 2336.4821207682294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92762.22\n  High: \u20b93005.59\n  Low: \u20b92500.04\n  Total Volume: 31,652,772",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 2762.2225992838544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92992.45\n  High: \u20b93115.55\n  Low: \u20b92790.83\n  Total Volume: 19,895,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2992.4521728515624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92872.70\n  High: \u20b93058.73\n  Low: \u20b92704.12\n  Total Volume: 25,315,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2872.703328450521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92954.27\n  High: \u20b93134.66\n  Low: \u20b92731.62\n  Total Volume: 15,234,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2954.2701090494793,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92798.08\n  High: \u20b92950.35\n  Low: \u20b92660.44\n  Total Volume: 19,594,836",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2798.0777506510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92362.61\n  High: \u20b92614.36\n  Low: \u20b92157.10\n  Total Volume: 15,508,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2362.6075764973957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92347.10\n  High: \u20b92572.89\n  Low: \u20b92061.02\n  Total Volume: 21,357,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2347.102400716146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92556.51\n  High: \u20b92747.60\n  Low: \u20b92442.30\n  Total Volume: 16,247,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2556.509733072917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92787.47\n  High: \u20b92884.80\n  Low: \u20b92625.00\n  Total Volume: 15,279,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2787.4697998046877,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92847.34\n  High: \u20b93000.60\n  Low: \u20b92672.20\n  Total Volume: 13,291,002",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2847.336661783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92768.88\n  High: \u20b92893.70\n  Low: \u20b92642.40\n  Total Volume: 12,216,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2768.876643880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92819.06\n  High: \u20b92953.60\n  Low: \u20b92658.50\n  Total Volume: 21,863,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2819.063330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MPHASIS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92831.82\n  High: \u20b92938.40\n  Low: \u20b92752.80\n  Total Volume: 12,395,733",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MPHASIS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 2831.8249947684153,
+      "data_type": "market_data"
+    }
+  }
+]

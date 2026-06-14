@@ -1,0 +1,758 @@
+[
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2018-06-18 00:00:00+05:30 to 2018-07-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.10\n  High: \u20b952.90\n  Low: \u20b925.20\n  Total Volume: 48,237,488",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2018-06-18",
+      "end_date": "2018-07-27",
+      "rows": 30,
+      "avg_close": 33.10333353678386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2018-07-30 00:00:00+05:30 to 2018-09-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.55\n  High: \u20b973.30\n  Low: \u20b952.25\n  Total Volume: 30,754,759",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2018-07-30",
+      "end_date": "2018-09-11",
+      "rows": 30,
+      "avg_close": 59.551667022705075,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2018-09-12 00:00:00+05:30 to 2018-10-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.51\n  High: \u20b955.25\n  Low: \u20b930.40\n  Total Volume: 19,510,354",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2018-09-12",
+      "end_date": "2018-10-29",
+      "rows": 30,
+      "avg_close": 40.511666742960614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2018-10-30 00:00:00+05:30 to 2018-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.02\n  High: \u20b949.45\n  Low: \u20b939.30\n  Total Volume: 27,775,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2018-10-30",
+      "end_date": "2018-12-12",
+      "rows": 30,
+      "avg_close": 44.016666412353516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2018-12-13 00:00:00+05:30 to 2019-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.02\n  High: \u20b944.65\n  Low: \u20b937.35\n  Total Volume: 7,968,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2018-12-13",
+      "end_date": "2019-01-24",
+      "rows": 30,
+      "avg_close": 41.01666704813639,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2019-01-25 00:00:00+05:30 to 2019-03-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.57\n  High: \u20b937.30\n  Low: \u20b930.25\n  Total Volume: 16,035,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2019-01-25",
+      "end_date": "2019-03-11",
+      "rows": 30,
+      "avg_close": 33.573333422342934,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2019-03-12 00:00:00+05:30 to 2019-04-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.75\n  High: \u20b945.00\n  Low: \u20b935.15\n  Total Volume: 40,848,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2019-03-12",
+      "end_date": "2019-04-26",
+      "rows": 30,
+      "avg_close": 38.75166676839193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2019-04-30 00:00:00+05:30 to 2019-06-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.63\n  High: \u20b945.20\n  Low: \u20b936.60\n  Total Volume: 32,936,650",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2019-04-30",
+      "end_date": "2019-06-12",
+      "rows": 30,
+      "avg_close": 41.634999974568686,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2019-06-13 00:00:00+05:30 to 2019-07-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945.78\n  High: \u20b952.00\n  Low: \u20b939.75\n  Total Volume: 50,245,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2019-06-13",
+      "end_date": "2019-07-24",
+      "rows": 30,
+      "avg_close": 45.78499984741211,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2019-07-25 00:00:00+05:30 to 2019-09-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945.92\n  High: \u20b949.60\n  Low: \u20b943.40\n  Total Volume: 15,738,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2019-07-25",
+      "end_date": "2019-09-09",
+      "rows": 30,
+      "avg_close": 45.921666208903,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2019-09-11 00:00:00+05:30 to 2019-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.20\n  High: \u20b989.60\n  Low: \u20b948.30\n  Total Volume: 90,917,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2019-09-11",
+      "end_date": "2019-10-25",
+      "rows": 30,
+      "avg_close": 66.19666659037271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2019-10-27 00:00:00+05:30 to 2019-12-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.39\n  High: \u20b9137.10\n  Low: \u20b986.70\n  Total Volume: 75,746,511",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2019-10-27",
+      "end_date": "2019-12-09",
+      "rows": 30,
+      "avg_close": 105.38666661580403,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2019-12-10 00:00:00+05:30 to 2020-01-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.79\n  High: \u20b9232.15\n  Low: \u20b9126.90\n  Total Volume: 65,098,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2019-12-10",
+      "end_date": "2020-01-21",
+      "rows": 30,
+      "avg_close": 170.79000066121418,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2020-01-22 00:00:00+05:30 to 2020-03-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.69\n  High: \u20b9213.35\n  Low: \u20b9152.00\n  Total Volume: 40,646,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2020-01-22",
+      "end_date": "2020-03-04",
+      "rows": 30,
+      "avg_close": 188.6933329264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2020-03-05 00:00:00+05:30 to 2020-04-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.87\n  High: \u20b9200.75\n  Low: \u20b9117.70\n  Total Volume: 20,827,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2020-03-05",
+      "end_date": "2020-04-22",
+      "rows": 30,
+      "avg_close": 154.86833318074545,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2020-04-23 00:00:00+05:30 to 2020-06-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9230.94\n  High: \u20b9284.25\n  Low: \u20b9195.95\n  Total Volume: 17,542,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2020-04-23",
+      "end_date": "2020-06-05",
+      "rows": 30,
+      "avg_close": 230.9383336385091,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2020-06-08 00:00:00+05:30 to 2020-07-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9373.38\n  High: \u20b9463.60\n  Low: \u20b9297.75\n  Total Volume: 61,285,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2020-06-08",
+      "end_date": "2020-07-17",
+      "rows": 30,
+      "avg_close": 373.3833333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2020-07-20 00:00:00+05:30 to 2020-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9365.68\n  High: \u20b9462.30\n  Low: \u20b9320.30\n  Total Volume: 28,719,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2020-07-20",
+      "end_date": "2020-08-28",
+      "rows": 30,
+      "avg_close": 365.67999979654945,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2020-08-31 00:00:00+05:30 to 2020-10-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9635.27\n  High: \u20b9749.45\n  Low: \u20b9452.75\n  Total Volume: 65,664,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2020-08-31",
+      "end_date": "2020-10-12",
+      "rows": 30,
+      "avg_close": 635.2733306884766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2020-10-13 00:00:00+05:30 to 2020-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9854.65\n  High: \u20b91180.30\n  Low: \u20b9688.70\n  Total Volume: 55,731,479",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2020-10-13",
+      "end_date": "2020-11-23",
+      "rows": 30,
+      "avg_close": 854.6549967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2020-11-24 00:00:00+05:30 to 2021-01-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91075.55\n  High: \u20b91205.15\n  Low: \u20b91010.80\n  Total Volume: 73,582,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2020-11-24",
+      "end_date": "2021-01-06",
+      "rows": 30,
+      "avg_close": 1075.5533243815105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-01-07 00:00:00+05:30 to 2021-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91031.06\n  High: \u20b91109.50\n  Low: \u20b9922.15\n  Total Volume: 60,257,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-01-07",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 1031.0633321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-02-19 00:00:00+05:30 to 2021-04-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91180.66\n  High: \u20b91313.65\n  Low: \u20b91104.85\n  Total Volume: 29,790,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-06",
+      "rows": 30,
+      "avg_close": 1180.6633260091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-04-07 00:00:00+05:30 to 2021-05-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91105.80\n  High: \u20b91299.20\n  Low: \u20b91018.95\n  Total Volume: 17,635,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-04-07",
+      "end_date": "2021-05-21",
+      "rows": 30,
+      "avg_close": 1105.8016581217448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-05-24 00:00:00+05:30 to 2021-07-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91202.89\n  High: \u20b91360.95\n  Low: \u20b91015.30\n  Total Volume: 40,921,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-05-24",
+      "end_date": "2021-07-02",
+      "rows": 30,
+      "avg_close": 1202.8933329264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-07-05 00:00:00+05:30 to 2021-08-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9948.72\n  High: \u20b91028.65\n  Low: \u20b9876.15\n  Total Volume: 24,520,678",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-07-05",
+      "end_date": "2021-08-16",
+      "rows": 30,
+      "avg_close": 948.7166727701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-08-17 00:00:00+05:30 to 2021-09-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91089.30\n  High: \u20b91215.95\n  Low: \u20b9933.65\n  Total Volume: 55,896,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-08-17",
+      "end_date": "2021-09-29",
+      "rows": 30,
+      "avg_close": 1089.2983296712239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-09-30 00:00:00+05:30 to 2021-11-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91195.91\n  High: \u20b91292.30\n  Low: \u20b91146.60\n  Total Volume: 20,984,447",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-09-30",
+      "end_date": "2021-11-12",
+      "rows": 30,
+      "avg_close": 1195.906669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-11-15 00:00:00+05:30 to 2021-12-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91375.24\n  High: \u20b91439.25\n  Low: \u20b91295.40\n  Total Volume: 35,882,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-11-15",
+      "end_date": "2021-12-27",
+      "rows": 30,
+      "avg_close": 1375.2416666666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2021-12-28 00:00:00+05:30 to 2022-02-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91703.25\n  High: \u20b92024.65\n  Low: \u20b91311.05\n  Total Volume: 18,905,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2021-12-28",
+      "end_date": "2022-02-08",
+      "rows": 30,
+      "avg_close": 1703.2450073242187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2022-02-09 00:00:00+05:30 to 2022-03-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91895.62\n  High: \u20b92047.60\n  Low: \u20b91783.95\n  Total Volume: 21,805,746",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2022-02-09",
+      "end_date": "2022-03-24",
+      "rows": 30,
+      "avg_close": 1895.6150024414062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2022-03-25 00:00:00+05:30 to 2022-05-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92533.86\n  High: \u20b92970.50\n  Low: \u20b91857.15\n  Total Volume: 56,230,952",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2022-03-25",
+      "end_date": "2022-05-10",
+      "rows": 30,
+      "avg_close": 2533.8633260091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2022-05-11 00:00:00+05:30 to 2022-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92023.62\n  High: \u20b92648.05\n  Low: \u20b91711.10\n  Total Volume: 65,699,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2022-05-11",
+      "end_date": "2022-06-21",
+      "rows": 30,
+      "avg_close": 2023.6150065104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2022-06-22 00:00:00+05:30 to 2022-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92033.98\n  High: \u20b92296.15\n  Low: \u20b91736.10\n  Total Volume: 81,403,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2022-06-22",
+      "end_date": "2022-08-02",
+      "rows": 30,
+      "avg_close": 2033.9833170572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2022-08-03 00:00:00+05:30 to 2022-09-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92310.00\n  High: \u20b92519.75\n  Low: \u20b92106.20\n  Total Volume: 59,908,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2022-08-03",
+      "end_date": "2022-09-16",
+      "rows": 30,
+      "avg_close": 2309.9950032552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2022-09-19 00:00:00+05:30 to 2022-11-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92163.24\n  High: \u20b92399.95\n  Low: \u20b92004.05\n  Total Volume: 57,731,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2022-09-19",
+      "end_date": "2022-11-01",
+      "rows": 30,
+      "avg_close": 2163.238350423177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2022-11-02 00:00:00+05:30 to 2022-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92082.95\n  High: \u20b92215.50\n  Low: \u20b91986.10\n  Total Volume: 20,905,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2022-11-02",
+      "end_date": "2022-12-14",
+      "rows": 30,
+      "avg_close": 2082.9466634114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2022-12-15 00:00:00+05:30 to 2023-01-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91942.51\n  High: \u20b92166.15\n  Low: \u20b91809.05\n  Total Volume: 37,785,625",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2022-12-15",
+      "end_date": "2023-01-25",
+      "rows": 30,
+      "avg_close": 1942.5083251953124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2023-01-27 00:00:00+05:30 to 2023-03-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.29\n  High: \u20b91486.25\n  Low: \u20b9462.20\n  Total Volume: 107,291,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2023-01-27",
+      "end_date": "2023-03-10",
+      "rows": 30,
+      "avg_close": 735.2916666666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2023-03-13 00:00:00+05:30 to 2023-04-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9891.18\n  High: \u20b91029.35\n  Low: \u20b9706.10\n  Total Volume: 105,520,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2023-03-13",
+      "end_date": "2023-04-27",
+      "rows": 30,
+      "avg_close": 891.1799967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2023-04-28 00:00:00+05:30 to 2023-06-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9943.84\n  High: \u20b9993.95\n  Low: \u20b9860.55\n  Total Volume: 74,202,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2023-04-28",
+      "end_date": "2023-06-09",
+      "rows": 30,
+      "avg_close": 943.8366638183594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2023-06-12 00:00:00+05:30 to 2023-07-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9963.53\n  High: \u20b9995.55\n  Low: \u20b9942.85\n  Total Volume: 94,232,754",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2023-06-12",
+      "end_date": "2023-07-24",
+      "rows": 30,
+      "avg_close": 963.534999593099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2023-07-25 00:00:00+05:30 to 2023-09-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91003.67\n  High: \u20b91140.40\n  Low: \u20b9928.65\n  Total Volume: 77,894,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2023-07-25",
+      "end_date": "2023-09-05",
+      "rows": 30,
+      "avg_close": 1003.675,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2023-09-06 00:00:00+05:30 to 2023-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9982.37\n  High: \u20b91023.45\n  Low: \u20b9933.00\n  Total Volume: 89,745,966",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2023-09-06",
+      "end_date": "2023-10-19",
+      "rows": 30,
+      "avg_close": 982.3666727701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2023-10-20 00:00:00+05:30 to 2023-12-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9953.53\n  High: \u20b91348.50\n  Low: \u20b9848.15\n  Total Volume: 60,924,325",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2023-10-20",
+      "end_date": "2023-12-05",
+      "rows": 30,
+      "avg_close": 953.5283406575521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2023-12-06 00:00:00+05:30 to 2024-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91595.63\n  High: \u20b91723.25\n  Low: \u20b91427.70\n  Total Volume: 84,656,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2023-12-06",
+      "end_date": "2024-01-17",
+      "rows": 30,
+      "avg_close": 1595.6283447265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2024-01-18 00:00:00+05:30 to 2024-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91806.56\n  High: \u20b91979.50\n  Low: \u20b91570.75\n  Total Volume: 63,598,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2024-01-18",
+      "end_date": "2024-03-01",
+      "rows": 30,
+      "avg_close": 1806.5600016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2024-03-04 00:00:00+05:30 to 2024-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91869.76\n  High: \u20b91947.40\n  Low: \u20b91725.00\n  Total Volume: 23,376,992",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2024-03-04",
+      "end_date": "2024-04-19",
+      "rows": 30,
+      "avg_close": 1869.7583333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2024-04-22 00:00:00+05:30 to 2024-06-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91821.77\n  High: \u20b92038.00\n  Low: \u20b91646.00\n  Total Volume: 66,822,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2024-04-22",
+      "end_date": "2024-06-04",
+      "rows": 30,
+      "avg_close": 1821.7733439127603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2024-06-05 00:00:00+05:30 to 2024-07-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91791.45\n  High: \u20b91880.35\n  Low: \u20b91735.25\n  Total Volume: 25,915,297",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2024-06-05",
+      "end_date": "2024-07-18",
+      "rows": 30,
+      "avg_close": 1791.4500040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2024-07-19 00:00:00+05:30 to 2024-08-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91824.89\n  High: \u20b91924.60\n  Low: \u20b91715.25\n  Total Volume: 70,539,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2024-07-19",
+      "end_date": "2024-08-30",
+      "rows": 30,
+      "avg_close": 1824.888338216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2024-09-02 00:00:00+05:30 to 2024-10-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91892.15\n  High: \u20b92070.55\n  Low: \u20b91752.45\n  Total Volume: 50,174,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2024-09-02",
+      "end_date": "2024-10-14",
+      "rows": 30,
+      "avg_close": 1892.1549926757812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2024-10-15 00:00:00+05:30 to 2024-11-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91523.75\n  High: \u20b91763.00\n  Low: \u20b9898.55\n  Total Volume: 93,816,148",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2024-10-15",
+      "end_date": "2024-11-27",
+      "rows": 30,
+      "avg_close": 1523.7533365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2024-11-28 00:00:00+05:30 to 2025-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91120.73\n  High: \u20b91327.95\n  Low: \u20b9977.70\n  Total Volume: 161,703,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2024-11-28",
+      "end_date": "2025-01-09",
+      "rows": 30,
+      "avg_close": 1120.731669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-01-10 00:00:00+05:30 to 2025-02-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9979.18\n  High: \u20b91078.20\n  Low: \u20b9864.70\n  Total Volume: 110,080,857",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-01-10",
+      "end_date": "2025-02-19",
+      "rows": 30,
+      "avg_close": 979.1833272298177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-02-20 00:00:00+05:30 to 2025-04-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9878.41\n  High: \u20b9959.90\n  Low: \u20b9768.55\n  Total Volume: 196,010,564",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-02-20",
+      "end_date": "2025-04-07",
+      "rows": 30,
+      "avg_close": 878.4100056966146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-04-08 00:00:00+05:30 to 2025-05-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9941.67\n  High: \u20b91020.10\n  Low: \u20b9860.75\n  Total Volume: 117,496,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-04-08",
+      "end_date": "2025-05-23",
+      "rows": 30,
+      "avg_close": 941.6733357747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-05-26 00:00:00+05:30 to 2025-07-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91001.94\n  High: \u20b91060.50\n  Low: \u20b9934.00\n  Total Volume: 72,655,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-05-26",
+      "end_date": "2025-07-04",
+      "rows": 30,
+      "avg_close": 1001.9366617838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-07-07 00:00:00+05:30 to 2025-08-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9987.59\n  High: \u20b91050.10\n  Low: \u20b9914.05\n  Total Volume: 56,869,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-07-07",
+      "end_date": "2025-08-18",
+      "rows": 30,
+      "avg_close": 987.5883321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-08-19 00:00:00+05:30 to 2025-09-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9986.55\n  High: \u20b91152.15\n  Low: \u20b9913.50\n  Total Volume: 120,092,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-08-19",
+      "end_date": "2025-09-30",
+      "rows": 30,
+      "avg_close": 986.5549987792969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-10-01 00:00:00+05:30 to 2025-11-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91060.73\n  High: \u20b91140.10\n  Low: \u20b91004.20\n  Total Volume: 115,216,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-10-01",
+      "end_date": "2025-11-14",
+      "rows": 30,
+      "avg_close": 1060.7333353678384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-11-17 00:00:00+05:30 to 2025-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91026.99\n  High: \u20b91088.60\n  Low: \u20b9989.80\n  Total Volume: 54,215,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-11-17",
+      "end_date": "2025-12-29",
+      "rows": 30,
+      "avg_close": 1026.9933268229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_GREEN\nPeriod: 2025-12-30 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9936.56\n  High: \u20b91038.80\n  Low: \u20b9772.80\n  Total Volume: 75,596,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_GREEN",
+      "start_date": "2025-12-30",
+      "end_date": "2026-01-29",
+      "rows": 22,
+      "avg_close": 936.5590903542259,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.77\n  High: \u20b9796.14\n  Low: \u20b9676.34\n  Total Volume: 13,628,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 720.7664042154948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9679.63\n  High: \u20b9696.32\n  Low: \u20b9660.37\n  Total Volume: 12,045,849",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 679.6280639648437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9687.69\n  High: \u20b9701.67\n  Low: \u20b9668.38\n  Total Volume: 6,522,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 687.6907816569011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9704.91\n  High: \u20b9745.26\n  Low: \u20b9663.41\n  Total Volume: 8,436,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 704.9120178222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9776.35\n  High: \u20b9832.65\n  Low: \u20b9753.30\n  Total Volume: 10,888,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 776.3533386230469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9790.50\n  High: \u20b9813.09\n  Low: \u20b9768.06\n  Total Volume: 5,959,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 790.5035624186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9786.33\n  High: \u20b9807.14\n  Low: \u20b9748.42\n  Total Volume: 10,462,909",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 786.3300516764323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9755.84\n  High: \u20b9774.35\n  Low: \u20b9730.17\n  Total Volume: 6,287,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 755.8369974772136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9741.66\n  High: \u20b9756.31\n  Low: \u20b9726.20\n  Total Volume: 10,102,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 741.6557413736979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9763.33\n  High: \u20b9817.09\n  Low: \u20b9728.59\n  Total Volume: 17,336,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 763.3257446289062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9838.22\n  High: \u20b9863.44\n  Low: \u20b9809.65\n  Total Volume: 10,142,061",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 838.217842610677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9853.63\n  High: \u20b9910.72\n  Low: \u20b9809.24\n  Total Volume: 11,186,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 853.6328877766927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9898.86\n  High: \u20b9939.27\n  Low: \u20b9861.24\n  Total Volume: 9,703,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 898.8627848307292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9910.58\n  High: \u20b9960.48\n  Low: \u20b9867.75\n  Total Volume: 9,670,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 910.5753743489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9895.53\n  High: \u20b9948.09\n  Low: \u20b9863.43\n  Total Volume: 8,845,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 895.5285725911458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9869.25\n  High: \u20b9898.33\n  Low: \u20b9849.17\n  Total Volume: 8,945,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 869.2453491210938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9925.78\n  High: \u20b9979.05\n  Low: \u20b9874.04\n  Total Volume: 7,075,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 925.7792012532552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9903.22\n  High: \u20b9961.06\n  Low: \u20b9865.91\n  Total Volume: 9,169,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 903.2213175455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9901.17\n  High: \u20b9932.46\n  Low: \u20b9863.37\n  Total Volume: 9,483,324",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 901.1664855957031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9991.56\n  High: \u20b91066.27\n  Low: \u20b9917.40\n  Total Volume: 17,343,359",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 991.5564351399739,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9994.61\n  High: \u20b91048.75\n  Low: \u20b9937.40\n  Total Volume: 8,789,358",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 994.612255859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9964.09\n  High: \u20b91008.63\n  Low: \u20b9918.44\n  Total Volume: 14,500,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 964.0906717936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9931.16\n  High: \u20b9968.68\n  Low: \u20b9882.47\n  Total Volume: 11,955,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 931.1623921712239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9974.59\n  High: \u20b91085.49\n  Low: \u20b9931.09\n  Total Volume: 15,738,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 974.5883178710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91106.71\n  High: \u20b91145.52\n  Low: \u20b91018.18\n  Total Volume: 15,942,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1106.70849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91088.62\n  High: \u20b91131.07\n  Low: \u20b91049.94\n  Total Volume: 13,094,994",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1088.6233072916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91069.55\n  High: \u20b91099.69\n  Low: \u20b91038.96\n  Total Volume: 12,105,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1069.5506795247395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91000.06\n  High: \u20b91043.42\n  Low: \u20b9960.68\n  Total Volume: 11,308,511",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1000.0611714680989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9991.64\n  High: \u20b91017.93\n  Low: \u20b9972.78\n  Total Volume: 11,857,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 991.6381978352864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91028.14\n  High: \u20b91081.21\n  Low: \u20b9987.07\n  Total Volume: 14,304,173",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1028.1376424153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91208.47\n  High: \u20b91344.70\n  Low: \u20b91067.06\n  Total Volume: 19,860,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1208.4666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91331.80\n  High: \u20b91393.19\n  Low: \u20b91282.61\n  Total Volume: 28,315,549",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1331.7992553710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91273.42\n  High: \u20b91291.09\n  Low: \u20b91248.90\n  Total Volume: 12,472,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1273.4150105794272,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91226.73\n  High: \u20b91317.54\n  Low: \u20b91153.41\n  Total Volume: 18,586,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1226.727315266927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91078.59\n  High: \u20b91185.47\n  Low: \u20b9952.69\n  Total Volume: 22,810,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1078.5915832519531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91201.71\n  High: \u20b91350.65\n  Low: \u20b91112.13\n  Total Volume: 40,890,547",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1201.707902018229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91206.51\n  High: \u20b91239.26\n  Low: \u20b91170.39\n  Total Volume: 26,306,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1206.506278483073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91251.95\n  High: \u20b91282.35\n  Low: \u20b91218.32\n  Total Volume: 26,088,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1251.9474446614583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91227.89\n  High: \u20b91268.22\n  Low: \u20b91180.87\n  Total Volume: 19,623,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1227.8897298177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91304.58\n  High: \u20b91358.06\n  Low: \u20b91251.15\n  Total Volume: 25,148,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 1304.584102376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91384.61\n  High: \u20b91447.56\n  Low: \u20b91337.00\n  Total Volume: 25,002,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1384.6123494466146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91408.47\n  High: \u20b91460.48\n  Low: \u20b91353.48\n  Total Volume: 21,533,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1408.4704752604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91415.71\n  High: \u20b91467.25\n  Low: \u20b91362.78\n  Total Volume: 15,107,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1415.7092814127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91380.51\n  High: \u20b91444.70\n  Low: \u20b91337.10\n  Total Volume: 14,239,208",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1380.50615234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91514.52\n  High: \u20b91552.34\n  Low: \u20b91413.84\n  Total Volume: 21,223,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1514.519913736979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91550.68\n  High: \u20b91629.49\n  Low: \u20b91482.64\n  Total Volume: 14,845,639",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1550.6761027018229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91525.72\n  High: \u20b91565.92\n  Low: \u20b91480.92\n  Total Volume: 17,996,729",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1525.7188598632813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91476.06\n  High: \u20b91552.30\n  Low: \u20b91368.95\n  Total Volume: 13,434,821",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1476.0603271484374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91345.49\n  High: \u20b91418.73\n  Low: \u20b91302.84\n  Total Volume: 14,415,969",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1345.4916219075521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91323.65\n  High: \u20b91353.23\n  Low: \u20b91273.61\n  Total Volume: 11,822,929",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1323.6504313151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91319.62\n  High: \u20b91387.58\n  Low: \u20b91276.53\n  Total Volume: 11,263,113",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1319.6201944986979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91423.35\n  High: \u20b91511.50\n  Low: \u20b91372.68\n  Total Volume: 10,602,247",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1423.3464721679688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91457.47\n  High: \u20b91506.07\n  Low: \u20b91402.13\n  Total Volume: 10,133,836",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1457.4726033528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91420.47\n  High: \u20b91486.78\n  Low: \u20b91368.72\n  Total Volume: 7,878,777",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1420.472969563802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91478.87\n  High: \u20b91553.32\n  Low: \u20b91419.44\n  Total Volume: 10,930,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1478.8727742513022,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91471.26\n  High: \u20b91521.44\n  Low: \u20b91422.77\n  Total Volume: 6,978,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1471.2631591796876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91490.95\n  High: \u20b91527.58\n  Low: \u20b91465.01\n  Total Volume: 9,967,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1490.9536539713542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91457.15\n  High: \u20b91550.79\n  Low: \u20b91389.20\n  Total Volume: 10,720,389",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1457.147587076823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91369.94\n  High: \u20b91407.64\n  Low: \u20b91350.22\n  Total Volume: 9,489,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1369.940568033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91417.27\n  High: \u20b91459.30\n  Low: \u20b91392.53\n  Total Volume: 8,052,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1417.2690836588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91500.95\n  High: \u20b91566.42\n  Low: \u20b91438.20\n  Total Volume: 10,975,051",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1500.949373372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91599.93\n  High: \u20b91741.34\n  Low: \u20b91513.70\n  Total Volume: 12,381,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1599.9301106770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91848.91\n  High: \u20b91942.95\n  Low: \u20b91733.94\n  Total Volume: 19,895,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1848.9118815104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91890.10\n  High: \u20b91960.59\n  Low: \u20b91838.75\n  Total Volume: 15,038,063",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1890.0960001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92011.78\n  High: \u20b92103.17\n  Low: \u20b91928.82\n  Total Volume: 12,131,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2011.783516438802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92284.97\n  High: \u20b92423.75\n  Low: \u20b92088.99\n  Total Volume: 12,664,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2284.9661214192706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92412.78\n  High: \u20b92486.13\n  Low: \u20b92295.89\n  Total Volume: 9,076,354",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2412.7823160807293,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92528.72\n  High: \u20b92682.97\n  Low: \u20b92391.99\n  Total Volume: 10,424,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2528.72265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92634.31\n  High: \u20b92742.71\n  Low: \u20b92538.68\n  Total Volume: 13,607,743",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2634.3054443359374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92778.04\n  High: \u20b92908.71\n  Low: \u20b92568.66\n  Total Volume: 12,582,638",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 2778.044986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93216.49\n  High: \u20b93500.64\n  Low: \u20b92919.68\n  Total Volume: 15,680,535",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3216.490242513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93558.68\n  High: \u20b93726.84\n  Low: \u20b93429.08\n  Total Volume: 16,884,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 3558.6759684244794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93117.41\n  High: \u20b93635.37\n  Low: \u20b92651.17\n  Total Volume: 13,859,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 3117.4064453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92758.85\n  High: \u20b92953.19\n  Low: \u20b92623.48\n  Total Volume: 15,158,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2758.8532958984374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92674.58\n  High: \u20b92836.78\n  Low: \u20b92496.10\n  Total Volume: 15,297,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2674.5766438802084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92389.71\n  High: \u20b92475.45\n  Low: \u20b92327.67\n  Total Volume: 14,932,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2389.7066650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92499.29\n  High: \u20b92673.73\n  Low: \u20b92300.37\n  Total Volume: 13,626,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2499.2884602864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92438.06\n  High: \u20b92653.67\n  Low: \u20b92345.83\n  Total Volume: 16,433,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2438.064835611979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92317.54\n  High: \u20b92439.02\n  Low: \u20b92182.20\n  Total Volume: 19,725,723",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2317.537646484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92298.40\n  High: \u20b92438.23\n  Low: \u20b92130.95\n  Total Volume: 19,370,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2298.4045979817706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92217.68\n  High: \u20b92300.02\n  Low: \u20b92173.60\n  Total Volume: 15,959,373",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2217.684375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92159.54\n  High: \u20b92186.60\n  Low: \u20b92087.40\n  Total Volume: 10,078,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2159.543310546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COLGATE_PALMOLIVE\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92104.41\n  High: \u20b92179.60\n  Low: \u20b92046.60\n  Total Volume: 9,763,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COLGATE_PALMOLIVE",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 2104.4071524483816,
+      "data_type": "market_data"
+    }
+  }
+]

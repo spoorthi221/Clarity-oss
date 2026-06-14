@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911343.41\n  High: \u20b911755.85\n  Low: \u20b910876.60\n  Total Volume: 367,771,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 11343.406673177084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911276.42\n  High: \u20b911719.20\n  Low: \u20b910665.25\n  Total Volume: 407,909,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 11276.425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911176.71\n  High: \u20b911320.65\n  Low: \u20b910876.90\n  Total Volume: 271,280,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 11176.708430989584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910858.27\n  High: \u20b911246.00\n  Low: \u20b910627.35\n  Total Volume: 344,129,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 10858.273274739584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911591.59\n  High: \u20b911925.35\n  Low: \u20b911142.00\n  Total Volume: 305,965,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 11591.591764322917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911608.81\n  High: \u20b911936.65\n  Low: \u20b911362.40\n  Total Volume: 307,547,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 11608.810026041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911350.45\n  High: \u20b911777.75\n  Low: \u20b910606.00\n  Total Volume: 352,039,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 11350.448307291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910756.76\n  High: \u20b911132.05\n  Low: \u20b99889.30\n  Total Volume: 356,685,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 10756.76171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910361.78\n  High: \u20b910710.80\n  Low: \u20b910083.00\n  Total Volume: 337,074,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 10361.778352864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910554.78\n  High: \u20b910731.20\n  Low: \u20b910137.65\n  Total Volume: 402,382,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 10554.783235677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910286.96\n  High: \u20b910556.35\n  Low: \u20b99935.15\n  Total Volume: 299,277,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 10286.96337890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99584.53\n  High: \u20b910252.85\n  Low: \u20b98757.80\n  Total Volume: 635,130,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 9584.5283203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99738.99\n  High: \u20b910234.60\n  Low: \u20b99428.20\n  Total Volume: 374,156,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 9738.988346354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98917.07\n  High: \u20b99380.85\n  Low: \u20b98490.20\n  Total Volume: 522,756,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 8917.068229166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99454.68\n  High: \u20b99756.00\n  Low: \u20b99036.45\n  Total Volume: 510,777,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 9454.684928385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99304.03\n  High: \u20b910004.50\n  Low: \u20b98938.20\n  Total Volume: 479,500,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 9304.026627604168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99544.93\n  High: \u20b99838.25\n  Low: \u20b99002.80\n  Total Volume: 402,633,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 9544.933235677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99052.64\n  High: \u20b99729.15\n  Low: \u20b98515.70\n  Total Volume: 554,277,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 9052.6400390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98671.28\n  High: \u20b98984.15\n  Low: \u20b98327.40\n  Total Volume: 422,715,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 8671.283365885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98464.59\n  High: \u20b99060.70\n  Low: \u20b97983.20\n  Total Volume: 516,510,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 8464.588362630207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99131.19\n  High: \u20b99399.60\n  Low: \u20b98603.95\n  Total Volume: 735,914,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 9131.18505859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99525.03\n  High: \u20b910390.95\n  Low: \u20b98895.25\n  Total Volume: 744,356,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 9525.028352864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910061.25\n  High: \u20b910661.25\n  Low: \u20b99488.65\n  Total Volume: 807,182,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 10061.2466796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99348.60\n  High: \u20b99757.50\n  Low: \u20b99014.80\n  Total Volume: 757,965,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 9348.603385416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98807.64\n  High: \u20b99054.20\n  Low: \u20b98535.30\n  Total Volume: 735,090,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 8807.644986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98813.52\n  High: \u20b99056.15\n  Low: \u20b98552.70\n  Total Volume: 774,481,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 8813.519986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99229.64\n  High: \u20b99426.45\n  Low: \u20b98972.65\n  Total Volume: 505,063,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 9229.638411458332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98869.50\n  High: \u20b99461.70\n  Low: \u20b98448.95\n  Total Volume: 705,908,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 8869.496647135416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98083.61\n  High: \u20b98432.95\n  Low: \u20b97790.50\n  Total Volume: 648,495,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 8083.61328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97906.91\n  High: \u20b98330.75\n  Low: \u20b97670.85\n  Total Volume: 707,266,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 7906.908333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97742.81\n  High: \u20b98102.15\n  Low: \u20b97148.95\n  Total Volume: 755,713,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 7742.813346354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97900.31\n  High: \u20b98273.65\n  Low: \u20b97533.45\n  Total Volume: 961,301,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 7900.306705729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98040.27\n  High: \u20b98121.50\n  Low: \u20b97940.50\n  Total Volume: 555,203,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 8040.273356119792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98235.90\n  High: \u20b98420.25\n  Low: \u20b97839.20\n  Total Volume: 856,685,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 8235.903304036457,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97473.95\n  High: \u20b99044.35\n  Low: \u20b96432.30\n  Total Volume: 1,637,466,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 7473.949967447917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99334.67\n  High: \u20b99768.60\n  Low: \u20b99084.60\n  Total Volume: 1,896,123,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 9334.67333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910012.49\n  High: \u20b910360.80\n  Low: \u20b99802.10\n  Total Volume: 1,428,391,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 10012.491634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910926.85\n  High: \u20b911941.40\n  Low: \u20b910062.05\n  Total Volume: 1,385,551,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 10926.85009765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911550.54\n  High: \u20b912320.90\n  Low: \u20b911079.80\n  Total Volume: 1,296,229,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 11550.543294270834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911635.97\n  High: \u20b912209.20\n  Low: \u20b911168.90\n  Total Volume: 1,227,133,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-17",
+      "rows": 30,
+      "avg_close": 11635.968326822916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2020-11-18 00:00:00+05:30 to 2020-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912308.74\n  High: \u20b912915.90\n  Low: \u20b911526.75\n  Total Volume: 1,041,469,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2020-11-18",
+      "end_date": "2020-12-31",
+      "rows": 30,
+      "avg_close": 12308.73505859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-01-01 00:00:00+05:30 to 2021-02-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912850.67\n  High: \u20b913412.35\n  Low: \u20b912103.55\n  Total Volume: 992,693,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-01-01",
+      "end_date": "2021-02-12",
+      "rows": 30,
+      "avg_close": 12850.669954427083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-02-15 00:00:00+05:30 to 2021-03-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912129.95\n  High: \u20b912804.15\n  Low: \u20b911514.45\n  Total Volume: 662,595,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-02-15",
+      "end_date": "2021-03-30",
+      "rows": 30,
+      "avg_close": 12129.948274739583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-03-31 00:00:00+05:30 to 2021-05-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913255.72\n  High: \u20b914131.85\n  Low: \u20b912272.60\n  Total Volume: 1,360,663,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-03-31",
+      "end_date": "2021-05-17",
+      "rows": 30,
+      "avg_close": 13255.721614583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-05-18 00:00:00+05:30 to 2021-06-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914109.95\n  High: \u20b914464.05\n  Low: \u20b913832.40\n  Total Volume: 694,726,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-05-18",
+      "end_date": "2021-06-28",
+      "rows": 30,
+      "avg_close": 14109.946614583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-06-29 00:00:00+05:30 to 2021-08-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914440.86\n  High: \u20b914669.90\n  Low: \u20b913920.35\n  Total Volume: 534,011,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-06-29",
+      "end_date": "2021-08-10",
+      "rows": 30,
+      "avg_close": 14440.86337890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-08-11 00:00:00+05:30 to 2021-09-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914198.99\n  High: \u20b914491.35\n  Low: \u20b913700.60\n  Total Volume: 590,862,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-08-11",
+      "end_date": "2021-09-23",
+      "rows": 30,
+      "avg_close": 14198.988313802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-09-24 00:00:00+05:30 to 2021-11-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914283.25\n  High: \u20b914812.40\n  Low: \u20b913780.60\n  Total Volume: 665,592,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-09-24",
+      "end_date": "2021-11-08",
+      "rows": 30,
+      "avg_close": 14283.245052083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-11-09 00:00:00+05:30 to 2021-12-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913526.30\n  High: \u20b913974.35\n  Low: \u20b913184.45\n  Total Volume: 820,459,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-11-09",
+      "end_date": "2021-12-21",
+      "rows": 30,
+      "avg_close": 13526.296614583332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2021-12-22 00:00:00+05:30 to 2022-02-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913678.46\n  High: \u20b914223.00\n  Low: \u20b912847.90\n  Total Volume: 752,491,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2021-12-22",
+      "end_date": "2022-02-02",
+      "rows": 30,
+      "avg_close": 13678.461783854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2022-02-03 00:00:00+05:30 to 2022-03-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913167.51\n  High: \u20b913617.60\n  Low: \u20b912500.10\n  Total Volume: 730,275,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2022-02-03",
+      "end_date": "2022-03-17",
+      "rows": 30,
+      "avg_close": 13167.509928385416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2022-03-21 00:00:00+05:30 to 2022-05-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913615.85\n  High: \u20b913838.60\n  Low: \u20b913108.80\n  Total Volume: 559,031,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2022-03-21",
+      "end_date": "2022-05-04",
+      "rows": 30,
+      "avg_close": 13615.846647135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2022-05-05 00:00:00+05:30 to 2022-06-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912576.06\n  High: \u20b913065.50\n  Low: \u20b912191.85\n  Total Volume: 599,825,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2022-05-05",
+      "end_date": "2022-06-15",
+      "rows": 30,
+      "avg_close": 12576.055013020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2022-06-16 00:00:00+05:30 to 2022-07-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912355.93\n  High: \u20b912732.00\n  Low: \u20b911803.95\n  Total Volume: 472,032,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2022-06-16",
+      "end_date": "2022-07-27",
+      "rows": 30,
+      "avg_close": 12355.93173828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2022-07-28 00:00:00+05:30 to 2022-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912745.22\n  High: \u20b913014.20\n  Low: \u20b912506.15\n  Total Volume: 566,870,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2022-07-28",
+      "end_date": "2022-09-12",
+      "rows": 30,
+      "avg_close": 12745.2216796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2022-09-13 00:00:00+05:30 to 2022-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912842.58\n  High: \u20b913233.45\n  Low: \u20b912346.85\n  Total Volume: 558,033,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2022-09-13",
+      "end_date": "2022-10-25",
+      "rows": 30,
+      "avg_close": 12842.583365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2022-10-27 00:00:00+05:30 to 2022-12-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913069.91\n  High: \u20b913559.95\n  Low: \u20b912728.70\n  Total Volume: 550,874,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2022-10-27",
+      "end_date": "2022-12-08",
+      "rows": 30,
+      "avg_close": 13069.905045572918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2022-12-09 00:00:00+05:30 to 2023-01-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912709.38\n  High: \u20b912920.40\n  Low: \u20b912551.40\n  Total Volume: 431,241,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2022-12-09",
+      "end_date": "2023-01-19",
+      "rows": 30,
+      "avg_close": 12709.383333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2023-01-20 00:00:00+05:30 to 2023-03-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912204.13\n  High: \u20b912718.45\n  Low: \u20b911747.10\n  Total Volume: 557,425,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2023-01-20",
+      "end_date": "2023-03-03",
+      "rows": 30,
+      "avg_close": 12204.13486328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2023-03-06 00:00:00+05:30 to 2023-04-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912011.26\n  High: \u20b912625.30\n  Low: \u20b911597.35\n  Total Volume: 696,160,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2023-03-06",
+      "end_date": "2023-04-21",
+      "rows": 30,
+      "avg_close": 12011.256673177084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2023-04-24 00:00:00+05:30 to 2023-06-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912546.66\n  High: \u20b912934.50\n  Low: \u20b912124.25\n  Total Volume: 707,954,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2023-04-24",
+      "end_date": "2023-06-05",
+      "rows": 30,
+      "avg_close": 12546.6599609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2023-06-06 00:00:00+05:30 to 2023-07-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913451.64\n  High: \u20b914053.70\n  Low: \u20b912856.05\n  Total Volume: 618,275,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2023-06-06",
+      "end_date": "2023-07-18",
+      "rows": 30,
+      "avg_close": 13451.640006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2023-07-19 00:00:00+05:30 to 2023-08-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915052.97\n  High: \u20b915696.85\n  Low: \u20b914092.60\n  Total Volume: 742,258,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2023-07-19",
+      "end_date": "2023-08-30",
+      "rows": 30,
+      "avg_close": 15052.966634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2023-08-31 00:00:00+05:30 to 2023-10-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915223.40\n  High: \u20b915583.55\n  Low: \u20b914981.65\n  Total Volume: 579,473,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2023-08-31",
+      "end_date": "2023-10-13",
+      "rows": 30,
+      "avg_close": 15223.395052083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2023-10-16 00:00:00+05:30 to 2023-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915330.84\n  High: \u20b916069.80\n  Low: \u20b914648.55\n  Total Volume: 588,592,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2023-10-16",
+      "end_date": "2023-11-29",
+      "rows": 30,
+      "avg_close": 15330.838346354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2023-11-30 00:00:00+05:30 to 2024-01-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916602.00\n  High: \u20b917413.20\n  Low: \u20b915963.50\n  Total Volume: 681,488,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2023-11-30",
+      "end_date": "2024-01-11",
+      "rows": 30,
+      "avg_close": 16601.99677734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2024-01-12 00:00:00+05:30 to 2024-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918185.75\n  High: \u20b919048.40\n  Low: \u20b917154.00\n  Total Volume: 836,880,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2024-01-12",
+      "end_date": "2024-02-26",
+      "rows": 30,
+      "avg_close": 18185.753190104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2024-02-27 00:00:00+05:30 to 2024-04-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918941.65\n  High: \u20b919218.85\n  Low: \u20b918361.40\n  Total Volume: 679,046,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2024-02-27",
+      "end_date": "2024-04-12",
+      "rows": 30,
+      "avg_close": 18941.648307291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2024-04-15 00:00:00+05:30 to 2024-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918908.44\n  High: \u20b919321.35\n  Low: \u20b918404.60\n  Total Volume: 876,158,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2024-04-15",
+      "end_date": "2024-05-29",
+      "rows": 30,
+      "avg_close": 18908.443294270834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2024-05-30 00:00:00+05:30 to 2024-07-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919701.95\n  High: \u20b920725.95\n  Low: \u20b918603.15\n  Total Volume: 799,995,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2024-05-30",
+      "end_date": "2024-07-11",
+      "rows": 30,
+      "avg_close": 19701.950130208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2024-07-12 00:00:00+05:30 to 2024-08-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921665.27\n  High: \u20b922577.90\n  Low: \u20b920425.40\n  Total Volume: 705,078,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2024-07-12",
+      "end_date": "2024-08-26",
+      "rows": 30,
+      "avg_close": 21665.271614583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2024-08-27 00:00:00+05:30 to 2024-10-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923161.52\n  High: \u20b923519.10\n  Low: \u20b922729.00\n  Total Volume: 862,271,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2024-08-27",
+      "end_date": "2024-10-08",
+      "rows": 30,
+      "avg_close": 23161.516666666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2024-10-09 00:00:00+05:30 to 2024-11-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922710.93\n  High: \u20b923783.80\n  Low: \u20b921544.15\n  Total Volume: 637,630,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2024-10-09",
+      "end_date": "2024-11-21",
+      "rows": 30,
+      "avg_close": 22710.931640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2024-11-22 00:00:00+05:30 to 2025-01-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922501.04\n  High: \u20b923553.40\n  Low: \u20b921728.60\n  Total Volume: 681,121,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2024-11-22",
+      "end_date": "2025-01-03",
+      "rows": 30,
+      "avg_close": 22501.043424479165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-01-06 00:00:00+05:30 to 2025-02-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921879.53\n  High: \u20b923228.55\n  Low: \u20b920796.60\n  Total Volume: 719,482,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-01-06",
+      "end_date": "2025-02-14",
+      "rows": 30,
+      "avg_close": 21879.5333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-02-17 00:00:00+05:30 to 2025-04-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920712.92\n  High: \u20b921771.15\n  Low: \u20b919813.50\n  Total Volume: 579,513,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-02-17",
+      "end_date": "2025-04-02",
+      "rows": 30,
+      "avg_close": 20712.916731770834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-04-03 00:00:00+05:30 to 2025-05-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921268.70\n  High: \u20b921974.60\n  Low: \u20b919976.30\n  Total Volume: 160,791,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-04-03",
+      "end_date": "2025-05-20",
+      "rows": 30,
+      "avg_close": 21268.7,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-05-21 00:00:00+05:30 to 2025-07-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921688.61\n  High: \u20b922057.15\n  Low: \u20b921354.20\n  Total Volume: 641,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-05-21",
+      "end_date": "2025-07-01",
+      "rows": 30,
+      "avg_close": 21688.6099609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-07-02 00:00:00+05:30 to 2025-08-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922297.61\n  High: \u20b923073.90\n  Low: \u20b921402.15\n  Total Volume: 693,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-07-02",
+      "end_date": "2025-08-12",
+      "rows": 30,
+      "avg_close": 22297.605078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-08-13 00:00:00+05:30 to 2025-09-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922118.66\n  High: \u20b922686.60\n  Low: \u20b921719.95\n  Total Volume: 522,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-08-13",
+      "end_date": "2025-09-25",
+      "rows": 30,
+      "avg_close": 22118.664908854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-09-26 00:00:00+05:30 to 2025-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922110.29\n  High: \u20b922515.70\n  Low: \u20b921454.25\n  Total Volume: 529,917,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-09-26",
+      "end_date": "2025-11-11",
+      "rows": 30,
+      "avg_close": 22110.293229166666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-11-12 00:00:00+05:30 to 2025-12-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922748.15\n  High: \u20b922998.30\n  Low: \u20b922492.45\n  Total Volume: 628,098,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-11-12",
+      "end_date": "2025-12-23",
+      "rows": 30,
+      "avg_close": 22748.149934895835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_PHARMA\nPeriod: 2025-12-24 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922366.70\n  High: \u20b923286.25\n  Low: \u20b921564.00\n  Total Volume: 511,775,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_PHARMA",
+      "start_date": "2025-12-24",
+      "end_date": "2026-01-30",
+      "rows": 24,
+      "avg_close": 22366.7001953125,
+      "data_type": "market_data"
+    }
+  }
+]

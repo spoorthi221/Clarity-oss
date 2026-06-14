@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91001.74\n  High: \u20b91061.41\n  Low: \u20b9897.00\n  Total Volume: 10,677,898",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 1001.739404296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9911.04\n  High: \u20b9946.02\n  Low: \u20b9863.98\n  Total Volume: 14,728,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 911.0433227539063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9977.59\n  High: \u20b91019.65\n  Low: \u20b9930.02\n  Total Volume: 9,457,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 977.5947041829427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91029.92\n  High: \u20b91073.10\n  Low: \u20b9962.83\n  Total Volume: 9,767,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 1029.923651123047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91090.29\n  High: \u20b91125.81\n  Low: \u20b91037.03\n  Total Volume: 9,626,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 1090.2897867838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91228.55\n  High: \u20b91259.64\n  Low: \u20b91115.91\n  Total Volume: 12,547,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 1228.548116048177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91185.65\n  High: \u20b91232.03\n  Low: \u20b91141.14\n  Total Volume: 10,909,409",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 1185.6472819010417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91060.27\n  High: \u20b91106.70\n  Low: \u20b9712.41\n  Total Volume: 42,295,813",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 1060.2686971028645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9692.00\n  High: \u20b9770.64\n  Low: \u20b9629.24\n  Total Volume: 89,381,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 692.0003662109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9694.08\n  High: \u20b9738.91\n  Low: \u20b9581.81\n  Total Volume: 62,615,354",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 694.0750935872396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.03\n  High: \u20b9615.87\n  Low: \u20b9581.34\n  Total Volume: 40,781,246",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 592.0339396158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9576.41\n  High: \u20b9614.33\n  Low: \u20b9509.61\n  Total Volume: 48,796,128",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 576.4065928141276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9640.12\n  High: \u20b9706.15\n  Low: \u20b9595.69\n  Total Volume: 28,245,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 640.11533203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.23\n  High: \u20b9821.01\n  Low: \u20b9581.43\n  Total Volume: 65,729,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 650.2333841959636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9835.84\n  High: \u20b9936.82\n  Low: \u20b9788.39\n  Total Volume: 123,832,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 835.8375040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9973.02\n  High: \u20b91014.34\n  Low: \u20b9873.24\n  Total Volume: 41,543,197",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 973.0168253580729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91028.80\n  High: \u20b91062.14\n  Low: \u20b9985.32\n  Total Volume: 18,011,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1028.8030985514322,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9975.18\n  High: \u20b91059.16\n  Low: \u20b9936.73\n  Total Volume: 18,194,426",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 975.184989420573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91055.15\n  High: \u20b91129.07\n  Low: \u20b9978.94\n  Total Volume: 18,534,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1055.1504353841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91074.36\n  High: \u20b91145.14\n  Low: \u20b9978.89\n  Total Volume: 15,520,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1074.3551534016926,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91011.55\n  High: \u20b91060.95\n  Low: \u20b9945.56\n  Total Volume: 24,860,530",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1011.5507202148438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91122.16\n  High: \u20b91244.19\n  Low: \u20b91016.99\n  Total Volume: 30,878,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1122.156913248698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91250.55\n  High: \u20b91325.41\n  Low: \u20b91185.84\n  Total Volume: 34,345,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1250.5520345052084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91392.68\n  High: \u20b91488.43\n  Low: \u20b91182.36\n  Total Volume: 51,494,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1392.6828653971354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91416.18\n  High: \u20b91458.13\n  Low: \u20b91369.96\n  Total Volume: 17,553,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1416.177596028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91497.09\n  High: \u20b91605.47\n  Low: \u20b91403.83\n  Total Volume: 23,245,507",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1497.0912068684895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91613.55\n  High: \u20b91662.40\n  Low: \u20b91569.56\n  Total Volume: 17,431,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1613.5470947265626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91589.14\n  High: \u20b91682.22\n  Low: \u20b91510.53\n  Total Volume: 18,149,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1589.139306640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91511.02\n  High: \u20b91570.70\n  Low: \u20b91450.37\n  Total Volume: 17,094,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1511.0220011393228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91532.10\n  High: \u20b91587.94\n  Low: \u20b91451.31\n  Total Volume: 19,151,905",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1532.0982788085937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91582.45\n  High: \u20b91656.30\n  Low: \u20b91523.62\n  Total Volume: 15,036,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1582.4523844401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91675.17\n  High: \u20b91744.06\n  Low: \u20b91594.97\n  Total Volume: 16,994,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1675.1703572591146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91759.75\n  High: \u20b91809.06\n  Low: \u20b91717.59\n  Total Volume: 11,954,045",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1759.748954264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91936.91\n  High: \u20b92104.65\n  Low: \u20b91786.24\n  Total Volume: 16,846,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1936.9103841145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91972.31\n  High: \u20b92271.05\n  Low: \u20b91751.16\n  Total Volume: 33,543,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1972.3069986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92273.65\n  High: \u20b92353.16\n  Low: \u20b92191.17\n  Total Volume: 21,911,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 2273.653914388021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92255.57\n  High: \u20b92405.74\n  Low: \u20b92096.35\n  Total Volume: 29,558,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 2255.572444661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92553.74\n  High: \u20b93093.74\n  Low: \u20b92137.09\n  Total Volume: 48,591,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 2553.742439778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93087.29\n  High: \u20b93244.19\n  Low: \u20b92929.95\n  Total Volume: 40,881,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 3087.2887369791665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93082.29\n  High: \u20b93330.09\n  Low: \u20b92951.00\n  Total Volume: 43,086,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 3082.2914143880207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93526.06\n  High: \u20b93718.06\n  Low: \u20b93324.32\n  Total Volume: 37,605,648",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 3526.0591715494793,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93577.37\n  High: \u20b93763.60\n  Low: \u20b93268.88\n  Total Volume: 28,708,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 3577.3693277994794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93398.82\n  High: \u20b93641.37\n  Low: \u20b93174.83\n  Total Volume: 21,028,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 3398.8161865234374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93718.13\n  High: \u20b94015.27\n  Low: \u20b93361.13\n  Total Volume: 23,609,012",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 3718.1281982421874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94067.79\n  High: \u20b94256.57\n  Low: \u20b93900.08\n  Total Volume: 18,047,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 4067.79423828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94545.23\n  High: \u20b94856.83\n  Low: \u20b94121.45\n  Total Volume: 13,936,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 4545.227164713541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94893.86\n  High: \u20b95074.71\n  Low: \u20b94693.48\n  Total Volume: 13,233,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 4893.857096354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94976.45\n  High: \u20b95232.55\n  Low: \u20b94659.73\n  Total Volume: 16,434,889",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 4976.452750651041,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94634.50\n  High: \u20b95072.71\n  Low: \u20b94389.34\n  Total Volume: 19,472,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 4634.49775390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94315.51\n  High: \u20b94556.63\n  Low: \u20b93837.47\n  Total Volume: 15,989,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 4315.5099609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94139.14\n  High: \u20b94349.12\n  Low: \u20b93834.35\n  Total Volume: 17,752,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 4139.143693033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94361.39\n  High: \u20b94445.98\n  Low: \u20b94265.89\n  Total Volume: 11,910,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 4361.392496744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93794.66\n  High: \u20b94392.46\n  Low: \u20b93359.08\n  Total Volume: 23,264,533",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 3794.6561930338544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93566.66\n  High: \u20b93698.09\n  Low: \u20b93391.47\n  Total Volume: 10,127,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 3566.6639892578123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93632.51\n  High: \u20b93874.89\n  Low: \u20b93431.86\n  Total Volume: 17,108,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 3632.514510091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93568.21\n  High: \u20b93710.05\n  Low: \u20b93437.30\n  Total Volume: 13,177,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 3568.209619140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93371.71\n  High: \u20b93765.36\n  Low: \u20b93205.43\n  Total Volume: 21,227,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 3371.7143310546876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93332.97\n  High: \u20b93453.55\n  Low: \u20b93213.38\n  Total Volume: 12,096,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 3332.967594401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92973.27\n  High: \u20b93325.71\n  Low: \u20b92699.88\n  Total Volume: 18,493,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2973.2686360677085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92840.59\n  High: \u20b93280.66\n  Low: \u20b92705.96\n  Total Volume: 16,233,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2840.5853352864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93251.26\n  High: \u20b93460.07\n  Low: \u20b93040.89\n  Total Volume: 17,511,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 3251.2635009765627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93501.54\n  High: \u20b93678.50\n  Low: \u20b93365.22\n  Total Volume: 14,391,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 3501.535107421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93640.92\n  High: \u20b93838.09\n  Low: \u20b93559.45\n  Total Volume: 14,357,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 3640.9170654296877,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93676.19\n  High: \u20b93777.41\n  Low: \u20b93551.23\n  Total Volume: 10,553,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 3676.1917399088543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93510.27\n  High: \u20b93724.87\n  Low: \u20b93308.24\n  Total Volume: 13,718,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3510.266910807292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93761.15\n  High: \u20b93999.28\n  Low: \u20b93581.61\n  Total Volume: 13,928,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3761.146044921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93672.23\n  High: \u20b93868.14\n  Low: \u20b93514.03\n  Total Volume: 14,632,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3672.2275146484376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93511.53\n  High: \u20b93764.60\n  Low: \u20b93332.13\n  Total Volume: 15,616,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3511.526749674479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93857.34\n  High: \u20b94210.12\n  Low: \u20b93632.76\n  Total Volume: 17,600,143",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3857.339949544271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94453.73\n  High: \u20b94580.60\n  Low: \u20b94261.52\n  Total Volume: 19,011,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 4453.725716145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94701.70\n  High: \u20b94968.63\n  Low: \u20b94471.87\n  Total Volume: 17,829,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 4701.699446614583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95252.23\n  High: \u20b95473.73\n  Low: \u20b94833.94\n  Total Volume: 22,649,875",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 5252.234488932291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95854.35\n  High: \u20b96186.68\n  Low: \u20b95379.85\n  Total Volume: 18,555,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 5854.354508463542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95961.07\n  High: \u20b96228.14\n  Low: \u20b95756.14\n  Total Volume: 16,184,312",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 5961.070247395834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95837.52\n  High: \u20b96116.90\n  Low: \u20b95385.68\n  Total Volume: 12,437,016",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 5837.524462890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95710.51\n  High: \u20b95983.26\n  Low: \u20b95455.41\n  Total Volume: 9,495,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 5710.507796223958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95843.78\n  High: \u20b96187.33\n  Low: \u20b95235.11\n  Total Volume: 17,635,351",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 5843.780973307292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96561.49\n  High: \u20b96706.46\n  Low: \u20b96251.04\n  Total Volume: 14,960,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 6561.489583333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96666.03\n  High: \u20b96951.85\n  Low: \u20b96131.50\n  Total Volume: 10,815,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 6666.025830078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96082.25\n  High: \u20b96248.50\n  Low: \u20b95914.50\n  Total Volume: 12,216,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 6082.25,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96327.65\n  High: \u20b96883.50\n  Low: \u20b95689.50\n  Total Volume: 14,916,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 6327.65,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96446.98\n  High: \u20b96691.50\n  Low: \u20b96293.00\n  Total Volume: 7,362,247",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 6446.983333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for DIVIS_LABORATORIES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96340.55\n  High: \u20b96642.50\n  Low: \u20b96010.00\n  Total Volume: 11,099,373",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "DIVIS_LABORATORIES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 6340.553571428572,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.70\n  High: \u20b9189.85\n  Low: \u20b9172.67\n  Total Volume: 11,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 181.69869995117188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.48\n  High: \u20b9183.40\n  Low: \u20b9168.98\n  Total Volume: 9,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 177.48104654947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.90\n  High: \u20b9188.50\n  Low: \u20b9177.60\n  Total Volume: 18,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 182.8996602376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.61\n  High: \u20b9186.70\n  Low: \u20b9179.38\n  Total Volume: 28,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 183.61136372884116,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9194.03\n  High: \u20b9209.00\n  Low: \u20b9181.25\n  Total Volume: 24,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 194.03433685302736,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.27\n  High: \u20b9209.00\n  Low: \u20b9191.20\n  Total Volume: 32,208",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 198.27078653971355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.52\n  High: \u20b9204.00\n  Low: \u20b9186.33\n  Total Volume: 28,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 198.51849009195965,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.89\n  High: \u20b9208.98\n  Low: \u20b9180.38\n  Total Volume: 17,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 188.89406992594402,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.45\n  High: \u20b9200.00\n  Low: \u20b9187.09\n  Total Volume: 2,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 193.45138397216797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.11\n  High: \u20b9216.00\n  Low: \u20b9193.00\n  Total Volume: 25,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 207.1089828491211,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9218.16\n  High: \u20b9225.00\n  Low: \u20b9204.26\n  Total Volume: 16,323",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 218.15599924723307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9224.89\n  High: \u20b9235.00\n  Low: \u20b9218.00\n  Total Volume: 26,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 224.89200032552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9229.62\n  High: \u20b9238.80\n  Low: \u20b9213.04\n  Total Volume: 9,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 229.6235092163086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.27\n  High: \u20b9251.95\n  Low: \u20b9235.00\n  Total Volume: 6,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 242.27466735839843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.33\n  High: \u20b9258.00\n  Low: \u20b9238.10\n  Total Volume: 6,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 248.32533365885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9251.12\n  High: \u20b9258.00\n  Low: \u20b9242.50\n  Total Volume: 15,618",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 251.1240000406901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9260.72\n  High: \u20b9273.00\n  Low: \u20b9253.00\n  Total Volume: 10,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 260.71800028483074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9254.05\n  High: \u20b9270.00\n  Low: \u20b9240.01\n  Total Volume: 12,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 254.05333506266277,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.52\n  High: \u20b9258.50\n  Low: \u20b9238.87\n  Total Volume: 19,312",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 247.52100067138673,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9245.11\n  High: \u20b9255.00\n  Low: \u20b9239.99\n  Total Volume: 6,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 245.11099955240886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.87\n  High: \u20b9259.40\n  Low: \u20b9242.00\n  Total Volume: 5,223",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 249.87066752115885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.48\n  High: \u20b9270.75\n  Low: \u20b9247.50\n  Total Volume: 3,573",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 255.48300069173177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9246.76\n  High: \u20b9257.00\n  Low: \u20b9227.35\n  Total Volume: 23,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 246.75533345540364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9238.87\n  High: \u20b9246.20\n  Low: \u20b9227.29\n  Total Volume: 9,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 238.86966654459636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.39\n  High: \u20b9254.49\n  Low: \u20b9236.31\n  Total Volume: 3,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 242.39466756184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9240.81\n  High: \u20b9248.57\n  Low: \u20b9233.28\n  Total Volume: 7,223",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 240.80533345540366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9253.01\n  High: \u20b9261.05\n  Low: \u20b9243.87\n  Total Volume: 4,249",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 253.00533396402994,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.58\n  High: \u20b9262.79\n  Low: \u20b9246.57\n  Total Volume: 31,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 255.579665629069,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.76\n  High: \u20b9265.95\n  Low: \u20b9243.56\n  Total Volume: 2,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 255.76499989827474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.31\n  High: \u20b9253.05\n  Low: \u20b9241.70\n  Total Volume: 3,023",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 247.31033325195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9253.54\n  High: \u20b9260.00\n  Low: \u20b9249.70\n  Total Volume: 3,249",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 253.5356653849284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.77\n  High: \u20b9262.51\n  Low: \u20b9250.10\n  Total Volume: 25,257",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 255.7673350016276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9254.77\n  High: \u20b9260.20\n  Low: \u20b9249.06\n  Total Volume: 5,254",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 254.76500040690104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9264.33\n  High: \u20b9270.52\n  Low: \u20b9260.74\n  Total Volume: 18,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 264.3319986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.82\n  High: \u20b9276.62\n  Low: \u20b9210.00\n  Total Volume: 13,147",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 239.81566670735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.79\n  High: \u20b9246.15\n  Low: \u20b9227.45\n  Total Volume: 11,504",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 234.7883336385091,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.97\n  High: \u20b9257.81\n  Low: \u20b9233.28\n  Total Volume: 10,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 247.971999613444,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.14\n  High: \u20b9332.97\n  Low: \u20b9255.85\n  Total Volume: 30,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 282.14000142415364,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9286.64\n  High: \u20b9301.32\n  Low: \u20b9278.52\n  Total Volume: 50,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 286.6369995117187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9311.38\n  High: \u20b9332.28\n  Low: \u20b9294.00\n  Total Volume: 63,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 311.38499857584634,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9331.66\n  High: \u20b9352.78\n  Low: \u20b9309.68\n  Total Volume: 41,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 331.6649963378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9362.28\n  High: \u20b9374.72\n  Low: \u20b9348.92\n  Total Volume: 40,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 362.2789998372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9357.38\n  High: \u20b9367.38\n  Low: \u20b9343.05\n  Total Volume: 32,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 357.3783325195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.18\n  High: \u20b9384.40\n  Low: \u20b9359.22\n  Total Volume: 27,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 370.1826690673828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9387.53\n  High: \u20b9410.73\n  Low: \u20b9366.56\n  Total Volume: 19,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 387.534999593099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9408.41\n  High: \u20b9416.81\n  Low: \u20b9403.81\n  Total Volume: 33,211",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 408.41066691080727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9441.85\n  High: \u20b9458.59\n  Low: \u20b9416.46\n  Total Volume: 60,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 441.8510009765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9448.76\n  High: \u20b9462.82\n  Low: \u20b9432.63\n  Total Volume: 63,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 448.7570007324219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9441.21\n  High: \u20b9452.48\n  Low: \u20b9430.53\n  Total Volume: 22,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 441.2133371988932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9455.15\n  High: \u20b9475.33\n  Low: \u20b9429.60\n  Total Volume: 40,489",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 455.1549977620443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9433.64\n  High: \u20b9457.99\n  Low: \u20b9416.17\n  Total Volume: 47,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 433.6419982910156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9435.36\n  High: \u20b9449.63\n  Low: \u20b9414.93\n  Total Volume: 62,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 435.35533650716144,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9400.11\n  High: \u20b9416.94\n  Low: \u20b9380.72\n  Total Volume: 44,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 400.1133331298828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.75\n  High: \u20b9405.10\n  Low: \u20b9368.01\n  Total Volume: 46,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 388.75066731770835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9414.11\n  High: \u20b9426.07\n  Low: \u20b9396.76\n  Total Volume: 81,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 414.1146677652995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.28\n  High: \u20b9419.28\n  Low: \u20b9392.74\n  Total Volume: 56,723",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 401.2836649576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9421.00\n  High: \u20b9437.11\n  Low: \u20b9404.96\n  Total Volume: 48,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 420.99766642252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9419.06\n  High: \u20b9433.06\n  Low: \u20b9409.34\n  Total Volume: 39,754",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 419.0573374430339,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9412.63\n  High: \u20b9424.76\n  Low: \u20b9394.96\n  Total Volume: 41,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 412.6286641438802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9392.42\n  High: \u20b9403.95\n  Low: \u20b9382.99\n  Total Volume: 56,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 392.4153330485026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9395.92\n  High: \u20b9409.44\n  Low: \u20b9381.65\n  Total Volume: 43,613",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 395.91766967773435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9414.66\n  High: \u20b9431.39\n  Low: \u20b9405.33\n  Total Volume: 56,489",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 414.65833333333336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9429.08\n  High: \u20b9435.37\n  Low: \u20b9423.49\n  Total Volume: 36,816",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 429.0813313802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9441.81\n  High: \u20b9451.25\n  Low: \u20b9429.09\n  Total Volume: 57,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 441.8090006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9437.79\n  High: \u20b9449.15\n  Low: \u20b9423.80\n  Total Volume: 73,616",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 437.788330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9473.10\n  High: \u20b9491.92\n  Low: \u20b9448.32\n  Total Volume: 80,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 473.0973347981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9503.94\n  High: \u20b9518.33\n  Low: \u20b9481.82\n  Total Volume: 61,881",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 503.9440022786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9501.24\n  High: \u20b9514.62\n  Low: \u20b9485.06\n  Total Volume: 80,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 501.2376658121745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9485.09\n  High: \u20b9497.21\n  Low: \u20b9475.30\n  Total Volume: 71,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 485.0923319498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.93\n  High: \u20b9536.71\n  Low: \u20b9482.81\n  Total Volume: 124,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 509.9270009358724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9566.96\n  High: \u20b9587.41\n  Low: \u20b9535.54\n  Total Volume: 171,358",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 566.9579996744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9593.70\n  High: \u20b9602.53\n  Low: \u20b9584.05\n  Total Volume: 167,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 593.7009989420573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9560.09\n  High: \u20b9585.77\n  Low: \u20b9525.97\n  Total Volume: 187,383",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 560.0883280436198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9541.89\n  High: \u20b9554.24\n  Low: \u20b9527.50\n  Total Volume: 125,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 541.8919982910156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9525.40\n  High: \u20b9543.14\n  Low: \u20b9507.52\n  Total Volume: 122,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 525.3969970703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9489.38\n  High: \u20b9508.13\n  Low: \u20b9470.14\n  Total Volume: 161,029",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 489.3783335367838,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.80\n  High: \u20b9514.02\n  Low: \u20b9466.66\n  Total Volume: 206,919",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 494.79933166503906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9507.73\n  High: \u20b9515.36\n  Low: \u20b9498.61\n  Total Volume: 254,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 507.72533060709634,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9503.29\n  High: \u20b9516.12\n  Low: \u20b9485.54\n  Total Volume: 350,091",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 503.2863342285156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9499.74\n  High: \u20b9508.23\n  Low: \u20b9482.84\n  Total Volume: 261,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 499.7373331705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.16\n  High: \u20b9506.54\n  Low: \u20b9481.81\n  Total Volume: 341,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-07",
+      "rows": 30,
+      "avg_close": 495.1613372802734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-11-10 00:00:00+05:30 to 2025-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9510.44\n  High: \u20b9517.12\n  Low: \u20b9501.16\n  Total Volume: 298,627",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-11-10",
+      "end_date": "2025-12-19",
+      "rows": 30,
+      "avg_close": 510.4388193766276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for SHARIA_BEES\nPeriod: 2025-12-22 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9518.09\n  High: \u20b9522.78\n  Low: \u20b9513.27\n  Total Volume: 212,497",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "SHARIA_BEES",
+      "start_date": "2025-12-22",
+      "end_date": "2026-01-30",
+      "rows": 28,
+      "avg_close": 518.0914306640625,
+      "data_type": "market_data"
+    }
+  }
+]

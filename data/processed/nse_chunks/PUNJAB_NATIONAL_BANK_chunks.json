@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.27\n  High: \u20b9102.62\n  Low: \u20b967.27\n  Total Volume: 284,788,416",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 85.26813735961915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.03\n  High: \u20b981.33\n  Low: \u20b965.88\n  Total Volume: 273,752,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 74.02874476114908,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.07\n  High: \u20b983.65\n  Low: \u20b968.43\n  Total Volume: 273,869,898",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 77.06746190388998,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.19\n  High: \u20b996.87\n  Low: \u20b966.67\n  Total Volume: 379,778,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 79.18606007893881,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114.31\n  High: \u20b9126.14\n  Low: \u20b997.66\n  Total Volume: 614,603,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 114.31302490234376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.82\n  High: \u20b9134.40\n  Low: \u20b9113.75\n  Total Volume: 341,986,206",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 122.82452952067057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.45\n  High: \u20b9147.81\n  Low: \u20b9122.15\n  Total Volume: 417,917,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 132.45255177815756,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9123.75\n  High: \u20b9143.54\n  Low: \u20b9106.75\n  Total Volume: 294,419,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 123.7492904663086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.97\n  High: \u20b9140.71\n  Low: \u20b9104.99\n  Total Volume: 356,675,643",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 118.96930135091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.02\n  High: \u20b9139.09\n  Low: \u20b9126.05\n  Total Volume: 227,296,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 132.0195526123047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.25\n  High: \u20b9166.50\n  Low: \u20b9131.29\n  Total Volume: 367,667,869",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 147.24716491699218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.01\n  High: \u20b9161.59\n  Low: \u20b9133.52\n  Total Volume: 344,278,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 143.00996958414714,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139.22\n  High: \u20b9151.19\n  Low: \u20b9126.65\n  Total Volume: 268,665,211",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 139.21660257975262,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9133.18\n  High: \u20b9141.13\n  Low: \u20b9127.67\n  Total Volume: 241,511,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 133.1778221130371,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.92\n  High: \u20b9198.19\n  Low: \u20b9119.74\n  Total Volume: 538,615,192",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 135.92272135416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9171.62\n  High: \u20b9192.81\n  Low: \u20b9159.13\n  Total Volume: 588,156,841",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 171.62186126708986,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.35\n  High: \u20b9180.61\n  Low: \u20b9153.61\n  Total Volume: 545,710,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 161.3474385579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.43\n  High: \u20b9167.85\n  Low: \u20b987.77\n  Total Volume: 1,922,817,046",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 122.43019205729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b990.62\n  High: \u20b997.66\n  Low: \u20b985.64\n  Total Volume: 885,822,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 90.61720962524414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.02\n  High: \u20b988.52\n  Low: \u20b969.36\n  Total Volume: 698,580,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 80.02112935384115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.06\n  High: \u20b985.13\n  Low: \u20b967.55\n  Total Volume: 706,987,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 75.06020787556966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.41\n  High: \u20b983.55\n  Low: \u20b970.10\n  Total Volume: 1,238,723,901",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 77.41231765747071,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.53\n  High: \u20b978.31\n  Low: \u20b955.39\n  Total Volume: 956,041,061",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 66.53169390360515,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.28\n  High: \u20b968.94\n  Low: \u20b960.08\n  Total Volume: 666,780,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 65.27599957784017,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.68\n  High: \u20b978.17\n  Low: \u20b960.17\n  Total Volume: 671,807,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 70.67764981587727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.26\n  High: \u20b978.45\n  Low: \u20b964.02\n  Total Volume: 652,237,659",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 69.26112798055013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.56\n  High: \u20b991.21\n  Low: \u20b971.12\n  Total Volume: 1,125,718,754",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 83.56398111979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.90\n  High: \u20b983.55\n  Low: \u20b974.04\n  Total Volume: 892,101,167",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 78.89997202555338,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.93\n  High: \u20b976.46\n  Low: \u20b967.50\n  Total Volume: 874,038,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 71.92870483398437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.52\n  High: \u20b969.91\n  Low: \u20b957.02\n  Total Volume: 752,705,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 62.520276896158855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.98\n  High: \u20b962.03\n  Low: \u20b952.38\n  Total Volume: 771,369,807",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 56.97790158589681,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.36\n  High: \u20b963.28\n  Low: \u20b954.79\n  Total Volume: 731,787,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 58.3588560740153,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.54\n  High: \u20b961.89\n  Low: \u20b955.25\n  Total Volume: 542,163,473",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 58.54287910461426,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.87\n  High: \u20b958.83\n  Low: \u20b946.30\n  Total Volume: 498,139,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 53.869594701131184,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.46\n  High: \u20b945.60\n  Low: \u20b927.51\n  Total Volume: 823,381,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 34.45891081492106,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.40\n  High: \u20b930.48\n  Low: \u20b924.68\n  Total Volume: 677,922,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 27.401043128967284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931.64\n  High: \u20b934.75\n  Low: \u20b924.82\n  Total Volume: 1,775,438,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 31.641331100463866,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.87\n  High: \u20b932.57\n  Low: \u20b929.46\n  Total Volume: 870,624,415",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 30.866573588053384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.42\n  High: \u20b934.38\n  Low: \u20b925.98\n  Total Volume: 930,400,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 30.418111483256023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.93\n  High: \u20b927.46\n  Low: \u20b924.68\n  Total Volume: 984,293,648",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 25.927303568522134,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931.91\n  High: \u20b938.27\n  Low: \u20b927.46\n  Total Volume: 2,735,101,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 31.90576915740967,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.36\n  High: \u20b937.58\n  Low: \u20b930.20\n  Total Volume: 5,254,023,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 33.362498919169106,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.47\n  High: \u20b940.64\n  Low: \u20b932.94\n  Total Volume: 4,855,662,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 37.474432373046874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.16\n  High: \u20b935.44\n  Low: \u20b930.76\n  Total Volume: 4,092,540,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 33.15527757008871,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.90\n  High: \u20b940.83\n  Low: \u20b933.59\n  Total Volume: 5,530,880,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 37.89660619099935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.79\n  High: \u20b940.22\n  Low: \u20b935.63\n  Total Volume: 1,891,925,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 37.78526344299316,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.79\n  High: \u20b938.78\n  Low: \u20b933.03\n  Total Volume: 1,461,046,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 34.79448382059733,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.61\n  High: \u20b942.96\n  Low: \u20b935.17\n  Total Volume: 3,124,303,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 38.60641441345215,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.16\n  High: \u20b939.80\n  Low: \u20b934.61\n  Total Volume: 1,322,636,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 37.15741653442383,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.01\n  High: \u20b938.55\n  Low: \u20b934.10\n  Total Volume: 1,494,439,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 36.00997200012207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.03\n  High: \u20b939.71\n  Low: \u20b929.69\n  Total Volume: 2,058,562,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 35.02799383799235,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.39\n  High: \u20b935.03\n  Low: \u20b932.38\n  Total Volume: 1,089,756,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 33.39342702229818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.04\n  High: \u20b932.52\n  Low: \u20b926.54\n  Total Volume: 1,080,659,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 29.040249570210776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.52\n  High: \u20b930.20\n  Low: \u20b926.40\n  Total Volume: 598,744,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 28.51744130452474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.42\n  High: \u20b936.37\n  Low: \u20b929.73\n  Total Volume: 1,171,861,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 32.42074743906657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.02\n  High: \u20b938.64\n  Low: \u20b933.05\n  Total Volume: 1,910,868,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 36.019365564982095,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.22\n  High: \u20b952.58\n  Low: \u20b937.22\n  Total Volume: 3,689,446,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 44.22174644470215,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.34\n  High: \u20b956.80\n  Low: \u20b947.13\n  Total Volume: 3,773,658,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 53.34235407511393,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.76\n  High: \u20b954.24\n  Low: \u20b945.09\n  Total Volume: 2,007,785,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 48.75755399068196,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945.52\n  High: \u20b949.12\n  Low: \u20b942.58\n  Total Volume: 1,159,996,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 45.52243309020996,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.71\n  High: \u20b950.59\n  Low: \u20b945.75\n  Total Volume: 1,098,093,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 47.712894948323566,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.61\n  High: \u20b958.97\n  Low: \u20b947.79\n  Total Volume: 1,524,880,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 51.61358502705892,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.55\n  High: \u20b961.62\n  Low: \u20b957.10\n  Total Volume: 1,765,503,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 59.549020258585614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.22\n  High: \u20b979.91\n  Low: \u20b960.46\n  Total Volume: 2,625,983,325",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 70.22170906066894,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.12\n  High: \u20b976.46\n  Low: \u20b966.75\n  Total Volume: 1,277,943,983",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 72.12028630574544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.00\n  High: \u20b993.94\n  Low: \u20b974.53\n  Total Volume: 1,786,615,107",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 86.00102259318034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.35\n  High: \u20b9125.01\n  Low: \u20b990.67\n  Total Volume: 2,343,165,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 109.34742787679036,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.52\n  High: \u20b9131.16\n  Low: \u20b9111.95\n  Total Volume: 1,731,443,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 120.51797205607096,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.62\n  High: \u20b9135.48\n  Low: \u20b9117.32\n  Total Volume: 1,466,961,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 124.61928176879883,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.69\n  High: \u20b9131.59\n  Low: \u20b9110.79\n  Total Volume: 1,504,087,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 120.6923220316569,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114.58\n  High: \u20b9123.42\n  Low: \u20b9109.86\n  Total Volume: 961,292,871",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 114.58340428670247,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.48\n  High: \u20b9113.29\n  Low: \u20b9102.09\n  Total Volume: 988,942,646",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 107.47504857381185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.18\n  High: \u20b9103.97\n  Low: \u20b992.28\n  Total Volume: 1,302,591,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 99.17683741251628,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.81\n  High: \u20b9107.36\n  Low: \u20b993.66\n  Total Volume: 883,054,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 101.80598576863606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.82\n  High: \u20b9103.40\n  Low: \u20b992.54\n  Total Volume: 861,350,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 96.81624018351236,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.87\n  High: \u20b993.70\n  Low: \u20b984.45\n  Total Volume: 627,337,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 88.87080612182618,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.25\n  High: \u20b9100.47\n  Low: \u20b988.79\n  Total Volume: 800,670,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 95.24704259236654,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9102.77\n  High: \u20b9109.04\n  Low: \u20b996.12\n  Total Volume: 767,967,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 102.77472457885742,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.53\n  High: \u20b9114.97\n  Low: \u20b9103.18\n  Total Volume: 686,077,816",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 109.5303337097168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.27\n  High: \u20b9113.30\n  Low: \u20b9100.88\n  Total Volume: 344,219,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 106.27233352661133,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.26\n  High: \u20b9123.52\n  Low: \u20b9107.79\n  Total Volume: 597,129,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 116.25699971516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9121.35\n  High: \u20b9125.35\n  Low: \u20b9116.00\n  Total Volume: 462,150,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 121.34733301798502,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PUNJAB_NATIONAL_BANK\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.12\n  High: \u20b9132.36\n  Low: \u20b9119.82\n  Total Volume: 571,181,016",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PUNJAB_NATIONAL_BANK",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 124.11965495142444,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923.11\n  High: \u20b925.70\n  Low: \u20b921.09\n  Total Volume: 96,493,197",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 23.109524790445963,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.30\n  High: \u20b929.64\n  Low: \u20b924.43\n  Total Volume: 81,570,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 27.303361574808758,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.35\n  High: \u20b941.72\n  Low: \u20b928.93\n  Total Volume: 119,213,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 33.35243918100993,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.81\n  High: \u20b955.79\n  Low: \u20b940.39\n  Total Volume: 188,992,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 47.807835515340166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.85\n  High: \u20b975.80\n  Low: \u20b957.24\n  Total Volume: 262,136,004",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 65.84837608337402,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.13\n  High: \u20b982.58\n  Low: \u20b967.88\n  Total Volume: 170,083,689",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 75.12960484822591,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.56\n  High: \u20b987.30\n  Low: \u20b974.31\n  Total Volume: 135,355,328",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 81.56270167032878,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.56\n  High: \u20b965.38\n  Low: \u20b949.45\n  Total Volume: 148,588,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 59.5565242767334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.44\n  High: \u20b977.50\n  Low: \u20b952.73\n  Total Volume: 118,591,534",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 64.43819541931153,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.69\n  High: \u20b987.44\n  Low: \u20b974.89\n  Total Volume: 161,478,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 81.6933204650879,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.38\n  High: \u20b985.84\n  Low: \u20b976.07\n  Total Volume: 124,032,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 80.38492151896159,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.60\n  High: \u20b981.95\n  Low: \u20b972.02\n  Total Volume: 95,173,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 77.60324452718099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.79\n  High: \u20b992.32\n  Low: \u20b979.61\n  Total Volume: 186,329,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 85.78686777750652,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.54\n  High: \u20b994.22\n  Low: \u20b972.08\n  Total Volume: 307,507,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 84.54423192342122,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.36\n  High: \u20b993.40\n  Low: \u20b981.31\n  Total Volume: 173,693,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 86.35663935343425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.22\n  High: \u20b992.35\n  Low: \u20b981.31\n  Total Volume: 189,678,317",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 87.21767349243164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.03\n  High: \u20b9106.44\n  Low: \u20b985.39\n  Total Volume: 255,162,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 100.02749938964844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.84\n  High: \u20b9101.84\n  Low: \u20b987.60\n  Total Volume: 148,462,881",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 92.84327443440755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.17\n  High: \u20b9106.03\n  Low: \u20b988.85\n  Total Volume: 85,771,293",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 98.16821467081705,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.38\n  High: \u20b9110.26\n  Low: \u20b989.52\n  Total Volume: 121,750,268",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 99.37521107991536,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.41\n  High: \u20b994.38\n  Low: \u20b983.58\n  Total Volume: 103,404,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 88.40806757609049,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b990.41\n  High: \u20b997.67\n  Low: \u20b986.17\n  Total Volume: 82,769,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 90.41118545532227,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.82\n  High: \u20b986.30\n  Low: \u20b959.49\n  Total Volume: 130,653,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 69.81737531026205,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.57\n  High: \u20b975.79\n  Low: \u20b962.24\n  Total Volume: 96,922,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 71.5688429514567,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.90\n  High: \u20b986.94\n  Low: \u20b969.75\n  Total Volume: 79,487,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 79.90285746256511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.84\n  High: \u20b9100.35\n  Low: \u20b979.79\n  Total Volume: 115,398,099",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 89.83868916829427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.94\n  High: \u20b9112.17\n  Low: \u20b9101.54\n  Total Volume: 109,975,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 106.94089050292969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.88\n  High: \u20b9121.87\n  Low: \u20b999.56\n  Total Volume: 108,870,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 108.87690760294596,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.34\n  High: \u20b9125.72\n  Low: \u20b9112.39\n  Total Volume: 178,775,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 120.34415334065756,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.76\n  High: \u20b9118.68\n  Low: \u20b996.55\n  Total Volume: 166,982,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 105.75994466145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.88\n  High: \u20b9127.59\n  Low: \u20b9105.00\n  Total Volume: 129,439,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 115.87578786214193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.99\n  High: \u20b9153.03\n  Low: \u20b9128.22\n  Total Volume: 124,156,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 144.99388326009114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.82\n  High: \u20b9159.57\n  Low: \u20b9137.98\n  Total Volume: 98,971,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 151.8246643066406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.77\n  High: \u20b9170.42\n  Low: \u20b9143.93\n  Total Volume: 214,025,706",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 157.77456970214843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.40\n  High: \u20b9157.77\n  Low: \u20b971.19\n  Total Volume: 300,868,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 108.40083465576171,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.12\n  High: \u20b9120.57\n  Low: \u20b991.27\n  Total Volume: 378,915,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 105.12094573974609,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.98\n  High: \u20b9146.19\n  Low: \u20b9112.53\n  Total Volume: 334,103,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 132.97783330281575,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.38\n  High: \u20b9164.08\n  Low: \u20b9138.42\n  Total Volume: 351,435,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 146.38497365315754,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.67\n  High: \u20b9149.61\n  Low: \u20b9126.55\n  Total Volume: 247,231,647",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 138.67024714152018,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.62\n  High: \u20b9151.31\n  Low: \u20b9139.67\n  Total Volume: 181,999,849",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 145.6224853515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.71\n  High: \u20b9162.25\n  Low: \u20b9145.87\n  Total Volume: 194,702,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 152.70567677815754,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.17\n  High: \u20b9163.69\n  Low: \u20b9138.29\n  Total Volume: 172,487,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 152.1660578409831,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.83\n  High: \u20b9162.31\n  Low: \u20b9134.38\n  Total Volume: 154,428,541",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 151.82943013509114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.72\n  High: \u20b9142.62\n  Low: \u20b9128.40\n  Total Volume: 125,759,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 135.71726837158204,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.46\n  High: \u20b9153.10\n  Low: \u20b9136.14\n  Total Volume: 203,169,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 146.45809478759764,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9171.57\n  High: \u20b9193.58\n  Low: \u20b9148.05\n  Total Volume: 231,872,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 171.56561279296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.01\n  High: \u20b9182.75\n  Low: \u20b9144.66\n  Total Volume: 230,637,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 152.00583241780598,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.76\n  High: \u20b9189.89\n  Low: \u20b9154.57\n  Total Volume: 195,128,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 173.75999196370444,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9167.99\n  High: \u20b9203.14\n  Low: \u20b9149.99\n  Total Volume: 138,302,183",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 167.98898671468098,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.56\n  High: \u20b9156.19\n  Low: \u20b9136.78\n  Total Volume: 99,906,104",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 149.56073659261068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.40\n  High: \u20b9146.64\n  Low: \u20b9101.67\n  Total Volume: 267,884,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 120.39533284505208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.40\n  High: \u20b9114.05\n  Low: \u20b9104.86\n  Total Volume: 156,878,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 109.40175094604493,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.23\n  High: \u20b9105.60\n  Low: \u20b982.00\n  Total Volume: 179,867,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 91.22834904988606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.12\n  High: \u20b988.55\n  Low: \u20b977.00\n  Total Volume: 131,129,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 83.1161710103353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.71\n  High: \u20b9102.84\n  Low: \u20b985.15\n  Total Volume: 213,823,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 96.71393508911133,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.92\n  High: \u20b998.98\n  Low: \u20b986.27\n  Total Volume: 151,790,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 93.92492904663087,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.51\n  High: \u20b9116.78\n  Low: \u20b997.10\n  Total Volume: 252,256,226",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 104.51271845499674,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.86\n  High: \u20b9115.60\n  Low: \u20b9102.10\n  Total Volume: 214,578,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 110.86257044474284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.66\n  High: \u20b9112.11\n  Low: \u20b997.13\n  Total Volume: 162,572,721",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 105.65869318644205,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.93\n  High: \u20b9124.03\n  Low: \u20b998.98\n  Total Volume: 202,608,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 112.92892735799154,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.58\n  High: \u20b9123.27\n  Low: \u20b9100.32\n  Total Volume: 539,789,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 110.57948659261068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.52\n  High: \u20b9126.64\n  Low: \u20b9105.16\n  Total Volume: 370,484,312",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 118.52421264648437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.94\n  High: \u20b9147.41\n  Low: \u20b9120.23\n  Total Volume: 407,084,054",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 132.9356834411621,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139.37\n  High: \u20b9148.74\n  Low: \u20b9132.29\n  Total Volume: 325,534,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 139.36923065185547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9137.42\n  High: \u20b9154.42\n  Low: \u20b9125.65\n  Total Volume: 290,260,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 137.42195307413738,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9163.54\n  High: \u20b9173.72\n  Low: \u20b9146.58\n  Total Volume: 330,080,729",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 163.540305074056,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.61\n  High: \u20b9183.97\n  Low: \u20b9162.59\n  Total Volume: 294,412,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 173.60531209309895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9172.55\n  High: \u20b9190.45\n  Low: \u20b9155.84\n  Total Volume: 257,159,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 172.54810536702473,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.28\n  High: \u20b9195.32\n  Low: \u20b9161.19\n  Total Volume: 226,503,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 181.27848409016926,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.07\n  High: \u20b9207.15\n  Low: \u20b9155.46\n  Total Volume: 286,095,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 185.07193603515626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.67\n  High: \u20b9223.37\n  Low: \u20b9192.55\n  Total Volume: 305,036,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 205.6668273925781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9203.83\n  High: \u20b9213.98\n  Low: \u20b9186.06\n  Total Volume: 180,593,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 203.82760772705078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.69\n  High: \u20b9187.83\n  Low: \u20b9137.11\n  Total Volume: 402,497,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 159.68780364990235,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.10\n  High: \u20b9189.51\n  Low: \u20b9148.55\n  Total Volume: 347,264,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 170.10301005045574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.70\n  High: \u20b9206.40\n  Low: \u20b9169.62\n  Total Volume: 295,548,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 189.701318359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.38\n  High: \u20b9238.96\n  Low: \u20b9176.23\n  Total Volume: 641,490,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 206.3801239013672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.69\n  High: \u20b9233.02\n  Low: \u20b9223.60\n  Total Volume: 189,985,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 228.69095611572266,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.47\n  High: \u20b9278.48\n  Low: \u20b9227.20\n  Total Volume: 254,909,904",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 249.47397054036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9265.58\n  High: \u20b9277.05\n  Low: \u20b9246.96\n  Total Volume: 113,028,672",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 265.5839218139648,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.15\n  High: \u20b9295.56\n  Low: \u20b9253.09\n  Total Volume: 126,101,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 276.1484095255534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.01\n  High: \u20b9293.71\n  Low: \u20b9265.96\n  Total Volume: 109,131,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 282.01111653645836,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.87\n  High: \u20b9287.80\n  Low: \u20b9270.65\n  Total Volume: 87,915,117",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 279.8749979654948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MANAPPURAM_FINANCE\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9303.67\n  High: \u20b9319.90\n  Low: \u20b9284.65\n  Total Volume: 183,056,284",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MANAPPURAM_FINANCE",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 303.6655168204472,
+      "data_type": "market_data"
+    }
+  }
+]

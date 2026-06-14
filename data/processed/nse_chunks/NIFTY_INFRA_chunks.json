@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92457.18\n  High: \u20b92723.55\n  Low: \u20b92275.55\n  Total Volume: 39,284,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 2457.179996744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92435.26\n  High: \u20b92551.95\n  Low: \u20b92261.25\n  Total Volume: 35,622,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 2435.2566650390627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92611.03\n  High: \u20b92685.50\n  Low: \u20b92480.90\n  Total Volume: 32,908,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 2611.0316569010415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92741.47\n  High: \u20b92817.60\n  Low: \u20b92559.75\n  Total Volume: 34,495,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 2741.4716552734376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92914.86\n  High: \u20b92983.05\n  Low: \u20b92845.70\n  Total Volume: 32,139,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 2914.8599934895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92901.77\n  High: \u20b92967.65\n  Low: \u20b92823.95\n  Total Volume: 35,111,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 2901.7733072916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92830.00\n  High: \u20b92895.80\n  Low: \u20b92741.75\n  Total Volume: 33,545,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 2830.0033365885415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92723.99\n  High: \u20b92791.95\n  Low: \u20b92637.55\n  Total Volume: 28,352,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 2723.9949951171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92851.25\n  High: \u20b93012.25\n  Low: \u20b92673.45\n  Total Volume: 42,115,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 2851.250008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93019.51\n  High: \u20b93103.90\n  Low: \u20b92953.00\n  Total Volume: 46,714,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 3019.5116617838544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93180.06\n  High: \u20b93267.45\n  Low: \u20b93032.25\n  Total Volume: 42,512,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 3180.059993489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93239.29\n  High: \u20b93304.20\n  Low: \u20b93141.95\n  Total Volume: 55,057,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 3239.2949951171877,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93301.41\n  High: \u20b93407.85\n  Low: \u20b93184.35\n  Total Volume: 48,223,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 3301.4050130208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93328.10\n  High: \u20b93413.45\n  Low: \u20b93257.20\n  Total Volume: 43,275,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 3328.09833984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93366.63\n  High: \u20b93581.85\n  Low: \u20b93207.25\n  Total Volume: 48,332,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 3366.6300048828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93523.96\n  High: \u20b93630.95\n  Low: \u20b93415.45\n  Total Volume: 54,863,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 3523.9583333333335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93634.45\n  High: \u20b93736.50\n  Low: \u20b93456.10\n  Total Volume: 81,392,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 3634.45,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93465.41\n  High: \u20b93653.95\n  Low: \u20b93301.95\n  Total Volume: 57,269,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 3465.4066487630207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93400.54\n  High: \u20b93499.15\n  Low: \u20b93302.35\n  Total Volume: 48,274,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 3400.5366780598956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93354.84\n  High: \u20b93503.35\n  Low: \u20b93207.40\n  Total Volume: 55,089,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 3354.8366536458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93127.51\n  High: \u20b93287.35\n  Low: \u20b93013.80\n  Total Volume: 51,222,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 3127.508341471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93161.53\n  High: \u20b93289.25\n  Low: \u20b93032.30\n  Total Volume: 66,317,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 3161.5316650390623,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93036.66\n  High: \u20b93244.65\n  Low: \u20b92826.55\n  Total Volume: 63,059,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 3036.6599853515627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93031.07\n  High: \u20b93140.80\n  Low: \u20b92834.75\n  Total Volume: 62,150,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 3031.0666666666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93110.01\n  High: \u20b93190.55\n  Low: \u20b92969.20\n  Total Volume: 47,135,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 3110.013330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92933.75\n  High: \u20b93105.00\n  Low: \u20b92818.00\n  Total Volume: 89,504,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 2933.7533040364583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93155.75\n  High: \u20b93249.10\n  Low: \u20b92942.65\n  Total Volume: 117,938,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 3155.7533284505207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93165.50\n  High: \u20b93380.05\n  Low: \u20b92984.95\n  Total Volume: 119,971,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 3165.496647135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93323.54\n  High: \u20b93437.55\n  Low: \u20b93215.05\n  Total Volume: 89,819,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 3323.540006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93065.50\n  High: \u20b93241.15\n  Low: \u20b92928.10\n  Total Volume: 90,912,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 3065.4966715494793,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93106.06\n  High: \u20b93235.70\n  Low: \u20b92924.45\n  Total Volume: 69,044,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 3106.061669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93289.07\n  High: \u20b93344.00\n  Low: \u20b93219.10\n  Total Volume: 57,552,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 3289.066682942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93266.93\n  High: \u20b93332.65\n  Low: \u20b93214.45\n  Total Volume: 39,400,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 3266.931648763021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93284.60\n  High: \u20b93385.95\n  Low: \u20b93116.50\n  Total Volume: 55,835,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 3284.5999837239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92556.14\n  High: \u20b93102.50\n  Low: \u20b92107.95\n  Total Volume: 93,003,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 2556.144978841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92685.48\n  High: \u20b92845.15\n  Low: \u20b92565.25\n  Total Volume: 83,209,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 2685.480013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93010.13\n  High: \u20b93141.15\n  Low: \u20b92885.90\n  Total Volume: 91,244,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 3010.1333170572916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93167.25\n  High: \u20b93260.75\n  Low: \u20b93013.75\n  Total Volume: 88,656,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 3167.248331705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93160.68\n  High: \u20b93260.20\n  Low: \u20b92960.30\n  Total Volume: 92,670,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 3160.678328450521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93160.71\n  High: \u20b93390.45\n  Low: \u20b93044.15\n  Total Volume: 83,676,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-17",
+      "rows": 30,
+      "avg_close": 3160.709993489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2020-11-18 00:00:00+05:30 to 2020-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93557.38\n  High: \u20b93682.70\n  Low: \u20b93390.05\n  Total Volume: 104,146,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2020-11-18",
+      "end_date": "2020-12-31",
+      "rows": 30,
+      "avg_close": 3557.383341471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2021-01-04 00:00:00+05:30 to 2021-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93919.81\n  High: \u20b94204.25\n  Low: \u20b93671.85\n  Total Volume: 106,901,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2021-01-04",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 3919.813338216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2021-02-19 00:00:00+05:30 to 2021-04-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94159.42\n  High: \u20b94282.35\n  Low: \u20b93994.00\n  Total Volume: 99,293,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-06",
+      "rows": 30,
+      "avg_close": 4159.418302408854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2021-04-07 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94086.38\n  High: \u20b94230.05\n  Low: \u20b93932.55\n  Total Volume: 77,441,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2021-04-07",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 4086.378279622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94396.29\n  High: \u20b94506.30\n  Low: \u20b94280.65\n  Total Volume: 74,249,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 4396.28994140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94482.93\n  High: \u20b94573.40\n  Low: \u20b94398.25\n  Total Volume: 3,325,085,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 4482.929964192708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94895.74\n  High: \u20b95125.30\n  Low: \u20b94509.50\n  Total Volume: 75,866,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 4895.74169921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95193.52\n  High: \u20b95334.00\n  Low: \u20b95045.10\n  Total Volume: 74,283,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 5193.516650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94976.50\n  High: \u20b95200.10\n  Low: \u20b94754.15\n  Total Volume: 50,042,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 4976.500016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95080.55\n  High: \u20b95324.75\n  Low: \u20b94832.40\n  Total Volume: 50,520,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 5080.550016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94836.38\n  High: \u20b95095.75\n  Low: \u20b94578.50\n  Total Volume: 64,798,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 4836.384993489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95039.71\n  High: \u20b95237.85\n  Low: \u20b94669.15\n  Total Volume: 61,738,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 5039.713297526042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94701.05\n  High: \u20b94887.00\n  Low: \u20b94444.55\n  Total Volume: 54,814,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 4701.054996744791,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94769.73\n  High: \u20b94986.25\n  Low: \u20b94540.35\n  Total Volume: 50,157,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 4769.731640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95127.23\n  High: \u20b95302.80\n  Low: \u20b94888.40\n  Total Volume: 57,175,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 5127.22666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95058.87\n  High: \u20b95301.80\n  Low: \u20b94861.75\n  Total Volume: 43,461,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 5058.865022786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95368.21\n  High: \u20b95472.50\n  Low: \u20b95240.95\n  Total Volume: 40,339,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 5368.211637369792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95195.36\n  High: \u20b95317.65\n  Low: \u20b94997.30\n  Total Volume: 1,001,849,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-06",
+      "rows": 30,
+      "avg_close": 5195.359977213541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2023-02-07 00:00:00+05:30 to 2023-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95091.48\n  High: \u20b95201.80\n  Low: \u20b95016.90\n  Total Volume: 46,032,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2023-02-07",
+      "end_date": "2023-03-21",
+      "rows": 30,
+      "avg_close": 5091.476692708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2023-03-22 00:00:00+05:30 to 2023-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95209.87\n  High: \u20b95454.50\n  Low: \u20b94981.45\n  Total Volume: 34,234,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2023-03-22",
+      "end_date": "2023-05-09",
+      "rows": 30,
+      "avg_close": 5209.868326822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2023-05-10 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95500.03\n  High: \u20b95702.10\n  Low: \u20b95348.05\n  Total Volume: 42,211,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2023-05-10",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 5500.026627604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95853.00\n  High: \u20b96115.35\n  Low: \u20b95609.40\n  Total Volume: 46,843,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-02",
+      "rows": 30,
+      "avg_close": 5852.999983723958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2023-08-03 00:00:00+05:30 to 2023-09-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96052.63\n  High: \u20b96284.10\n  Low: \u20b95938.35\n  Total Volume: 2,710,852,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2023-08-03",
+      "end_date": "2023-09-14",
+      "rows": 30,
+      "avg_close": 6052.62998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2023-09-15 00:00:00+05:30 to 2023-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96201.27\n  High: \u20b96327.70\n  Low: \u20b95976.50\n  Total Volume: 39,915,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2023-09-15",
+      "end_date": "2023-10-31",
+      "rows": 30,
+      "avg_close": 6201.268359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2023-11-01 00:00:00+05:30 to 2023-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96548.32\n  High: \u20b97082.15\n  Low: \u20b96070.05\n  Total Volume: 59,967,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2023-11-01",
+      "end_date": "2023-12-14",
+      "rows": 30,
+      "avg_close": 6548.319970703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2023-12-15 00:00:00+05:30 to 2024-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97430.18\n  High: \u20b97937.80\n  Low: \u20b97004.95\n  Total Volume: 70,546,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2023-12-15",
+      "end_date": "2024-01-31",
+      "rows": 30,
+      "avg_close": 7430.181640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2024-02-01 00:00:00+05:30 to 2024-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98089.97\n  High: \u20b98349.95\n  Low: \u20b97825.90\n  Total Volume: 75,335,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2024-02-01",
+      "end_date": "2024-03-15",
+      "rows": 30,
+      "avg_close": 8089.966682942709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2024-03-18 00:00:00+05:30 to 2024-05-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98363.56\n  High: \u20b98630.50\n  Low: \u20b97921.90\n  Total Volume: 61,822,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2024-03-18",
+      "end_date": "2024-05-03",
+      "rows": 30,
+      "avg_close": 8363.563346354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2024-05-06 00:00:00+05:30 to 2024-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98649.71\n  High: \u20b99147.00\n  Low: \u20b98178.00\n  Total Volume: 70,886,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2024-05-06",
+      "end_date": "2024-06-18",
+      "rows": 30,
+      "avg_close": 8649.706705729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2024-06-19 00:00:00+05:30 to 2024-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99177.19\n  High: \u20b99499.45\n  Low: \u20b98885.70\n  Total Volume: 59,128,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2024-06-19",
+      "end_date": "2024-07-31",
+      "rows": 30,
+      "avg_close": 9177.18662109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2024-08-01 00:00:00+05:30 to 2024-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99246.08\n  High: \u20b99531.55\n  Low: \u20b99025.85\n  Total Volume: 51,938,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2024-08-01",
+      "end_date": "2024-09-12",
+      "rows": 30,
+      "avg_close": 9246.081608072916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2024-09-13 00:00:00+05:30 to 2024-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99265.59\n  High: \u20b99689.10\n  Low: \u20b98712.45\n  Total Volume: 52,504,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2024-09-13",
+      "end_date": "2024-10-25",
+      "rows": 30,
+      "avg_close": 9265.588248697917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2024-10-28 00:00:00+05:30 to 2024-12-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98704.89\n  High: \u20b98944.70\n  Low: \u20b98306.30\n  Total Volume: 54,953,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2024-10-28",
+      "end_date": "2024-12-10",
+      "rows": 30,
+      "avg_close": 8704.88828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2024-12-11 00:00:00+05:30 to 2025-01-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98491.05\n  High: \u20b98951.70\n  Low: \u20b98054.20\n  Total Volume: 46,485,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2024-12-11",
+      "end_date": "2025-01-23",
+      "rows": 30,
+      "avg_close": 8491.051692708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2025-01-24 00:00:00+05:30 to 2025-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98034.79\n  High: \u20b98348.50\n  Low: \u20b97665.55\n  Total Volume: 49,319,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2025-01-24",
+      "end_date": "2025-03-07",
+      "rows": 30,
+      "avg_close": 8034.790022786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2025-03-10 00:00:00+05:30 to 2025-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98332.54\n  High: \u20b98747.40\n  Low: \u20b97929.55\n  Total Volume: 55,638,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2025-03-10",
+      "end_date": "2025-04-25",
+      "rows": 30,
+      "avg_close": 8332.543359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2025-04-28 00:00:00+05:30 to 2025-06-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98931.80\n  High: \u20b99149.15\n  Low: \u20b98662.65\n  Total Volume: 51,160,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2025-04-28",
+      "end_date": "2025-06-09",
+      "rows": 30,
+      "avg_close": 8931.7966796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2025-06-10 00:00:00+05:30 to 2025-07-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99244.18\n  High: \u20b99481.30\n  Low: \u20b98971.95\n  Total Volume: 45,057,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2025-06-10",
+      "end_date": "2025-07-21",
+      "rows": 30,
+      "avg_close": 9244.17998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2025-07-22 00:00:00+05:30 to 2025-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99040.19\n  High: \u20b99209.80\n  Low: \u20b98873.10\n  Total Volume: 42,005,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2025-07-22",
+      "end_date": "2025-09-03",
+      "rows": 30,
+      "avg_close": 9040.18671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2025-09-04 00:00:00+05:30 to 2025-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99109.20\n  High: \u20b99305.35\n  Low: \u20b98937.55\n  Total Volume: 48,507,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2025-09-04",
+      "end_date": "2025-10-16",
+      "rows": 30,
+      "avg_close": 9109.19658203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2025-10-17 00:00:00+05:30 to 2025-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99560.58\n  High: \u20b99698.25\n  Low: \u20b99338.55\n  Total Volume: 69,626,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2025-10-17",
+      "end_date": "2025-12-01",
+      "rows": 30,
+      "avg_close": 9560.583333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2025-12-02 00:00:00+05:30 to 2026-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99505.99\n  High: \u20b99765.75\n  Low: \u20b99226.55\n  Total Volume: 56,362,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2025-12-02",
+      "end_date": "2026-01-14",
+      "rows": 30,
+      "avg_close": 9505.985026041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_INFRA\nPeriod: 2026-01-16 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99082.70\n  High: \u20b99252.40\n  Low: \u20b98926.05\n  Total Volume: 26,342,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_INFRA",
+      "start_date": "2026-01-16",
+      "end_date": "2026-01-30",
+      "rows": 10,
+      "avg_close": 9082.70009765625,
+      "data_type": "market_data"
+    }
+  }
+]

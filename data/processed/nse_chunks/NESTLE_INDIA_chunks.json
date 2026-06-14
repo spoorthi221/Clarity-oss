@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9241.04\n  High: \u20b9253.52\n  Low: \u20b9223.83\n  Total Volume: 23,313,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 241.04285227457683,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.47\n  High: \u20b9255.19\n  Low: \u20b9221.98\n  Total Volume: 29,382,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 231.470991007487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9259.63\n  High: \u20b9278.56\n  Low: \u20b9244.21\n  Total Volume: 26,735,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 259.6290949503581,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.27\n  High: \u20b9293.50\n  Low: \u20b9265.77\n  Total Volume: 20,802,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 283.26886494954425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9301.50\n  High: \u20b9322.37\n  Low: \u20b9285.62\n  Total Volume: 22,748,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 301.5026794433594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.18\n  High: \u20b9307.66\n  Low: \u20b9281.18\n  Total Volume: 19,431,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 293.1801503499349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.85\n  High: \u20b9311.72\n  Low: \u20b9279.12\n  Total Volume: 16,028,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 297.8528625488281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9272.38\n  High: \u20b9284.17\n  Low: \u20b9258.02\n  Total Volume: 27,889,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 272.37962951660154,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9266.11\n  High: \u20b9282.08\n  Low: \u20b9261.78\n  Total Volume: 24,881,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 266.1104766845703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.50\n  High: \u20b9286.21\n  Low: \u20b9273.10\n  Total Volume: 20,497,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 279.50380554199216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9292.37\n  High: \u20b9301.31\n  Low: \u20b9281.28\n  Total Volume: 16,755,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 292.36913248697914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9298.94\n  High: \u20b9309.58\n  Low: \u20b9289.85\n  Total Volume: 25,510,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 298.9404622395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.62\n  High: \u20b9312.19\n  Low: \u20b9296.98\n  Total Volume: 21,917,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 305.6189280192057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9310.76\n  High: \u20b9333.22\n  Low: \u20b9295.13\n  Total Volume: 33,446,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 310.760102335612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9326.32\n  High: \u20b9332.86\n  Low: \u20b9318.15\n  Total Volume: 24,245,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 326.3166249593099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9345.59\n  High: \u20b9359.25\n  Low: \u20b9328.67\n  Total Volume: 34,573,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 345.5942799886068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.99\n  High: \u20b9359.81\n  Low: \u20b9343.85\n  Total Volume: 18,386,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 353.99294128417966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9338.11\n  High: \u20b9355.47\n  Low: \u20b9315.63\n  Total Volume: 44,937,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 338.1118428548177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9377.12\n  High: \u20b9414.91\n  Low: \u20b9346.34\n  Total Volume: 44,694,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 377.1240244547526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.16\n  High: \u20b9450.29\n  Low: \u20b9406.74\n  Total Volume: 39,563,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 430.16131083170575,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9452.17\n  High: \u20b9478.19\n  Low: \u20b9437.55\n  Total Volume: 30,123,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 452.17214152018227,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9491.82\n  High: \u20b9527.86\n  Low: \u20b9460.48\n  Total Volume: 37,460,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 491.81719868977865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9449.17\n  High: \u20b9494.08\n  Low: \u20b9425.84\n  Total Volume: 45,539,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 449.1727711995443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9464.33\n  High: \u20b9490.60\n  Low: \u20b9426.23\n  Total Volume: 49,537,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 464.3334055582682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9501.99\n  High: \u20b9522.77\n  Low: \u20b9469.84\n  Total Volume: 46,906,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 501.9925465901693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9507.39\n  High: \u20b9536.46\n  Low: \u20b9473.90\n  Total Volume: 49,622,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 507.38856506347656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9489.18\n  High: \u20b9510.82\n  Low: \u20b9462.26\n  Total Volume: 52,508,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 489.1824096679687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9493.14\n  High: \u20b9537.52\n  Low: \u20b9469.09\n  Total Volume: 40,504,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 493.14402974446614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9537.36\n  High: \u20b9550.33\n  Low: \u20b9527.00\n  Total Volume: 34,359,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 537.3629292805989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9551.21\n  High: \u20b9595.12\n  Low: \u20b9519.96\n  Total Volume: 45,721,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 551.2093627929687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9623.51\n  High: \u20b9671.62\n  Low: \u20b9584.07\n  Total Volume: 67,084,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 623.5084493001302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.45\n  High: \u20b9702.90\n  Low: \u20b9659.17\n  Total Volume: 47,354,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 681.447568766276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9678.12\n  High: \u20b9698.03\n  Low: \u20b9660.81\n  Total Volume: 45,750,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 678.1163899739583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9748.42\n  High: \u20b9788.55\n  Low: \u20b9698.12\n  Total Volume: 50,998,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 748.4246114095052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9726.05\n  High: \u20b9800.46\n  Low: \u20b9608.13\n  Total Volume: 102,546,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 726.0502665201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9803.15\n  High: \u20b9843.32\n  Low: \u20b9758.73\n  Total Volume: 111,058,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 803.1532348632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9788.15\n  High: \u20b9824.05\n  Low: \u20b9758.92\n  Total Volume: 96,482,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 788.1455485026041,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9791.95\n  High: \u20b9824.98\n  Low: \u20b9764.45\n  Total Volume: 79,157,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 791.954433186849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9755.82\n  High: \u20b9780.95\n  Low: \u20b9716.69\n  Total Volume: 73,112,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 755.8191711425782,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9777.19\n  High: \u20b9823.76\n  Low: \u20b9727.59\n  Total Volume: 85,284,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 777.187060546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9848.84\n  High: \u20b9890.33\n  Low: \u20b9800.28\n  Total Volume: 110,771,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 848.83857421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9843.79\n  High: \u20b9882.04\n  Low: \u20b9810.83\n  Total Volume: 58,264,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 843.7875793457031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9790.10\n  High: \u20b9830.78\n  Low: \u20b9765.03\n  Total Volume: 83,355,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 790.0969075520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9805.59\n  High: \u20b9840.77\n  Low: \u20b9779.36\n  Total Volume: 54,733,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 805.5943969726562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9838.53\n  High: \u20b9862.98\n  Low: \u20b9814.19\n  Total Volume: 41,470,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 838.5344848632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9850.17\n  High: \u20b9873.74\n  Low: \u20b9834.84\n  Total Volume: 32,748,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 850.165028889974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9936.98\n  High: \u20b9977.58\n  Low: \u20b9866.56\n  Total Volume: 46,991,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 936.9804768880208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9922.30\n  High: \u20b9952.16\n  Low: \u20b9893.43\n  Total Volume: 35,668,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 922.300840250651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9922.68\n  High: \u20b9937.51\n  Low: \u20b9906.30\n  Total Volume: 30,673,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 922.6844014485677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9926.77\n  High: \u20b9958.30\n  Low: \u20b9883.73\n  Total Volume: 24,496,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 926.7740641276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9858.44\n  High: \u20b9897.54\n  Low: \u20b9824.18\n  Total Volume: 39,686,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 858.4384053548177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9863.14\n  High: \u20b9892.24\n  Low: \u20b9810.45\n  Total Volume: 40,058,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 863.1379801432291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9821.15\n  High: \u20b9890.81\n  Low: \u20b9777.46\n  Total Volume: 49,238,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 821.150927734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9861.21\n  High: \u20b9917.30\n  Low: \u20b9803.94\n  Total Volume: 33,842,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 861.2101969401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9939.91\n  High: \u20b9962.56\n  Low: \u20b9894.14\n  Total Volume: 36,486,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 939.910732014974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9918.02\n  High: \u20b9980.39\n  Low: \u20b9889.05\n  Total Volume: 37,120,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 918.0197265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9975.94\n  High: \u20b91008.41\n  Low: \u20b9949.02\n  Total Volume: 37,477,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 975.9420654296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9968.57\n  High: \u20b9995.57\n  Low: \u20b9948.56\n  Total Volume: 27,862,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 968.5721048990886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9926.26\n  High: \u20b9963.30\n  Low: \u20b9904.96\n  Total Volume: 35,754,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 926.2623657226562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9928.18\n  High: \u20b91004.02\n  Low: \u20b9874.38\n  Total Volume: 38,747,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 928.1829060872395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91051.91\n  High: \u20b91076.87\n  Low: \u20b9994.88\n  Total Volume: 50,364,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1051.912284342448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91105.12\n  High: \u20b91130.01\n  Low: \u20b91060.04\n  Total Volume: 36,780,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1105.1224812825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91093.86\n  High: \u20b91126.72\n  Low: \u20b91058.19\n  Total Volume: 31,724,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1093.8572509765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91096.70\n  High: \u20b91133.14\n  Low: \u20b91061.65\n  Total Volume: 38,694,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1096.695849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91177.25\n  High: \u20b91198.24\n  Low: \u20b91126.94\n  Total Volume: 45,775,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1177.2541137695312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91246.82\n  High: \u20b91344.57\n  Low: \u20b91182.23\n  Total Volume: 65,424,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1246.8180379231771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91229.30\n  High: \u20b91266.40\n  Low: \u20b91190.24\n  Total Volume: 47,104,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1229.3034057617188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91266.52\n  High: \u20b91292.24\n  Low: \u20b91229.56\n  Total Volume: 59,948,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1266.519356282552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91228.56\n  High: \u20b91262.37\n  Low: \u20b91200.82\n  Total Volume: 61,274,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1228.561962890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91239.31\n  High: \u20b91297.07\n  Low: \u20b91160.03\n  Total Volume: 52,436,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1239.3096638997397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91251.03\n  High: \u20b91299.70\n  Low: \u20b91215.25\n  Total Volume: 55,624,598",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1251.034541829427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91279.84\n  High: \u20b91363.25\n  Low: \u20b91233.14\n  Total Volume: 61,185,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1279.843400065104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91159.25\n  High: \u20b91277.29\n  Low: \u20b91079.91\n  Total Volume: 64,432,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1159.2542317708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91096.55\n  High: \u20b91125.01\n  Low: \u20b91063.64\n  Total Volume: 52,744,894",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1096.552783203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91101.30\n  High: \u20b91151.35\n  Low: \u20b91066.80\n  Total Volume: 52,145,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1101.2986612955729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91102.93\n  High: \u20b91134.33\n  Low: \u20b91068.76\n  Total Volume: 38,269,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1102.934346516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91168.65\n  High: \u20b91211.61\n  Low: \u20b91100.72\n  Total Volume: 54,733,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1168.6480265299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91193.04\n  High: \u20b91225.30\n  Low: \u20b91154.60\n  Total Volume: 66,813,068",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1193.0421549479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91181.71\n  High: \u20b91236.30\n  Low: \u20b91111.85\n  Total Volume: 41,047,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1181.7065795898438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91173.36\n  High: \u20b91220.80\n  Low: \u20b91089.40\n  Total Volume: 41,281,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1173.356669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91223.53\n  High: \u20b91289.50\n  Low: \u20b91152.50\n  Total Volume: 42,875,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1223.5333374023437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91254.19\n  High: \u20b91280.70\n  Low: \u20b91209.30\n  Total Volume: 24,880,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1254.1933308919272,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NESTLE_INDIA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91292.91\n  High: \u20b91319.90\n  Low: \u20b91244.40\n  Total Volume: 28,182,499",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NESTLE_INDIA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1292.9142804827009,
+      "data_type": "market_data"
+    }
+  }
+]

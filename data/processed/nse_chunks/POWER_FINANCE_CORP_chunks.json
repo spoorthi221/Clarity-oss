@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.48\n  High: \u20b945.59\n  Low: \u20b933.03\n  Total Volume: 236,621,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 38.48233362833659,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.01\n  High: \u20b940.45\n  Low: \u20b934.06\n  Total Volume: 156,426,880",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 38.01345596313477,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939.98\n  High: \u20b942.37\n  Low: \u20b938.03\n  Total Volume: 141,689,274",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 39.98110059102376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.48\n  High: \u20b939.65\n  Low: \u20b937.27\n  Total Volume: 128,567,063",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 38.484122085571286,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.38\n  High: \u20b952.20\n  Low: \u20b939.44\n  Total Volume: 249,839,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 48.3778564453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.93\n  High: \u20b959.16\n  Low: \u20b951.84\n  Total Volume: 171,255,793",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 55.928191375732425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.74\n  High: \u20b959.60\n  Low: \u20b953.16\n  Total Volume: 128,922,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 56.7429495493571,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.36\n  High: \u20b963.13\n  Low: \u20b954.00\n  Total Volume: 140,230,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 59.363874181111655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.19\n  High: \u20b964.76\n  Low: \u20b954.70\n  Total Volume: 175,954,841",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 61.189497756958005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.46\n  High: \u20b968.05\n  Low: \u20b959.55\n  Total Volume: 256,188,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 63.461800765991214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.02\n  High: \u20b980.50\n  Low: \u20b966.37\n  Total Volume: 323,529,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 75.02285283406576,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.24\n  High: \u20b980.40\n  Low: \u20b960.71\n  Total Volume: 301,357,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 68.23713887532553,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.20\n  High: \u20b962.90\n  Low: \u20b958.70\n  Total Volume: 193,012,308",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 60.20350850423177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.25\n  High: \u20b966.07\n  Low: \u20b956.43\n  Total Volume: 238,983,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 60.25344975789388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.51\n  High: \u20b970.28\n  Low: \u20b957.97\n  Total Volume: 203,198,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 62.50976435343424,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.60\n  High: \u20b970.28\n  Low: \u20b958.64\n  Total Volume: 268,759,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 63.60418497721354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.66\n  High: \u20b964.60\n  Low: \u20b958.24\n  Total Volume: 183,696,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 61.65879910786946,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954.22\n  High: \u20b960.01\n  Low: \u20b945.40\n  Total Volume: 228,516,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 54.22170906066894,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.90\n  High: \u20b946.22\n  Low: \u20b943.75\n  Total Volume: 227,398,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 44.898349634806316,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.41\n  High: \u20b945.24\n  Low: \u20b937.14\n  Total Volume: 388,521,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 41.40974260965983,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939.66\n  High: \u20b943.47\n  Low: \u20b935.11\n  Total Volume: 230,450,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 39.65643819173177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.48\n  High: \u20b944.91\n  Low: \u20b936.37\n  Total Volume: 309,904,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 42.48316027323405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.58\n  High: \u20b945.45\n  Low: \u20b938.14\n  Total Volume: 377,774,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 41.58293151855469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.21\n  High: \u20b955.48\n  Low: \u20b941.69\n  Total Volume: 540,708,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 49.210882568359374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.23\n  High: \u20b956.02\n  Low: \u20b943.42\n  Total Volume: 540,194,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 51.22654291788737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.87\n  High: \u20b957.77\n  Low: \u20b951.18\n  Total Volume: 309,949,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 53.86892929077148,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.03\n  High: \u20b962.68\n  Low: \u20b955.97\n  Total Volume: 337,321,673",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 60.03422342936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.93\n  High: \u20b965.67\n  Low: \u20b954.84\n  Total Volume: 230,416,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 58.93337186177572,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.24\n  High: \u20b970.19\n  Low: \u20b964.15\n  Total Volume: 436,392,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 67.2377830505371,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.11\n  High: \u20b964.38\n  Low: \u20b951.93\n  Total Volume: 298,487,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 56.108361689249676,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.05\n  High: \u20b957.43\n  Low: \u20b947.07\n  Total Volume: 319,825,104",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 52.05475298563639,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.01\n  High: \u20b960.93\n  Low: \u20b948.95\n  Total Volume: 214,668,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 57.00516128540039,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.25\n  High: \u20b964.30\n  Low: \u20b956.51\n  Total Volume: 167,853,733",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 59.25402463277181,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.46\n  High: \u20b968.03\n  Low: \u20b954.86\n  Total Volume: 472,455,227",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 62.462276967366535,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.90\n  High: \u20b965.43\n  Low: \u20b944.26\n  Total Volume: 271,084,906",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 53.899688720703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.01\n  High: \u20b953.11\n  Low: \u20b941.67\n  Total Volume: 263,769,057",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 48.00635007222493,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.20\n  High: \u20b950.44\n  Low: \u20b941.86\n  Total Volume: 406,026,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 47.20285860697428,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.87\n  High: \u20b956.50\n  Low: \u20b944.28\n  Total Volume: 327,942,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 47.874598821004234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.46\n  High: \u20b956.25\n  Low: \u20b945.95\n  Total Volume: 265,429,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 51.45876744588216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.14\n  High: \u20b957.34\n  Low: \u20b947.04\n  Total Volume: 195,854,352",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 50.136626434326175,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.43\n  High: \u20b967.55\n  Low: \u20b957.06\n  Total Volume: 288,203,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 62.42653490702311,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.44\n  High: \u20b971.31\n  Low: \u20b961.12\n  Total Volume: 234,841,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 66.43842595418295,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.26\n  High: \u20b977.32\n  Low: \u20b967.32\n  Total Volume: 368,609,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 72.26053161621094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.41\n  High: \u20b969.34\n  Low: \u20b962.08\n  Total Volume: 249,028,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 65.41402600606283,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.47\n  High: \u20b977.48\n  Low: \u20b967.23\n  Total Volume: 283,457,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 72.46704661051432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.82\n  High: \u20b980.42\n  Low: \u20b972.87\n  Total Volume: 246,752,657",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 75.81578852335612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.15\n  High: \u20b984.96\n  Low: \u20b974.13\n  Total Volume: 201,474,036",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 79.14766972859701,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.68\n  High: \u20b992.38\n  Low: \u20b981.53\n  Total Volume: 289,396,684",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 85.68065439860025,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.53\n  High: \u20b985.97\n  Low: \u20b972.68\n  Total Volume: 147,843,457",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 78.53017730712891,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.03\n  High: \u20b979.58\n  Low: \u20b971.87\n  Total Volume: 127,007,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 76.02614415486654,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.83\n  High: \u20b976.96\n  Low: \u20b969.71\n  Total Volume: 246,519,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 73.8312360127767,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.53\n  High: \u20b980.77\n  Low: \u20b974.14\n  Total Volume: 168,623,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 77.52554651896159,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.51\n  High: \u20b977.17\n  Low: \u20b969.55\n  Total Volume: 112,955,969",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 72.50867284138998,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.90\n  High: \u20b975.58\n  Low: \u20b965.66\n  Total Volume: 102,388,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 70.9034797668457,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.01\n  High: \u20b980.66\n  Low: \u20b975.12\n  Total Volume: 189,554,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 79.00715154012045,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.48\n  High: \u20b980.71\n  Low: \u20b969.30\n  Total Volume: 221,227,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 73.47588780721028,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.68\n  High: \u20b997.17\n  Low: \u20b972.30\n  Total Volume: 295,772,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 84.68172887166341,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.74\n  High: \u20b9111.12\n  Low: \u20b991.93\n  Total Volume: 343,157,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 101.73802769978842,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.58\n  High: \u20b9106.78\n  Low: \u20b994.69\n  Total Volume: 222,457,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 101.58141352335612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.11\n  High: \u20b9120.89\n  Low: \u20b9104.81\n  Total Volume: 318,450,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 113.10758616129557,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.34\n  High: \u20b9130.89\n  Low: \u20b9111.96\n  Total Volume: 374,026,738",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 120.33809026082356,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.59\n  High: \u20b9166.08\n  Low: \u20b9136.07\n  Total Volume: 404,585,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 151.59469960530598,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.19\n  High: \u20b9199.78\n  Low: \u20b9162.03\n  Total Volume: 473,861,195",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 187.1893758138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.53\n  High: \u20b9230.13\n  Low: \u20b9188.12\n  Total Volume: 845,283,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 211.5329788208008,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.92\n  High: \u20b9296.22\n  Low: \u20b9210.44\n  Total Volume: 494,743,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 247.9209757486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9357.78\n  High: \u20b9392.03\n  Low: \u20b9297.01\n  Total Volume: 545,966,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 357.7810546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9394.89\n  High: \u20b9434.56\n  Low: \u20b9361.82\n  Total Volume: 462,033,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 394.8854919433594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9377.23\n  High: \u20b9404.06\n  Low: \u20b9337.69\n  Total Volume: 420,908,891",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 377.22637329101565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.58\n  High: \u20b9483.15\n  Low: \u20b9369.42\n  Total Volume: 593,124,865",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 406.5797424316406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9469.85\n  High: \u20b9522.31\n  Low: \u20b9401.76\n  Total Volume: 735,854,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 469.85418294270835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.75\n  High: \u20b9537.19\n  Low: \u20b9448.43\n  Total Volume: 359,231,899",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 495.7542795817057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9484.64\n  High: \u20b9531.76\n  Low: \u20b9440.89\n  Total Volume: 336,190,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 484.6376139322917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9438.94\n  High: \u20b9458.49\n  Low: \u20b9416.86\n  Total Volume: 281,924,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 438.94024047851565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9463.80\n  High: \u20b9495.71\n  Low: \u20b9422.19\n  Total Volume: 285,216,611",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 463.7975697835287,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9399.45\n  High: \u20b9445.53\n  Low: \u20b9359.93\n  Total Volume: 276,386,875",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 399.4479573567708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9378.98\n  High: \u20b9415.40\n  Low: \u20b9352.46\n  Total Volume: 268,803,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 378.9826995849609,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.94\n  High: \u20b9427.75\n  Low: \u20b9376.74\n  Total Volume: 218,242,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 401.9412902832031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.55\n  High: \u20b9421.21\n  Low: \u20b9382.97\n  Total Volume: 232,636,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 402.5520955403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.84\n  High: \u20b9422.81\n  Low: \u20b9396.22\n  Total Volume: 169,801,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 409.8425689697266,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9396.10\n  High: \u20b9410.89\n  Low: \u20b9375.87\n  Total Volume: 144,287,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 396.10471496582034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.34\n  High: \u20b9408.73\n  Low: \u20b9382.20\n  Total Volume: 144,192,659",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 398.34417724609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9357.64\n  High: \u20b9376.41\n  Low: \u20b9335.05\n  Total Volume: 182,843,829",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 357.64341023763023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POWER_FINANCE_CORP\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9364.72\n  High: \u20b9386.80\n  Low: \u20b9338.70\n  Total Volume: 202,013,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POWER_FINANCE_CORP",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 364.71723990604795,
+      "data_type": "market_data"
+    }
+  }
+]

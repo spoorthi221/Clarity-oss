@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.75\n  High: \u20b9163.64\n  Low: \u20b9139.91\n  Total Volume: 2,571,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 149.75031026204428,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9153.92\n  High: \u20b9169.45\n  Low: \u20b9145.81\n  Total Volume: 3,304,971",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 153.92381795247397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.71\n  High: \u20b9204.98\n  Low: \u20b9167.78\n  Total Volume: 5,832,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 191.71286061604818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.04\n  High: \u20b9229.23\n  Low: \u20b9195.47\n  Total Volume: 9,066,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 211.04395446777343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9218.91\n  High: \u20b9235.81\n  Low: \u20b9194.37\n  Total Volume: 26,488,295",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 218.90732116699218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.86\n  High: \u20b9246.60\n  Low: \u20b9219.02\n  Total Volume: 5,718,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 233.8601857503255,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9236.53\n  High: \u20b9256.14\n  Low: \u20b9214.19\n  Total Volume: 11,678,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 236.53453572591147,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.52\n  High: \u20b9254.30\n  Low: \u20b9206.40\n  Total Volume: 6,882,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 234.51533915201824,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9285.66\n  High: \u20b9303.60\n  Low: \u20b9242.44\n  Total Volume: 11,587,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 285.6550059000651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9295.81\n  High: \u20b9316.49\n  Low: \u20b9282.69\n  Total Volume: 4,775,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 295.8107096354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9309.95\n  High: \u20b9360.41\n  Low: \u20b9276.60\n  Total Volume: 12,079,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 309.9510762532552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.86\n  High: \u20b9388.08\n  Low: \u20b9340.58\n  Total Volume: 7,818,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 367.8631907145182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9385.25\n  High: \u20b9408.97\n  Low: \u20b9366.68\n  Total Volume: 4,606,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 385.2521565755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9391.70\n  High: \u20b9414.63\n  Low: \u20b9363.05\n  Total Volume: 4,730,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 391.6961313883464,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.17\n  High: \u20b9471.06\n  Low: \u20b9375.74\n  Total Volume: 10,551,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 420.1693501790365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9461.18\n  High: \u20b9470.25\n  Low: \u20b9451.80\n  Total Volume: 4,797,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 461.1764404296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9503.31\n  High: \u20b9525.09\n  Low: \u20b9453.93\n  Total Volume: 6,938,159",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 503.3075826009115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9486.56\n  High: \u20b9515.94\n  Low: \u20b9458.69\n  Total Volume: 5,126,121",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 486.5569590250651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9475.42\n  High: \u20b9491.60\n  Low: \u20b9428.92\n  Total Volume: 9,145,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 475.4178507486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9410.68\n  High: \u20b9440.36\n  Low: \u20b9381.37\n  Total Volume: 6,516,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 410.6777282714844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9378.06\n  High: \u20b9418.62\n  Low: \u20b9352.52\n  Total Volume: 3,660,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 378.0612050374349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9385.93\n  High: \u20b9402.32\n  Low: \u20b9356.56\n  Total Volume: 4,757,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 385.9291625976563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9361.34\n  High: \u20b9379.51\n  Low: \u20b9335.81\n  Total Volume: 3,719,974",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 361.3400075276693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9376.01\n  High: \u20b9395.51\n  Low: \u20b9343.54\n  Total Volume: 3,278,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 376.0064178466797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.83\n  High: \u20b9431.94\n  Low: \u20b9373.48\n  Total Volume: 3,804,066",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 406.8310150146484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9412.42\n  High: \u20b9425.04\n  Low: \u20b9399.42\n  Total Volume: 2,829,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 412.417084757487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9432.79\n  High: \u20b9459.44\n  Low: \u20b9396.10\n  Total Volume: 6,451,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 432.7943501790365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9390.26\n  High: \u20b9407.35\n  Low: \u20b9370.35\n  Total Volume: 5,505,615",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 390.25502115885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9382.61\n  High: \u20b9400.68\n  Low: \u20b9359.08\n  Total Volume: 4,282,107",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 382.6104766845703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9344.45\n  High: \u20b9361.18\n  Low: \u20b9320.40\n  Total Volume: 6,395,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 344.45338338216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9374.91\n  High: \u20b9390.65\n  Low: \u20b9354.87\n  Total Volume: 4,364,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 374.9113708496094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9435.18\n  High: \u20b9447.32\n  Low: \u20b9384.40\n  Total Volume: 5,376,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 435.1826924641927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.26\n  High: \u20b9508.74\n  Low: \u20b9448.30\n  Total Volume: 5,254,763",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 482.26401875813804,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.42\n  High: \u20b9591.56\n  Low: \u20b9521.31\n  Total Volume: 8,476,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 571.4160034179688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.03\n  High: \u20b9581.19\n  Low: \u20b9450.31\n  Total Volume: 7,777,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 524.0310455322266,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.27\n  High: \u20b9617.16\n  Low: \u20b9485.95\n  Total Volume: 11,276,225",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 554.267891438802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9660.16\n  High: \u20b9707.55\n  Low: \u20b9592.36\n  Total Volume: 22,353,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 660.1584676106771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9733.93\n  High: \u20b9771.88\n  Low: \u20b9691.33\n  Total Volume: 14,733,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 733.9256917317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9740.91\n  High: \u20b9781.56\n  Low: \u20b9669.30\n  Total Volume: 18,328,288",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 740.9083557128906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9689.75\n  High: \u20b9726.97\n  Low: \u20b9659.67\n  Total Volume: 13,459,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 689.7521402994792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9754.64\n  High: \u20b9808.76\n  Low: \u20b9710.31\n  Total Volume: 14,982,611",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 754.6368245442708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9771.82\n  High: \u20b9809.14\n  Low: \u20b9716.67\n  Total Volume: 24,150,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 771.8186116536458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.57\n  High: \u20b9752.01\n  Low: \u20b9715.22\n  Total Volume: 10,108,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 735.5689005533854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9710.13\n  High: \u20b9741.05\n  Low: \u20b9689.92\n  Total Volume: 12,054,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 710.1256083170573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9801.00\n  High: \u20b9877.87\n  Low: \u20b9736.46\n  Total Volume: 16,607,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 801.0029459635417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9853.52\n  High: \u20b9889.16\n  Low: \u20b9810.90\n  Total Volume: 17,913,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 853.5215759277344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9779.00\n  High: \u20b9820.01\n  Low: \u20b9738.61\n  Total Volume: 17,402,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 778.9995056152344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9789.95\n  High: \u20b9837.63\n  Low: \u20b9745.11\n  Total Volume: 21,016,901",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 789.9483378092448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.79\n  High: \u20b9771.99\n  Low: \u20b9701.00\n  Total Volume: 12,318,537",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 735.7901428222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9736.72\n  High: \u20b9775.50\n  Low: \u20b9691.17\n  Total Volume: 11,659,783",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 736.7164510091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.89\n  High: \u20b9790.39\n  Low: \u20b9712.28\n  Total Volume: 11,333,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 757.894942220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9805.40\n  High: \u20b9872.73\n  Low: \u20b9770.42\n  Total Volume: 18,416,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 805.3998596191407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9896.96\n  High: \u20b9944.45\n  Low: \u20b9850.21\n  Total Volume: 21,322,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 896.9642211914063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9938.99\n  High: \u20b91010.56\n  Low: \u20b9877.77\n  Total Volume: 14,467,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 938.9916646321615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91023.34\n  High: \u20b91056.31\n  Low: \u20b9978.82\n  Total Volume: 20,204,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1023.3367635091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9974.80\n  High: \u20b91021.98\n  Low: \u20b9938.24\n  Total Volume: 11,825,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 974.802811686198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9913.27\n  High: \u20b9978.38\n  Low: \u20b9874.81\n  Total Volume: 16,791,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 913.269112141927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9887.79\n  High: \u20b9943.61\n  Low: \u20b9845.08\n  Total Volume: 15,413,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 887.7903930664063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9872.91\n  High: \u20b9903.23\n  Low: \u20b9834.09\n  Total Volume: 9,775,322",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 872.9133687337239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9882.27\n  High: \u20b9930.68\n  Low: \u20b9838.03\n  Total Volume: 9,539,156",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 882.2662618001302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9932.97\n  High: \u20b9963.12\n  Low: \u20b9905.31\n  Total Volume: 12,000,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 932.9738464355469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9933.19\n  High: \u20b9959.04\n  Low: \u20b9912.49\n  Total Volume: 16,066,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 933.1850809733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91020.46\n  High: \u20b91083.76\n  Low: \u20b9940.89\n  Total Volume: 13,950,504",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1020.463309733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91114.43\n  High: \u20b91159.34\n  Low: \u20b91072.18\n  Total Volume: 10,341,669",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1114.4288126627605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91098.99\n  High: \u20b91149.35\n  Low: \u20b91029.74\n  Total Volume: 8,625,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1098.9913208007813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91206.95\n  High: \u20b91249.77\n  Low: \u20b91112.30\n  Total Volume: 10,033,591",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1206.949812825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91105.24\n  High: \u20b91192.69\n  Low: \u20b91038.74\n  Total Volume: 11,849,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1105.2408447265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91081.30\n  High: \u20b91149.06\n  Low: \u20b91028.45\n  Total Volume: 13,877,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1081.30302734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91175.06\n  High: \u20b91246.80\n  Low: \u20b91076.19\n  Total Volume: 12,103,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1175.0590698242188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91470.75\n  High: \u20b91626.33\n  Low: \u20b91274.16\n  Total Volume: 19,917,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1470.750642903646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91641.49\n  High: \u20b91769.14\n  Low: \u20b91567.16\n  Total Volume: 16,862,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1641.4887532552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91688.76\n  High: \u20b91746.00\n  Low: \u20b91608.62\n  Total Volume: 11,189,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1688.759521484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91638.30\n  High: \u20b91765.56\n  Low: \u20b91555.34\n  Total Volume: 10,151,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1638.3034993489584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91792.84\n  High: \u20b91915.31\n  Low: \u20b91743.52\n  Total Volume: 15,517,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1792.8410034179688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91841.46\n  High: \u20b91944.66\n  Low: \u20b91701.51\n  Total Volume: 12,488,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1841.4595296223958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91788.47\n  High: \u20b91978.49\n  Low: \u20b91605.60\n  Total Volume: 18,703,718",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1788.468611653646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92186.38\n  High: \u20b92460.65\n  Low: \u20b91961.25\n  Total Volume: 22,637,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2186.3822387695313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92340.13\n  High: \u20b92482.67\n  Low: \u20b92257.23\n  Total Volume: 36,334,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2340.134871419271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92396.59\n  High: \u20b92691.40\n  Low: \u20b92199.25\n  Total Volume: 19,575,327",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2396.585872395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92318.38\n  High: \u20b92441.60\n  Low: \u20b92185.20\n  Total Volume: 11,322,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2318.383308919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92212.78\n  High: \u20b92350.50\n  Low: \u20b92124.60\n  Total Volume: 11,359,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2212.783341471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92276.61\n  High: \u20b92392.30\n  Low: \u20b92146.40\n  Total Volume: 9,473,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2276.610001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COROMANDEL_INTERNATIONAL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92304.06\n  High: \u20b92408.20\n  Low: \u20b92236.50\n  Total Volume: 9,322,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COROMANDEL_INTERNATIONAL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 2304.0551505253234,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.68\n  High: \u20b960.12\n  Low: \u20b948.81\n  Total Volume: 112,647,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 53.67983487447103,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.63\n  High: \u20b956.53\n  Low: \u20b949.46\n  Total Volume: 125,166,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 51.62945429484049,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.44\n  High: \u20b963.68\n  Low: \u20b955.40\n  Total Volume: 181,922,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 60.43930435180664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.72\n  High: \u20b966.37\n  Low: \u20b959.30\n  Total Volume: 128,311,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 63.71933822631836,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.78\n  High: \u20b965.37\n  Low: \u20b960.99\n  Total Volume: 161,768,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 62.78156611124675,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.81\n  High: \u20b968.49\n  Low: \u20b964.85\n  Total Volume: 164,401,541",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 66.8127337137858,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.66\n  High: \u20b973.74\n  Low: \u20b963.21\n  Total Volume: 137,743,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 68.6565362294515,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.84\n  High: \u20b969.38\n  Low: \u20b960.48\n  Total Volume: 167,723,969",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 64.84375648498535,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.86\n  High: \u20b972.51\n  Low: \u20b964.88\n  Total Volume: 94,099,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 68.8607666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.75\n  High: \u20b977.27\n  Low: \u20b971.45\n  Total Volume: 124,364,275",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 73.75494130452473,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.61\n  High: \u20b979.65\n  Low: \u20b972.46\n  Total Volume: 165,123,513",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 75.61064325968424,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.25\n  High: \u20b975.24\n  Low: \u20b967.97\n  Total Volume: 116,903,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 71.25422668457031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.55\n  High: \u20b973.57\n  Low: \u20b970.88\n  Total Volume: 110,409,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 72.55159759521484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.28\n  High: \u20b976.43\n  Low: \u20b968.59\n  Total Volume: 171,189,928",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 71.27965723673502,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.05\n  High: \u20b977.06\n  Low: \u20b969.26\n  Total Volume: 189,360,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 73.04933395385743,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.53\n  High: \u20b985.93\n  Low: \u20b973.34\n  Total Volume: 278,524,399",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 79.52541020711263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.75\n  High: \u20b990.37\n  Low: \u20b980.91\n  Total Volume: 278,938,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 84.74930013020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.42\n  High: \u20b981.23\n  Low: \u20b971.01\n  Total Volume: 172,261,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 76.4203592936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.86\n  High: \u20b978.76\n  Low: \u20b970.83\n  Total Volume: 146,483,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 74.86484731038412,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.43\n  High: \u20b979.17\n  Low: \u20b968.54\n  Total Volume: 158,178,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 73.43484929402669,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.02\n  High: \u20b970.29\n  Low: \u20b962.27\n  Total Volume: 98,594,341",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 66.01915728251139,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.39\n  High: \u20b971.40\n  Low: \u20b961.31\n  Total Volume: 125,141,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 65.38668251037598,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.32\n  High: \u20b971.12\n  Low: \u20b955.65\n  Total Volume: 191,079,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 64.31848347981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.93\n  High: \u20b975.37\n  Low: \u20b962.90\n  Total Volume: 259,789,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 68.92907752990723,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.30\n  High: \u20b973.45\n  Low: \u20b967.74\n  Total Volume: 124,702,502",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 70.30464299519856,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.76\n  High: \u20b969.71\n  Low: \u20b959.66\n  Total Volume: 158,443,524",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 63.76004257202148,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.65\n  High: \u20b967.93\n  Low: \u20b961.22\n  Total Volume: 233,591,823",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 65.65296999613444,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.58\n  High: \u20b964.64\n  Low: \u20b956.01\n  Total Volume: 195,356,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 60.575235748291014,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.79\n  High: \u20b968.73\n  Low: \u20b959.10\n  Total Volume: 184,852,528",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 62.78586591084798,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.10\n  High: \u20b964.26\n  Low: \u20b947.56\n  Total Volume: 263,395,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 55.09992078145345,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.91\n  High: \u20b962.54\n  Low: \u20b950.12\n  Total Volume: 308,208,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 56.9132142384847,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.63\n  High: \u20b956.87\n  Low: \u20b950.72\n  Total Volume: 271,413,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 53.632533645629884,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.93\n  High: \u20b955.28\n  Low: \u20b947.84\n  Total Volume: 222,758,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 51.92626978556315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.31\n  High: \u20b957.28\n  Low: \u20b947.79\n  Total Volume: 219,375,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 53.30989456176758,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.71\n  High: \u20b945.93\n  Low: \u20b928.06\n  Total Volume: 398,688,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 35.712107531229655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.73\n  High: \u20b934.34\n  Low: \u20b925.41\n  Total Volume: 861,018,685",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 29.727774238586427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.31\n  High: \u20b948.86\n  Low: \u20b934.02\n  Total Volume: 1,382,633,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 41.313306935628255,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.79\n  High: \u20b958.99\n  Low: \u20b944.86\n  Total Volume: 907,619,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 48.79391581217448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954.74\n  High: \u20b960.19\n  Low: \u20b948.47\n  Total Volume: 853,473,676",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 54.73957710266113,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.18\n  High: \u20b955.00\n  Low: \u20b950.05\n  Total Volume: 529,933,567",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 52.182565434773764,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.90\n  High: \u20b974.16\n  Low: \u20b953.75\n  Total Volume: 1,198,144,581",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 65.9042844136556,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.28\n  High: \u20b986.46\n  Low: \u20b972.44\n  Total Volume: 1,207,917,346",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 79.27695795694987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.75\n  High: \u20b9108.80\n  Low: \u20b983.29\n  Total Volume: 1,962,912,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 95.7462257385254,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.60\n  High: \u20b9105.63\n  Low: \u20b988.57\n  Total Volume: 1,398,612,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 96.6028325398763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.19\n  High: \u20b9122.58\n  Low: \u20b997.51\n  Total Volume: 1,775,920,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 109.18590571085612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9121.45\n  High: \u20b9131.45\n  Low: \u20b9117.06\n  Total Volume: 956,773,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 121.44837341308593,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.98\n  High: \u20b9136.41\n  Low: \u20b9121.53\n  Total Volume: 741,083,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 127.9764773050944,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.93\n  High: \u20b9250.26\n  Low: \u20b9134.08\n  Total Volume: 3,176,626,743",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 188.934103902181,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9225.03\n  High: \u20b9243.07\n  Low: \u20b9209.90\n  Total Volume: 1,672,782,393",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 225.03078053792316,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9224.39\n  High: \u20b9241.85\n  Low: \u20b9203.38\n  Total Volume: 855,257,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 224.38558654785157,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9224.62\n  High: \u20b9247.39\n  Low: \u20b9198.71\n  Total Volume: 1,020,286,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 224.61902313232423,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.58\n  High: \u20b9281.87\n  Low: \u20b9221.72\n  Total Volume: 1,317,918,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 244.57942962646484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9225.23\n  High: \u20b9241.70\n  Low: \u20b9213.06\n  Total Volume: 683,661,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 225.2269287109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.17\n  High: \u20b9227.95\n  Low: \u20b9191.09\n  Total Volume: 495,529,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 211.17429860432944,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9227.76\n  High: \u20b9242.51\n  Low: \u20b9213.73\n  Total Volume: 605,410,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 227.75999450683594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.27\n  High: \u20b9240.60\n  Low: \u20b9208.10\n  Total Volume: 426,441,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 220.2743708292643,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.88\n  High: \u20b9226.82\n  Low: \u20b9214.72\n  Total Volume: 292,211,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 220.87570546468098,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.36\n  High: \u20b9221.43\n  Low: \u20b9193.05\n  Total Volume: 286,794,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 207.35550486246746,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9200.99\n  High: \u20b9208.73\n  Low: \u20b9195.84\n  Total Volume: 271,611,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 200.98757680257162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.25\n  High: \u20b9207.12\n  Low: \u20b9180.35\n  Total Volume: 261,723,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 195.24712829589845,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.32\n  High: \u20b9212.75\n  Low: \u20b9191.87\n  Total Volume: 243,301,904",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 201.3209223429362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9219.24\n  High: \u20b9227.20\n  Low: \u20b9211.43\n  Total Volume: 287,834,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 219.2413065592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9230.05\n  High: \u20b9247.14\n  Low: \u20b9215.08\n  Total Volume: 415,429,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 230.04938303629558,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9256.10\n  High: \u20b9269.06\n  Low: \u20b9242.54\n  Total Volume: 363,952,230",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 256.1046620686849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.22\n  High: \u20b9259.91\n  Low: \u20b9231.95\n  Total Volume: 227,004,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 248.22276560465494,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9315.70\n  High: \u20b9337.19\n  Low: \u20b9265.10\n  Total Volume: 854,318,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 315.7029256184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.40\n  High: \u20b9403.15\n  Low: \u20b9341.94\n  Total Volume: 578,015,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 368.40392252604164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.76\n  High: \u20b9425.41\n  Low: \u20b9361.93\n  Total Volume: 592,471,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 389.7620564778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9431.27\n  High: \u20b9453.07\n  Low: \u20b9407.45\n  Total Volume: 481,015,286",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 431.2661102294922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9433.63\n  High: \u20b9451.79\n  Low: \u20b9395.43\n  Total Volume: 390,362,427",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 433.63441569010416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9427.38\n  High: \u20b9461.68\n  Low: \u20b9403.08\n  Total Volume: 454,659,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 427.3813537597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.06\n  High: \u20b9482.66\n  Low: \u20b9414.56\n  Total Volume: 451,460,367",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 442.064936319987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9436.48\n  High: \u20b9462.93\n  Low: \u20b9397.01\n  Total Volume: 368,744,293",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 436.4761606852214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9413.07\n  High: \u20b9438.17\n  Low: \u20b9387.47\n  Total Volume: 295,161,411",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 413.07057291666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9362.35\n  High: \u20b9394.33\n  Low: \u20b9337.96\n  Total Volume: 241,988,089",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 362.3490936279297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.30\n  High: \u20b9381.16\n  Low: \u20b9335.18\n  Total Volume: 189,547,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 353.3040018717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9378.81\n  High: \u20b9395.62\n  Low: \u20b9352.77\n  Total Volume: 218,868,474",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 378.81386311848956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9397.14\n  High: \u20b9410.78\n  Low: \u20b9382.30\n  Total Volume: 178,185,894",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 397.1414398193359,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9400.04\n  High: \u20b9414.70\n  Low: \u20b9385.55\n  Total Volume: 172,665,785",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 400.0366668701172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9386.11\n  High: \u20b9396.30\n  Low: \u20b9371.10\n  Total Volume: 115,970,828",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 386.1083292643229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9395.48\n  High: \u20b9410.70\n  Low: \u20b9383.80\n  Total Volume: 135,786,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 395.48333028157555,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9385.60\n  High: \u20b9395.85\n  Low: \u20b9374.15\n  Total Volume: 134,467,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 385.60166727701824,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_POWER\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.43\n  High: \u20b9393.10\n  Low: \u20b9345.25\n  Total Volume: 112,421,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_POWER",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 370.4327603044181,
+      "data_type": "market_data"
+    }
+  }
+]

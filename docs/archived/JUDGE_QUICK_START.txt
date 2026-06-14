@@ -1,0 +1,225 @@
+================================================================================
+                        🧑‍⚖️ JUDGE LLM - QUICK START
+================================================================================
+
+WHAT IS IT?
+  A Judge LLM that evaluates if Clarity is using tools correctly or hallucinating.
+  Gives you a 0-100 score + specific issues + fixes.
+
+WHY YOU NEED IT?
+  ✅ Know exactly what's broken with tools
+  ✅ Get objective scoring (not subjective)
+  ✅ Get specific fixes (not vague feedback)
+  ✅ Track improvements over time
+
+================================================================================
+                          RUN IT NOW (90 seconds)
+================================================================================
+
+  cd /Users/spoorthiv/Desktop/Clarity
+  python3 run_judge_tests.py
+
+This will:
+  • Run 4 different queries through Clarity
+  • Have Judge evaluate each response
+  • Show you the score and issues
+  • Give you specific fixes for each problem
+
+================================================================================
+                          WHAT YOU'LL SEE
+================================================================================
+
+Example output for a bad response:
+
+  TEST 1/4: Market data query
+  📊 Overall Score: ❌ 42/100 (POOR)
+  📈 Data Usage: poor
+  
+  🔴 [CRITICAL] missing_data
+     Description: Market data available but not cited
+     Example: Tool returned "NIFTY: 25,424" but response says "positive sentiment"
+     Fix: LLM should quote actual data instead of generic prose
+  
+  💡 Recommendations:
+     🔴 Lower temperature from 0.3 to 0.1
+     🔴 Add "MUST cite exact numbers" to system prompt
+
+Example output for a good response:
+
+  TEST 1/4: Market data query
+  📊 Overall Score: ✅ 88/100 (GOOD)
+  📈 Data Usage: good
+  
+  ✅ No critical issues found!
+  
+  💡 Recommendations:
+     ✅ Clarity is working well
+     Next: Add frontend UI badges to show tools used
+
+================================================================================
+                       WHAT EACH SCORE MEANS
+================================================================================
+
+  90-100: ✅ Excellent - Tools working perfectly
+  75-89:  ⚠️  Good - Minor issues, mostly cosmetic
+  60-74:  🟠 Needs Work - Some tools broken or not used
+  40-59:  🔴 Poor - Major issues, tools not cited
+  0-39:   ❌ Critical - Hallucinating or completely generic
+
+================================================================================
+                        THEN WHAT? (Fix Workflow)
+================================================================================
+
+  STEP 1: Run diagnostic
+    python3 run_judge_tests.py
+    
+  STEP 2: Note low-scoring tests and their issues
+    • If score < 60, tools aren't being used properly
+    • If score 60-75, responses are too generic
+    • If score > 75, mostly UI/visibility issues
+
+  STEP 3: Apply fixes from recommendations
+    • Lower temperature: 0.3 → 0.1
+    • Update system prompt with "MUST cite exact data"
+    • Check backend logs for "TOOL COMPLETED"
+    • Add tool badges to frontend
+
+  STEP 4: Rerun diagnostic
+    python3 run_judge_tests.py
+    Confirm improvements
+
+================================================================================
+                          KEY COMMANDS
+================================================================================
+
+  # Run full diagnostic (recommended)
+  python3 run_judge_tests.py
+
+  # Run single test
+  python3 -c "
+  from backend.agent.judge_llm import judge_clarity_response
+  import json
+  result = judge_clarity_response(
+      query='What is NIFTY?',
+      tool_outputs={'get_market_data': json.dumps({'current': 25424})},
+      llm_response='The market is positive',
+      tools_called=['get_market_data']
+  )
+  print(f'Score: {result[\"overall_score\"]}/100')
+  print(f'Issues: {[i[\"type\"] for i in result[\"issues\"]]}')
+  "
+
+  # Check specific issue
+  python3 run_judge_tests.py 2>&1 | grep -A 2 "CRITICAL\|HIGH"
+
+================================================================================
+                       JUDGE OUTPUT EXAMPLE
+================================================================================
+
+Judge evaluates 3 things:
+
+1. DATA CITATION
+   ✅ Does response include actual numbers? (if tool returned them)
+   ✅ Does response cite sources? (if web search returned them)
+   ❌ Or just generic "market is positive sentiment"?
+
+2. HALLUCINATION
+   ✅ Numbers actually in tool output?
+   ❌ Or made up by LLM?
+
+3. TOOL USAGE
+   ✅ Were tools called?
+   ✅ Did they return data?
+   ✅ Was that data used?
+   ❌ Or ignored by LLM?
+
+================================================================================
+                           COMMON ISSUES
+================================================================================
+
+Issue #1: Generic Response
+  Problem: "Market showing positive sentiment today"
+  Judge: ❌ 35/100 - Generic, no specific data
+  Fix: Lower temperature 0.3 → 0.1
+       Update prompt: "ALWAYS cite exact numbers from tools"
+
+Issue #2: Missing Data
+  Problem: Tool returned NIFTY: 25,424 but response ignores it
+  Judge: ❌ 25/100 - Tool data not used
+  Fix: Check logs "TOOL COMPLETED"
+       Verify tool output reaching LLM
+
+Issue #3: Hallucinated Numbers
+  Problem: Response says "~38% win rate" but tool didn't return this
+  Judge: ❌ 15/100 - Hallucination detected
+  Fix: Add verification layer
+       Force LLM to cite tool outputs only
+
+Issue #4: Tools Called But Response Generic
+  Problem: get_market_data called but no prices in response
+  Judge: ⚠️ 55/100 - Partial usage
+  Fix: Check LLM model isn't too creative
+       Force format in prompt
+
+================================================================================
+                         WHO USES JUDGE?
+================================================================================
+
+Backend Developer:
+  → Run diagnostic to find bugs
+  → Judge output guides you to fix
+
+QA/Tester:
+  → Run tests daily
+  → Track score over time
+  → Catch regressions
+
+CI/CD:
+  → Add to automated tests
+  → Fail deployment if score < 70
+  → Track metrics in dashboard
+
+Product Owner:
+  → Monitor quality score
+  → Know when system is healthy
+  → Report to users if needed
+
+================================================================================
+                       FILES YOU HAVE NOW
+================================================================================
+
+  backend/agent/judge_llm.py
+    └─ The Judge class - evaluates responses
+
+  run_judge_tests.py
+    └─ Test runner - runs 4 queries and judges them
+
+  JUDGE_GUIDE.md
+    └─ Full documentation - everything Judge can do
+
+  JUDGE_README.md
+    └─ Overview and integration guide
+
+  JUDGE_QUICK_START.txt
+    └─ This file!
+
+================================================================================
+                          START HERE
+================================================================================
+
+Right now, run this (takes 2 minutes):
+
+  cd /Users/spoorthiv/Desktop/Clarity
+  python3 run_judge_tests.py
+
+Then:
+
+  1. Look at the overall score
+  2. Read the issues (what's wrong)
+  3. Follow the recommendations (how to fix)
+  4. Apply fixes
+  5. Run again to verify
+
+That's it. Judge will tell you exactly what to do.
+
+================================================================================

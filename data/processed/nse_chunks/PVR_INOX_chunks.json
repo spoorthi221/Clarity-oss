@@ -1,0 +1,314 @@
+[
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2022-11-10 00:00:00+05:30 to 2022-12-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91835.30\n  High: \u20b91917.20\n  Low: \u20b91728.00\n  Total Volume: 15,330,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2022-11-10",
+      "end_date": "2022-12-21",
+      "rows": 30,
+      "avg_close": 1835.2999959309896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2022-12-22 00:00:00+05:30 to 2023-02-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91688.18\n  High: \u20b91754.00\n  Low: \u20b91610.90\n  Total Volume: 22,711,249",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2022-12-22",
+      "end_date": "2023-02-02",
+      "rows": 30,
+      "avg_close": 1688.1750081380208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2023-02-03 00:00:00+05:30 to 2023-03-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91611.54\n  High: \u20b91713.00\n  Low: \u20b91497.05\n  Total Volume: 12,748,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2023-02-03",
+      "end_date": "2023-03-17",
+      "rows": 30,
+      "avg_close": 1611.5416707356771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2023-03-20 00:00:00+05:30 to 2023-05-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91510.43\n  High: \u20b91570.20\n  Low: \u20b91448.90\n  Total Volume: 15,403,901",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2023-03-20",
+      "end_date": "2023-05-05",
+      "rows": 30,
+      "avg_close": 1510.4283365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2023-05-08 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91421.64\n  High: \u20b91498.80\n  Low: \u20b91348.00\n  Total Volume: 18,440,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2023-05-08",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 1421.638330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91530.69\n  High: \u20b91720.85\n  Low: \u20b91373.45\n  Total Volume: 25,059,159",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-22",
+      "rows": 30,
+      "avg_close": 1530.6916585286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2023-08-23 00:00:00+05:30 to 2023-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91750.24\n  High: \u20b91849.20\n  Low: \u20b91687.95\n  Total Volume: 17,543,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2023-08-23",
+      "end_date": "2023-10-05",
+      "rows": 30,
+      "avg_close": 1750.2399943033854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2023-10-06 00:00:00+05:30 to 2023-11-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91667.42\n  High: \u20b91773.00\n  Low: \u20b91575.55\n  Total Volume: 13,350,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2023-10-06",
+      "end_date": "2023-11-20",
+      "rows": 30,
+      "avg_close": 1667.4199991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2023-11-21 00:00:00+05:30 to 2024-01-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91715.94\n  High: \u20b91811.55\n  Low: \u20b91652.00\n  Total Volume: 17,772,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2023-11-21",
+      "end_date": "2024-01-03",
+      "rows": 30,
+      "avg_close": 1715.9433471679688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2024-01-04 00:00:00+05:30 to 2024-02-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91467.90\n  High: \u20b91665.05\n  Low: \u20b91361.85\n  Total Volume: 23,444,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2024-01-04",
+      "end_date": "2024-02-19",
+      "rows": 30,
+      "avg_close": 1467.9000040690105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2024-02-20 00:00:00+05:30 to 2024-04-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91357.65\n  High: \u20b91415.50\n  Low: \u20b91272.65\n  Total Volume: 15,869,627",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2024-02-20",
+      "end_date": "2024-04-04",
+      "rows": 30,
+      "avg_close": 1357.6516723632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2024-04-05 00:00:00+05:30 to 2024-05-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91362.05\n  High: \u20b91433.35\n  Low: \u20b91285.20\n  Total Volume: 21,204,249",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2024-04-05",
+      "end_date": "2024-05-22",
+      "rows": 30,
+      "avg_close": 1362.0549886067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2024-05-23 00:00:00+05:30 to 2024-07-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91384.39\n  High: \u20b91497.80\n  Low: \u20b91270.45\n  Total Volume: 19,856,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2024-05-23",
+      "end_date": "2024-07-04",
+      "rows": 30,
+      "avg_close": 1384.3866658528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2024-07-05 00:00:00+05:30 to 2024-08-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91465.16\n  High: \u20b91523.70\n  Low: \u20b91402.50\n  Total Volume: 15,800,236",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2024-07-05",
+      "end_date": "2024-08-19",
+      "rows": 30,
+      "avg_close": 1465.1566609700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2024-08-20 00:00:00+05:30 to 2024-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91600.06\n  High: \u20b91740.00\n  Low: \u20b91485.80\n  Total Volume: 14,312,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2024-08-20",
+      "end_date": "2024-10-01",
+      "rows": 30,
+      "avg_close": 1600.0616658528645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2024-10-03 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91545.91\n  High: \u20b91629.70\n  Low: \u20b91435.75\n  Total Volume: 15,613,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2024-10-03",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1545.9099934895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91457.05\n  High: \u20b91598.30\n  Low: \u20b91304.90\n  Total Volume: 20,376,251",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1457.0516560872395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91118.18\n  High: \u20b91320.20\n  Low: \u20b91035.75\n  Total Volume: 21,621,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1118.1799886067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9963.99\n  High: \u20b91060.45\n  Low: \u20b9895.20\n  Total Volume: 16,485,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 963.9850016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9946.12\n  High: \u20b91012.10\n  Low: \u20b9848.70\n  Total Volume: 11,305,038",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 946.1199991861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9986.68\n  High: \u20b91060.35\n  Low: \u20b9940.65\n  Total Volume: 10,518,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 986.6766682942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9996.81\n  High: \u20b91067.45\n  Low: \u20b9960.10\n  Total Volume: 12,402,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 996.813330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91112.57\n  High: \u20b91146.30\n  Low: \u20b91055.65\n  Total Volume: 12,765,397",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1112.5733357747397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91133.69\n  High: \u20b91241.00\n  Low: \u20b91075.00\n  Total Volume: 10,999,647",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1133.686669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91089.88\n  High: \u20b91153.20\n  Low: \u20b91044.30\n  Total Volume: 10,253,327",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1089.8766682942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PVR_INOX\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91001.49\n  High: \u20b91060.40\n  Low: \u20b9931.00\n  Total Volume: 12,081,799",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PVR_INOX",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 28,
+      "avg_close": 1001.4892839704241,
+      "data_type": "market_data"
+    }
+  }
+]

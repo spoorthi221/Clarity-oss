@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.78\n  High: \u20b938.84\n  Low: \u20b933.75\n  Total Volume: 574,741,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 36.778445434570315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.15\n  High: \u20b946.00\n  Low: \u20b935.69\n  Total Volume: 758,257,302",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 40.148111724853514,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.28\n  High: \u20b946.46\n  Low: \u20b942.56\n  Total Volume: 485,584,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 44.278489430745445,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.78\n  High: \u20b945.46\n  Low: \u20b940.16\n  Total Volume: 752,146,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 42.782792536417645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.91\n  High: \u20b941.47\n  Low: \u20b936.04\n  Total Volume: 925,651,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 38.91133219401042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.02\n  High: \u20b937.32\n  Low: \u20b934.18\n  Total Volume: 578,242,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 36.02246119181315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.95\n  High: \u20b938.67\n  Low: \u20b932.22\n  Total Volume: 721,188,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 35.951510747273765,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.81\n  High: \u20b934.84\n  Low: \u20b931.49\n  Total Volume: 565,977,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 32.81212876637777,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.44\n  High: \u20b940.08\n  Low: \u20b932.90\n  Total Volume: 601,731,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 36.436222585042316,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.44\n  High: \u20b940.19\n  Low: \u20b936.69\n  Total Volume: 517,711,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 38.443908309936525,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.48\n  High: \u20b937.15\n  Low: \u20b934.27\n  Total Volume: 609,081,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 35.48295593261719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.10\n  High: \u20b940.15\n  Low: \u20b934.71\n  Total Volume: 668,594,488",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 38.09899088541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.58\n  High: \u20b947.51\n  Low: \u20b938.40\n  Total Volume: 761,901,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 43.58241500854492,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.68\n  High: \u20b950.61\n  Low: \u20b942.93\n  Total Volume: 600,758,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 46.68323911031087,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.82\n  High: \u20b956.13\n  Low: \u20b948.00\n  Total Volume: 540,895,756",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 52.82053489685059,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.37\n  High: \u20b954.10\n  Low: \u20b947.90\n  Total Volume: 829,851,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 50.36618639628092,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.99\n  High: \u20b955.83\n  Low: \u20b947.94\n  Total Volume: 684,044,146",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 51.98839543660482,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.39\n  High: \u20b962.89\n  Low: \u20b952.32\n  Total Volume: 1,020,558,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 57.387675221761064,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.61\n  High: \u20b970.25\n  Low: \u20b960.75\n  Total Volume: 951,902,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 63.61339022318522,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.60\n  High: \u20b970.83\n  Low: \u20b957.46\n  Total Volume: 987,601,542",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 65.5992608388265,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.86\n  High: \u20b962.04\n  Low: \u20b946.07\n  Total Volume: 1,491,176,832",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 56.86052678426107,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.50\n  High: \u20b958.16\n  Low: \u20b946.83\n  Total Volume: 1,550,915,592",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 53.50377260843913,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.73\n  High: \u20b957.53\n  Low: \u20b946.96\n  Total Volume: 1,154,372,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 52.72942924499512,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.12\n  High: \u20b953.11\n  Low: \u20b946.00\n  Total Volume: 1,430,174,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 49.11558494567871,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.89\n  High: \u20b946.94\n  Low: \u20b940.55\n  Total Volume: 1,121,170,308",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 43.89349174499512,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.65\n  High: \u20b940.64\n  Low: \u20b934.52\n  Total Volume: 1,558,189,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 36.646920649210614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939.57\n  High: \u20b941.99\n  Low: \u20b937.24\n  Total Volume: 1,457,644,182",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 39.57213300069173,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.53\n  High: \u20b941.73\n  Low: \u20b935.72\n  Total Volume: 1,394,441,834",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 38.53265431722005,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.00\n  High: \u20b940.55\n  Low: \u20b936.13\n  Total Volume: 1,081,732,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 38.00092837015788,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.62\n  High: \u20b937.24\n  Low: \u20b926.26\n  Total Volume: 2,138,966,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 30.616496086120605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.19\n  High: \u20b934.09\n  Low: \u20b926.49\n  Total Volume: 2,564,981,994",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 30.194236755371094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.60\n  High: \u20b937.80\n  Low: \u20b933.34\n  Total Volume: 1,623,965,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 35.60369402567546,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.27\n  High: \u20b938.10\n  Low: \u20b934.67\n  Total Volume: 874,655,834",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 36.27042655944824,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.58\n  High: \u20b939.28\n  Low: \u20b935.38\n  Total Volume: 1,181,330,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 37.5774346669515,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.35\n  High: \u20b935.35\n  Low: \u20b915.75\n  Total Volume: 2,579,458,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 25.353181838989258,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921.22\n  High: \u20b923.93\n  Low: \u20b919.68\n  Total Volume: 1,948,712,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 21.215571149190268,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923.11\n  High: \u20b925.71\n  Low: \u20b919.40\n  Total Volume: 3,412,581,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 23.114131291707356,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924.53\n  High: \u20b932.59\n  Low: \u20b922.24\n  Total Volume: 3,048,887,106",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 24.532718594868978,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.97\n  High: \u20b936.43\n  Low: \u20b930.60\n  Total Volume: 3,048,774,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 32.973387972513834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.56\n  High: \u20b941.62\n  Low: \u20b933.07\n  Total Volume: 2,367,904,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 36.5625197092692,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.96\n  High: \u20b945.73\n  Low: \u20b940.61\n  Total Volume: 1,738,517,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 42.96292228698731,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.93\n  High: \u20b962.12\n  Low: \u20b943.33\n  Total Volume: 2,322,549,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 53.9299254099528,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.83\n  High: \u20b961.73\n  Low: \u20b950.19\n  Total Volume: 1,566,270,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 56.83261960347493,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.25\n  High: \u20b956.11\n  Low: \u20b950.24\n  Total Volume: 1,298,266,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 52.2469721476237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.61\n  High: \u20b960.27\n  Low: \u20b951.24\n  Total Volume: 1,065,621,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 56.607869466145836,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.84\n  High: \u20b964.57\n  Low: \u20b955.54\n  Total Volume: 1,155,462,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 57.84284782409668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.02\n  High: \u20b961.07\n  Low: \u20b953.73\n  Total Volume: 1,028,465,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 57.02393290201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.90\n  High: \u20b967.28\n  Low: \u20b958.53\n  Total Volume: 1,168,059,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 62.90164782206217,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.03\n  High: \u20b969.87\n  Low: \u20b954.78\n  Total Volume: 956,845,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 61.03272972106934,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.85\n  High: \u20b963.99\n  Low: \u20b955.03\n  Total Volume: 677,643,616",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 59.851352564493816,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.74\n  High: \u20b963.30\n  Low: \u20b945.55\n  Total Volume: 1,251,220,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 55.735290654500325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.01\n  High: \u20b959.97\n  Low: \u20b950.90\n  Total Volume: 778,609,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 56.01321551005046,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.22\n  High: \u20b965.92\n  Low: \u20b953.45\n  Total Volume: 1,003,696,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 60.22345136006673,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.49\n  High: \u20b968.70\n  Low: \u20b959.67\n  Total Volume: 798,907,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 65.49220479329428,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.81\n  High: \u20b976.33\n  Low: \u20b965.78\n  Total Volume: 968,938,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 69.81397323608398,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.76\n  High: \u20b977.05\n  Low: \u20b966.15\n  Total Volume: 710,472,698",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 71.76466471354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.32\n  High: \u20b970.92\n  Low: \u20b966.48\n  Total Volume: 676,819,094",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 68.31587270100911,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.22\n  High: \u20b970.27\n  Low: \u20b963.77\n  Total Volume: 536,211,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 67.2225565592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.20\n  High: \u20b971.20\n  Low: \u20b965.04\n  Total Volume: 626,002,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 68.19636357625326,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.43\n  High: \u20b967.54\n  Low: \u20b962.27\n  Total Volume: 472,876,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 64.43144963582357,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.81\n  High: \u20b971.57\n  Low: \u20b963.03\n  Total Volume: 503,169,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 67.81470591227213,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.87\n  High: \u20b980.72\n  Low: \u20b967.61\n  Total Volume: 785,647,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 74.87368469238281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.11\n  High: \u20b988.78\n  Low: \u20b981.03\n  Total Volume: 892,364,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 86.10893249511719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.58\n  High: \u20b988.41\n  Low: \u20b980.70\n  Total Volume: 972,726,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 84.5837511698405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.12\n  High: \u20b983.85\n  Low: \u20b977.60\n  Total Volume: 498,536,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 81.12056198120118,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.01\n  High: \u20b987.40\n  Low: \u20b979.60\n  Total Volume: 984,001,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 83.01391881306967,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.81\n  High: \u20b984.58\n  Low: \u20b979.78\n  Total Volume: 1,029,326,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 81.80912755330404,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.26\n  High: \u20b985.69\n  Low: \u20b975.11\n  Total Volume: 867,572,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 80.25873667399088,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.36\n  High: \u20b9109.63\n  Low: \u20b981.89\n  Total Volume: 1,314,957,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 93.35513661702474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.31\n  High: \u20b9117.10\n  Low: \u20b9100.46\n  Total Volume: 926,279,238",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 112.31404876708984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9117.74\n  High: \u20b9126.57\n  Low: \u20b9108.30\n  Total Volume: 742,201,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 117.74294738769531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.46\n  High: \u20b9126.77\n  Low: \u20b9108.99\n  Total Volume: 496,425,994",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 118.46089197794596,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.41\n  High: \u20b9110.60\n  Low: \u20b9100.66\n  Total Volume: 570,749,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 105.41444829305013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.86\n  High: \u20b9114.77\n  Low: \u20b9106.03\n  Total Volume: 381,565,650",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 110.85543289184571,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.10\n  High: \u20b9115.21\n  Low: \u20b996.28\n  Total Volume: 391,381,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 103.0974858601888,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.64\n  High: \u20b9110.89\n  Low: \u20b995.70\n  Total Volume: 637,980,672",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 103.63900655110677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.02\n  High: \u20b9116.81\n  Low: \u20b996.42\n  Total Volume: 314,896,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 107.02249399820964,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.25\n  High: \u20b9123.62\n  Low: \u20b9115.65\n  Total Volume: 427,707,534",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 118.25060170491537,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.92\n  High: \u20b9125.62\n  Low: \u20b9119.00\n  Total Volume: 267,292,731",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 122.91820551554362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.85\n  High: \u20b9139.94\n  Low: \u20b9114.64\n  Total Volume: 537,974,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 129.84539159138998,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.35\n  High: \u20b9143.07\n  Low: \u20b9133.60\n  Total Volume: 407,675,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 138.35170288085936,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.36\n  High: \u20b9171.57\n  Low: \u20b9140.33\n  Total Volume: 579,683,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 154.35546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ASHOK_LEYLAND\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.84\n  High: \u20b9196.69\n  Low: \u20b9173.56\n  Total Volume: 481,643,227",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ASHOK_LEYLAND",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 184.83999896871632,
+      "data_type": "market_data"
+    }
+  }
+]

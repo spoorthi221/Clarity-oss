@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.04\n  High: \u20b978.98\n  Low: \u20b970.77\n  Total Volume: 33,365,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 75.03789978027343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.21\n  High: \u20b979.13\n  Low: \u20b970.73\n  Total Volume: 38,615,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 75.20933329264322,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.06\n  High: \u20b980.69\n  Low: \u20b976.49\n  Total Volume: 12,298,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 79.06120045979817,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.34\n  High: \u20b984.05\n  Low: \u20b978.41\n  Total Volume: 12,691,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 82.34166641235352,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.82\n  High: \u20b988.67\n  Low: \u20b984.29\n  Total Volume: 15,026,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 86.82029978434245,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.09\n  High: \u20b991.28\n  Low: \u20b987.37\n  Total Volume: 8,380,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 89.08766733805338,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.98\n  High: \u20b989.29\n  Low: \u20b985.01\n  Total Volume: 19,218,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 87.98053334554037,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.83\n  High: \u20b984.18\n  Low: \u20b980.78\n  Total Volume: 19,047,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 82.83433303833007,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.68\n  High: \u20b989.66\n  Low: \u20b981.86\n  Total Volume: 10,539,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 85.68396606445313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.20\n  High: \u20b993.46\n  Low: \u20b989.04\n  Total Volume: 32,788,250",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 91.19776611328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.15\n  High: \u20b995.56\n  Low: \u20b992.60\n  Total Volume: 9,322,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 94.14756673177084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b997.60\n  High: \u20b998.95\n  Low: \u20b995.53\n  Total Volume: 6,799,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 97.59693349202475,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.48\n  High: \u20b9103.78\n  Low: \u20b997.27\n  Total Volume: 15,577,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 100.4766009012858,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9102.22\n  High: \u20b9103.76\n  Low: \u20b999.78\n  Total Volume: 11,925,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 102.22103398640951,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.85\n  High: \u20b9106.95\n  Low: \u20b9100.62\n  Total Volume: 12,941,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 103.84756673177084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.06\n  High: \u20b9107.67\n  Low: \u20b9103.77\n  Total Volume: 6,754,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 106.06166661580404,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.12\n  High: \u20b9114.19\n  Low: \u20b9105.21\n  Total Volume: 24,918,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 109.11989974975586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.08\n  High: \u20b9114.63\n  Low: \u20b9105.07\n  Total Volume: 18,953,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 109.08263371785482,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.99\n  High: \u20b9109.78\n  Low: \u20b9103.68\n  Total Volume: 23,451,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 106.99193394978842,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.48\n  High: \u20b9111.79\n  Low: \u20b9107.86\n  Total Volume: 6,691,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 110.48370030721028,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.48\n  High: \u20b9114.63\n  Low: \u20b9110.05\n  Total Volume: 4,236,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 112.48213373819986,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.97\n  High: \u20b9122.19\n  Low: \u20b9114.93\n  Total Volume: 6,123,580",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 118.97116648356119,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114.35\n  High: \u20b9121.06\n  Low: \u20b9107.01\n  Total Volume: 13,087,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 114.3537000020345,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9110.08\n  High: \u20b9113.80\n  Low: \u20b9105.02\n  Total Volume: 12,795,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 110.08243306477864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.76\n  High: \u20b9114.54\n  Low: \u20b9109.88\n  Total Volume: 16,677,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 112.76233342488607,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.37\n  High: \u20b9115.70\n  Low: \u20b9111.38\n  Total Volume: 24,523,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 113.36713358561198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.95\n  High: \u20b9123.75\n  Low: \u20b9113.71\n  Total Volume: 17,936,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 119.94639994303385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.16\n  High: \u20b9126.80\n  Low: \u20b9117.22\n  Total Volume: 21,772,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 122.16069946289062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.06\n  High: \u20b9126.59\n  Low: \u20b9121.35\n  Total Volume: 14,170,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 124.06476669311523,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9117.50\n  High: \u20b9123.27\n  Low: \u20b9113.87\n  Total Volume: 17,523,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 117.49999974568685,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.40\n  High: \u20b9123.00\n  Low: \u20b9113.52\n  Total Volume: 36,305,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 118.3970329284668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9125.63\n  High: \u20b9128.41\n  Low: \u20b9122.48\n  Total Volume: 21,742,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 125.62866694132487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.62\n  High: \u20b9130.41\n  Low: \u20b913.02\n  Total Volume: 17,880,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 120.62216593424479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.47\n  High: \u20b9131.19\n  Low: \u20b9124.42\n  Total Volume: 17,419,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 128.4703333536784,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.69\n  High: \u20b9124.04\n  Low: \u20b983.52\n  Total Volume: 148,175,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 101.68766682942709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b997.75\n  High: \u20b9104.18\n  Low: \u20b993.93\n  Total Volume: 73,657,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 97.74633331298828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.60\n  High: \u20b9115.07\n  Low: \u20b9101.38\n  Total Volume: 87,657,031",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 108.60033289591472,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.13\n  High: \u20b9121.13\n  Low: \u20b9112.93\n  Total Volume: 60,163,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 118.1306660970052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9121.26\n  High: \u20b9124.04\n  Low: \u20b9115.76\n  Total Volume: 40,573,121",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 121.25633366902669,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.64\n  High: \u20b9135.83\n  Low: \u20b9122.38\n  Total Volume: 55,404,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 127.6403325398763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.91\n  High: \u20b9148.77\n  Low: \u20b9136.25\n  Total Volume: 58,419,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 141.9106674194336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9153.96\n  High: \u20b9161.46\n  Low: \u20b9146.10\n  Total Volume: 70,052,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 153.9616694132487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.75\n  High: \u20b9163.93\n  Low: \u20b9153.86\n  Total Volume: 70,179,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 159.75033162434895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9156.88\n  High: \u20b9159.69\n  Low: \u20b9153.29\n  Total Volume: 58,072,746",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 156.88233337402343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9166.07\n  High: \u20b9170.27\n  Low: \u20b9157.47\n  Total Volume: 39,007,952",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 166.07166646321613,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.53\n  High: \u20b9175.13\n  Low: \u20b9168.54\n  Total Volume: 32,111,506",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 170.52900085449218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.86\n  High: \u20b9190.22\n  Low: \u20b9175.37\n  Total Volume: 35,073,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 182.8566685994466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.56\n  High: \u20b9198.91\n  Low: \u20b9189.22\n  Total Volume: 45,193,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 193.55600026448568,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.28\n  High: \u20b9195.52\n  Low: \u20b9183.01\n  Total Volume: 53,865,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 189.2776662190755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.52\n  High: \u20b9198.03\n  Low: \u20b9179.93\n  Total Volume: 83,324,531",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 189.51799977620442,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.70\n  High: \u20b9192.12\n  Low: \u20b9172.33\n  Total Volume: 135,191,881",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 183.70099843343098,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.94\n  High: \u20b9195.19\n  Low: \u20b9183.66\n  Total Volume: 113,493,488",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 187.935666402181,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.05\n  High: \u20b9185.12\n  Low: \u20b9171.40\n  Total Volume: 124,082,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 177.05499928792318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.58\n  High: \u20b9181.89\n  Low: \u20b9166.87\n  Total Volume: 113,585,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 173.57866617838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.70\n  High: \u20b9195.71\n  Low: \u20b9179.91\n  Total Volume: 112,008,031",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 190.7029993693034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.06\n  High: \u20b9196.95\n  Low: \u20b9184.07\n  Total Volume: 101,715,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 190.06466776529948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.58\n  High: \u20b9205.54\n  Low: \u20b9192.49\n  Total Volume: 73,218,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 199.58133290608723,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.11\n  High: \u20b9204.35\n  Low: \u20b9195.15\n  Total Volume: 92,855,845",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 199.1076665242513,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9194.78\n  High: \u20b9198.65\n  Low: \u20b9189.70\n  Total Volume: 108,897,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 194.77999877929688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.09\n  High: \u20b9194.77\n  Low: \u20b9185.68\n  Total Volume: 108,111,893",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 190.08899993896483,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.21\n  High: \u20b9204.36\n  Low: \u20b9192.85\n  Total Volume: 86,095,270",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 199.21033376057943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9208.25\n  High: \u20b9214.83\n  Low: \u20b9203.84\n  Total Volume: 74,130,899",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 208.2499994913737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9215.52\n  High: \u20b9219.51\n  Low: \u20b9212.76\n  Total Volume: 75,249,811",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 215.5173319498698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9217.20\n  High: \u20b9222.57\n  Low: \u20b9212.77\n  Total Volume: 78,147,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 217.203000386556,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9215.15\n  High: \u20b9218.60\n  Low: \u20b9208.74\n  Total Volume: 87,233,757",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 215.1500015258789,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.57\n  High: \u20b9240.35\n  Low: \u20b9219.56\n  Total Volume: 94,879,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 233.5683339436849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9240.79\n  High: \u20b9245.79\n  Low: \u20b9234.87\n  Total Volume: 94,119,504",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 240.78966573079427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9246.21\n  High: \u20b9250.75\n  Low: \u20b9241.58\n  Total Volume: 99,130,962",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 246.2086675008138,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.48\n  High: \u20b9254.98\n  Low: \u20b9243.49\n  Total Volume: 116,998,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 248.47933349609374,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.22\n  High: \u20b9271.38\n  Low: \u20b9250.35\n  Total Volume: 186,987,467",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 261.2243347167969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.19\n  High: \u20b9278.33\n  Low: \u20b9267.61\n  Total Volume: 105,065,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 273.18800048828126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.02\n  High: \u20b9291.97\n  Low: \u20b9276.60\n  Total Volume: 133,415,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 283.01866658528644,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.10\n  High: \u20b9280.76\n  Low: \u20b9262.47\n  Total Volume: 153,441,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 273.09666849772134,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9269.82\n  High: \u20b9276.08\n  Low: \u20b9261.29\n  Total Volume: 126,204,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 269.8243367513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9261.66\n  High: \u20b9269.89\n  Low: \u20b9255.69\n  Total Volume: 171,196,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 261.6600006103516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.31\n  High: \u20b9264.90\n  Low: \u20b9247.49\n  Total Volume: 190,458,037",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 255.30700073242187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9266.99\n  High: \u20b9280.17\n  Low: \u20b9249.10\n  Total Volume: 283,346,971",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 266.9856689453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9279.25\n  High: \u20b9286.39\n  Low: \u20b9275.77\n  Total Volume: 192,651,423",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 279.2516672770182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9282.58\n  High: \u20b9287.96\n  Low: \u20b9277.29\n  Total Volume: 135,777,291",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 282.58466796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9280.72\n  High: \u20b9286.70\n  Low: \u20b9275.14\n  Total Volume: 117,911,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 280.7170003255208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9286.50\n  High: \u20b9294.50\n  Low: \u20b9277.52\n  Total Volume: 168,749,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-07",
+      "rows": 30,
+      "avg_close": 286.4996673583984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-11-10 00:00:00+05:30 to 2025-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.62\n  High: \u20b9296.49\n  Low: \u20b9289.49\n  Total Volume: 155,491,463",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-11-10",
+      "end_date": "2025-12-19",
+      "rows": 30,
+      "avg_close": 293.61798400878905,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_BEES\nPeriod: 2025-12-22 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9291.44\n  High: \u20b9297.55\n  Low: \u20b9283.91\n  Total Volume: 185,787,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_BEES",
+      "start_date": "2025-12-22",
+      "end_date": "2026-01-30",
+      "rows": 28,
+      "avg_close": 291.4403555733817,
+      "data_type": "market_data"
+    }
+  }
+]

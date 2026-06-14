@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b987.30\n  High: \u20b992.43\n  Low: \u20b983.18\n  Total Volume: 126,965,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 87.29740956624349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.74\n  High: \u20b988.37\n  Low: \u20b980.25\n  Total Volume: 80,611,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 84.73784688313802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.48\n  High: \u20b997.76\n  Low: \u20b982.73\n  Total Volume: 104,792,618",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 91.47623087565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.29\n  High: \u20b9100.22\n  Low: \u20b987.61\n  Total Volume: 58,553,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 95.2880012512207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.00\n  High: \u20b9108.49\n  Low: \u20b998.29\n  Total Volume: 56,085,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 103.0046023050944,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9117.02\n  High: \u20b9122.85\n  Low: \u20b9108.27\n  Total Volume: 106,768,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 117.02432098388672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.62\n  High: \u20b9139.63\n  Low: \u20b9117.42\n  Total Volume: 138,721,036",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 129.6194918314616,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.40\n  High: \u20b9134.93\n  Low: \u20b9120.23\n  Total Volume: 107,831,246",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 129.39906565348306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.34\n  High: \u20b9136.40\n  Low: \u20b9124.08\n  Total Volume: 102,563,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 129.34237009684244,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.91\n  High: \u20b9142.43\n  Low: \u20b9130.12\n  Total Volume: 125,242,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 135.90711263020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.49\n  High: \u20b9154.04\n  Low: \u20b9137.69\n  Total Volume: 119,881,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 146.49332733154296,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.99\n  High: \u20b9156.43\n  Low: \u20b9147.41\n  Total Volume: 152,116,926",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 151.98661244710286,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.35\n  High: \u20b9153.93\n  Low: \u20b9140.55\n  Total Volume: 148,104,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 147.3507288614909,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9155.62\n  High: \u20b9166.85\n  Low: \u20b9144.02\n  Total Volume: 131,056,821",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 155.62283732096355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9172.75\n  High: \u20b9191.77\n  Low: \u20b9157.09\n  Total Volume: 114,627,766",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 172.75489552815756,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.13\n  High: \u20b9188.12\n  Low: \u20b9170.22\n  Total Volume: 183,491,331",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 179.12501424153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.79\n  High: \u20b9179.66\n  Low: \u20b9164.71\n  Total Volume: 95,902,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 174.79324289957682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9171.55\n  High: \u20b9181.06\n  Low: \u20b9161.97\n  Total Volume: 118,339,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 171.54967753092447,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.15\n  High: \u20b9170.57\n  Low: \u20b9158.60\n  Total Volume: 75,839,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 165.15263926188152,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.05\n  High: \u20b9160.04\n  Low: \u20b9142.56\n  Total Volume: 130,727,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 152.04733174641927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9150.64\n  High: \u20b9158.53\n  Low: \u20b9144.77\n  Total Volume: 87,418,641",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 150.64202575683595,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9160.09\n  High: \u20b9174.15\n  Low: \u20b9145.64\n  Total Volume: 104,739,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 160.09071655273436,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.85\n  High: \u20b9174.59\n  Low: \u20b9151.58\n  Total Volume: 83,259,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 161.84512176513672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.06\n  High: \u20b9161.49\n  Low: \u20b9151.87\n  Total Volume: 97,792,162",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 157.05674896240234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9160.68\n  High: \u20b9168.03\n  Low: \u20b9151.85\n  Total Volume: 74,219,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 160.67636057535807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.75\n  High: \u20b9167.04\n  Low: \u20b9154.09\n  Total Volume: 98,621,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 161.74642130533854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.87\n  High: \u20b9182.26\n  Low: \u20b9163.92\n  Total Volume: 89,364,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 174.86840159098307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.67\n  High: \u20b9181.27\n  Low: \u20b9164.47\n  Total Volume: 75,726,014",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 174.66539255777994,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.20\n  High: \u20b9185.38\n  Low: \u20b9167.81\n  Total Volume: 75,642,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 178.19842529296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.79\n  High: \u20b9196.38\n  Low: \u20b9170.16\n  Total Volume: 90,146,906",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 177.7947041829427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.19\n  High: \u20b9200.35\n  Low: \u20b9189.13\n  Total Volume: 120,144,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 195.18791809082032,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9208.39\n  High: \u20b9216.97\n  Low: \u20b9196.61\n  Total Volume: 88,559,442",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 208.38588256835936,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.63\n  High: \u20b9212.02\n  Low: \u20b9203.21\n  Total Volume: 57,231,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 207.6272425333659,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.31\n  High: \u20b9211.67\n  Low: \u20b9194.98\n  Total Volume: 70,804,595",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 205.30747731526694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9163.74\n  High: \u20b9199.75\n  Low: \u20b9133.89\n  Total Volume: 135,787,114",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 163.73985493977864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.08\n  High: \u20b9185.22\n  Low: \u20b9160.11\n  Total Volume: 86,707,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 173.08367411295572,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.65\n  High: \u20b9209.24\n  Low: \u20b9185.87\n  Total Volume: 121,868,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 197.6520228068034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.31\n  High: \u20b9208.39\n  Low: \u20b9183.58\n  Total Volume: 132,215,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 197.31269073486328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.15\n  High: \u20b9197.00\n  Low: \u20b9164.95\n  Total Volume: 112,919,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 183.1475809733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.35\n  High: \u20b9199.12\n  Low: \u20b9164.55\n  Total Volume: 132,529,106",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 178.35135904947916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.92\n  High: \u20b9215.80\n  Low: \u20b9196.94\n  Total Volume: 156,389,811",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 205.91527048746744,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9202.24\n  High: \u20b9218.55\n  Low: \u20b9191.45\n  Total Volume: 143,824,226",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 202.23538309733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.49\n  High: \u20b9208.98\n  Low: \u20b9178.32\n  Total Volume: 160,806,521",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 196.48518981933594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.59\n  High: \u20b9200.17\n  Low: \u20b9173.68\n  Total Volume: 98,851,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 187.59131520589193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.34\n  High: \u20b9201.42\n  Low: \u20b9182.44\n  Total Volume: 164,794,962",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 191.34085133870443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9181.27\n  High: \u20b9184.53\n  Low: \u20b9176.33\n  Total Volume: 80,893,073",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 181.26695251464844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.53\n  High: \u20b9191.30\n  Low: \u20b9175.02\n  Total Volume: 119,775,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 185.53147583007814,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.07\n  High: \u20b9196.51\n  Low: \u20b9186.91\n  Total Volume: 118,343,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 191.069970703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.90\n  High: \u20b9195.08\n  Low: \u20b9182.37\n  Total Volume: 65,546,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 189.9021438598633,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.08\n  High: \u20b9191.25\n  Low: \u20b9176.75\n  Total Volume: 52,660,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 184.084423828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.82\n  High: \u20b9189.01\n  Low: \u20b9161.45\n  Total Volume: 91,911,051",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 179.81610412597655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.83\n  High: \u20b9178.14\n  Low: \u20b9162.12\n  Total Volume: 89,450,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 169.83086547851562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.45\n  High: \u20b9193.70\n  Low: \u20b9173.92\n  Total Volume: 76,988,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 185.44566090901694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.00\n  High: \u20b9198.06\n  Low: \u20b9166.65\n  Total Volume: 58,791,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 186.0041468302409,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.54\n  High: \u20b9194.70\n  Low: \u20b9181.80\n  Total Volume: 46,691,769",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 187.5359308878581,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.16\n  High: \u20b9188.79\n  Low: \u20b9170.36\n  Total Volume: 41,638,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 177.16089884440103,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.84\n  High: \u20b9191.66\n  Low: \u20b9174.63\n  Total Volume: 55,213,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 183.83990936279298,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.29\n  High: \u20b9197.28\n  Low: \u20b9185.59\n  Total Volume: 51,885,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 192.29115549723306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.53\n  High: \u20b9205.31\n  Low: \u20b9186.57\n  Total Volume: 60,136,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 196.53331705729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.37\n  High: \u20b9212.27\n  Low: \u20b9198.04\n  Total Volume: 92,056,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 205.36868387858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9204.62\n  High: \u20b9211.51\n  Low: \u20b9199.24\n  Total Volume: 65,224,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 204.619016011556,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9200.69\n  High: \u20b9205.53\n  Low: \u20b9195.27\n  Total Volume: 47,487,397",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 200.68624114990234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.25\n  High: \u20b9208.43\n  Low: \u20b9197.29\n  Total Volume: 62,023,802",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 201.25113576253256,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9211.89\n  High: \u20b9226.33\n  Low: \u20b9194.76\n  Total Volume: 101,967,323",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 211.8895757039388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.29\n  High: \u20b9210.23\n  Low: \u20b9175.26\n  Total Volume: 168,924,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 190.28513844807944,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9201.32\n  High: \u20b9217.52\n  Low: \u20b9184.06\n  Total Volume: 187,569,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 201.32171579996745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9245.75\n  High: \u20b9272.22\n  Low: \u20b9215.18\n  Total Volume: 291,357,994",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 245.75088806152343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9256.99\n  High: \u20b9272.97\n  Low: \u20b9242.46\n  Total Volume: 151,877,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 256.98550974527996,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9285.89\n  High: \u20b9300.67\n  Low: \u20b9276.91\n  Total Volume: 262,676,571",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 285.8930643717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9295.93\n  High: \u20b9316.28\n  Low: \u20b9260.50\n  Total Volume: 162,437,761",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 295.92625427246094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9340.16\n  High: \u20b9360.50\n  Low: \u20b9311.96\n  Total Volume: 149,691,749",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 340.1607645670573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.24\n  High: \u20b9350.66\n  Low: \u20b9305.32\n  Total Volume: 117,009,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 329.2434315999349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9322.24\n  High: \u20b9336.90\n  Low: \u20b9300.90\n  Total Volume: 73,761,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 322.24036560058596,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9324.34\n  High: \u20b9335.50\n  Low: \u20b9303.02\n  Total Volume: 73,461,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 324.341216023763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9306.86\n  High: \u20b9319.48\n  Low: \u20b9280.43\n  Total Volume: 90,009,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 306.8617746988932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.53\n  High: \u20b9296.17\n  Low: \u20b9268.51\n  Total Volume: 67,959,944",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 281.5289764404297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.43\n  High: \u20b9308.67\n  Low: \u20b9266.25\n  Total Volume: 64,384,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 293.4312713623047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.85\n  High: \u20b9310.55\n  Low: \u20b9280.96\n  Total Volume: 61,223,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 296.8544525146484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9290.66\n  High: \u20b9304.56\n  Low: \u20b9265.76\n  Total Volume: 82,178,853",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 290.6578633626302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9269.05\n  High: \u20b9275.80\n  Low: \u20b9262.05\n  Total Volume: 50,167,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 269.045160929362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.87\n  High: \u20b9280.33\n  Low: \u20b9260.20\n  Total Volume: 69,068,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 271.87074890136716,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.97\n  High: \u20b9280.95\n  Low: \u20b9264.70\n  Total Volume: 67,983,948",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 271.9662119547526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PETRONET_LNG\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.59\n  High: \u20b9296.00\n  Low: \u20b9273.75\n  Total Volume: 72,619,707",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PETRONET_LNG",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 283.5875004359654,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.82\n  High: \u20b920.17\n  Low: \u20b916.00\n  Total Volume: 2,640,574,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 17.81860968271891,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920.90\n  High: \u20b923.85\n  Low: \u20b918.23\n  Total Volume: 2,510,191,782",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 20.902378527323403,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924.68\n  High: \u20b926.37\n  Low: \u20b922.97\n  Total Volume: 2,447,768,169",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 24.678729756673178,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924.14\n  High: \u20b925.20\n  Low: \u20b922.84\n  Total Volume: 1,974,700,821",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 24.136676661173503,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.40\n  High: \u20b928.71\n  Low: \u20b923.37\n  Total Volume: 2,414,589,434",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 26.395475959777833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.38\n  High: \u20b930.31\n  Low: \u20b926.99\n  Total Volume: 1,847,710,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 28.37826779683431,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.61\n  High: \u20b932.86\n  Low: \u20b927.74\n  Total Volume: 2,344,359,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 30.610124397277833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.44\n  High: \u20b932.44\n  Low: \u20b927.94\n  Total Volume: 1,488,578,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 30.440659968058267,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.29\n  High: \u20b935.87\n  Low: \u20b929.21\n  Total Volume: 1,557,650,343",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 33.28619588216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.24\n  High: \u20b937.77\n  Low: \u20b934.58\n  Total Volume: 1,746,096,407",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 36.243160502115884,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.95\n  High: \u20b937.73\n  Low: \u20b932.48\n  Total Volume: 1,563,787,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 34.952504603068036,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.88\n  High: \u20b939.28\n  Low: \u20b932.84\n  Total Volume: 2,591,229,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 36.88103116353353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.61\n  High: \u20b943.81\n  Low: \u20b938.15\n  Total Volume: 1,421,190,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 41.612797292073566,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.52\n  High: \u20b952.27\n  Low: \u20b942.81\n  Total Volume: 1,674,163,749",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 48.515143712361656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.66\n  High: \u20b955.82\n  Low: \u20b948.97\n  Total Volume: 1,509,763,497",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 52.658569717407225,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.34\n  High: \u20b954.55\n  Low: \u20b951.10\n  Total Volume: 1,101,487,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 53.34148635864258,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.68\n  High: \u20b959.97\n  Low: \u20b952.12\n  Total Volume: 1,322,658,341",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 56.677355194091795,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954.19\n  High: \u20b959.95\n  Low: \u20b948.75\n  Total Volume: 2,690,626,436",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 54.18545786539713,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.63\n  High: \u20b950.52\n  Low: \u20b945.04\n  Total Volume: 2,889,004,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 47.62888603210449,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.02\n  High: \u20b950.29\n  Low: \u20b943.39\n  Total Volume: 2,154,638,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 47.01908187866211,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.98\n  High: \u20b948.25\n  Low: \u20b940.78\n  Total Volume: 2,634,007,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 44.97858530680339,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.38\n  High: \u20b949.75\n  Low: \u20b941.15\n  Total Volume: 2,433,852,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 46.38088556925456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.34\n  High: \u20b951.12\n  Low: \u20b945.36\n  Total Volume: 2,516,126,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 48.33503634134929,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945.64\n  High: \u20b948.19\n  Low: \u20b942.71\n  Total Volume: 2,357,348,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 45.64054921468099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.12\n  High: \u20b943.13\n  Low: \u20b938.50\n  Total Volume: 2,191,867,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 41.1212521870931,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.99\n  High: \u20b941.47\n  Low: \u20b936.29\n  Total Volume: 2,638,601,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 38.99441986083984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.11\n  High: \u20b945.24\n  Low: \u20b941.40\n  Total Volume: 2,128,378,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 43.11342837015788,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.28\n  High: \u20b945.57\n  Low: \u20b937.86\n  Total Volume: 3,390,282,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 41.28412030537923,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.30\n  High: \u20b941.76\n  Low: \u20b938.16\n  Total Volume: 2,721,531,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 40.2961841583252,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.17\n  High: \u20b939.92\n  Low: \u20b928.00\n  Total Volume: 3,457,359,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 33.16608270009359,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.51\n  High: \u20b931.66\n  Low: \u20b927.25\n  Total Volume: 4,162,432,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 29.506088956197104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.00\n  High: \u20b936.26\n  Low: \u20b929.75\n  Total Volume: 5,187,876,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 32.995599047342935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.60\n  High: \u20b941.60\n  Low: \u20b933.54\n  Total Volume: 4,739,112,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 37.599890518188474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.46\n  High: \u20b942.13\n  Low: \u20b934.86\n  Total Volume: 3,758,578,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 38.45719896952311,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.96\n  High: \u20b934.93\n  Low: \u20b921.29\n  Total Volume: 5,451,374,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 25.95560251871745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923.32\n  High: \u20b925.03\n  Low: \u20b922.32\n  Total Volume: 4,209,436,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 23.320463180541992,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.14\n  High: \u20b928.91\n  Low: \u20b924.77\n  Total Volume: 4,846,134,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 27.141010030110678,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.14\n  High: \u20b937.41\n  Low: \u20b928.25\n  Total Volume: 4,699,360,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 32.13538589477539,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.52\n  High: \u20b937.76\n  Low: \u20b929.61\n  Total Volume: 4,116,717,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 34.51516081492106,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.99\n  High: \u20b941.89\n  Low: \u20b931.71\n  Total Volume: 5,745,062,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 34.99438336690267,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.93\n  High: \u20b955.39\n  Low: \u20b942.37\n  Total Volume: 5,827,052,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 50.92865104675293,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.83\n  High: \u20b962.22\n  Low: \u20b951.74\n  Total Volume: 6,683,391,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 57.825283686319985,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.83\n  High: \u20b966.90\n  Low: \u20b957.74\n  Total Volume: 5,860,202,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 61.83238232930501,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.87\n  High: \u20b9106.22\n  Low: \u20b966.02\n  Total Volume: 8,752,448,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 82.87323328653972,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b996.96\n  High: \u20b9101.58\n  Low: \u20b993.16\n  Total Volume: 5,095,734,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 96.96082763671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.20\n  High: \u20b9128.38\n  Low: \u20b999.98\n  Total Volume: 3,391,983,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 112.20101165771484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.90\n  High: \u20b9133.73\n  Low: \u20b9110.29\n  Total Volume: 4,056,796,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 124.90102513631184,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.97\n  High: \u20b9124.19\n  Low: \u20b9111.82\n  Total Volume: 2,548,999,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 115.96963678995768,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.59\n  High: \u20b9118.23\n  Low: \u20b994.28\n  Total Volume: 2,538,382,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 104.59364522298178,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.57\n  High: \u20b9108.24\n  Low: \u20b994.43\n  Total Volume: 1,817,993,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 100.56831359863281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.09\n  High: \u20b9115.18\n  Low: \u20b994.53\n  Total Volume: 3,150,299,080",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 107.08679504394532,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.50\n  High: \u20b9120.65\n  Low: \u20b9107.41\n  Total Volume: 2,006,357,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 115.49743576049805,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.05\n  High: \u20b9114.00\n  Low: \u20b987.31\n  Total Volume: 2,802,992,550",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 98.04934438069661,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.91\n  High: \u20b989.12\n  Low: \u20b977.75\n  Total Volume: 2,726,041,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 82.9098299662272,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.23\n  High: \u20b9104.82\n  Low: \u20b988.08\n  Total Volume: 2,139,026,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 99.23341852823893,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.78\n  High: \u20b9101.25\n  Low: \u20b988.31\n  Total Volume: 1,655,848,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 94.77798894246419,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.20\n  High: \u20b9107.47\n  Low: \u20b993.88\n  Total Volume: 1,445,531,647",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 98.20405298868815,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.22\n  High: \u20b9111.73\n  Low: \u20b994.85\n  Total Volume: 1,433,509,829",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 105.2185183207194,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.39\n  High: \u20b9114.61\n  Low: \u20b996.43\n  Total Volume: 1,455,630,117",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 106.39197565714518,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.07\n  High: \u20b9100.79\n  Low: \u20b994.71\n  Total Volume: 1,255,963,051",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 98.07263895670573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.53\n  High: \u20b9103.01\n  Low: \u20b997.08\n  Total Volume: 867,739,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 99.5274787902832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.94\n  High: \u20b9112.22\n  Low: \u20b9100.18\n  Total Volume: 1,047,989,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 105.94368998209636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.41\n  High: \u20b9118.01\n  Low: \u20b9110.64\n  Total Volume: 969,062,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 113.41029332478841,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.28\n  High: \u20b9126.40\n  Low: \u20b9114.52\n  Total Volume: 1,178,441,098",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 122.28214594523112,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9117.33\n  High: \u20b9122.04\n  Low: \u20b9111.69\n  Total Volume: 816,581,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 117.33453598022462,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.43\n  High: \u20b9133.96\n  Low: \u20b9121.51\n  Total Volume: 1,112,861,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 127.4325164794922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.19\n  High: \u20b9139.76\n  Low: \u20b9124.62\n  Total Volume: 1,254,319,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 132.1853505452474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.85\n  High: \u20b9159.01\n  Low: \u20b9134.83\n  Total Volume: 1,929,402,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 145.8499557495117,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.11\n  High: \u20b9168.11\n  Low: \u20b9153.31\n  Total Volume: 1,444,269,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 159.11223754882812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.46\n  High: \u20b9175.84\n  Low: \u20b9152.26\n  Total Volume: 1,501,244,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 169.4552251180013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.54\n  High: \u20b9165.07\n  Low: \u20b9142.84\n  Total Volume: 1,459,432,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 154.54134267171224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.19\n  High: \u20b9164.71\n  Low: \u20b9144.79\n  Total Volume: 1,407,572,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 152.19440561930338,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.72\n  High: \u20b9160.61\n  Low: \u20b9134.84\n  Total Volume: 1,192,860,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 147.72105916341147,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9140.80\n  High: \u20b9147.34\n  Low: \u20b9133.62\n  Total Volume: 941,846,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 140.8046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.21\n  High: \u20b9135.21\n  Low: \u20b9120.13\n  Total Volume: 845,953,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 128.21364873250326,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.38\n  High: \u20b9155.42\n  Low: \u20b9129.27\n  Total Volume: 1,133,665,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 142.37669474283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139.53\n  High: \u20b9153.76\n  Low: \u20b9124.28\n  Total Volume: 1,316,308,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 139.53105443318685,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9155.50\n  High: \u20b9160.54\n  Low: \u20b9151.00\n  Total Volume: 783,163,927",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 155.49950358072917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9160.80\n  High: \u20b9165.91\n  Low: \u20b9153.01\n  Total Volume: 676,067,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 160.7969985961914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9163.50\n  High: \u20b9172.03\n  Low: \u20b9153.63\n  Total Volume: 699,410,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 163.5016662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9174.48\n  High: \u20b9185.19\n  Low: \u20b9167.40\n  Total Volume: 747,821,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 174.47733306884766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.44\n  High: \u20b9181.48\n  Low: \u20b9160.67\n  Total Volume: 713,088,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 170.43866628011068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TATA_STEEL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.84\n  High: \u20b9202.32\n  Low: \u20b9168.69\n  Total Volume: 876,570,947",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TATA_STEEL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 182.83586383688038,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.35\n  High: \u20b938.67\n  Low: \u20b927.45\n  Total Volume: 191,903,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 32.345928001403806,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.87\n  High: \u20b931.31\n  Low: \u20b927.94\n  Total Volume: 210,574,207",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 29.87103640238444,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.48\n  High: \u20b933.45\n  Low: \u20b929.06\n  Total Volume: 245,558,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 30.48172804514567,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.54\n  High: \u20b931.37\n  Low: \u20b928.10\n  Total Volume: 382,976,559",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 29.54472770690918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.23\n  High: \u20b941.59\n  Low: \u20b931.62\n  Total Volume: 421,640,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 37.23458137512207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.87\n  High: \u20b946.44\n  Low: \u20b941.28\n  Total Volume: 358,258,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 43.86615562438965,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.66\n  High: \u20b951.89\n  Low: \u20b943.54\n  Total Volume: 226,791,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 48.655588150024414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.77\n  High: \u20b951.57\n  Low: \u20b943.75\n  Total Volume: 197,682,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 48.7667599995931,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.76\n  High: \u20b955.75\n  Low: \u20b944.25\n  Total Volume: 239,631,614",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 50.75852012634277,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.08\n  High: \u20b965.81\n  Low: \u20b952.23\n  Total Volume: 285,225,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 59.08473459879557,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976.82\n  High: \u20b986.01\n  Low: \u20b967.33\n  Total Volume: 383,555,306",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 76.82349421183268,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.23\n  High: \u20b985.83\n  Low: \u20b972.11\n  Total Volume: 476,978,021",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 78.22639541625976,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.62\n  High: \u20b973.04\n  Low: \u20b965.99\n  Total Volume: 203,896,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 69.62185897827149,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.08\n  High: \u20b970.68\n  Low: \u20b959.61\n  Total Volume: 257,572,795",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 65.07702929178873,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.15\n  High: \u20b968.67\n  Low: \u20b959.82\n  Total Volume: 274,055,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 63.1532485961914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.50\n  High: \u20b971.95\n  Low: \u20b958.21\n  Total Volume: 224,132,267",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 63.50172882080078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.07\n  High: \u20b964.92\n  Low: \u20b957.02\n  Total Volume: 177,251,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 62.067551676432295,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.69\n  High: \u20b962.51\n  Low: \u20b952.28\n  Total Volume: 207,760,411",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 58.694745254516604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.28\n  High: \u20b954.83\n  Low: \u20b951.34\n  Total Volume: 159,667,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 53.2777951558431,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.91\n  High: \u20b953.03\n  Low: \u20b944.98\n  Total Volume: 145,356,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 48.905447260538736,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.80\n  High: \u20b948.99\n  Low: \u20b937.87\n  Total Volume: 168,786,345",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 43.798366419474284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946.42\n  High: \u20b949.82\n  Low: \u20b937.97\n  Total Volume: 281,924,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 46.420525232950844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.66\n  High: \u20b948.89\n  Low: \u20b941.36\n  Total Volume: 278,214,643",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 44.66298739115397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.88\n  High: \u20b953.34\n  Low: \u20b942.20\n  Total Volume: 335,839,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 48.87939732869466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.19\n  High: \u20b953.25\n  Low: \u20b942.39\n  Total Volume: 449,733,902",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 48.1907777150472,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.64\n  High: \u20b957.60\n  Low: \u20b949.34\n  Total Volume: 322,622,463",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 52.64498227437337,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.26\n  High: \u20b971.13\n  Low: \u20b958.00\n  Total Volume: 544,462,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 66.25726559956868,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.34\n  High: \u20b970.12\n  Low: \u20b961.67\n  Total Volume: 203,059,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 65.34186083475748,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.28\n  High: \u20b976.66\n  Low: \u20b962.84\n  Total Volume: 403,064,977",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 71.28202768961589,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.18\n  High: \u20b970.23\n  Low: \u20b961.15\n  Total Volume: 233,313,299",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 65.18166694641113,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.92\n  High: \u20b969.00\n  Low: \u20b956.21\n  Total Volume: 271,903,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 60.923539606730145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.99\n  High: \u20b966.37\n  Low: \u20b956.98\n  Total Volume: 187,747,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 62.993869654337566,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.03\n  High: \u20b966.57\n  Low: \u20b959.04\n  Total Volume: 123,281,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 63.02666791280111,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.64\n  High: \u20b970.97\n  Low: \u20b961.51\n  Total Volume: 221,598,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 66.63803660074869,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.47\n  High: \u20b963.96\n  Low: \u20b940.00\n  Total Volume: 296,984,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 48.467848205566405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.81\n  High: \u20b949.59\n  Low: \u20b941.51\n  Total Volume: 333,233,053",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 44.81431477864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.71\n  High: \u20b956.47\n  Low: \u20b943.65\n  Total Volume: 432,489,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 51.71059455871582,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.04\n  High: \u20b956.49\n  Low: \u20b949.37\n  Total Volume: 316,529,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 52.039225260416664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.69\n  High: \u20b955.60\n  Low: \u20b946.98\n  Total Volume: 265,693,692",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 52.69237594604492,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.52\n  High: \u20b959.92\n  Low: \u20b945.65\n  Total Volume: 292,273,635",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 50.51848055521647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966.13\n  High: \u20b973.60\n  Low: \u20b958.96\n  Total Volume: 336,436,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 66.12751553853353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.72\n  High: \u20b979.02\n  Low: \u20b968.80\n  Total Volume: 226,543,389",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 73.72183074951172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.70\n  High: \u20b980.22\n  Low: \u20b970.21\n  Total Volume: 308,912,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 75.69941635131836,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.88\n  High: \u20b975.93\n  Low: \u20b967.15\n  Total Volume: 165,984,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 69.87813898722331,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.66\n  High: \u20b988.04\n  Low: \u20b974.64\n  Total Volume: 204,855,791",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 79.65642623901367,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.95\n  High: \u20b984.12\n  Low: \u20b976.55\n  Total Volume: 176,424,233",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 79.9535540262858,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.21\n  High: \u20b987.78\n  Low: \u20b976.48\n  Total Volume: 149,774,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 82.20927403767904,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.73\n  High: \u20b990.81\n  Low: \u20b981.70\n  Total Volume: 233,102,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 85.72945302327474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.14\n  High: \u20b985.09\n  Low: \u20b972.07\n  Total Volume: 386,388,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 77.13813196818033,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.28\n  High: \u20b978.33\n  Low: \u20b970.70\n  Total Volume: 137,965,792",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 75.27509333292643,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.21\n  High: \u20b979.42\n  Low: \u20b968.49\n  Total Volume: 203,136,902",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 74.21299489339192,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.86\n  High: \u20b978.38\n  Low: \u20b971.85\n  Total Volume: 127,712,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 74.85550587972006,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.54\n  High: \u20b974.05\n  Low: \u20b966.73\n  Total Volume: 135,817,729",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 69.5405278523763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.35\n  High: \u20b977.85\n  Low: \u20b965.09\n  Total Volume: 188,342,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 72.35035400390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.76\n  High: \u20b988.12\n  Low: \u20b976.90\n  Total Volume: 140,386,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 83.75552266438802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.14\n  High: \u20b986.21\n  Low: \u20b974.26\n  Total Volume: 178,731,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 79.13631235758463,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.47\n  High: \u20b995.21\n  Low: \u20b976.49\n  Total Volume: 336,388,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 86.47128168741862,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.41\n  High: \u20b9106.87\n  Low: \u20b992.57\n  Total Volume: 326,516,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 99.40504964192708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.36\n  High: \u20b9105.85\n  Low: \u20b997.88\n  Total Volume: 217,292,151",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 101.3566790262858,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.36\n  High: \u20b9110.26\n  Low: \u20b999.81\n  Total Volume: 206,211,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 104.36087137858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.35\n  High: \u20b9123.82\n  Low: \u20b9106.63\n  Total Volume: 281,217,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 115.34584147135416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.49\n  High: \u20b9148.18\n  Low: \u20b9126.18\n  Total Volume: 322,526,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 138.49030507405598,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.20\n  High: \u20b9221.72\n  Low: \u20b9143.83\n  Total Volume: 661,556,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 185.20284627278645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.29\n  High: \u20b9265.69\n  Low: \u20b9213.66\n  Total Volume: 799,004,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 239.28707478841145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9280.08\n  High: \u20b9319.16\n  Low: \u20b9241.97\n  Total Volume: 413,599,992",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 280.07969360351564,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9376.47\n  High: \u20b9409.41\n  Low: \u20b9312.07\n  Total Volume: 472,070,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 376.4710947672526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.11\n  High: \u20b9469.28\n  Low: \u20b9387.32\n  Total Volume: 421,439,265",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 430.1089192708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9421.16\n  High: \u20b9445.62\n  Low: \u20b9389.34\n  Total Volume: 420,399,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 421.15891418457034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9461.53\n  High: \u20b9538.36\n  Low: \u20b9395.87\n  Total Volume: 638,352,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 461.53118896484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9498.11\n  High: \u20b9574.47\n  Low: \u20b9420.46\n  Total Volume: 758,228,758",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 498.1083994547526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9569.35\n  High: \u20b9606.25\n  Low: \u20b9530.82\n  Total Volume: 353,306,928",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 569.3476501464844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9543.76\n  High: \u20b9595.55\n  Low: \u20b9494.93\n  Total Volume: 294,770,532",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 543.7565551757813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9497.27\n  High: \u20b9521.42\n  Low: \u20b9472.35\n  Total Volume: 244,902,749",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 497.27204081217445,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9504.96\n  High: \u20b9542.57\n  Low: \u20b9467.20\n  Total Volume: 221,794,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 504.9602010091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9438.69\n  High: \u20b9512.02\n  Low: \u20b9385.88\n  Total Volume: 272,034,898",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 438.6938781738281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.70\n  High: \u20b9427.44\n  Low: \u20b9346.51\n  Total Volume: 257,804,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 389.699994913737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.40\n  High: \u20b9429.15\n  Low: \u20b9372.57\n  Total Volume: 268,940,672",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 402.39808044433596,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9391.27\n  High: \u20b9413.24\n  Low: \u20b9371.99\n  Total Volume: 257,291,979",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 391.2718861897786,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9385.47\n  High: \u20b9392.59\n  Low: \u20b9377.64\n  Total Volume: 225,436,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 385.4729339599609,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.71\n  High: \u20b9379.95\n  Low: \u20b9345.68\n  Total Volume: 118,933,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 369.70533345540366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9371.60\n  High: \u20b9385.55\n  Low: \u20b9362.70\n  Total Volume: 173,816,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 371.5974955240885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.09\n  High: \u20b9364.95\n  Low: \u20b9333.95\n  Total Volume: 179,631,633",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 353.0899993896484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for REC_LIMITED\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9365.09\n  High: \u20b9385.25\n  Low: \u20b9339.20\n  Total Volume: 255,926,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "REC_LIMITED",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 365.08793166588094,
+      "data_type": "market_data"
+    }
+  }
+]

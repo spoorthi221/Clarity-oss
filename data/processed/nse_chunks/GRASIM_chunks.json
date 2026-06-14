@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.54\n  High: \u20b9533.22\n  Low: \u20b9487.47\n  Total Volume: 12,625,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 506.54405415852864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9520.33\n  High: \u20b9561.45\n  Low: \u20b9480.98\n  Total Volume: 14,839,052",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 520.3271596272787,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.63\n  High: \u20b9624.06\n  Low: \u20b9558.90\n  Total Volume: 13,101,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 596.6328857421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9629.67\n  High: \u20b9651.92\n  Low: \u20b9613.03\n  Total Volume: 12,299,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 629.6661987304688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9701.95\n  High: \u20b9770.31\n  Low: \u20b9661.28\n  Total Volume: 26,644,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 701.946299235026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9684.27\n  High: \u20b9722.50\n  Low: \u20b9653.52\n  Total Volume: 47,597,564",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 684.2739807128906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9705.17\n  High: \u20b9751.44\n  Low: \u20b9656.79\n  Total Volume: 27,752,162",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 705.1658854166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9615.10\n  High: \u20b9655.66\n  Low: \u20b9577.32\n  Total Volume: 29,214,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 615.1047749837239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9647.25\n  High: \u20b9710.83\n  Low: \u20b9594.66\n  Total Volume: 38,759,711",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 647.2547139485677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9752.59\n  High: \u20b9800.60\n  Low: \u20b9714.57\n  Total Volume: 97,354,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 752.5939961751302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9813.66\n  High: \u20b9882.31\n  Low: \u20b9769.08\n  Total Volume: 46,158,427",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 813.6557881673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9829.91\n  High: \u20b9859.84\n  Low: \u20b9804.19\n  Total Volume: 53,471,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 829.9097574869792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9950.74\n  High: \u20b91046.04\n  Low: \u20b9830.07\n  Total Volume: 67,425,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 950.7387329101563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91091.73\n  High: \u20b91195.76\n  Low: \u20b91004.01\n  Total Volume: 42,270,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 1091.7347900390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91109.55\n  High: \u20b91169.23\n  Low: \u20b91062.60\n  Total Volume: 20,715,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 1109.5458211263021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91132.43\n  High: \u20b91229.85\n  Low: \u20b91042.06\n  Total Volume: 22,158,192",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1132.430594889323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91121.83\n  High: \u20b91186.63\n  Low: \u20b91063.64\n  Total Volume: 22,355,938",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1121.8289184570312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91073.04\n  High: \u20b91134.34\n  Low: \u20b91005.93\n  Total Volume: 22,479,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1073.0356669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91033.31\n  High: \u20b91066.59\n  Low: \u20b9999.22\n  Total Volume: 32,397,112",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1033.3149332682292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91011.78\n  High: \u20b91046.62\n  Low: \u20b9971.46\n  Total Volume: 26,787,317",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1011.7802958170573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9946.53\n  High: \u20b9997.51\n  Low: \u20b9883.03\n  Total Volume: 23,061,547",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 946.5282755533855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9971.86\n  High: \u20b91025.42\n  Low: \u20b9876.09\n  Total Volume: 39,966,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 971.8563090006511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9941.34\n  High: \u20b91021.57\n  Low: \u20b9836.56\n  Total Volume: 30,351,933",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 941.3385681152344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9803.46\n  High: \u20b9838.09\n  Low: \u20b9725.92\n  Total Volume: 48,799,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 803.4604451497396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9785.21\n  High: \u20b9817.58\n  Low: \u20b9755.90\n  Total Volume: 39,430,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 785.2069681803385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9716.70\n  High: \u20b9791.95\n  Low: \u20b9669.30\n  Total Volume: 42,786,976",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 716.6990600585938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9796.22\n  High: \u20b9844.98\n  Low: \u20b9757.19\n  Total Volume: 37,511,199",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 796.2209004720052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9841.32\n  High: \u20b9894.47\n  Low: \u20b9779.23\n  Total Volume: 56,606,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 841.315840657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9864.26\n  High: \u20b9900.50\n  Low: \u20b9831.59\n  Total Volume: 40,682,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 864.2602030436198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9748.80\n  High: \u20b9886.25\n  Low: \u20b9664.80\n  Total Volume: 56,377,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 748.8015014648438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9683.19\n  High: \u20b9733.11\n  Low: \u20b9626.61\n  Total Volume: 62,151,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 683.1867716471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9735.81\n  High: \u20b9794.51\n  Low: \u20b9678.75\n  Total Volume: 82,823,379",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 735.808408610026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9732.03\n  High: \u20b9779.40\n  Low: \u20b9711.34\n  Total Volume: 50,895,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 732.0348897298177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9745.32\n  High: \u20b9793.65\n  Low: \u20b9695.55\n  Total Volume: 61,590,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 745.321875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9540.41\n  High: \u20b9688.26\n  Low: \u20b9386.30\n  Total Volume: 95,518,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 540.4110626220703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9496.49\n  High: \u20b9556.61\n  Low: \u20b9455.19\n  Total Volume: 80,914,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 496.49342447916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9587.55\n  High: \u20b9619.03\n  Low: \u20b9561.83\n  Total Volume: 75,395,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 587.5486348470052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.13\n  High: \u20b9644.09\n  Low: \u20b9551.11\n  Total Volume: 91,389,071",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 596.1287455240886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9684.94\n  High: \u20b9732.87\n  Low: \u20b9648.03\n  Total Volume: 108,179,766",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 684.9356892903646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9756.98\n  High: \u20b9817.18\n  Low: \u20b9723.31\n  Total Volume: 67,115,511",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 756.9849182128906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9865.28\n  High: \u20b9910.76\n  Low: \u20b9812.71\n  Total Volume: 63,737,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 865.2768391927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91025.92\n  High: \u20b91196.02\n  Low: \u20b9901.19\n  Total Volume: 83,252,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1025.9186991373697,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91275.05\n  High: \u20b91373.28\n  Low: \u20b91166.30\n  Total Volume: 52,827,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1275.046651204427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91353.20\n  High: \u20b91412.71\n  Low: \u20b91241.38\n  Total Volume: 50,984,344",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1353.200048828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91408.80\n  High: \u20b91460.06\n  Low: \u20b91327.73\n  Total Volume: 47,539,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1408.797257486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91491.11\n  High: \u20b91546.65\n  Low: \u20b91433.06\n  Total Volume: 35,300,336",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1491.106046549479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91480.77\n  High: \u20b91574.93\n  Low: \u20b91406.13\n  Total Volume: 35,558,777",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1480.7748250325521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91643.09\n  High: \u20b91748.08\n  Low: \u20b91538.63\n  Total Volume: 34,659,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1643.0911783854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91713.99\n  High: \u20b91831.57\n  Low: \u20b91622.76\n  Total Volume: 25,552,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1713.9897501627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91687.95\n  High: \u20b91874.81\n  Low: \u20b91557.20\n  Total Volume: 32,869,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1687.9477416992188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91600.01\n  High: \u20b91737.43\n  Low: \u20b91413.46\n  Total Volume: 29,125,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1600.0145914713542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91643.42\n  High: \u20b91778.51\n  Low: \u20b91533.55\n  Total Volume: 33,748,591",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1643.4185139973958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91415.04\n  High: \u20b91641.13\n  Low: \u20b91262.98\n  Total Volume: 38,698,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1415.0383260091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91339.39\n  High: \u20b91486.55\n  Low: \u20b91255.65\n  Total Volume: 24,330,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1339.3860799153647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91592.89\n  High: \u20b91740.17\n  Low: \u20b91480.20\n  Total Volume: 28,027,155",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1592.8877115885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91675.66\n  High: \u20b91777.97\n  Low: \u20b91609.00\n  Total Volume: 20,180,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1675.6592732747397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91708.84\n  High: \u20b91795.42\n  Low: \u20b91654.18\n  Total Volume: 21,638,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1708.8448364257813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91701.13\n  High: \u20b91791.30\n  Low: \u20b91607.63\n  Total Volume: 14,297,169",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1701.133076985677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91586.97\n  High: \u20b91648.78\n  Low: \u20b91545.24\n  Total Volume: 18,861,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1586.972041829427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91600.85\n  High: \u20b91694.74\n  Low: \u20b91524.59\n  Total Volume: 16,638,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1600.8454020182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91692.88\n  High: \u20b91748.52\n  Low: \u20b91634.08\n  Total Volume: 15,638,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1692.8755900065105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91723.16\n  High: \u20b91763.62\n  Low: \u20b91681.86\n  Total Volume: 17,678,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1723.1606689453124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91787.89\n  High: \u20b91824.48\n  Low: \u20b91745.28\n  Total Volume: 17,963,491",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1787.888810221354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91872.28\n  High: \u20b91957.59\n  Low: \u20b91770.59\n  Total Volume: 24,355,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1872.2792887369792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91911.10\n  High: \u20b91979.04\n  Low: \u20b91828.52\n  Total Volume: 16,892,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1911.0962158203124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92052.75\n  High: \u20b92115.62\n  Low: \u20b91953.43\n  Total Volume: 22,999,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2052.748807779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92093.80\n  High: \u20b92184.83\n  Low: \u20b92034.35\n  Total Volume: 26,826,989",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2093.79619140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92210.84\n  High: \u20b92289.14\n  Low: \u20b92133.11\n  Total Volume: 24,656,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2210.835685221354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92350.04\n  High: \u20b92462.89\n  Low: \u20b92209.49\n  Total Volume: 24,204,687",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2350.0440266927085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92494.33\n  High: \u20b92741.26\n  Low: \u20b92239.61\n  Total Volume: 32,560,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 2494.327669270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92698.14\n  High: \u20b92822.60\n  Low: \u20b92503.29\n  Total Volume: 31,265,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 2698.141845703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92714.99\n  High: \u20b92791.00\n  Low: \u20b92609.81\n  Total Volume: 24,872,261",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2714.993416341146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92643.21\n  High: \u20b92754.08\n  Low: \u20b92493.83\n  Total Volume: 17,382,880",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2643.2094970703124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92584.15\n  High: \u20b92707.45\n  Low: \u20b92433.30\n  Total Volume: 16,923,626",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2584.1493570963544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92428.11\n  High: \u20b92534.73\n  Low: \u20b92279.86\n  Total Volume: 18,979,695",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2428.1120035807294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92428.15\n  High: \u20b92609.21\n  Low: \u20b92298.29\n  Total Volume: 18,959,643",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2428.1534912109373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92682.01\n  High: \u20b92814.56\n  Low: \u20b92500.01\n  Total Volume: 17,921,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2682.006697591146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92659.80\n  High: \u20b92872.85\n  Low: \u20b92514.95\n  Total Volume: 25,096,823",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2659.800821940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92763.02\n  High: \u20b92850.73\n  Low: \u20b92698.78\n  Total Volume: 19,881,944",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2763.022037760417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92805.69\n  High: \u20b92881.20\n  Low: \u20b92681.84\n  Total Volume: 18,777,933",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2805.694775390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92830.11\n  High: \u20b92958.70\n  Low: \u20b92700.10\n  Total Volume: 15,549,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2830.106648763021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92758.04\n  High: \u20b92836.70\n  Low: \u20b92686.80\n  Total Volume: 15,072,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2758.040006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GRASIM\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92811.53\n  High: \u20b92865.30\n  Low: \u20b92713.60\n  Total Volume: 16,976,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GRASIM",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 2811.53213936942,
+      "data_type": "market_data"
+    }
+  }
+]

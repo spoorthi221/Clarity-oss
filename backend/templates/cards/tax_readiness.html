@@ -1,0 +1,11 @@
+{% extends "share_base.html" %}
+
+{% block extra_styles %}
+.progress-ring { margin: 20px auto; }
+{% endblock %}
+
+{% block card_content %}
+<div class="card-title">{{ card_title }}</div>
+<div class="card-score">{{ primary_value }}</div>
+<div class="card-subtitle">{{ subtitle }}</div>
+{% endblock %}

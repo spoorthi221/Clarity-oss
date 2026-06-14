@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910.29\n  High: \u20b911.43\n  Low: \u20b99.40\n  Total Volume: 221,189,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 10.287968826293945,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912.77\n  High: \u20b914.42\n  Low: \u20b910.89\n  Total Volume: 461,760,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 12.770862007141114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913.93\n  High: \u20b914.81\n  Low: \u20b912.81\n  Total Volume: 237,703,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 13.925988547007243,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913.09\n  High: \u20b913.52\n  Low: \u20b912.45\n  Total Volume: 219,420,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 13.092029571533203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914.14\n  High: \u20b914.88\n  Low: \u20b913.53\n  Total Volume: 308,845,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 14.138142267862955,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.30\n  High: \u20b916.50\n  Low: \u20b914.42\n  Total Volume: 321,203,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 15.302225017547608,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.45\n  High: \u20b919.94\n  Low: \u20b914.75\n  Total Volume: 568,610,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 17.446588484446206,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.57\n  High: \u20b918.74\n  Low: \u20b915.66\n  Total Volume: 534,404,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 17.56575937271118,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920.11\n  High: \u20b921.50\n  Low: \u20b917.46\n  Total Volume: 420,278,881",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 20.109203720092772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920.58\n  High: \u20b921.66\n  Low: \u20b919.58\n  Total Volume: 503,926,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 20.57883472442627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919.59\n  High: \u20b920.55\n  Low: \u20b918.62\n  Total Volume: 286,173,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 19.587963231404622,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.60\n  High: \u20b919.26\n  Low: \u20b916.59\n  Total Volume: 315,133,867",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 17.598359616597495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.54\n  High: \u20b919.00\n  Low: \u20b915.60\n  Total Volume: 273,335,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 17.537144470214844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919.07\n  High: \u20b920.62\n  Low: \u20b917.64\n  Total Volume: 463,133,095",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 19.0713373819987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918.64\n  High: \u20b920.25\n  Low: \u20b917.70\n  Total Volume: 306,393,206",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 18.636208724975585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919.34\n  High: \u20b920.13\n  Low: \u20b918.53\n  Total Volume: 340,918,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 19.339932759602863,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921.85\n  High: \u20b924.50\n  Low: \u20b919.39\n  Total Volume: 676,882,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 21.854315567016602,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919.94\n  High: \u20b921.76\n  Low: \u20b918.45\n  Total Volume: 536,882,359",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 19.935158920288085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919.02\n  High: \u20b919.87\n  Low: \u20b917.85\n  Total Volume: 445,519,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 19.019156138102215,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918.67\n  High: \u20b919.83\n  Low: \u20b917.90\n  Total Volume: 232,901,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 18.66599044799805,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916.88\n  High: \u20b918.74\n  Low: \u20b915.10\n  Total Volume: 228,637,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 16.883189709981284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916.73\n  High: \u20b918.14\n  Low: \u20b915.12\n  Total Volume: 523,973,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 16.726645628611248,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918.15\n  High: \u20b919.67\n  Low: \u20b917.01\n  Total Volume: 456,748,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 18.153785769144694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916.62\n  High: \u20b918.29\n  Low: \u20b914.91\n  Total Volume: 400,842,018",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 16.617699813842773,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914.91\n  High: \u20b915.51\n  Low: \u20b914.45\n  Total Volume: 488,788,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 14.906560484568278,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914.89\n  High: \u20b915.98\n  Low: \u20b914.26\n  Total Volume: 458,090,786",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 14.892016251881918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.67\n  High: \u20b918.69\n  Low: \u20b916.30\n  Total Volume: 571,159,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 17.67375570933024,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916.61\n  High: \u20b917.73\n  Low: \u20b915.29\n  Total Volume: 511,686,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 16.605850982666016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918.62\n  High: \u20b920.04\n  Low: \u20b917.55\n  Total Volume: 542,277,850",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 18.615602493286133,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.07\n  High: \u20b919.53\n  Low: \u20b913.33\n  Total Volume: 719,193,307",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 17.07441660563151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.14\n  High: \u20b917.42\n  Low: \u20b913.48\n  Total Volume: 850,160,899",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 15.141442457834879,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917.83\n  High: \u20b919.21\n  Low: \u20b916.69\n  Total Volume: 606,052,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 17.8303316116333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920.30\n  High: \u20b922.22\n  Low: \u20b917.87\n  Total Volume: 826,538,307",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 20.29764003753662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920.09\n  High: \u20b923.51\n  Low: \u20b917.46\n  Total Volume: 1,161,615,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 20.09121996561686,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914.44\n  High: \u20b917.68\n  Low: \u20b911.42\n  Total Volume: 1,092,581,650",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 14.435977554321289,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913.55\n  High: \u20b914.93\n  Low: \u20b912.85\n  Total Volume: 630,743,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 13.549536228179932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.42\n  High: \u20b916.61\n  Low: \u20b914.67\n  Total Volume: 887,728,267",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 15.416586049397786,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.92\n  High: \u20b917.68\n  Low: \u20b914.82\n  Total Volume: 860,485,854",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 15.915189774831136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916.28\n  High: \u20b919.47\n  Low: \u20b913.74\n  Total Volume: 1,287,376,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 16.280691719055177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915.39\n  High: \u20b917.02\n  Low: \u20b914.35\n  Total Volume: 815,670,695",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 15.38761110305786,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919.08\n  High: \u20b921.12\n  Low: \u20b916.86\n  Total Volume: 1,471,943,237",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 19.077342096964518,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921.29\n  High: \u20b923.32\n  Low: \u20b919.05\n  Total Volume: 1,297,408,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 21.290878677368163,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923.31\n  High: \u20b925.85\n  Low: \u20b920.30\n  Total Volume: 1,587,033,601",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 23.311964098612467,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.65\n  High: \u20b939.76\n  Low: \u20b924.83\n  Total Volume: 1,977,886,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 29.64594294230143,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.63\n  High: \u20b937.87\n  Low: \u20b934.40\n  Total Volume: 2,255,319,452",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 35.63044802347819,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.50\n  High: \u20b936.14\n  Low: \u20b932.45\n  Total Volume: 2,728,692,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 34.503884633382164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.61\n  High: \u20b934.18\n  Low: \u20b926.65\n  Total Volume: 1,611,405,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 30.606625239054363,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.43\n  High: \u20b930.87\n  Low: \u20b926.36\n  Total Volume: 1,691,152,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 28.431867154439292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.99\n  High: \u20b929.51\n  Low: \u20b926.03\n  Total Volume: 1,333,420,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 27.994637362162273,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.18\n  High: \u20b931.09\n  Low: \u20b927.78\n  Total Volume: 733,513,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 29.184440994262694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.84\n  High: \u20b935.20\n  Low: \u20b930.08\n  Total Volume: 1,526,525,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 32.8359764734904,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.50\n  High: \u20b939.04\n  Low: \u20b933.69\n  Total Volume: 1,111,229,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 36.49829203287761,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930.03\n  High: \u20b935.88\n  Low: \u20b925.51\n  Total Volume: 977,018,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 30.03379027048747,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923.94\n  High: \u20b925.52\n  Low: \u20b922.35\n  Total Volume: 1,106,646,146",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 23.93886973063151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.87\n  High: \u20b927.72\n  Low: \u20b923.30\n  Total Volume: 2,086,578,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 25.865093104044597,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.78\n  High: \u20b930.49\n  Low: \u20b927.34\n  Total Volume: 998,958,893",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 28.783703231811522,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.65\n  High: \u20b935.73\n  Low: \u20b929.04\n  Total Volume: 1,078,875,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 32.6509007136027,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.75\n  High: \u20b938.17\n  Low: \u20b932.47\n  Total Volume: 666,379,905",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 35.7478328704834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.06\n  High: \u20b937.60\n  Low: \u20b933.41\n  Total Volume: 700,522,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 35.05922660827637,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.80\n  High: \u20b935.19\n  Low: \u20b932.12\n  Total Volume: 658,448,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 33.79971351623535,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.40\n  High: \u20b933.74\n  Low: \u20b931.37\n  Total Volume: 662,247,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 32.39972508748372,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.38\n  High: \u20b933.98\n  Low: \u20b931.43\n  Total Volume: 733,948,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 32.38167947133382,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.58\n  High: \u20b936.80\n  Low: \u20b933.38\n  Total Volume: 957,553,098",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 34.58316497802734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.70\n  High: \u20b946.27\n  Low: \u20b936.93\n  Total Volume: 1,503,607,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 43.69701906840007,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.12\n  High: \u20b953.95\n  Low: \u20b946.53\n  Total Volume: 1,450,108,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 50.11809488932292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.53\n  High: \u20b968.82\n  Low: \u20b955.57\n  Total Volume: 1,407,391,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 60.52652676900228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.62\n  High: \u20b976.02\n  Low: \u20b962.32\n  Total Volume: 1,647,005,451",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 69.62095069885254,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.84\n  High: \u20b976.57\n  Low: \u20b962.59\n  Total Volume: 1,972,351,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 68.84314905802408,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.86\n  High: \u20b989.05\n  Low: \u20b974.05\n  Total Volume: 1,475,282,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 80.8584348042806,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.78\n  High: \u20b986.23\n  Low: \u20b974.89\n  Total Volume: 1,209,384,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 80.78122355143229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.37\n  High: \u20b977.98\n  Low: \u20b966.57\n  Total Volume: 817,895,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 73.36660639444987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.19\n  High: \u20b977.82\n  Low: \u20b965.26\n  Total Volume: 1,047,138,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 70.18674875895182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.06\n  High: \u20b976.60\n  Low: \u20b968.45\n  Total Volume: 1,230,668,181",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 72.06075515747071,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.19\n  High: \u20b977.52\n  Low: \u20b962.84\n  Total Volume: 1,000,876,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 71.19118232727051,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.00\n  High: \u20b964.91\n  Low: \u20b957.19\n  Total Volume: 709,411,832",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 62.0024050394694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962.83\n  High: \u20b968.57\n  Low: \u20b959.03\n  Total Volume: 660,103,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 62.826141103108725,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.28\n  High: \u20b969.46\n  Low: \u20b960.46\n  Total Volume: 701,521,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 65.28198407491048,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.82\n  High: \u20b973.31\n  Low: \u20b966.12\n  Total Volume: 630,869,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 69.81696294148763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.28\n  High: \u20b971.97\n  Low: \u20b966.96\n  Total Volume: 682,248,774",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 69.27519810994467,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.69\n  High: \u20b976.86\n  Low: \u20b968.73\n  Total Volume: 600,796,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 72.68866780598958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.88\n  High: \u20b978.80\n  Low: \u20b973.12\n  Total Volume: 548,269,581",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 75.87733281453451,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.53\n  High: \u20b978.55\n  Low: \u20b972.54\n  Total Volume: 532,236,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 75.53266728719076,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NMDC\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.58\n  High: \u20b986.16\n  Low: \u20b976.30\n  Total Volume: 882,335,688",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NMDC",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 81.58482755463699,
+      "data_type": "market_data"
+    }
+  }
+]

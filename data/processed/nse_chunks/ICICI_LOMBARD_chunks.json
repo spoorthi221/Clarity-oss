@@ -1,0 +1,830 @@
+[
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2017-09-27 00:00:00+05:30 to 2017-11-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9653.12\n  High: \u20b9686.05\n  Low: \u20b9632.85\n  Total Volume: 53,811,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2017-09-27",
+      "end_date": "2017-11-09",
+      "rows": 30,
+      "avg_close": 653.1154378255209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2017-11-10 00:00:00+05:30 to 2017-12-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9693.03\n  High: \u20b9760.79\n  Low: \u20b9644.53\n  Total Volume: 6,209,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2017-11-10",
+      "end_date": "2017-12-21",
+      "rows": 30,
+      "avg_close": 693.0290242513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2017-12-22 00:00:00+05:30 to 2018-02-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9769.82\n  High: \u20b9811.76\n  Low: \u20b9737.49\n  Total Volume: 10,437,137",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2017-12-22",
+      "end_date": "2018-02-05",
+      "rows": 30,
+      "avg_close": 769.8212707519531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2018-02-06 00:00:00+05:30 to 2018-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9763.01\n  High: \u20b9787.13\n  Low: \u20b9695.50\n  Total Volume: 10,012,731",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2018-02-06",
+      "end_date": "2018-03-21",
+      "rows": 30,
+      "avg_close": 763.0090413411458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2018-03-22 00:00:00+05:30 to 2018-05-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9729.08\n  High: \u20b9758.46\n  Low: \u20b9684.57\n  Total Volume: 5,258,592",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2018-03-22",
+      "end_date": "2018-05-07",
+      "rows": 30,
+      "avg_close": 729.0825642903645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2018-05-08 00:00:00+05:30 to 2018-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.68\n  High: \u20b9717.42\n  Low: \u20b9680.86\n  Total Volume: 5,294,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2018-05-08",
+      "end_date": "2018-06-18",
+      "rows": 30,
+      "avg_close": 699.6811787923177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2018-06-19 00:00:00+05:30 to 2018-07-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9698.92\n  High: \u20b9756.66\n  Low: \u20b9662.60\n  Total Volume: 6,773,513",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2018-06-19",
+      "end_date": "2018-07-30",
+      "rows": 30,
+      "avg_close": 698.9167053222657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2018-07-31 00:00:00+05:30 to 2018-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9765.08\n  High: \u20b9872.37\n  Low: \u20b9711.43\n  Total Volume: 10,238,912",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2018-07-31",
+      "end_date": "2018-09-12",
+      "rows": 30,
+      "avg_close": 765.0848551432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2018-09-14 00:00:00+05:30 to 2018-10-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9772.22\n  High: \u20b9879.29\n  Low: \u20b9701.08\n  Total Volume: 16,960,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2018-09-14",
+      "end_date": "2018-10-30",
+      "rows": 30,
+      "avg_close": 772.2235005696615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2018-10-31 00:00:00+05:30 to 2018-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9807.60\n  High: \u20b9880.47\n  Low: \u20b9761.09\n  Total Volume: 6,403,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2018-10-31",
+      "end_date": "2018-12-13",
+      "rows": 30,
+      "avg_close": 807.5999593098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2018-12-14 00:00:00+05:30 to 2019-01-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9829.42\n  High: \u20b9874.43\n  Low: \u20b9792.87\n  Total Volume: 8,677,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2018-12-14",
+      "end_date": "2019-01-25",
+      "rows": 30,
+      "avg_close": 829.422928873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2019-01-28 00:00:00+05:30 to 2019-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9870.75\n  High: \u20b9941.01\n  Low: \u20b9782.92\n  Total Volume: 8,909,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2019-01-28",
+      "end_date": "2019-03-12",
+      "rows": 30,
+      "avg_close": 870.745849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2019-03-13 00:00:00+05:30 to 2019-04-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9989.01\n  High: \u20b91049.47\n  Low: \u20b9906.70\n  Total Volume: 11,850,058",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2019-03-13",
+      "end_date": "2019-04-30",
+      "rows": 30,
+      "avg_close": 989.0075744628906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2019-05-02 00:00:00+05:30 to 2019-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91080.41\n  High: \u20b91190.72\n  Low: \u20b91011.71\n  Total Volume: 38,825,501",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2019-05-02",
+      "end_date": "2019-06-13",
+      "rows": 30,
+      "avg_close": 1080.4126057942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2019-06-14 00:00:00+05:30 to 2019-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91059.50\n  High: \u20b91128.92\n  Low: \u20b91010.04\n  Total Volume: 30,154,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2019-06-14",
+      "end_date": "2019-07-25",
+      "rows": 30,
+      "avg_close": 1059.4963053385416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2019-07-26 00:00:00+05:30 to 2019-09-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91127.77\n  High: \u20b91207.81\n  Low: \u20b91084.32\n  Total Volume: 31,647,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2019-07-26",
+      "end_date": "2019-09-11",
+      "rows": 30,
+      "avg_close": 1127.7671997070313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2019-09-12 00:00:00+05:30 to 2019-10-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91167.42\n  High: \u20b91307.72\n  Low: \u20b91084.27\n  Total Volume: 50,744,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2019-09-12",
+      "end_date": "2019-10-27",
+      "rows": 30,
+      "avg_close": 1167.4209391276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2019-10-29 00:00:00+05:30 to 2019-12-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91300.11\n  High: \u20b91335.68\n  Low: \u20b91242.24\n  Total Volume: 20,227,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2019-10-29",
+      "end_date": "2019-12-10",
+      "rows": 30,
+      "avg_close": 1300.1067830403647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2019-12-11 00:00:00+05:30 to 2020-01-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91323.84\n  High: \u20b91378.52\n  Low: \u20b91264.63\n  Total Volume: 12,231,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2019-12-11",
+      "end_date": "2020-01-22",
+      "rows": 30,
+      "avg_close": 1323.8429321289063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2020-01-23 00:00:00+05:30 to 2020-03-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91264.99\n  High: \u20b91330.19\n  Low: \u20b91154.40\n  Total Volume: 10,800,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2020-01-23",
+      "end_date": "2020-03-05",
+      "rows": 30,
+      "avg_close": 1264.9887044270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2020-03-06 00:00:00+05:30 to 2020-04-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91056.97\n  High: \u20b91217.26\n  Low: \u20b9795.49\n  Total Volume: 26,056,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2020-03-06",
+      "end_date": "2020-04-23",
+      "rows": 30,
+      "avg_close": 1056.9723795572916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2020-04-24 00:00:00+05:30 to 2020-06-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91201.15\n  High: \u20b91283.59\n  Low: \u20b91094.13\n  Total Volume: 19,400,598",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2020-04-24",
+      "end_date": "2020-06-08",
+      "rows": 30,
+      "avg_close": 1201.1508422851562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2020-06-09 00:00:00+05:30 to 2020-07-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91237.28\n  High: \u20b91312.28\n  Low: \u20b91193.68\n  Total Volume: 45,000,246",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2020-06-09",
+      "end_date": "2020-07-20",
+      "rows": 30,
+      "avg_close": 1237.2800944010417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2020-07-21 00:00:00+05:30 to 2020-08-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91266.00\n  High: \u20b91331.01\n  Low: \u20b91209.85\n  Total Volume: 13,485,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2020-07-21",
+      "end_date": "2020-08-31",
+      "rows": 30,
+      "avg_close": 1265.9995849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2020-09-01 00:00:00+05:30 to 2020-10-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91220.23\n  High: \u20b91267.23\n  Low: \u20b91157.57\n  Total Volume: 13,825,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2020-09-01",
+      "end_date": "2020-10-13",
+      "rows": 30,
+      "avg_close": 1220.2255004882813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2020-10-14 00:00:00+05:30 to 2020-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91221.62\n  High: \u20b91321.09\n  Low: \u20b91179.38\n  Total Volume: 16,376,882",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2020-10-14",
+      "end_date": "2020-11-24",
+      "rows": 30,
+      "avg_close": 1221.6166219075521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2020-11-25 00:00:00+05:30 to 2021-01-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91430.10\n  High: \u20b91551.61\n  Low: \u20b91331.30\n  Total Volume: 25,303,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2020-11-25",
+      "end_date": "2021-01-07",
+      "rows": 30,
+      "avg_close": 1430.1014038085937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-01-08 00:00:00+05:30 to 2021-02-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91427.04\n  High: \u20b91549.69\n  Low: \u20b91266.46\n  Total Volume: 25,898,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-01-08",
+      "end_date": "2021-02-19",
+      "rows": 30,
+      "avg_close": 1427.0383748372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-02-22 00:00:00+05:30 to 2021-04-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91398.74\n  High: \u20b91443.55\n  Low: \u20b91340.13\n  Total Volume: 17,020,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-02-22",
+      "end_date": "2021-04-07",
+      "rows": 30,
+      "avg_close": 1398.741923014323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-04-08 00:00:00+05:30 to 2021-05-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91390.90\n  High: \u20b91474.89\n  Low: \u20b91304.22\n  Total Volume: 17,508,171",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-04-08",
+      "end_date": "2021-05-24",
+      "rows": 30,
+      "avg_close": 1390.9005126953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-05-25 00:00:00+05:30 to 2021-07-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91456.72\n  High: \u20b91542.95\n  Low: \u20b91394.28\n  Total Volume: 21,311,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-05-25",
+      "end_date": "2021-07-05",
+      "rows": 30,
+      "avg_close": 1456.7155517578126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-07-06 00:00:00+05:30 to 2021-08-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91442.21\n  High: \u20b91534.02\n  Low: \u20b91390.77\n  Total Volume: 18,421,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-07-06",
+      "end_date": "2021-08-17",
+      "rows": 30,
+      "avg_close": 1442.213240559896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-08-18 00:00:00+05:30 to 2021-09-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91526.75\n  High: \u20b91585.57\n  Low: \u20b91417.53\n  Total Volume: 25,911,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-08-18",
+      "end_date": "2021-09-30",
+      "rows": 30,
+      "avg_close": 1526.7492431640626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-10-01 00:00:00+05:30 to 2021-11-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91474.38\n  High: \u20b91531.85\n  Low: \u20b91424.64\n  Total Volume: 21,787,549",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-10-01",
+      "end_date": "2021-11-15",
+      "rows": 30,
+      "avg_close": 1474.375154622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-11-16 00:00:00+05:30 to 2021-12-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91385.37\n  High: \u20b91484.04\n  Low: \u20b91300.94\n  Total Volume: 20,739,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-11-16",
+      "end_date": "2021-12-28",
+      "rows": 30,
+      "avg_close": 1385.3702473958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2021-12-29 00:00:00+05:30 to 2022-02-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91355.40\n  High: \u20b91406.93\n  Low: \u20b91291.87\n  Total Volume: 19,932,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2021-12-29",
+      "end_date": "2022-02-09",
+      "rows": 30,
+      "avg_close": 1355.401456705729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2022-02-10 00:00:00+05:30 to 2022-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91223.92\n  High: \u20b91304.73\n  Low: \u20b91169.91\n  Total Volume: 24,134,173",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2022-02-10",
+      "end_date": "2022-03-25",
+      "rows": 30,
+      "avg_close": 1223.9193684895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2022-03-28 00:00:00+05:30 to 2022-05-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91286.38\n  High: \u20b91359.81\n  Low: \u20b91227.18\n  Total Volume: 14,347,157",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2022-03-28",
+      "end_date": "2022-05-11",
+      "rows": 30,
+      "avg_close": 1286.3838256835938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2022-05-12 00:00:00+05:30 to 2022-06-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91170.04\n  High: \u20b91272.79\n  Low: \u20b91075.13\n  Total Volume: 26,816,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2022-05-12",
+      "end_date": "2022-06-22",
+      "rows": 30,
+      "avg_close": 1170.03662109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2022-06-23 00:00:00+05:30 to 2022-08-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91168.47\n  High: \u20b91240.81\n  Low: \u20b91078.92\n  Total Volume: 19,529,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2022-06-23",
+      "end_date": "2022-08-03",
+      "rows": 30,
+      "avg_close": 1168.471435546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2022-08-04 00:00:00+05:30 to 2022-09-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91218.52\n  High: \u20b91321.20\n  Low: \u20b91169.49\n  Total Volume: 24,734,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2022-08-04",
+      "end_date": "2022-09-19",
+      "rows": 30,
+      "avg_close": 1218.518534342448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2022-09-20 00:00:00+05:30 to 2022-11-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91127.40\n  High: \u20b91184.89\n  Low: \u20b91096.98\n  Total Volume: 25,590,344",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2022-09-20",
+      "end_date": "2022-11-02",
+      "rows": 30,
+      "avg_close": 1127.4019775390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2022-11-03 00:00:00+05:30 to 2022-12-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91154.81\n  High: \u20b91222.31\n  Low: \u20b91096.13\n  Total Volume: 20,691,323",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2022-11-03",
+      "end_date": "2022-12-15",
+      "rows": 30,
+      "avg_close": 1154.8124145507813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2022-12-16 00:00:00+05:30 to 2023-01-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91198.29\n  High: \u20b91249.56\n  Low: \u20b91107.39\n  Total Volume: 23,289,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2022-12-16",
+      "end_date": "2023-01-27",
+      "rows": 30,
+      "avg_close": 1198.2943318684895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2023-01-30 00:00:00+05:30 to 2023-03-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91088.38\n  High: \u20b91127.64\n  Low: \u20b91052.05\n  Total Volume: 12,634,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2023-01-30",
+      "end_date": "2023-03-13",
+      "rows": 30,
+      "avg_close": 1088.3794311523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2023-03-14 00:00:00+05:30 to 2023-04-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91056.22\n  High: \u20b91106.46\n  Low: \u20b91036.83\n  Total Volume: 19,080,631",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2023-03-14",
+      "end_date": "2023-04-28",
+      "rows": 30,
+      "avg_close": 1056.2221435546876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2023-05-02 00:00:00+05:30 to 2023-06-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91116.20\n  High: \u20b91230.34\n  Low: \u20b91049.11\n  Total Volume: 24,699,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2023-05-02",
+      "end_date": "2023-06-12",
+      "rows": 30,
+      "avg_close": 1116.1957234700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2023-06-13 00:00:00+05:30 to 2023-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91300.20\n  High: \u20b91385.54\n  Low: \u20b91188.89\n  Total Volume: 22,023,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2023-06-13",
+      "end_date": "2023-07-25",
+      "rows": 30,
+      "avg_close": 1300.2025838216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2023-07-26 00:00:00+05:30 to 2023-09-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91328.54\n  High: \u20b91391.78\n  Low: \u20b91291.32\n  Total Volume: 16,686,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2023-07-26",
+      "end_date": "2023-09-06",
+      "rows": 30,
+      "avg_close": 1328.544677734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2023-09-07 00:00:00+05:30 to 2023-10-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91313.58\n  High: \u20b91364.50\n  Low: \u20b91252.54\n  Total Volume: 15,217,763",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2023-09-07",
+      "end_date": "2023-10-20",
+      "rows": 30,
+      "avg_close": 1313.5774495442708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2023-10-23 00:00:00+05:30 to 2023-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91387.06\n  High: \u20b91460.17\n  Low: \u20b91332.55\n  Total Volume: 17,655,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2023-10-23",
+      "end_date": "2023-12-06",
+      "rows": 30,
+      "avg_close": 1387.0585571289062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2023-12-07 00:00:00+05:30 to 2024-01-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91401.67\n  High: \u20b91443.35\n  Low: \u20b91354.41\n  Total Volume: 19,306,396",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2023-12-07",
+      "end_date": "2024-01-18",
+      "rows": 30,
+      "avg_close": 1401.6748657226562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2024-01-19 00:00:00+05:30 to 2024-03-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91577.15\n  High: \u20b91703.61\n  Low: \u20b91459.38\n  Total Volume: 27,092,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2024-01-19",
+      "end_date": "2024-03-04",
+      "rows": 30,
+      "avg_close": 1577.1501627604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2024-03-05 00:00:00+05:30 to 2024-04-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91647.82\n  High: \u20b91694.78\n  Low: \u20b91608.46\n  Total Volume: 25,683,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2024-03-05",
+      "end_date": "2024-04-22",
+      "rows": 30,
+      "avg_close": 1647.8155314127605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2024-04-23 00:00:00+05:30 to 2024-06-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91636.48\n  High: \u20b91699.42\n  Low: \u20b91515.67\n  Total Volume: 20,854,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2024-04-23",
+      "end_date": "2024-06-05",
+      "rows": 30,
+      "avg_close": 1636.482771809896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2024-06-06 00:00:00+05:30 to 2024-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91769.71\n  High: \u20b91891.85\n  Low: \u20b91622.76\n  Total Volume: 30,944,171",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2024-06-06",
+      "end_date": "2024-07-19",
+      "rows": 30,
+      "avg_close": 1769.7068440755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2024-07-22 00:00:00+05:30 to 2024-09-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91993.07\n  High: \u20b92164.26\n  Low: \u20b91861.95\n  Total Volume: 28,443,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2024-07-22",
+      "end_date": "2024-09-02",
+      "rows": 30,
+      "avg_close": 1993.0743204752605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2024-09-03 00:00:00+05:30 to 2024-10-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92144.90\n  High: \u20b92252.93\n  Low: \u20b92047.12\n  Total Volume: 22,781,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2024-09-03",
+      "end_date": "2024-10-15",
+      "rows": 30,
+      "avg_close": 2144.9037638346354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2024-10-16 00:00:00+05:30 to 2024-11-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91898.62\n  High: \u20b92055.29\n  Low: \u20b91792.15\n  Total Volume: 19,553,669",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2024-10-16",
+      "end_date": "2024-11-28",
+      "rows": 30,
+      "avg_close": 1898.6245402018228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2024-11-29 00:00:00+05:30 to 2025-01-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91873.69\n  High: \u20b91969.56\n  Low: \u20b91775.32\n  Total Volume: 19,183,631",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2024-11-29",
+      "end_date": "2025-01-10",
+      "rows": 30,
+      "avg_close": 1873.685595703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-01-13 00:00:00+05:30 to 2025-02-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91814.46\n  High: \u20b91935.20\n  Low: \u20b91713.05\n  Total Volume: 17,581,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-01-13",
+      "end_date": "2025-02-20",
+      "rows": 30,
+      "avg_close": 1814.4637044270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-02-21 00:00:00+05:30 to 2025-04-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91721.98\n  High: \u20b91818.76\n  Low: \u20b91628.30\n  Total Volume: 23,359,831",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-02-21",
+      "end_date": "2025-04-08",
+      "rows": 30,
+      "avg_close": 1721.9764282226563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-04-09 00:00:00+05:30 to 2025-05-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91828.49\n  High: \u20b91881.92\n  Low: \u20b91706.60\n  Total Volume: 22,669,727",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-04-09",
+      "end_date": "2025-05-26",
+      "rows": 30,
+      "avg_close": 1828.4921020507813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-05-27 00:00:00+05:30 to 2025-07-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91945.99\n  High: \u20b92056.92\n  Low: \u20b91828.20\n  Total Volume: 25,490,959",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-05-27",
+      "end_date": "2025-07-07",
+      "rows": 30,
+      "avg_close": 1945.9925333658855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-07-08 00:00:00+05:30 to 2025-08-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91931.24\n  High: \u20b92030.30\n  Low: \u20b91861.25\n  Total Volume: 16,301,264",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-07-08",
+      "end_date": "2025-08-19",
+      "rows": 30,
+      "avg_close": 1931.2383544921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-08-20 00:00:00+05:30 to 2025-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91873.61\n  High: \u20b91962.12\n  Low: \u20b91816.10\n  Total Volume: 18,736,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-08-20",
+      "end_date": "2025-10-01",
+      "rows": 30,
+      "avg_close": 1873.6089314778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-10-03 00:00:00+05:30 to 2025-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91974.68\n  High: \u20b92042.90\n  Low: \u20b91827.46\n  Total Volume: 21,527,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-10-03",
+      "end_date": "2025-11-17",
+      "rows": 30,
+      "avg_close": 1974.6764729817708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-11-18 00:00:00+05:30 to 2025-12-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91972.21\n  High: \u20b92041.70\n  Low: \u20b91934.80\n  Total Volume: 16,706,074",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-11-18",
+      "end_date": "2025-12-30",
+      "rows": 30,
+      "avg_close": 1972.206669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ICICI_LOMBARD\nPeriod: 2025-12-31 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91890.00\n  High: \u20b92010.00\n  Low: \u20b91795.70\n  Total Volume: 15,717,786",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ICICI_LOMBARD",
+      "start_date": "2025-12-31",
+      "end_date": "2026-01-29",
+      "rows": 21,
+      "avg_close": 1889.9952218191963,
+      "data_type": "market_data"
+    }
+  }
+]

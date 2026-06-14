@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.16\n  High: \u20b9684.62\n  Low: \u20b9554.15\n  Total Volume: 3,640,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 630.1640991210937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9546.77\n  High: \u20b9568.92\n  Low: \u20b9498.26\n  Total Volume: 5,364,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 546.7669189453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.14\n  High: \u20b9635.02\n  Low: \u20b9538.46\n  Total Volume: 3,902,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 601.1370015462239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9653.94\n  High: \u20b9697.34\n  Low: \u20b9580.20\n  Total Volume: 4,163,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 653.9383178710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9722.95\n  High: \u20b9775.41\n  Low: \u20b9678.22\n  Total Volume: 4,014,172",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 722.9479899088542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9789.31\n  High: \u20b9830.37\n  Low: \u20b9758.60\n  Total Volume: 1,977,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 789.3135945638021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9809.95\n  High: \u20b9879.91\n  Low: \u20b9763.35\n  Total Volume: 2,991,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 809.9546895345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9798.52\n  High: \u20b9870.64\n  Low: \u20b9738.97\n  Total Volume: 3,053,018",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 798.5172993977865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9825.56\n  High: \u20b9905.91\n  Low: \u20b9784.28\n  Total Volume: 10,835,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 825.5624816894531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9838.90\n  High: \u20b9880.29\n  Low: \u20b9794.08\n  Total Volume: 3,593,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 838.9039693196614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9823.14\n  High: \u20b9863.90\n  Low: \u20b9800.39\n  Total Volume: 2,390,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 823.1416341145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9795.64\n  High: \u20b9835.52\n  Low: \u20b9782.49\n  Total Volume: 6,324,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 795.6420247395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9767.27\n  High: \u20b9812.62\n  Low: \u20b9729.32\n  Total Volume: 3,830,137",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 767.2707234700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9710.87\n  High: \u20b9754.43\n  Low: \u20b9671.68\n  Total Volume: 6,703,769",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 710.8697835286458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9746.56\n  High: \u20b9802.48\n  Low: \u20b9721.03\n  Total Volume: 10,179,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 746.557421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9852.46\n  High: \u20b9940.97\n  Low: \u20b9783.10\n  Total Volume: 6,458,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 852.4571634928385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9948.53\n  High: \u20b9991.31\n  Low: \u20b9882.69\n  Total Volume: 3,761,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 948.5303161621093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9842.02\n  High: \u20b9897.08\n  Low: \u20b9790.60\n  Total Volume: 3,004,627",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 842.0178751627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9840.60\n  High: \u20b9885.52\n  Low: \u20b9802.40\n  Total Volume: 3,303,429",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 840.6049926757812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9829.91\n  High: \u20b9857.57\n  Low: \u20b9792.41\n  Total Volume: 3,234,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 829.9052937825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9765.08\n  High: \u20b9798.84\n  Low: \u20b9734.61\n  Total Volume: 2,643,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 765.0795552571615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9763.63\n  High: \u20b9812.08\n  Low: \u20b9739.28\n  Total Volume: 6,208,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 763.6322224934896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9737.29\n  High: \u20b9771.13\n  Low: \u20b9681.84\n  Total Volume: 4,226,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 737.2924621582031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9786.86\n  High: \u20b9835.69\n  Low: \u20b9695.73\n  Total Volume: 3,297,551",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 786.8587768554687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9825.30\n  High: \u20b9848.45\n  Low: \u20b9779.89\n  Total Volume: 2,756,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 825.298270670573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9853.81\n  High: \u20b9905.28\n  Low: \u20b9816.69\n  Total Volume: 3,055,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 853.8088541666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9992.52\n  High: \u20b91039.16\n  Low: \u20b9912.98\n  Total Volume: 5,560,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 992.5189880371094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91043.99\n  High: \u20b91117.83\n  Low: \u20b9981.35\n  Total Volume: 3,165,599",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1043.9911092122395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91134.01\n  High: \u20b91188.50\n  Low: \u20b91055.21\n  Total Volume: 4,344,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1134.0085001627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91089.74\n  High: \u20b91131.97\n  Low: \u20b91055.94\n  Total Volume: 5,027,048",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1089.7419799804688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91246.01\n  High: \u20b91316.06\n  Low: \u20b91121.84\n  Total Volume: 4,868,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1246.0104736328126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91380.52\n  High: \u20b91457.44\n  Low: \u20b91256.65\n  Total Volume: 3,813,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1380.5158772786458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91438.91\n  High: \u20b91480.74\n  Low: \u20b91386.09\n  Total Volume: 2,786,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1438.9096435546876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91496.31\n  High: \u20b91571.11\n  Low: \u20b91403.98\n  Total Volume: 5,570,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1496.3061971028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91306.42\n  High: \u20b91551.65\n  Low: \u20b9994.66\n  Total Volume: 6,319,679",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1306.420808919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91478.24\n  High: \u20b91565.34\n  Low: \u20b91378.87\n  Total Volume: 5,252,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1478.236279296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91555.27\n  High: \u20b91700.20\n  Low: \u20b91481.04\n  Total Volume: 8,115,308",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1555.2712320963542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91793.15\n  High: \u20b92004.74\n  Low: \u20b91646.18\n  Total Volume: 8,365,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1793.1531494140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91915.18\n  High: \u20b92030.15\n  Low: \u20b91810.49\n  Total Volume: 9,509,367",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1915.1806803385416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92124.55\n  High: \u20b92305.03\n  Low: \u20b91989.75\n  Total Volume: 10,298,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2124.5510375976564,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92276.47\n  High: \u20b92409.57\n  Low: \u20b92175.82\n  Total Volume: 22,302,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2276.472664388021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92171.61\n  High: \u20b92305.13\n  Low: \u20b91969.75\n  Total Volume: 13,230,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2171.6080118815103,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92219.30\n  High: \u20b92274.10\n  Low: \u20b92134.35\n  Total Volume: 8,289,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2219.30146484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92456.63\n  High: \u20b92662.42\n  Low: \u20b92181.76\n  Total Volume: 12,459,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 2456.628385416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92683.65\n  High: \u20b92856.23\n  Low: \u20b92515.07\n  Total Volume: 12,842,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2683.647314453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92982.92\n  High: \u20b93284.40\n  Low: \u20b92860.62\n  Total Volume: 15,345,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2982.9211669921874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93232.87\n  High: \u20b93452.66\n  Low: \u20b93025.67\n  Total Volume: 8,647,792",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 3232.869287109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93095.79\n  High: \u20b93294.52\n  Low: \u20b92696.65\n  Total Volume: 12,492,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 3095.792041015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92859.80\n  High: \u20b93047.88\n  Low: \u20b92702.67\n  Total Volume: 9,424,646",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2859.800431315104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92770.89\n  High: \u20b93012.54\n  Low: \u20b92336.93\n  Total Volume: 10,207,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 2770.8861409505207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92507.64\n  High: \u20b92648.38\n  Low: \u20b92363.30\n  Total Volume: 9,175,937",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2507.637418619792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92819.88\n  High: \u20b92964.74\n  Low: \u20b92696.71\n  Total Volume: 6,462,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 2819.8787109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92586.23\n  High: \u20b92832.90\n  Low: \u20b92354.16\n  Total Volume: 8,187,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2586.2253580729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92687.30\n  High: \u20b93026.46\n  Low: \u20b92439.65\n  Total Volume: 5,553,286",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2687.3033854166665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93230.98\n  High: \u20b93399.05\n  Low: \u20b92993.10\n  Total Volume: 7,874,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 3230.9805826822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93060.00\n  High: \u20b93259.33\n  Low: \u20b92932.45\n  Total Volume: 7,335,855",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 3059.998291015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93322.88\n  High: \u20b93584.52\n  Low: \u20b93088.10\n  Total Volume: 12,405,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 3322.8784993489585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93379.32\n  High: \u20b93520.03\n  Low: \u20b93194.68\n  Total Volume: 7,133,973",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 3379.3165771484373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93091.40\n  High: \u20b93340.54\n  Low: \u20b92914.10\n  Total Volume: 13,813,483",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 3091.3953206380206,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92993.81\n  High: \u20b93123.85\n  Low: \u20b92876.40\n  Total Volume: 8,753,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2993.812288411458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93323.11\n  High: \u20b93582.80\n  Low: \u20b93036.88\n  Total Volume: 13,513,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 3323.105436197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93727.96\n  High: \u20b93935.10\n  Low: \u20b93448.97\n  Total Volume: 9,578,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 3727.964835611979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93668.43\n  High: \u20b93845.75\n  Low: \u20b93524.06\n  Total Volume: 7,870,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 3668.426123046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93507.19\n  High: \u20b93673.50\n  Low: \u20b93358.88\n  Total Volume: 7,929,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 3507.1855224609376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93508.60\n  High: \u20b93735.40\n  Low: \u20b93264.00\n  Total Volume: 8,149,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3508.599161783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93538.40\n  High: \u20b93838.52\n  Low: \u20b93337.60\n  Total Volume: 18,262,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3538.402278645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93409.04\n  High: \u20b93659.52\n  Low: \u20b93216.03\n  Total Volume: 12,220,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3409.043522135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93710.47\n  High: \u20b93934.45\n  Low: \u20b93557.97\n  Total Volume: 10,346,582",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3710.4718098958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93645.77\n  High: \u20b93835.94\n  Low: \u20b93485.14\n  Total Volume: 11,298,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3645.7736328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93677.87\n  High: \u20b93838.57\n  Low: \u20b93517.13\n  Total Volume: 13,571,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3677.8743245442706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94178.52\n  High: \u20b94459.09\n  Low: \u20b93810.85\n  Total Volume: 11,930,517",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 4178.522721354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94578.81\n  High: \u20b94710.99\n  Low: \u20b94386.19\n  Total Volume: 7,745,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 4578.812369791666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94460.60\n  High: \u20b94674.30\n  Low: \u20b94173.91\n  Total Volume: 6,694,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 4460.598274739584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93965.02\n  High: \u20b94159.47\n  Low: \u20b93669.79\n  Total Volume: 8,603,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 3965.023234049479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93517.27\n  High: \u20b93703.35\n  Low: \u20b93333.49\n  Total Volume: 10,139,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 3517.274910481771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93242.69\n  High: \u20b93483.95\n  Low: \u20b92979.79\n  Total Volume: 9,237,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 3242.692618815104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93566.73\n  High: \u20b93699.32\n  Low: \u20b93234.11\n  Total Volume: 8,151,287",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 3566.730460611979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93916.19\n  High: \u20b94164.98\n  Low: \u20b93635.48\n  Total Volume: 10,845,531",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 3916.1928548177084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94130.49\n  High: \u20b94313.61\n  Low: \u20b94023.80\n  Total Volume: 4,388,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 4130.489453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93757.59\n  High: \u20b93919.10\n  Low: \u20b93664.00\n  Total Volume: 6,836,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 3757.589990234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93579.59\n  High: \u20b93750.10\n  Low: \u20b93487.60\n  Total Volume: 5,938,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 3579.5866861979166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93437.05\n  High: \u20b93820.50\n  Low: \u20b93206.20\n  Total Volume: 7,276,426",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 3437.050008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PI_INDUSTRIES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93226.88\n  High: \u20b93287.60\n  Low: \u20b93112.70\n  Total Volume: 4,415,625",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PI_INDUSTRIES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 3226.8821323939733,
+      "data_type": "market_data"
+    }
+  }
+]

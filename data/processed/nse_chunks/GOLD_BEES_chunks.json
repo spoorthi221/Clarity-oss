@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924.38\n  High: \u20b926.30\n  Low: \u20b923.20\n  Total Volume: 68,770,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 24.378283246358237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.14\n  High: \u20b926.76\n  Low: \u20b925.34\n  Total Volume: 61,558,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 26.143833351135253,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.78\n  High: \u20b927.48\n  Low: \u20b925.48\n  Total Volume: 47,950,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 26.77756665547689,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.98\n  High: \u20b928.09\n  Low: \u20b926.27\n  Total Volume: 49,666,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 26.9849334081014,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.22\n  High: \u20b929.10\n  Low: \u20b927.77\n  Total Volume: 56,099,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 28.215833218892417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.32\n  High: \u20b928.70\n  Low: \u20b927.82\n  Total Volume: 29,807,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 28.320216687520347,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.70\n  High: \u20b928.50\n  Low: \u20b927.24\n  Total Volume: 60,333,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 27.695116806030274,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.97\n  High: \u20b927.41\n  Low: \u20b924.86\n  Total Volume: 36,859,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 25.972700055440267,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.24\n  High: \u20b926.88\n  Low: \u20b925.25\n  Total Volume: 28,149,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 26.23501663208008,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.51\n  High: \u20b927.08\n  Low: \u20b925.63\n  Total Volume: 37,499,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 26.511299896240235,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.34\n  High: \u20b926.80\n  Low: \u20b925.71\n  Total Volume: 60,926,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 26.34306672414144,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.15\n  High: \u20b926.67\n  Low: \u20b925.52\n  Total Volume: 48,603,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 26.15193354288737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925.60\n  High: \u20b926.12\n  Low: \u20b925.10\n  Total Volume: 34,759,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 25.602400080362955,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.42\n  High: \u20b927.32\n  Low: \u20b925.55\n  Total Volume: 52,353,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 26.4213165918986,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.67\n  High: \u20b927.06\n  Low: \u20b926.28\n  Total Volume: 49,416,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 26.670433489481606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.30\n  High: \u20b926.68\n  Low: \u20b925.63\n  Total Volume: 44,338,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 26.29974994659424,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.38\n  High: \u20b927.13\n  Low: \u20b925.53\n  Total Volume: 55,700,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 26.377483367919922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.27\n  High: \u20b927.63\n  Low: \u20b926.78\n  Total Volume: 60,632,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 27.271433385213218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.58\n  High: \u20b928.17\n  Low: \u20b927.04\n  Total Volume: 61,338,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 27.578900082906088,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.78\n  High: \u20b928.17\n  Low: \u20b927.43\n  Total Volume: 34,894,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 27.779233360290526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.26\n  High: \u20b927.75\n  Low: \u20b926.57\n  Total Volume: 31,711,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 27.259566879272462,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926.56\n  High: \u20b927.05\n  Low: \u20b926.21\n  Total Volume: 34,796,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 26.556366539001466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.56\n  High: \u20b928.57\n  Low: \u20b926.93\n  Total Volume: 54,251,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 27.564083417256672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927.85\n  High: \u20b928.50\n  Low: \u20b926.99\n  Total Volume: 34,443,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 27.849850018819172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.07\n  High: \u20b928.71\n  Low: \u20b927.39\n  Total Volume: 42,282,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 28.073266728719076,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.27\n  High: \u20b929.92\n  Low: \u20b928.58\n  Total Volume: 42,960,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 29.26796671549479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.29\n  High: \u20b929.07\n  Low: \u20b927.88\n  Total Volume: 37,173,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 28.290399996439614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928.11\n  High: \u20b928.57\n  Low: \u20b927.78\n  Total Volume: 37,080,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 28.112133344014484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929.64\n  High: \u20b930.59\n  Low: \u20b928.60\n  Total Volume: 56,565,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 29.64400005340576,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932.11\n  High: \u20b934.22\n  Low: \u20b930.46\n  Total Volume: 84,742,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 32.10960013071696,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.46\n  High: \u20b934.58\n  Low: \u20b932.64\n  Total Volume: 77,922,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 33.461899820963545,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933.74\n  High: \u20b934.28\n  Low: \u20b933.29\n  Total Volume: 52,611,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 33.736016591389976,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931.88\n  High: \u20b936.15\n  Low: \u20b90.34\n  Total Volume: 258,987,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 31.875766851504643,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.80\n  High: \u20b938.58\n  Low: \u20b934.75\n  Total Volume: 47,427,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 35.80066680908203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937.70\n  High: \u20b942.49\n  Low: \u20b934.83\n  Total Volume: 143,906,589",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 37.7033332824707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.90\n  High: \u20b943.26\n  Low: \u20b940.65\n  Total Volume: 244,118,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 41.8956667582194,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.89\n  High: \u20b943.33\n  Low: \u20b940.65\n  Total Volume: 126,535,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 41.88533376057943,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945.73\n  High: \u20b949.17\n  Low: \u20b942.88\n  Total Volume: 251,049,857",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 45.731333287556964,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.77\n  High: \u20b945.72\n  Low: \u20b943.31\n  Total Volume: 145,680,825",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 44.77299982706706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.55\n  High: \u20b945.83\n  Low: \u20b943.95\n  Total Volume: 100,307,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 44.55100021362305,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.36\n  High: \u20b944.71\n  Low: \u20b942.29\n  Total Volume: 125,101,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 43.362000147501625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.92\n  High: \u20b945.16\n  Low: \u20b941.13\n  Total Volume: 161,184,867",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 42.91700032552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939.72\n  High: \u20b941.76\n  Low: \u20b938.63\n  Total Volume: 199,115,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 39.71999969482422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.49\n  High: \u20b941.53\n  Low: \u20b938.17\n  Total Volume: 144,229,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 40.49400011698405,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.01\n  High: \u20b942.83\n  Low: \u20b940.90\n  Total Volume: 141,833,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 42.00899988810222,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.42\n  High: \u20b941.98\n  Low: \u20b940.52\n  Total Volume: 81,960,602",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 41.416999944051106,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.76\n  High: \u20b941.21\n  Low: \u20b940.17\n  Total Volume: 104,386,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 40.75766665140788,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.81\n  High: \u20b941.66\n  Low: \u20b939.72\n  Total Volume: 139,671,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 40.80566660563151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.71\n  High: \u20b942.80\n  Low: \u20b940.92\n  Total Volume: 123,022,363",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 41.706333287556966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941.55\n  High: \u20b942.06\n  Low: \u20b941.07\n  Total Volume: 111,407,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 41.554999923706056,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.41\n  High: \u20b946.00\n  Low: \u20b941.51\n  Total Volume: 220,689,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 43.41299985249837,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.72\n  High: \u20b946.19\n  Low: \u20b944.11\n  Total Volume: 134,764,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 44.722333653767905,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.95\n  High: \u20b944.55\n  Low: \u20b943.14\n  Total Volume: 84,600,552",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 43.954999923706055,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.72\n  High: \u20b944.80\n  Low: \u20b943.03\n  Total Volume: 91,797,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 43.7239995320638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.15\n  High: \u20b945.00\n  Low: \u20b943.35\n  Total Volume: 86,152,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 44.1543332417806,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.17\n  High: \u20b944.49\n  Low: \u20b942.26\n  Total Volume: 104,003,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 43.16599973042806,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944.50\n  High: \u20b946.09\n  Low: \u20b943.00\n  Total Volume: 93,751,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 44.502999750773114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.06\n  High: \u20b948.70\n  Low: \u20b945.84\n  Total Volume: 102,109,144",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 47.05833307902018,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948.59\n  High: \u20b950.47\n  Low: \u20b947.41\n  Total Volume: 87,303,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 48.58566640218099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.07\n  High: \u20b951.94\n  Low: \u20b947.07\n  Total Volume: 165,493,682",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 50.069000244140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.69\n  High: \u20b952.51\n  Low: \u20b950.99\n  Total Volume: 92,339,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 51.68999989827474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.30\n  High: \u20b951.32\n  Low: \u20b949.31\n  Total Volume: 89,642,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 50.30233357747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.38\n  High: \u20b951.08\n  Low: \u20b949.68\n  Total Volume: 79,247,863",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 50.37833366394043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.78\n  High: \u20b950.44\n  Low: \u20b948.25\n  Total Volume: 135,627,269",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 49.77633336385091,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951.36\n  High: \u20b952.17\n  Low: \u20b949.39\n  Total Volume: 141,187,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 51.36366678873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.02\n  High: \u20b954.01\n  Low: \u20b951.83\n  Total Volume: 188,752,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 53.02300008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952.87\n  High: \u20b953.58\n  Low: \u20b952.10\n  Total Volume: 118,545,937",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 52.867999903361,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.91\n  High: \u20b960.55\n  Low: \u20b952.44\n  Total Volume: 181,140,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 55.907666524251304,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.31\n  High: \u20b962.68\n  Low: \u20b960.25\n  Total Volume: 201,605,491",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 61.31133321126302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.85\n  High: \u20b961.57\n  Low: \u20b960.13\n  Total Volume: 197,145,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 60.84966672261556,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960.07\n  High: \u20b962.91\n  Low: \u20b958.09\n  Total Volume: 414,398,276",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 60.07366663614909,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.67\n  High: \u20b963.99\n  Low: \u20b959.83\n  Total Volume: 300,586,211",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 61.67300008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.76\n  High: \u20b967.02\n  Low: \u20b961.79\n  Total Volume: 363,624,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 64.75666681925456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.20\n  High: \u20b965.49\n  Low: \u20b963.32\n  Total Volume: 258,785,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 64.20066630045572,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.72\n  High: \u20b972.52\n  Low: \u20b964.60\n  Total Volume: 439,050,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 67.72233327229817,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.58\n  High: \u20b974.49\n  Low: \u20b971.10\n  Total Volume: 443,673,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 72.57966664632161,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.45\n  High: \u20b982.90\n  Low: \u20b973.68\n  Total Volume: 759,837,230",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 78.45100072224935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.75\n  High: \u20b983.13\n  Low: \u20b977.78\n  Total Volume: 478,633,560",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 80.75166676839193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.75\n  High: \u20b983.94\n  Low: \u20b979.81\n  Total Volume: 371,804,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 81.7533332824707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.95\n  High: \u20b993.14\n  Low: \u20b982.08\n  Total Volume: 559,192,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 86.95366719563802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.10\n  High: \u20b9108.11\n  Low: \u20b994.22\n  Total Volume: 1,467,392,459",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-07",
+      "rows": 30,
+      "avg_close": 100.10366668701172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-11-10 00:00:00+05:30 to 2025-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.40\n  High: \u20b9110.95\n  Low: \u20b9100.91\n  Total Volume: 845,175,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-11-10",
+      "end_date": "2025-12-19",
+      "rows": 30,
+      "avg_close": 105.40266698201498,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for GOLD_BEES\nPeriod: 2025-12-22 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.25\n  High: \u20b9146.53\n  Low: \u20b9110.11\n  Total Volume: 2,757,433,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "GOLD_BEES",
+      "start_date": "2025-12-22",
+      "end_date": "2026-01-30",
+      "rows": 28,
+      "avg_close": 119.2524997166225,
+      "data_type": "market_data"
+    }
+  }
+]

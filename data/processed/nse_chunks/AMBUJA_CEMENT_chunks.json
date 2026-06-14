@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9168.13\n  High: \u20b9175.36\n  Low: \u20b9160.70\n  Total Volume: 48,088,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 168.13268534342447,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.56\n  High: \u20b9203.56\n  Low: \u20b9162.56\n  Total Volume: 78,117,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 179.5604690551758,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.36\n  High: \u20b9199.97\n  Low: \u20b9185.87\n  Total Volume: 55,182,850",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 192.3639673868815,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9202.08\n  High: \u20b9221.33\n  Low: \u20b9180.64\n  Total Volume: 98,972,812",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 202.07845815022787,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.27\n  High: \u20b9240.57\n  Low: \u20b9218.78\n  Total Volume: 60,659,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 228.27322336832682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.37\n  High: \u20b9241.83\n  Low: \u20b9221.73\n  Total Volume: 73,079,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 233.3709976196289,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9215.22\n  High: \u20b9226.91\n  Low: \u20b9191.02\n  Total Volume: 81,452,129",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 215.21581013997397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.44\n  High: \u20b9187.98\n  Low: \u20b9168.44\n  Total Volume: 74,853,461",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 177.44084879557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.29\n  High: \u20b9208.47\n  Low: \u20b9175.10\n  Total Volume: 49,099,731",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 190.29158782958984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9202.95\n  High: \u20b9208.29\n  Low: \u20b9195.59\n  Total Volume: 50,576,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 202.94891713460285,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.03\n  High: \u20b9228.04\n  Low: \u20b9199.05\n  Total Volume: 108,562,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 212.02857259114583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.60\n  High: \u20b9227.95\n  Low: \u20b9201.72\n  Total Volume: 74,704,261",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 212.5955780029297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9224.73\n  High: \u20b9234.60\n  Low: \u20b9210.20\n  Total Volume: 79,343,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 224.72707824707032,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.02\n  High: \u20b9254.13\n  Low: \u20b9231.74\n  Total Volume: 52,497,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 244.02452545166017,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.59\n  High: \u20b9250.88\n  Low: \u20b9229.93\n  Total Volume: 63,073,554",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 242.5931167602539,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9236.79\n  High: \u20b9249.07\n  Low: \u20b9229.19\n  Total Volume: 62,074,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 236.79271952311197,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9237.95\n  High: \u20b9244.50\n  Low: \u20b9228.92\n  Total Volume: 58,376,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 237.95426534016926,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9223.96\n  High: \u20b9234.47\n  Low: \u20b9206.97\n  Total Volume: 93,407,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 223.95851135253906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9210.46\n  High: \u20b9219.91\n  Low: \u20b9199.93\n  Total Volume: 72,612,313",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 210.4628463745117,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.92\n  High: \u20b9222.44\n  Low: \u20b9178.78\n  Total Volume: 77,848,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 193.91917673746744,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.82\n  High: \u20b9188.10\n  Low: \u20b9169.11\n  Total Volume: 95,959,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 179.82333170572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9202.11\n  High: \u20b9214.50\n  Low: \u20b9172.43\n  Total Volume: 110,199,247",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 202.11044260660807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.21\n  High: \u20b9203.94\n  Low: \u20b9181.66\n  Total Volume: 104,348,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 195.20599822998048,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9184.49\n  High: \u20b9195.60\n  Low: \u20b9169.02\n  Total Volume: 134,401,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 184.48841400146483,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.71\n  High: \u20b9201.68\n  Low: \u20b9181.84\n  Total Volume: 66,054,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 192.70631561279296,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.56\n  High: \u20b9191.22\n  Low: \u20b9175.72\n  Total Volume: 75,940,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 185.56167297363282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9203.23\n  High: \u20b9209.63\n  Low: \u20b9194.35\n  Total Volume: 112,568,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 203.2309794108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.57\n  High: \u20b9213.75\n  Low: \u20b9187.47\n  Total Volume: 97,564,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 199.573952738444,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.51\n  High: \u20b9202.84\n  Low: \u20b9183.58\n  Total Volume: 72,589,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 192.51313171386718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.26\n  High: \u20b9195.96\n  Low: \u20b9175.89\n  Total Volume: 107,672,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 185.26312917073568,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.73\n  High: \u20b9197.12\n  Low: \u20b9166.20\n  Total Volume: 93,627,589",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 177.73158060709636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.75\n  High: \u20b9185.59\n  Low: \u20b9174.51\n  Total Volume: 85,651,723",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 179.7530039469401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.41\n  High: \u20b9189.26\n  Low: \u20b9171.16\n  Total Volume: 88,038,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 178.40786997477213,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.79\n  High: \u20b9193.19\n  Low: \u20b9179.43\n  Total Volume: 102,180,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 186.785525004069,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.70\n  High: \u20b9190.91\n  Low: \u20b9124.55\n  Total Volume: 190,831,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 154.6990114847819,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9156.37\n  High: \u20b9172.48\n  Low: \u20b9145.10\n  Total Volume: 155,534,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 156.36543782552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9172.45\n  High: \u20b9182.13\n  Low: \u20b9167.93\n  Total Volume: 139,893,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 172.4519500732422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.06\n  High: \u20b9205.75\n  Low: \u20b9170.09\n  Total Volume: 147,313,447",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 191.05860799153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.44\n  High: \u20b9203.72\n  Low: \u20b9178.75\n  Total Volume: 99,853,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 193.44342447916668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.10\n  High: \u20b9253.28\n  Low: \u20b9199.58\n  Total Volume: 286,012,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 228.097065226237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9243.44\n  High: \u20b9258.29\n  Low: \u20b9226.83\n  Total Volume: 248,474,068",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 243.43560994466145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9252.00\n  High: \u20b9266.19\n  Low: \u20b9234.49\n  Total Volume: 215,995,304",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 252.0034978230794,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.39\n  High: \u20b9294.41\n  Low: \u20b9255.06\n  Total Volume: 239,074,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 273.38514404296876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9296.42\n  High: \u20b9310.22\n  Low: \u20b9285.18\n  Total Volume: 199,313,993",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 296.41795450846354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9320.78\n  High: \u20b9335.07\n  Low: \u20b9296.97\n  Total Volume: 117,356,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 320.7757527669271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.62\n  High: \u20b9408.28\n  Low: \u20b9328.06\n  Total Volume: 138,314,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 368.6226359049479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.51\n  High: \u20b9426.94\n  Low: \u20b9377.77\n  Total Volume: 110,742,254",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 401.50800069173175,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9387.83\n  High: \u20b9405.72\n  Low: \u20b9363.51\n  Total Volume: 144,015,733",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 387.8310231526693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9378.89\n  High: \u20b9417.03\n  Low: \u20b9356.45\n  Total Volume: 72,759,996",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 378.8924611409505,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9365.07\n  High: \u20b9394.35\n  Low: \u20b9338.75\n  Total Volume: 77,546,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 365.0704284667969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9323.54\n  High: \u20b9370.18\n  Low: \u20b9271.93\n  Total Volume: 154,781,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 323.53822733561196,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.13\n  High: \u20b9380.37\n  Low: \u20b9282.18\n  Total Volume: 270,318,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 329.1314341227214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9361.31\n  High: \u20b9373.46\n  Low: \u20b9353.76\n  Total Volume: 224,657,809",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 361.3063669840495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9361.22\n  High: \u20b9367.93\n  Low: \u20b9352.87\n  Total Volume: 98,513,387",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 361.22242838541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9393.68\n  High: \u20b9456.17\n  Low: \u20b9365.36\n  Total Volume: 294,237,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 393.6831410725911,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.78\n  High: \u20b9567.23\n  Low: \u20b9449.06\n  Total Volume: 636,312,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 506.7829284667969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9552.10\n  High: \u20b9579.18\n  Low: \u20b9506.74\n  Total Volume: 190,517,651",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 552.1021840413412,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9531.38\n  High: \u20b9580.46\n  Low: \u20b9485.16\n  Total Volume: 135,671,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 531.375786336263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9381.46\n  High: \u20b9514.00\n  Low: \u20b9325.81\n  Total Volume: 800,004,397",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 381.4599619547526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9372.38\n  High: \u20b9391.14\n  Low: \u20b9349.02\n  Total Volume: 328,416,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 372.3789947509766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9399.74\n  High: \u20b9425.56\n  Low: \u20b9370.45\n  Total Volume: 194,162,909",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 399.7437021891276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9434.69\n  High: \u20b9458.84\n  Low: \u20b9413.83\n  Total Volume: 119,445,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 434.6879038492838,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9444.69\n  High: \u20b9471.20\n  Low: \u20b9413.33\n  Total Volume: 123,805,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 444.6930643717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9432.37\n  High: \u20b9447.90\n  Low: \u20b9417.11\n  Total Volume: 103,024,663",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 432.3705149332682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.40\n  High: \u20b9442.64\n  Low: \u20b9403.95\n  Total Volume: 50,847,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 420.39893900553386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9501.36\n  High: \u20b9545.80\n  Low: \u20b9428.33\n  Total Volume: 168,122,377",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 501.3605936686198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9553.72\n  High: \u20b9588.81\n  Low: \u20b9517.09\n  Total Volume: 119,038,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 553.7169596354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.82\n  High: \u20b9630.73\n  Low: \u20b9555.53\n  Total Volume: 101,071,312",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 599.8152038574219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9613.51\n  High: \u20b9642.20\n  Low: \u20b9570.48\n  Total Volume: 91,326,793",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 613.50693359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.88\n  High: \u20b9692.47\n  Low: \u20b9552.90\n  Total Volume: 150,527,494",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 650.8779418945312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9656.03\n  High: \u20b9688.83\n  Low: \u20b9620.93\n  Total Volume: 85,448,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 656.0251708984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9620.86\n  High: \u20b9631.69\n  Low: \u20b9606.18\n  Total Volume: 78,486,107",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 620.8622192382812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.00\n  High: \u20b9605.73\n  Low: \u20b9542.51\n  Total Volume: 90,639,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 570.9980997721354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9544.68\n  High: \u20b9576.34\n  Low: \u20b9482.38\n  Total Volume: 123,861,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 544.6761098225911,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9522.61\n  High: \u20b9549.79\n  Low: \u20b9491.40\n  Total Volume: 84,813,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 522.6052459716797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9491.73\n  High: \u20b9540.82\n  Low: \u20b9463.25\n  Total Volume: 75,016,249",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 491.7349141438802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9543.19\n  High: \u20b9576.79\n  Low: \u20b9522.49\n  Total Volume: 94,894,871",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 543.1932189941406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.34\n  High: \u20b9568.82\n  Low: \u20b9532.80\n  Total Volume: 61,446,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 554.3432881673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9598.18\n  High: \u20b9620.55\n  Low: \u20b9574.95\n  Total Volume: 76,878,062",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 598.1783345540365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9576.01\n  High: \u20b9592.40\n  Low: \u20b9560.40\n  Total Volume: 101,937,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 576.0116658528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9568.32\n  High: \u20b9591.60\n  Low: \u20b9554.90\n  Total Volume: 53,295,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 568.3200052897135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9547.37\n  High: \u20b9563.20\n  Low: \u20b9528.95\n  Total Volume: 40,918,013",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 547.3733276367187,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AMBUJA_CEMENT\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9545.76\n  High: \u20b9571.25\n  Low: \u20b9510.15\n  Total Volume: 66,049,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AMBUJA_CEMENT",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 545.7620712806439,
+      "data_type": "market_data"
+    }
+  }
+]

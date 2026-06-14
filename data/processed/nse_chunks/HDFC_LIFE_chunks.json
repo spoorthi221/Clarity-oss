@@ -1,0 +1,818 @@
+[
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2017-11-17 00:00:00+05:30 to 2017-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.02\n  High: \u20b9386.14\n  Low: \u20b9336.70\n  Total Volume: 307,447,842",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2017-11-17",
+      "end_date": "2017-12-29",
+      "rows": 30,
+      "avg_close": 368.01866251627604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-01-01 00:00:00+05:30 to 2018-02-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9432.18\n  High: \u20b9475.61\n  Low: \u20b9378.15\n  Total Volume: 106,136,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-01-01",
+      "end_date": "2018-02-12",
+      "rows": 30,
+      "avg_close": 432.1846476236979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-02-14 00:00:00+05:30 to 2018-03-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9433.28\n  High: \u20b9459.87\n  Low: \u20b9414.28\n  Total Volume: 36,068,765",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-02-14",
+      "end_date": "2018-03-28",
+      "rows": 30,
+      "avg_close": 433.2812174479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-04-02 00:00:00+05:30 to 2018-05-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.37\n  High: \u20b9529.49\n  Low: \u20b9473.26\n  Total Volume: 59,209,274",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-04-02",
+      "end_date": "2018-05-14",
+      "rows": 30,
+      "avg_close": 494.3656270345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-05-15 00:00:00+05:30 to 2018-06-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9473.31\n  High: \u20b9496.64\n  Low: \u20b9455.31\n  Total Volume: 59,222,004",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-05-15",
+      "end_date": "2018-06-25",
+      "rows": 30,
+      "avg_close": 473.31178792317706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-06-26 00:00:00+05:30 to 2018-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9467.52\n  High: \u20b9498.51\n  Low: \u20b9447.27\n  Total Volume: 29,408,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-06-26",
+      "end_date": "2018-08-06",
+      "rows": 30,
+      "avg_close": 467.5216857910156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-08-07 00:00:00+05:30 to 2018-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.76\n  High: \u20b9468.80\n  Low: \u20b9380.69\n  Total Volume: 33,486,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-08-07",
+      "end_date": "2018-09-21",
+      "rows": 30,
+      "avg_close": 442.75978088378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-09-24 00:00:00+05:30 to 2018-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.20\n  High: \u20b9396.19\n  Low: \u20b9352.80\n  Total Volume: 39,884,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-09-24",
+      "end_date": "2018-11-06",
+      "rows": 30,
+      "avg_close": 368.2011220296224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-11-07 00:00:00+05:30 to 2018-12-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9386.00\n  High: \u20b9395.75\n  Low: \u20b9376.53\n  Total Volume: 25,825,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-11-07",
+      "end_date": "2018-12-20",
+      "rows": 30,
+      "avg_close": 385.9979207356771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2018-12-21 00:00:00+05:30 to 2019-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9376.79\n  High: \u20b9398.79\n  Low: \u20b9352.41\n  Total Volume: 26,092,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2018-12-21",
+      "end_date": "2019-02-01",
+      "rows": 30,
+      "avg_close": 376.78574422200523,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2019-02-04 00:00:00+05:30 to 2019-03-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9358.63\n  High: \u20b9384.08\n  Low: \u20b9339.56\n  Total Volume: 73,937,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2019-02-04",
+      "end_date": "2019-03-19",
+      "rows": 30,
+      "avg_close": 358.62501627604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2019-03-20 00:00:00+05:30 to 2019-05-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9385.33\n  High: \u20b9410.91\n  Low: \u20b9353.83\n  Total Volume: 81,453,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2019-03-20",
+      "end_date": "2019-05-08",
+      "rows": 30,
+      "avg_close": 385.3256866455078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2019-05-09 00:00:00+05:30 to 2019-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9417.17\n  High: \u20b9445.19\n  Low: \u20b9374.17\n  Total Volume: 67,134,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2019-05-09",
+      "end_date": "2019-06-20",
+      "rows": 30,
+      "avg_close": 417.1699473063151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2019-06-21 00:00:00+05:30 to 2019-08-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9469.52\n  High: \u20b9500.88\n  Low: \u20b9430.90\n  Total Volume: 77,842,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2019-06-21",
+      "end_date": "2019-08-01",
+      "rows": 30,
+      "avg_close": 469.523642985026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2019-08-02 00:00:00+05:30 to 2019-09-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9521.36\n  High: \u20b9548.75\n  Low: \u20b9479.81\n  Total Volume: 255,349,156",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2019-08-02",
+      "end_date": "2019-09-18",
+      "rows": 30,
+      "avg_close": 521.3569763183593,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2019-09-19 00:00:00+05:30 to 2019-11-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9582.88\n  High: \u20b9622.92\n  Low: \u20b9524.42\n  Total Volume: 131,433,555",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2019-09-19",
+      "end_date": "2019-11-04",
+      "rows": 30,
+      "avg_close": 582.877022298177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2019-11-05 00:00:00+05:30 to 2019-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9572.04\n  High: \u20b9588.79\n  Low: \u20b9559.34\n  Total Volume: 94,420,573",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2019-11-05",
+      "end_date": "2019-12-17",
+      "rows": 30,
+      "avg_close": 572.0412211100261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2019-12-18 00:00:00+05:30 to 2020-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9608.21\n  High: \u20b9626.56\n  Low: \u20b9589.23\n  Total Volume: 67,073,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2019-12-18",
+      "end_date": "2020-01-29",
+      "rows": 30,
+      "avg_close": 608.2093078613282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2020-01-30 00:00:00+05:30 to 2020-03-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.91\n  High: \u20b9591.40\n  Low: \u20b9465.77\n  Total Volume: 88,969,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2020-01-30",
+      "end_date": "2020-03-13",
+      "rows": 30,
+      "avg_close": 554.9100982666016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2020-03-16 00:00:00+05:30 to 2020-04-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9451.59\n  High: \u20b9500.64\n  Low: \u20b9337.14\n  Total Volume: 161,849,541",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2020-03-16",
+      "end_date": "2020-04-30",
+      "rows": 30,
+      "avg_close": 451.5897959391276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2020-05-04 00:00:00+05:30 to 2020-06-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.37\n  High: \u20b9518.86\n  Low: \u20b9462.27\n  Total Volume: 173,614,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2020-05-04",
+      "end_date": "2020-06-15",
+      "rows": 30,
+      "avg_close": 494.37494608561195,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2020-06-16 00:00:00+05:30 to 2020-07-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9562.43\n  High: \u20b9623.90\n  Low: \u20b9492.86\n  Total Volume: 115,035,880",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2020-06-16",
+      "end_date": "2020-07-27",
+      "rows": 30,
+      "avg_close": 562.4267161051432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2020-07-28 00:00:00+05:30 to 2020-09-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.05\n  High: \u20b9630.84\n  Low: \u20b9565.99\n  Total Volume: 103,133,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2020-07-28",
+      "end_date": "2020-09-07",
+      "rows": 30,
+      "avg_close": 592.0466817220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2020-09-08 00:00:00+05:30 to 2020-10-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9570.51\n  High: \u20b9595.68\n  Low: \u20b9550.97\n  Total Volume: 94,710,641",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2020-09-08",
+      "end_date": "2020-10-20",
+      "rows": 30,
+      "avg_close": 570.5080179850261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2020-10-21 00:00:00+05:30 to 2020-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9608.06\n  High: \u20b9659.95\n  Low: \u20b9552.64\n  Total Volume: 144,884,059",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2020-10-21",
+      "end_date": "2020-12-02",
+      "rows": 30,
+      "avg_close": 608.0599263509115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2020-12-03 00:00:00+05:30 to 2021-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9663.37\n  High: \u20b9714.17\n  Low: \u20b9619.71\n  Total Volume: 134,686,238",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2020-12-03",
+      "end_date": "2021-01-14",
+      "rows": 30,
+      "avg_close": 663.3716776529948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2021-01-15 00:00:00+05:30 to 2021-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9687.24\n  High: \u20b9722.44\n  Low: \u20b9661.67\n  Total Volume: 122,732,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2021-01-15",
+      "end_date": "2021-02-26",
+      "rows": 30,
+      "avg_close": 687.2364196777344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2021-03-01 00:00:00+05:30 to 2021-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9688.78\n  High: \u20b9729.04\n  Low: \u20b9656.95\n  Total Volume: 76,635,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2021-03-01",
+      "end_date": "2021-04-15",
+      "rows": 30,
+      "avg_close": 688.7827372233073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2021-04-16 00:00:00+05:30 to 2021-05-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9662.40\n  High: \u20b9693.83\n  Low: \u20b9648.57\n  Total Volume: 99,161,682",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2021-04-16",
+      "end_date": "2021-05-31",
+      "rows": 30,
+      "avg_close": 662.4015279134114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2021-06-01 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.33\n  High: \u20b9715.01\n  Low: \u20b9655.22\n  Total Volume: 132,366,559",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2021-06-01",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 681.3317850748698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9664.73\n  High: \u20b9689.51\n  Low: \u20b9654.04\n  Total Volume: 79,328,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 664.7317321777343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9721.55\n  High: \u20b9749.76\n  Low: \u20b9690.35\n  Total Volume: 126,490,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 721.5534627278646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9691.54\n  High: \u20b9713.31\n  Low: \u20b9672.17\n  Total Volume: 73,206,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 691.5431233723958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9658.16\n  High: \u20b9696.72\n  Low: \u20b9625.89\n  Total Volume: 69,833,698",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 658.1577107747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.29\n  High: \u20b9665.95\n  Low: \u20b9550.52\n  Total Volume: 82,835,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 624.291552734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9528.10\n  High: \u20b9585.39\n  Low: \u20b9497.37\n  Total Volume: 183,068,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 528.1030893961589,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.32\n  High: \u20b9575.31\n  Low: \u20b9533.43\n  Total Volume: 141,955,919",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 554.3234212239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9569.75\n  High: \u20b9602.18\n  Low: \u20b9522.27\n  Total Volume: 99,047,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 569.7470072428385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9536.70\n  High: \u20b9568.90\n  Low: \u20b9516.35\n  Total Volume: 134,689,325",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 536.6990865071615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9561.31\n  High: \u20b9583.81\n  Low: \u20b9517.83\n  Total Volume: 121,133,243",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 561.3088338216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.29\n  High: \u20b9540.27\n  Low: \u20b9509.61\n  Total Volume: 74,422,790",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 526.2928599039714,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9563.28\n  High: \u20b9590.84\n  Low: \u20b9523.13\n  Total Volume: 104,900,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 563.2801147460938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9575.64\n  High: \u20b9605.90\n  Low: \u20b9484.30\n  Total Volume: 143,050,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-03",
+      "rows": 30,
+      "avg_close": 575.6394714355469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2023-02-06 00:00:00+05:30 to 2023-03-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9487.81\n  High: \u20b9517.64\n  Low: \u20b9457.06\n  Total Volume: 136,313,717",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2023-02-06",
+      "end_date": "2023-03-20",
+      "rows": 30,
+      "avg_close": 487.81475423177085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2023-03-21 00:00:00+05:30 to 2023-05-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9513.81\n  High: \u20b9544.38\n  Low: \u20b9478.21\n  Total Volume: 127,116,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2023-03-21",
+      "end_date": "2023-05-08",
+      "rows": 30,
+      "avg_close": 513.8080240885416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2023-05-09 00:00:00+05:30 to 2023-06-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9571.16\n  High: \u20b9622.71\n  Low: \u20b9546.86\n  Total Volume: 94,093,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2023-05-09",
+      "end_date": "2023-06-19",
+      "rows": 30,
+      "avg_close": 571.1578674316406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2023-06-20 00:00:00+05:30 to 2023-08-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9651.72\n  High: \u20b9676.42\n  Low: \u20b9623.05\n  Total Volume: 183,702,275",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2023-06-20",
+      "end_date": "2023-08-01",
+      "rows": 30,
+      "avg_close": 651.7227640787761,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2023-08-02 00:00:00+05:30 to 2023-09-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9636.23\n  High: \u20b9664.55\n  Low: \u20b9621.31\n  Total Volume: 78,157,220",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2023-08-02",
+      "end_date": "2023-09-13",
+      "rows": 30,
+      "avg_close": 636.2251159667969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2023-09-14 00:00:00+05:30 to 2023-10-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9628.80\n  High: \u20b9655.90\n  Low: \u20b9602.13\n  Total Volume: 88,403,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2023-09-14",
+      "end_date": "2023-10-30",
+      "rows": 30,
+      "avg_close": 628.8026082356771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2023-10-31 00:00:00+05:30 to 2023-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9650.36\n  High: \u20b9703.01\n  Low: \u20b9614.56\n  Total Volume: 86,941,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2023-10-31",
+      "end_date": "2023-12-13",
+      "rows": 30,
+      "avg_close": 650.3561971028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2023-12-14 00:00:00+05:30 to 2024-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.16\n  High: \u20b9680.35\n  Low: \u20b9575.00\n  Total Volume: 128,768,555",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2023-12-14",
+      "end_date": "2024-01-29",
+      "rows": 30,
+      "avg_close": 630.1575724283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2024-01-30 00:00:00+05:30 to 2024-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9586.28\n  High: \u20b9618.13\n  Low: \u20b9559.89\n  Total Volume: 138,939,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2024-01-30",
+      "end_date": "2024-03-12",
+      "rows": 30,
+      "avg_close": 586.2751892089843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2024-03-13 00:00:00+05:30 to 2024-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9613.72\n  High: \u20b9630.85\n  Low: \u20b9571.57\n  Total Volume: 163,681,993",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2024-03-13",
+      "end_date": "2024-04-29",
+      "rows": 30,
+      "avg_close": 613.715761311849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2024-04-30 00:00:00+05:30 to 2024-06-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9557.11\n  High: \u20b9580.07\n  Low: \u20b9531.17\n  Total Volume: 190,181,264",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2024-04-30",
+      "end_date": "2024-06-12",
+      "rows": 30,
+      "avg_close": 557.1086039225261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2024-06-13 00:00:00+05:30 to 2024-07-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9616.74\n  High: \u20b9701.41\n  Low: \u20b9577.90\n  Total Volume: 187,450,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2024-06-13",
+      "end_date": "2024-07-26",
+      "rows": 30,
+      "avg_close": 616.7403483072917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2024-07-29 00:00:00+05:30 to 2024-09-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9716.05\n  High: \u20b9756.71\n  Low: \u20b9677.73\n  Total Volume: 134,316,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2024-07-29",
+      "end_date": "2024-09-09",
+      "rows": 30,
+      "avg_close": 716.0507649739583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2024-09-10 00:00:00+05:30 to 2024-10-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9714.80\n  High: \u20b9743.79\n  Low: \u20b9696.87\n  Total Volume: 104,075,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2024-09-10",
+      "end_date": "2024-10-22",
+      "rows": 30,
+      "avg_close": 714.8042114257812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2024-10-23 00:00:00+05:30 to 2024-12-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9690.93\n  High: \u20b9740.35\n  Low: \u20b9632.25\n  Total Volume: 104,841,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2024-10-23",
+      "end_date": "2024-12-05",
+      "rows": 30,
+      "avg_close": 690.933534749349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2024-12-06 00:00:00+05:30 to 2025-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9620.61\n  High: \u20b9640.43\n  Low: \u20b9592.56\n  Total Volume: 115,762,183",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2024-12-06",
+      "end_date": "2025-01-17",
+      "rows": 30,
+      "avg_close": 620.6095825195313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2025-01-20 00:00:00+05:30 to 2025-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9622.35\n  High: \u20b9636.29\n  Low: \u20b9606.82\n  Total Volume: 81,572,377",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2025-01-20",
+      "end_date": "2025-02-28",
+      "rows": 30,
+      "avg_close": 622.3514241536458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2025-03-03 00:00:00+05:30 to 2025-04-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9662.08\n  High: \u20b9718.07\n  Low: \u20b9614.80\n  Total Volume: 86,748,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2025-03-03",
+      "end_date": "2025-04-17",
+      "rows": 30,
+      "avg_close": 662.0816141764323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2025-04-21 00:00:00+05:30 to 2025-06-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.43\n  High: \u20b9787.27\n  Low: \u20b9702.61\n  Total Volume: 87,883,216",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2025-04-21",
+      "end_date": "2025-06-02",
+      "rows": 30,
+      "avg_close": 739.4311462402344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2025-06-03 00:00:00+05:30 to 2025-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9774.90\n  High: \u20b9814.30\n  Low: \u20b9750.77\n  Total Volume: 91,199,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2025-06-03",
+      "end_date": "2025-07-14",
+      "rows": 30,
+      "avg_close": 774.9036661783854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2025-07-15 00:00:00+05:30 to 2025-08-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9764.92\n  High: \u20b9796.55\n  Low: \u20b9738.50\n  Total Volume: 71,474,445",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2025-07-15",
+      "end_date": "2025-08-26",
+      "rows": 30,
+      "avg_close": 764.9183288574219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2025-08-28 00:00:00+05:30 to 2025-10-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9768.47\n  High: \u20b9787.80\n  Low: \u20b9747.30\n  Total Volume: 86,194,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2025-08-28",
+      "end_date": "2025-10-09",
+      "rows": 30,
+      "avg_close": 768.4683268229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2025-10-10 00:00:00+05:30 to 2025-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9752.48\n  High: \u20b9783.10\n  Low: \u20b9731.85\n  Total Volume: 82,941,581",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2025-10-10",
+      "end_date": "2025-11-24",
+      "rows": 30,
+      "avg_close": 752.475,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2025-11-25 00:00:00+05:30 to 2026-01-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9762.62\n  High: \u20b9787.55\n  Low: \u20b9743.00\n  Total Volume: 69,295,461",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2025-11-25",
+      "end_date": "2026-01-06",
+      "rows": 30,
+      "avg_close": 762.6216613769532,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HDFC_LIFE\nPeriod: 2026-01-07 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9738.04\n  High: \u20b9772.35\n  Low: \u20b9712.10\n  Total Volume: 44,555,393",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HDFC_LIFE",
+      "start_date": "2026-01-07",
+      "end_date": "2026-01-29",
+      "rows": 16,
+      "avg_close": 738.0437431335449,
+      "data_type": "market_data"
+    }
+  }
+]

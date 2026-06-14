@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.51\n  High: \u20b9148.67\n  Low: \u20b9135.23\n  Total Volume: 298,753,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 143.50528411865236,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9144.08\n  High: \u20b9153.79\n  Low: \u20b9130.98\n  Total Volume: 557,839,021",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 144.0773447672526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9148.62\n  High: \u20b9153.54\n  Low: \u20b9143.08\n  Total Volume: 299,876,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 148.62330220540363,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.65\n  High: \u20b9172.89\n  Low: \u20b9148.67\n  Total Volume: 375,110,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 165.6482386271159,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9175.76\n  High: \u20b9183.54\n  Low: \u20b9171.40\n  Total Volume: 313,041,359",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 175.75853678385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.79\n  High: \u20b9186.43\n  Low: \u20b9173.02\n  Total Volume: 246,917,759",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 179.788742574056,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.88\n  High: \u20b9180.51\n  Low: \u20b9167.00\n  Total Volume: 346,537,145",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 170.8826436360677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.66\n  High: \u20b9167.14\n  Low: \u20b9157.29\n  Total Volume: 294,456,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 161.66102345784506,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.09\n  High: \u20b9195.01\n  Low: \u20b9164.72\n  Total Volume: 362,540,091",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 178.09150390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.74\n  High: \u20b9202.61\n  Low: \u20b9184.07\n  Total Volume: 352,046,403",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 189.7446268717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.49\n  High: \u20b9204.72\n  Low: \u20b9191.07\n  Total Volume: 271,997,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 196.4889938354492,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.82\n  High: \u20b9226.92\n  Low: \u20b9192.80\n  Total Volume: 380,401,998",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 212.82135823567708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9222.41\n  High: \u20b9244.82\n  Low: \u20b9203.40\n  Total Volume: 589,594,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 222.40894673665363,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.56\n  High: \u20b9202.72\n  Low: \u20b9192.50\n  Total Volume: 344,968,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 198.55938212076822,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.30\n  High: \u20b9194.11\n  Low: \u20b9184.63\n  Total Volume: 347,452,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 190.30215759277343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9185.40\n  High: \u20b9192.89\n  Low: \u20b9179.85\n  Total Volume: 325,298,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 185.3973841349284,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.20\n  High: \u20b9201.18\n  Low: \u20b9185.14\n  Total Volume: 374,462,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 190.2032735188802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.97\n  High: \u20b9201.04\n  Low: \u20b9183.35\n  Total Volume: 423,780,325",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 191.97243041992186,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.96\n  High: \u20b9198.25\n  Low: \u20b9182.63\n  Total Volume: 306,872,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 188.95950927734376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.90\n  High: \u20b9205.33\n  Low: \u20b9195.01\n  Total Volume: 276,106,581",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 199.89703369140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.38\n  High: \u20b9202.08\n  Low: \u20b9189.90\n  Total Volume: 332,547,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 195.37879689534506,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9221.34\n  High: \u20b9233.17\n  Low: \u20b9199.74\n  Total Volume: 476,538,765",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 221.34069010416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9213.84\n  High: \u20b9226.57\n  Low: \u20b9193.33\n  Total Volume: 397,528,333",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 213.84056142171224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.28\n  High: \u20b9210.31\n  Low: \u20b9199.63\n  Total Volume: 304,453,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 205.2785390218099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.14\n  High: \u20b9216.18\n  Low: \u20b9197.16\n  Total Volume: 288,694,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 205.14124043782553,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9203.22\n  High: \u20b9214.29\n  Low: \u20b9199.85\n  Total Volume: 489,736,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 203.21791330973306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9215.01\n  High: \u20b9223.95\n  Low: \u20b9202.81\n  Total Volume: 359,402,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 215.00817464192707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9218.11\n  High: \u20b9223.80\n  Low: \u20b9207.10\n  Total Volume: 399,490,462",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 218.11138102213542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9205.36\n  High: \u20b9208.63\n  Low: \u20b9201.45\n  Total Volume: 349,868,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 205.35804036458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.34\n  High: \u20b9202.98\n  Low: \u20b9175.54\n  Total Volume: 353,656,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 191.3392094930013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.32\n  High: \u20b9194.54\n  Low: \u20b9175.99\n  Total Volume: 540,027,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 183.32418975830078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9187.89\n  High: \u20b9197.66\n  Low: \u20b9182.68\n  Total Volume: 414,549,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 187.89180704752604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.13\n  High: \u20b9183.61\n  Low: \u20b9174.13\n  Total Volume: 333,987,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 178.1258326212565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.61\n  High: \u20b9180.86\n  Low: \u20b9150.04\n  Total Volume: 508,440,981",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 165.60516510009765,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.10\n  High: \u20b9147.66\n  Low: \u20b9109.48\n  Total Volume: 1,213,310,429",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 128.09892578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9131.35\n  High: \u20b9142.87\n  Low: \u20b9117.66\n  Total Volume: 871,514,591",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 131.35177052815754,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.11\n  High: \u20b9156.50\n  Low: \u20b9134.72\n  Total Volume: 1,067,143,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 146.1102493286133,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.00\n  High: \u20b9159.95\n  Low: \u20b9150.59\n  Total Volume: 722,447,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 153.99848480224608,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.68\n  High: \u20b9154.15\n  Low: \u20b9130.46\n  Total Volume: 949,933,441",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 143.68126169840494,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9133.80\n  High: \u20b9147.26\n  Low: \u20b9128.34\n  Total Volume: 888,425,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 133.7974644978841,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.91\n  High: \u20b9169.43\n  Low: \u20b9144.16\n  Total Volume: 965,047,512",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 157.9057871500651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9168.00\n  High: \u20b9183.56\n  Low: \u20b9157.83\n  Total Volume: 1,411,238,754",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 168.00369008382162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.79\n  High: \u20b9181.38\n  Low: \u20b9163.61\n  Total Volume: 1,245,540,933",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 169.78948974609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9166.52\n  High: \u20b9176.61\n  Low: \u20b9160.20\n  Total Volume: 617,304,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 166.51944020589193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9169.72\n  High: \u20b9173.84\n  Low: \u20b9166.14\n  Total Volume: 963,483,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 169.7171625773112,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9170.21\n  High: \u20b9177.75\n  Low: \u20b9166.07\n  Total Volume: 607,269,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 170.2137700398763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9176.09\n  High: \u20b9199.43\n  Low: \u20b9168.96\n  Total Volume: 812,965,112",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 176.08790791829426,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9196.29\n  High: \u20b9216.81\n  Low: \u20b9183.70\n  Total Volume: 882,554,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 196.2895543416341,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.55\n  High: \u20b9197.78\n  Low: \u20b9179.94\n  Total Volume: 659,883,344",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 188.54636993408204,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9180.36\n  High: \u20b9185.47\n  Low: \u20b9174.90\n  Total Volume: 443,948,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 180.357253519694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9189.40\n  High: \u20b9202.10\n  Low: \u20b9176.31\n  Total Volume: 883,217,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 189.40348256429036,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9217.40\n  High: \u20b9228.40\n  Low: \u20b9205.15\n  Total Volume: 787,329,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 217.39947204589845,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.39\n  High: \u20b9238.04\n  Low: \u20b9213.86\n  Total Volume: 591,176,257",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 228.38627014160156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9244.45\n  High: \u20b9260.83\n  Low: \u20b9225.83\n  Total Volume: 442,814,139",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 244.44718475341796,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.58\n  High: \u20b9285.77\n  Low: \u20b9262.00\n  Total Volume: 394,892,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 271.5794250488281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9290.06\n  High: \u20b9302.93\n  Low: \u20b9281.01\n  Total Volume: 426,646,286",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 290.0593190511068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.29\n  High: \u20b9312.45\n  Low: \u20b9291.71\n  Total Volume: 377,140,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 299.28773091634116,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9290.36\n  High: \u20b9299.37\n  Low: \u20b9283.00\n  Total Volume: 260,020,676",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 290.3596211751302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9320.43\n  High: \u20b9341.26\n  Low: \u20b9287.72\n  Total Volume: 516,635,208",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 320.4290435791016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9339.24\n  High: \u20b9352.31\n  Low: \u20b9330.65\n  Total Volume: 344,177,821",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 339.2369883219401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9376.07\n  High: \u20b9405.01\n  Low: \u20b9352.44\n  Total Volume: 379,893,156",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 376.0728474934896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9408.73\n  High: \u20b9427.69\n  Low: \u20b9393.35\n  Total Volume: 257,512,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 408.7302256266276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9413.62\n  High: \u20b9443.04\n  Low: \u20b9397.00\n  Total Volume: 399,688,442",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 413.6184102376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9400.07\n  High: \u20b9408.25\n  Low: \u20b9392.54\n  Total Volume: 311,631,399",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 400.07163492838544,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9394.67\n  High: \u20b9408.20\n  Low: \u20b9385.38\n  Total Volume: 254,020,406",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 394.671831258138,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.55\n  High: \u20b9429.63\n  Low: \u20b9391.82\n  Total Volume: 385,260,429",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 411.5509023030599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9395.91\n  High: \u20b9425.17\n  Low: \u20b9368.64\n  Total Volume: 550,703,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 395.9104431152344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9381.66\n  High: \u20b9392.18\n  Low: \u20b9369.65\n  Total Volume: 641,126,733",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 381.6557576497396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9395.68\n  High: \u20b9403.37\n  Low: \u20b9382.81\n  Total Volume: 461,404,691",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 395.684971110026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.50\n  High: \u20b9421.28\n  Low: \u20b9386.47\n  Total Volume: 539,971,636",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 398.4968587239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9452.90\n  High: \u20b9470.43\n  Low: \u20b9420.21\n  Total Volume: 518,531,137",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 452.90357360839846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9475.42\n  High: \u20b9486.58\n  Low: \u20b9462.89\n  Total Volume: 373,302,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 475.4181325276693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9451.54\n  High: \u20b9474.90\n  Low: \u20b9433.71\n  Total Volume: 328,476,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 451.541498819987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9439.26\n  High: \u20b9450.46\n  Low: \u20b9425.52\n  Total Volume: 434,680,689",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 439.26111653645836,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9427.69\n  High: \u20b9455.21\n  Low: \u20b9404.35\n  Total Volume: 494,079,874",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 427.68809305826824,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.20\n  High: \u20b9404.94\n  Low: \u20b9387.71\n  Total Volume: 423,680,755",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 398.1998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9416.04\n  High: \u20b9429.04\n  Low: \u20b9398.70\n  Total Volume: 471,113,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 416.0443440755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.92\n  High: \u20b9434.89\n  Low: \u20b9413.90\n  Total Volume: 850,178,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 420.92247212727864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9415.66\n  High: \u20b9424.60\n  Low: \u20b9407.60\n  Total Volume: 312,093,646",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 415.6550038655599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.44\n  High: \u20b9416.85\n  Low: \u20b9398.30\n  Total Volume: 410,246,352",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 409.4383310953776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9407.75\n  High: \u20b9421.60\n  Low: \u20b9396.80\n  Total Volume: 425,920,284",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 407.7533315022786,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9403.66\n  High: \u20b9408.15\n  Low: \u20b9399.80\n  Total Volume: 309,882,832",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 403.6566640218099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ITC\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.04\n  High: \u20b9407.35\n  Low: \u20b9318.60\n  Total Volume: 990,637,541",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ITC",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 353.04310450060615,
+      "data_type": "market_data"
+    }
+  }
+]

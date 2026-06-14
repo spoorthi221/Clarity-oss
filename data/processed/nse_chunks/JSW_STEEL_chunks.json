@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.61\n  High: \u20b9100.69\n  Low: \u20b987.33\n  Total Volume: 310,292,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 92.60621795654296,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105.35\n  High: \u20b9115.24\n  Low: \u20b994.07\n  Total Volume: 263,917,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 105.35471267700196,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.28\n  High: \u20b9123.31\n  Low: \u20b9113.10\n  Total Volume: 191,068,760",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 118.280859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9123.82\n  High: \u20b9129.73\n  Low: \u20b9116.77\n  Total Volume: 184,765,790",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 123.82228317260743,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.77\n  High: \u20b9156.99\n  Low: \u20b9131.40\n  Total Volume: 212,183,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 145.7682342529297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9159.91\n  High: \u20b9168.12\n  Low: \u20b9155.75\n  Total Volume: 142,587,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 159.9132095336914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.66\n  High: \u20b9163.80\n  Low: \u20b9143.64\n  Total Volume: 224,419,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 154.6565912882487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9148.15\n  High: \u20b9156.06\n  Low: \u20b9138.35\n  Total Volume: 154,017,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 148.15360565185546,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9165.00\n  High: \u20b9178.86\n  Low: \u20b9142.63\n  Total Volume: 171,151,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 164.99891764322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9168.06\n  High: \u20b9175.20\n  Low: \u20b9159.09\n  Total Volume: 112,298,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 168.05596466064452,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.61\n  High: \u20b9183.96\n  Low: \u20b9161.98\n  Total Volume: 189,570,498",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 173.60713704427084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9177.70\n  High: \u20b9186.57\n  Low: \u20b9171.14\n  Total Volume: 202,349,357",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 177.70075429280598,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9193.15\n  High: \u20b9203.69\n  Low: \u20b9177.13\n  Total Volume: 144,192,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 193.1537643432617,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9224.47\n  High: \u20b9246.18\n  Low: \u20b9203.33\n  Total Volume: 130,175,008",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 224.4748509724935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.35\n  High: \u20b9242.16\n  Low: \u20b9216.01\n  Total Volume: 112,224,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 232.34771525065105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9237.25\n  High: \u20b9247.19\n  Low: \u20b9221.03\n  Total Volume: 74,195,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 237.25399576822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.63\n  High: \u20b9268.41\n  Low: \u20b9221.31\n  Total Volume: 103,018,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 248.6304728190104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.85\n  High: \u20b9290.36\n  Low: \u20b9258.50\n  Total Volume: 200,136,497",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 273.8479970296224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.99\n  High: \u20b9296.43\n  Low: \u20b9258.87\n  Total Volume: 127,797,070",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 276.9864878336588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.40\n  High: \u20b9313.55\n  Low: \u20b9282.28\n  Total Volume: 121,789,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 297.3950988769531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9295.21\n  High: \u20b9313.32\n  Low: \u20b9273.19\n  Total Volume: 112,644,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 295.2147288004557,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9315.89\n  High: \u20b9368.00\n  Low: \u20b9280.52\n  Total Volume: 211,166,646",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 315.8933807373047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.30\n  High: \u20b9384.65\n  Low: \u20b9333.55\n  Total Volume: 223,266,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 359.29542032877606,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9309.87\n  High: \u20b9327.51\n  Low: \u20b9284.85\n  Total Volume: 138,594,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 309.86766662597654,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.57\n  High: \u20b9286.84\n  Low: \u20b9260.69\n  Total Volume: 169,578,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 273.5673563639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9254.55\n  High: \u20b9266.55\n  Low: \u20b9241.27\n  Total Volume: 203,927,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 254.5510019938151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9265.99\n  High: \u20b9272.03\n  Low: \u20b9257.14\n  Total Volume: 209,581,947",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 265.98755798339846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9264.12\n  High: \u20b9284.85\n  Low: \u20b9247.64\n  Total Volume: 204,882,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 264.11683400472003,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.92\n  High: \u20b9256.56\n  Low: \u20b9237.77\n  Total Volume: 166,499,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 248.91693572998048,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9217.18\n  High: \u20b9254.69\n  Low: \u20b9192.73\n  Total Volume: 221,611,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 217.1783477783203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9208.39\n  High: \u20b9228.28\n  Low: \u20b9194.83\n  Total Volume: 268,444,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 208.38736165364583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9226.54\n  High: \u20b9247.24\n  Low: \u20b9203.59\n  Total Volume: 246,854,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 226.5376007080078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.38\n  High: \u20b9260.97\n  Low: \u20b9234.13\n  Total Volume: 243,269,307",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 247.38242797851564,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.38\n  High: \u20b9275.11\n  Low: \u20b9234.83\n  Total Volume: 207,179,655",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 255.37720794677733,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9176.78\n  High: \u20b9244.29\n  Low: \u20b9131.79\n  Total Volume: 326,770,148",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 176.77666524251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9158.80\n  High: \u20b9173.10\n  Low: \u20b9143.55\n  Total Volume: 348,382,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 158.79815928141275,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9180.38\n  High: \u20b9188.89\n  Low: \u20b9172.12\n  Total Volume: 376,198,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 180.38388061523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9216.20\n  High: \u20b9267.56\n  Low: \u20b9182.98\n  Total Volume: 305,153,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 216.20183461507162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9267.06\n  High: \u20b9277.74\n  Low: \u20b9244.75\n  Total Volume: 264,679,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 267.0606033325195,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9295.19\n  High: \u20b9324.88\n  Low: \u20b9269.93\n  Total Volume: 270,916,633",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 295.18629150390626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9338.88\n  High: \u20b9365.96\n  Low: \u20b9313.52\n  Total Volume: 205,248,203",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 338.8807118733724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9372.76\n  High: \u20b9395.36\n  Low: \u20b9347.27\n  Total Volume: 227,117,325",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 372.76341959635414,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9394.22\n  High: \u20b9421.53\n  Low: \u20b9374.34\n  Total Volume: 227,826,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 394.22015075683595,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.85\n  High: \u20b9718.15\n  Low: \u20b9421.44\n  Total Volume: 710,373,697",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 599.8529602050781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9662.56\n  High: \u20b9692.17\n  Low: \u20b9629.98\n  Total Volume: 329,265,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 662.5634297688802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.68\n  High: \u20b9729.57\n  Low: \u20b9635.47\n  Total Volume: 227,206,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 673.681962076823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9668.65\n  High: \u20b9728.04\n  Low: \u20b9605.26\n  Total Volume: 186,818,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 668.6512634277344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9646.36\n  High: \u20b9684.22\n  Low: \u20b9620.03\n  Total Volume: 145,700,018",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 646.3618123372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9631.85\n  High: \u20b9655.59\n  Low: \u20b9581.56\n  Total Volume: 152,665,091",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 631.854795328776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.71\n  High: \u20b9668.54\n  Low: \u20b9594.36\n  Total Volume: 115,010,729",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 630.7093505859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9612.60\n  High: \u20b9642.87\n  Low: \u20b9544.23\n  Total Volume: 127,807,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 612.5970764160156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9695.49\n  High: \u20b9733.97\n  Low: \u20b9626.34\n  Total Volume: 177,203,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 695.4858846028645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9576.50\n  High: \u20b9699.65\n  Low: \u20b9505.13\n  Total Volume: 189,329,635",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 576.4952433268229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.41\n  High: \u20b9581.74\n  Low: \u20b9521.76\n  Total Volume: 137,048,593",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 554.4143859863282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9648.18\n  High: \u20b9675.35\n  Low: \u20b9589.03\n  Total Volume: 90,425,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 648.1843343098958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9646.60\n  High: \u20b9682.74\n  Low: \u20b9607.51\n  Total Volume: 62,230,661",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 646.6027506510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9696.62\n  High: \u20b9745.56\n  Low: \u20b9612.98\n  Total Volume: 69,410,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 696.6222635904948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9739.13\n  High: \u20b9763.99\n  Low: \u20b9717.23\n  Total Volume: 58,208,262",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 739.1279907226562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9708.09\n  High: \u20b9755.96\n  Low: \u20b9657.47\n  Total Volume: 55,056,605",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 708.0858907063802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.22\n  High: \u20b9711.81\n  Low: \u20b9648.20\n  Total Volume: 52,289,039",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 673.2236531575521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9702.25\n  High: \u20b9727.92\n  Low: \u20b9681.95\n  Total Volume: 59,631,003",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 702.2489685058594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.61\n  High: \u20b9798.78\n  Low: \u20b9696.29\n  Total Volume: 118,274,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 757.6101155598958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9791.05\n  High: \u20b9822.82\n  Low: \u20b9764.93\n  Total Volume: 71,758,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 791.0481892903646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9781.59\n  High: \u20b9815.65\n  Low: \u20b9747.61\n  Total Volume: 67,515,461",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 781.5879638671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9752.36\n  High: \u20b9782.45\n  Low: \u20b9716.89\n  Total Volume: 52,863,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 752.362862141927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9831.71\n  High: \u20b9871.61\n  Low: \u20b9774.18\n  Total Volume: 69,529,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 831.7126118977865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9808.99\n  High: \u20b9827.87\n  Low: \u20b9782.15\n  Total Volume: 58,674,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 808.9938985188802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9817.21\n  High: \u20b9870.07\n  Low: \u20b9772.50\n  Total Volume: 85,919,099",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 817.2138692220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9869.32\n  High: \u20b9913.81\n  Low: \u20b9825.84\n  Total Volume: 85,194,959",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 869.3192830403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9909.34\n  High: \u20b9944.09\n  Low: \u20b9833.06\n  Total Volume: 73,661,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 909.336435953776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9905.51\n  High: \u20b9932.04\n  Low: \u20b9861.48\n  Total Volume: 61,721,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 905.5099365234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9962.91\n  High: \u20b91036.31\n  Low: \u20b9922.96\n  Total Volume: 76,234,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 962.9087056477864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9975.14\n  High: \u20b91016.01\n  Low: \u20b9933.44\n  Total Volume: 52,025,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 975.1357808430989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9958.48\n  High: \u20b91010.23\n  Low: \u20b9896.54\n  Total Volume: 81,743,738",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 958.477305094401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9922.34\n  High: \u20b9978.12\n  Low: \u20b9881.38\n  Total Volume: 51,819,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 922.3412841796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9998.86\n  High: \u20b91058.85\n  Low: \u20b9948.15\n  Total Volume: 53,152,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 998.8635498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91002.97\n  High: \u20b91060.34\n  Low: \u20b9927.80\n  Total Volume: 61,659,305",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1002.9675008138021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9999.45\n  High: \u20b91029.78\n  Low: \u20b9965.95\n  Total Volume: 60,352,979",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 999.4453206380208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91038.40\n  High: \u20b91064.80\n  Low: \u20b91017.76\n  Total Volume: 46,653,239",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1038.402626546224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91075.64\n  High: \u20b91122.80\n  Low: \u20b91026.60\n  Total Volume: 43,442,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1075.6366617838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91161.03\n  High: \u20b91210.00\n  Low: \u20b91122.20\n  Total Volume: 49,737,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1161.0333333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91142.78\n  High: \u20b91191.50\n  Low: \u20b91079.30\n  Total Volume: 50,416,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1142.7766764322917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JSW_STEEL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91162.84\n  High: \u20b91237.50\n  Low: \u20b91079.60\n  Total Volume: 51,186,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JSW_STEEL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1162.8379411368535,
+      "data_type": "market_data"
+    }
+  }
+]

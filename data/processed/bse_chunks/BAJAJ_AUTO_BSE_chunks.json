@@ -1,0 +1,1022 @@
+[
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-01-05 00:00:00-05:00 to 2016-02-17 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b958.89\n  High: \u20b964.91\n  Low: \u20b954.60\n  Total Volume: 21,581,200",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-17",
+      "rows": 30,
+      "avg_close": 58.8944149017334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-02-18 00:00:00-05:00 to 2016-03-31 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b961.74\n  High: \u20b967.26\n  Low: \u20b955.60\n  Total Volume: 13,548,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-02-18",
+      "end_date": "2016-03-31",
+      "rows": 30,
+      "avg_close": 61.73545748392741,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-04-01 00:00:00-04:00 to 2016-05-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b969.27\n  High: \u20b974.26\n  Low: \u20b966.31\n  Total Volume: 18,918,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-04-01",
+      "end_date": "2016-05-12",
+      "rows": 30,
+      "avg_close": 69.27434768676758,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-05-13 00:00:00-04:00 to 2016-06-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b974.31\n  High: \u20b977.13\n  Low: \u20b972.47\n  Total Volume: 17,676,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-05-13",
+      "end_date": "2016-06-24",
+      "rows": 30,
+      "avg_close": 74.31387863159179,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-06-27 00:00:00-04:00 to 2016-08-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b987.46\n  High: \u20b9109.06\n  Low: \u20b974.33\n  Total Volume: 94,150,000",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-06-27",
+      "end_date": "2016-08-08",
+      "rows": 30,
+      "avg_close": 87.45771077473958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-08-09 00:00:00-04:00 to 2016-09-20 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9103.30\n  High: \u20b9112.82\n  Low: \u20b996.99\n  Total Volume: 41,676,290",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-20",
+      "rows": 30,
+      "avg_close": 103.30156122843424,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-09-21 00:00:00-04:00 to 2016-11-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9106.18\n  High: \u20b9111.70\n  Low: \u20b9100.72\n  Total Volume: 25,481,060",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-09-21",
+      "end_date": "2016-11-01",
+      "rows": 30,
+      "avg_close": 106.17579625447591,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-11-02 00:00:00-04:00 to 2016-12-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b987.45\n  High: \u20b9100.06\n  Low: \u20b979.07\n  Total Volume: 50,384,410",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-11-02",
+      "end_date": "2016-12-14",
+      "rows": 30,
+      "avg_close": 87.4464599609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2016-12-15 00:00:00-05:00 to 2017-01-30 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b986.05\n  High: \u20b9102.41\n  Low: \u20b974.43\n  Total Volume: 100,192,360",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2016-12-15",
+      "end_date": "2017-01-30",
+      "rows": 30,
+      "avg_close": 86.0523198445638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2017-01-31 00:00:00-05:00 to 2017-03-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9103.82\n  High: \u20b9109.25\n  Low: \u20b9100.61\n  Total Volume: 38,137,700",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2017-01-31",
+      "end_date": "2017-03-14",
+      "rows": 30,
+      "avg_close": 103.8157450358073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2017-03-15 00:00:00-04:00 to 2017-04-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9117.76\n  High: \u20b9130.35\n  Low: \u20b9110.17\n  Total Volume: 32,290,130",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2017-03-15",
+      "end_date": "2017-04-26",
+      "rows": 30,
+      "avg_close": 117.75536244710287,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2017-04-27 00:00:00-04:00 to 2017-06-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9126.60\n  High: \u20b9132.12\n  Low: \u20b9118.82\n  Total Volume: 33,609,350",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2017-04-27",
+      "end_date": "2017-06-08",
+      "rows": 30,
+      "avg_close": 126.59732971191406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2017-06-09 00:00:00-04:00 to 2017-07-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9138.73\n  High: \u20b9157.54\n  Low: \u20b9131.23\n  Total Volume: 24,711,350",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2017-06-09",
+      "end_date": "2017-07-21",
+      "rows": 30,
+      "avg_close": 138.73383178710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2017-07-24 00:00:00-04:00 to 2017-09-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9167.76\n  High: \u20b9177.85\n  Low: \u20b9155.65\n  Total Volume: 27,768,300",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2017-07-24",
+      "end_date": "2017-09-01",
+      "rows": 30,
+      "avg_close": 167.76127166748046,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2017-09-05 00:00:00-04:00 to 2017-10-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9183.80\n  High: \u20b9190.77\n  Low: \u20b9174.09\n  Total Volume: 42,107,480",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2017-09-05",
+      "end_date": "2017-10-16",
+      "rows": 30,
+      "avg_close": 183.80065460205077,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2017-10-17 00:00:00-04:00 to 2017-11-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9174.62\n  High: \u20b9182.05\n  Low: \u20b9167.03\n  Total Volume: 19,292,860",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2017-10-17",
+      "end_date": "2017-11-28",
+      "rows": 30,
+      "avg_close": 174.61558481852214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2017-11-29 00:00:00-05:00 to 2018-01-11 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9169.50\n  High: \u20b9178.80\n  Low: \u20b9162.25\n  Total Volume: 51,187,900",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2017-11-29",
+      "end_date": "2018-01-11",
+      "rows": 30,
+      "avg_close": 169.50394744873046,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-01-12 00:00:00-05:00 to 2018-02-26 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9162.87\n  High: \u20b9172.38\n  Low: \u20b9155.69\n  Total Volume: 24,289,580",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-01-12",
+      "end_date": "2018-02-26",
+      "rows": 30,
+      "avg_close": 162.87119750976564,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-02-27 00:00:00-05:00 to 2018-04-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9168.44\n  High: \u20b9189.12\n  Low: \u20b9157.80\n  Total Volume: 22,658,410",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-02-27",
+      "end_date": "2018-04-10",
+      "rows": 30,
+      "avg_close": 168.43846588134767,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-04-11 00:00:00-04:00 to 2018-05-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9187.59\n  High: \u20b9208.99\n  Low: \u20b9178.53\n  Total Volume: 17,287,580",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-04-11",
+      "end_date": "2018-05-22",
+      "rows": 30,
+      "avg_close": 187.58792114257812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-05-23 00:00:00-04:00 to 2018-07-05 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9216.19\n  High: \u20b9232.68\n  Low: \u20b9200.52\n  Total Volume: 32,994,830",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-05-23",
+      "end_date": "2018-07-05",
+      "rows": 30,
+      "avg_close": 216.18531290690103,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-07-06 00:00:00-04:00 to 2018-08-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9257.39\n  High: \u20b9278.73\n  Low: \u20b9228.46\n  Total Volume: 32,534,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-07-06",
+      "end_date": "2018-08-16",
+      "rows": 30,
+      "avg_close": 257.39296468098956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-08-17 00:00:00-04:00 to 2018-09-28 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9259.11\n  High: \u20b9291.13\n  Low: \u20b9211.45\n  Total Volume: 65,426,910",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-08-17",
+      "end_date": "2018-09-28",
+      "rows": 30,
+      "avg_close": 259.11198170979816,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-10-01 00:00:00-04:00 to 2018-11-09 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9219.66\n  High: \u20b9235.90\n  Low: \u20b9192.56\n  Total Volume: 67,279,240",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-10-01",
+      "end_date": "2018-11-09",
+      "rows": 30,
+      "avg_close": 219.66341349283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-11-12 00:00:00-05:00 to 2018-12-26 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9239.40\n  High: \u20b9253.79\n  Low: \u20b9222.42\n  Total Volume: 36,210,970",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-11-12",
+      "end_date": "2018-12-26",
+      "rows": 30,
+      "avg_close": 239.39582163492838,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2018-12-27 00:00:00-05:00 to 2019-02-08 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9252.40\n  High: \u20b9264.16\n  Low: \u20b9239.63\n  Total Volume: 72,872,340",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2018-12-27",
+      "end_date": "2019-02-08",
+      "rows": 30,
+      "avg_close": 252.3991734822591,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2019-02-11 00:00:00-05:00 to 2019-03-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9265.67\n  High: \u20b9285.47\n  Low: \u20b9249.51\n  Total Volume: 20,500,920",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2019-02-11",
+      "end_date": "2019-03-25",
+      "rows": 30,
+      "avg_close": 265.67308146158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2019-03-26 00:00:00-04:00 to 2019-05-07 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9296.57\n  High: \u20b9305.28\n  Low: \u20b9285.89\n  Total Volume: 24,617,560",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2019-03-26",
+      "end_date": "2019-05-07",
+      "rows": 30,
+      "avg_close": 296.5722696940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2019-05-08 00:00:00-04:00 to 2019-06-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9327.24\n  High: \u20b9346.10\n  Low: \u20b9281.37\n  Total Volume: 29,816,740",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2019-05-08",
+      "end_date": "2019-06-19",
+      "rows": 30,
+      "avg_close": 327.2381256103516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2019-06-20 00:00:00-04:00 to 2019-08-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9336.67\n  High: \u20b9362.83\n  Low: \u20b9297.73\n  Total Volume: 37,507,040",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2019-06-20",
+      "end_date": "2019-08-01",
+      "rows": 30,
+      "avg_close": 336.6723175048828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2019-08-02 00:00:00-04:00 to 2019-09-13 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9323.60\n  High: \u20b9335.89\n  Low: \u20b9304.71\n  Total Volume: 27,174,500",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2019-08-02",
+      "end_date": "2019-09-13",
+      "rows": 30,
+      "avg_close": 323.596967569987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2019-09-16 00:00:00-04:00 to 2019-10-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9381.66\n  High: \u20b9404.42\n  Low: \u20b9328.66\n  Total Volume: 30,202,630",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2019-09-16",
+      "end_date": "2019-10-25",
+      "rows": 30,
+      "avg_close": 381.6619171142578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2019-10-28 00:00:00-04:00 to 2019-12-09 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9399.95\n  High: \u20b9413.39\n  Low: \u20b9385.60\n  Total Volume: 15,695,620",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2019-10-28",
+      "end_date": "2019-12-09",
+      "rows": 30,
+      "avg_close": 399.95026143391925,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2019-12-10 00:00:00-05:00 to 2020-01-23 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9404.17\n  High: \u20b9415.62\n  Low: \u20b9389.69\n  Total Volume: 63,434,030",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2019-12-10",
+      "end_date": "2020-01-23",
+      "rows": 30,
+      "avg_close": 404.1714558919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2020-01-24 00:00:00-05:00 to 2020-03-06 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9446.39\n  High: \u20b9477.00\n  Low: \u20b9407.10\n  Total Volume: 31,956,860",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2020-01-24",
+      "end_date": "2020-03-06",
+      "rows": 30,
+      "avg_close": 446.3906972249349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2020-03-09 00:00:00-04:00 to 2020-04-20 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9269.61\n  High: \u20b9414.02\n  Low: \u20b9213.79\n  Total Volume: 72,324,830",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2020-03-09",
+      "end_date": "2020-04-20",
+      "rows": 30,
+      "avg_close": 269.6052205403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2020-04-21 00:00:00-04:00 to 2020-06-02 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9203.51\n  High: \u20b9229.87\n  Low: \u20b9179.25\n  Total Volume: 130,051,560",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2020-04-21",
+      "end_date": "2020-06-02",
+      "rows": 30,
+      "avg_close": 203.5096649169922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2020-06-03 00:00:00-04:00 to 2020-07-15 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9273.74\n  High: \u20b9328.42\n  Low: \u20b9226.61\n  Total Volume: 188,745,020",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2020-06-03",
+      "end_date": "2020-07-15",
+      "rows": 30,
+      "avg_close": 273.74026743570965,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2020-07-16 00:00:00-04:00 to 2020-08-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9328.25\n  High: \u20b9356.99\n  Low: \u20b9310.57\n  Total Volume: 102,125,680",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2020-07-16",
+      "end_date": "2020-08-26",
+      "rows": 30,
+      "avg_close": 328.2534912109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2020-08-27 00:00:00-04:00 to 2020-10-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9336.49\n  High: \u20b9359.72\n  Low: \u20b9296.60\n  Total Volume: 47,285,150",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2020-08-27",
+      "end_date": "2020-10-08",
+      "rows": 30,
+      "avg_close": 336.4934010823568,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2020-10-09 00:00:00-04:00 to 2020-11-19 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9359.10\n  High: \u20b9456.02\n  Low: \u20b9314.80\n  Total Volume: 59,502,560",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2020-10-09",
+      "end_date": "2020-11-19",
+      "rows": 30,
+      "avg_close": 359.0966054280599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2020-11-20 00:00:00-05:00 to 2021-01-05 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9488.97\n  High: \u20b9522.55\n  Low: \u20b9459.38\n  Total Volume: 48,522,810",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2020-11-20",
+      "end_date": "2021-01-05",
+      "rows": 30,
+      "avg_close": 488.9726633707682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-01-06 00:00:00-05:00 to 2021-02-18 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9506.66\n  High: \u20b9564.10\n  Low: \u20b9463.92\n  Total Volume: 47,592,960",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-01-06",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 506.6581553141276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-02-19 00:00:00-05:00 to 2021-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9526.50\n  High: \u20b9545.03\n  Low: \u20b9501.71\n  Total Volume: 30,985,440",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-01",
+      "rows": 30,
+      "avg_close": 526.4952596028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-04-05 00:00:00-04:00 to 2021-05-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9495.42\n  High: \u20b9550.05\n  Low: \u20b9438.65\n  Total Volume: 40,314,310",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-04-05",
+      "end_date": "2021-05-14",
+      "rows": 30,
+      "avg_close": 495.42388916015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-05-17 00:00:00-04:00 to 2021-06-28 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9574.61\n  High: \u20b9606.76\n  Low: \u20b9531.35\n  Total Volume: 29,582,130",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-05-17",
+      "end_date": "2021-06-28",
+      "rows": 30,
+      "avg_close": 574.6089925130208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-06-29 00:00:00-04:00 to 2021-08-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9603.66\n  High: \u20b9627.37\n  Low: \u20b9582.59\n  Total Volume: 19,249,460",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-06-29",
+      "end_date": "2021-08-10",
+      "rows": 30,
+      "avg_close": 603.6613403320313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-08-11 00:00:00-04:00 to 2021-09-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9695.91\n  High: \u20b9766.33\n  Low: \u20b9603.61\n  Total Volume: 20,224,600",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-08-11",
+      "end_date": "2021-09-22",
+      "rows": 30,
+      "avg_close": 695.9095642089844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-09-23 00:00:00-04:00 to 2021-11-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9754.67\n  High: \u20b9777.82\n  Low: \u20b9726.28\n  Total Volume: 21,663,310",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-09-23",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 754.6702596028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-11-04 00:00:00-04:00 to 2021-12-16 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9714.27\n  High: \u20b9753.33\n  Low: \u20b9667.55\n  Total Volume: 14,548,790",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-16",
+      "rows": 30,
+      "avg_close": 714.2723103841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2021-12-17 00:00:00-05:00 to 2022-01-31 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9708.34\n  High: \u20b9768.35\n  Low: \u20b9645.54\n  Total Volume: 19,436,440",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2021-12-17",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 708.3408182779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2022-02-01 00:00:00-05:00 to 2022-03-15 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9673.62\n  High: \u20b9711.07\n  Low: \u20b9600.71\n  Total Volume: 23,087,180",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 673.6200927734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2022-03-16 00:00:00-04:00 to 2022-04-27 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9701.63\n  High: \u20b9734.74\n  Low: \u20b9659.00\n  Total Volume: 13,475,830",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-27",
+      "rows": 30,
+      "avg_close": 701.6325642903646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2022-04-28 00:00:00-04:00 to 2022-06-09 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9589.09\n  High: \u20b9659.82\n  Low: \u20b9541.12\n  Total Volume: 24,045,370",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2022-04-28",
+      "end_date": "2022-06-09",
+      "rows": 30,
+      "avg_close": 589.088692220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2022-06-10 00:00:00-04:00 to 2022-07-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9563.62\n  High: \u20b9617.30\n  Low: \u20b9518.41\n  Total Volume: 18,444,430",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2022-06-10",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 563.6249267578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2022-07-26 00:00:00-04:00 to 2022-09-06 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9707.31\n  High: \u20b9740.99\n  Low: \u20b9616.42\n  Total Volume: 17,323,330",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-06",
+      "rows": 30,
+      "avg_close": 707.3084655761719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2022-09-07 00:00:00-04:00 to 2022-10-18 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9723.46\n  High: \u20b9760.31\n  Low: \u20b9699.56\n  Total Volume: 25,699,950",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2022-09-07",
+      "end_date": "2022-10-18",
+      "rows": 30,
+      "avg_close": 723.4619140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2022-10-19 00:00:00-04:00 to 2022-11-30 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9691.04\n  High: \u20b9731.57\n  Low: \u20b9657.87\n  Total Volume: 11,271,560",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2022-10-19",
+      "end_date": "2022-11-30",
+      "rows": 30,
+      "avg_close": 691.0361633300781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2022-12-01 00:00:00-05:00 to 2023-01-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9634.21\n  High: \u20b9664.39\n  Low: \u20b9580.41\n  Total Volume: 12,287,130",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2022-12-01",
+      "end_date": "2023-01-13",
+      "rows": 30,
+      "avg_close": 634.2071268717448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-01-17 00:00:00-05:00 to 2023-02-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9601.86\n  High: \u20b9638.69\n  Low: \u20b9562.99\n  Total Volume: 11,699,720",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-01-17",
+      "end_date": "2023-02-28",
+      "rows": 30,
+      "avg_close": 601.8625834147135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-03-01 00:00:00-05:00 to 2023-04-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9572.36\n  High: \u20b9606.27\n  Low: \u20b9544.99\n  Total Volume: 14,620,490",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-03-01",
+      "end_date": "2023-04-12",
+      "rows": 30,
+      "avg_close": 572.3615905761719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-04-13 00:00:00-04:00 to 2023-05-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9626.44\n  High: \u20b9668.81\n  Low: \u20b9581.07\n  Total Volume: 8,318,020",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-04-13",
+      "end_date": "2023-05-24",
+      "rows": 30,
+      "avg_close": 626.4431009928386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-05-25 00:00:00-04:00 to 2023-07-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9705.36\n  High: \u20b9775.07\n  Low: \u20b9673.31\n  Total Volume: 9,973,350",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-05-25",
+      "end_date": "2023-07-10",
+      "rows": 30,
+      "avg_close": 705.3557963053386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-07-11 00:00:00-04:00 to 2023-08-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9719.63\n  High: \u20b9752.05\n  Low: \u20b9678.55\n  Total Volume: 8,786,090",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-07-11",
+      "end_date": "2023-08-21",
+      "rows": 30,
+      "avg_close": 719.6251871744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-08-22 00:00:00-04:00 to 2023-10-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9738.44\n  High: \u20b9788.05\n  Low: \u20b9698.87\n  Total Volume: 8,056,210",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-08-22",
+      "end_date": "2023-10-03",
+      "rows": 30,
+      "avg_close": 738.4364217122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-10-04 00:00:00-04:00 to 2023-11-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9762.65\n  High: \u20b9807.69\n  Low: \u20b9727.79\n  Total Volume: 11,013,570",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-10-04",
+      "end_date": "2023-11-14",
+      "rows": 30,
+      "avg_close": 762.6472188313802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-11-15 00:00:00-05:00 to 2023-12-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9720.41\n  High: \u20b9754.77\n  Low: \u20b9694.39\n  Total Volume: 11,325,840",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-11-15",
+      "end_date": "2023-12-28",
+      "rows": 30,
+      "avg_close": 720.4059346516927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2023-12-29 00:00:00-05:00 to 2024-02-12 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9709.51\n  High: \u20b9764.82\n  Low: \u20b9650.26\n  Total Volume: 21,689,070",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2023-12-29",
+      "end_date": "2024-02-12",
+      "rows": 30,
+      "avg_close": 709.513505045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2024-02-13 00:00:00-05:00 to 2024-03-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9650.38\n  High: \u20b9683.37\n  Low: \u20b9624.12\n  Total Volume: 13,668,010",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2024-02-13",
+      "end_date": "2024-03-26",
+      "rows": 30,
+      "avg_close": 650.3755310058593,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2024-03-27 00:00:00-04:00 to 2024-05-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9700.34\n  High: \u20b9724.64\n  Low: \u20b9665.52\n  Total Volume: 18,476,680",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2024-03-27",
+      "end_date": "2024-05-08",
+      "rows": 30,
+      "avg_close": 700.344569905599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2024-05-09 00:00:00-04:00 to 2024-06-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9683.11\n  High: \u20b9725.93\n  Low: \u20b9643.62\n  Total Volume: 16,587,620",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2024-05-09",
+      "end_date": "2024-06-21",
+      "rows": 30,
+      "avg_close": 683.1083475748698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2024-06-24 00:00:00-04:00 to 2024-08-05 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9692.55\n  High: \u20b9723.02\n  Low: \u20b9655.47\n  Total Volume: 15,236,890",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2024-06-24",
+      "end_date": "2024-08-05",
+      "rows": 30,
+      "avg_close": 692.5450724283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2024-08-06 00:00:00-04:00 to 2024-09-17 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9689.76\n  High: \u20b9755.04\n  Low: \u20b9642.12\n  Total Volume: 12,673,360",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2024-08-06",
+      "end_date": "2024-09-17",
+      "rows": 30,
+      "avg_close": 689.7615783691406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2024-09-18 00:00:00-04:00 to 2024-10-29 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9724.05\n  High: \u20b9772.07\n  Low: \u20b9663.64\n  Total Volume: 12,801,840",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2024-09-18",
+      "end_date": "2024-10-29",
+      "rows": 30,
+      "avg_close": 724.0480977376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2024-10-30 00:00:00-04:00 to 2024-12-11 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9671.26\n  High: \u20b9707.21\n  Low: \u20b9642.48\n  Total Volume: 9,704,340",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2024-10-30",
+      "end_date": "2024-12-11",
+      "rows": 30,
+      "avg_close": 671.2631022135416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2024-12-12 00:00:00-05:00 to 2025-01-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9713.25\n  High: \u20b9755.80\n  Low: \u20b9676.42\n  Total Volume: 9,366,420",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2024-12-12",
+      "end_date": "2025-01-28",
+      "rows": 30,
+      "avg_close": 713.2459533691406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2025-01-29 00:00:00-05:00 to 2025-03-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9832.22\n  High: \u20b9864.22\n  Low: \u20b9771.05\n  Total Volume: 11,925,280",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2025-01-29",
+      "end_date": "2025-03-12",
+      "rows": 30,
+      "avg_close": 832.2172302246094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2025-03-13 00:00:00-04:00 to 2025-04-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9882.06\n  High: \u20b9926.90\n  Low: \u20b9836.76\n  Total Volume: 13,885,930",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2025-03-13",
+      "end_date": "2025-04-24",
+      "rows": 30,
+      "avg_close": 882.0559102376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2025-04-25 00:00:00-04:00 to 2025-06-06 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9900.25\n  High: \u20b9937.30\n  Low: \u20b9858.27\n  Total Volume: 10,485,790",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2025-04-25",
+      "end_date": "2025-06-06",
+      "rows": 30,
+      "avg_close": 900.2455830891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2025-06-09 00:00:00-04:00 to 2025-07-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9932.65\n  High: \u20b9960.83\n  Low: \u20b9904.65\n  Total Volume: 11,617,201",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2025-06-09",
+      "end_date": "2025-07-22",
+      "rows": 30,
+      "avg_close": 932.6503397623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2025-07-23 00:00:00-04:00 to 2025-09-04 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9890.97\n  High: \u20b9968.20\n  Low: \u20b9852.90\n  Total Volume: 12,178,094",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2025-07-23",
+      "end_date": "2025-09-04",
+      "rows": 30,
+      "avg_close": 890.9700012207031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2025-09-05 00:00:00-04:00 to 2025-10-17 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b91005.25\n  High: \u20b91070.15\n  Low: \u20b9937.65\n  Total Volume: 12,987,774",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2025-09-05",
+      "end_date": "2025-10-17",
+      "rows": 30,
+      "avg_close": 1005.2516682942709,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2025-10-20 00:00:00-04:00 to 2025-12-03 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91038.98\n  High: \u20b91094.20\n  Low: \u20b9986.00\n  Total Volume: 9,107,023",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2025-10-20",
+      "end_date": "2025-12-03",
+      "rows": 30,
+      "avg_close": 1038.9783243815104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2025-12-04 00:00:00-05:00 to 2026-01-20 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9991.98\n  High: \u20b91048.45\n  Low: \u20b9933.50\n  Total Volume: 10,146,059",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2025-12-04",
+      "end_date": "2026-01-20",
+      "rows": 30,
+      "avg_close": 991.975,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BAJAJ_AUTO_BSE\nPeriod: 2026-01-21 00:00:00-05:00 to 2026-01-29 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9932.02\n  High: \u20b9943.00\n  Low: \u20b9915.00\n  Total Volume: 2,722,125",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "BAJAJ_AUTO_BSE",
+      "start_date": "2026-01-21",
+      "end_date": "2026-01-29",
+      "rows": 6,
+      "avg_close": 932.0249938964844,
+      "data_type": "market_data"
+    }
+  }
+]

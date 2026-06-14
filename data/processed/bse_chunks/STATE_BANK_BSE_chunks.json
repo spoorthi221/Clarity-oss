@@ -1,0 +1,1010 @@
+[
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-01-05 00:00:00-05:00 to 2016-02-17 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9163.49\n  High: \u20b9196.99\n  Low: \u20b9139.18\n  Total Volume: 88,733,587",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-17",
+      "rows": 30,
+      "avg_close": 163.4931442260742,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-02-18 00:00:00-05:00 to 2016-03-31 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9162.11\n  High: \u20b9178.31\n  Low: \u20b9137.10\n  Total Volume: 80,441,908",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-02-18",
+      "end_date": "2016-03-31",
+      "rows": 30,
+      "avg_close": 162.11217397054037,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-04-01 00:00:00-04:00 to 2016-05-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9170.69\n  High: \u20b9181.29\n  Low: \u20b9162.56\n  Total Volume: 56,972,042",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-04-01",
+      "end_date": "2016-05-12",
+      "rows": 30,
+      "avg_close": 170.68533020019532,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-05-13 00:00:00-04:00 to 2016-06-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9179.37\n  High: \u20b9198.80\n  Low: \u20b9152.49\n  Total Volume: 100,794,199",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-05-13",
+      "end_date": "2016-06-24",
+      "rows": 30,
+      "avg_close": 179.36832173665366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-06-27 00:00:00-04:00 to 2016-08-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9206.42\n  High: \u20b9213.11\n  Low: \u20b9197.80\n  Total Volume: 61,707,346",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-06-27",
+      "end_date": "2016-08-08",
+      "rows": 30,
+      "avg_close": 206.41593271891276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-08-09 00:00:00-04:00 to 2016-09-20 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9229.85\n  High: \u20b9245.03\n  Low: \u20b9207.53\n  Total Volume: 78,230,428",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-08-09",
+      "end_date": "2016-09-20",
+      "rows": 30,
+      "avg_close": 229.84568786621094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-09-21 00:00:00-04:00 to 2016-11-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9233.80\n  High: \u20b9240.36\n  Low: \u20b9226.01\n  Total Volume: 75,111,233",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-09-21",
+      "end_date": "2016-11-01",
+      "rows": 30,
+      "avg_close": 233.80221099853514,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-11-02 00:00:00-04:00 to 2016-12-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9238.96\n  High: \u20b9257.51\n  Low: \u20b9222.07\n  Total Volume: 62,269,628",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-11-02",
+      "end_date": "2016-12-14",
+      "rows": 30,
+      "avg_close": 238.9566685994466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2016-12-15 00:00:00-05:00 to 2017-01-30 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9231.69\n  High: \u20b9243.70\n  Low: \u20b9222.12\n  Total Volume: 38,719,992",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2016-12-15",
+      "end_date": "2017-01-30",
+      "rows": 30,
+      "avg_close": 231.68982899983723,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2017-01-31 00:00:00-05:00 to 2017-03-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9248.08\n  High: \u20b9253.76\n  Low: \u20b9237.76\n  Total Volume: 58,978,348",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2017-01-31",
+      "end_date": "2017-03-14",
+      "rows": 30,
+      "avg_close": 248.0798360188802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2017-03-15 00:00:00-04:00 to 2017-04-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9260.27\n  High: \u20b9271.32\n  Low: \u20b9244.75\n  Total Volume: 69,368,418",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2017-03-15",
+      "end_date": "2017-04-26",
+      "rows": 30,
+      "avg_close": 260.27402954101564,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2017-04-27 00:00:00-04:00 to 2017-06-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9268.81\n  High: \u20b9281.79\n  Low: \u20b9257.83\n  Total Volume: 45,065,386",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2017-04-27",
+      "end_date": "2017-06-08",
+      "rows": 30,
+      "avg_close": 268.80809529622394,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2017-06-09 00:00:00-04:00 to 2017-07-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9263.27\n  High: \u20b9271.79\n  Low: \u20b9251.49\n  Total Volume: 32,501,991",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2017-06-09",
+      "end_date": "2017-07-21",
+      "rows": 30,
+      "avg_close": 263.26839141845704,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2017-07-24 00:00:00-04:00 to 2017-09-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9267.23\n  High: \u20b9288.40\n  Low: \u20b9252.92\n  Total Volume: 35,472,471",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2017-07-24",
+      "end_date": "2017-09-01",
+      "rows": 30,
+      "avg_close": 267.22840779622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2017-09-05 00:00:00-04:00 to 2017-10-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9241.80\n  High: \u20b9255.87\n  Low: \u20b9231.10\n  Total Volume: 24,564,501",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2017-09-05",
+      "end_date": "2017-10-16",
+      "rows": 30,
+      "avg_close": 241.79968719482423,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2017-10-17 00:00:00-04:00 to 2017-11-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9285.21\n  High: \u20b9311.33\n  Low: \u20b9223.76\n  Total Volume: 76,861,292",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2017-10-17",
+      "end_date": "2017-11-28",
+      "rows": 30,
+      "avg_close": 285.21382904052734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2017-11-29 00:00:00-05:00 to 2018-01-11 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9288.71\n  High: \u20b9303.39\n  Low: \u20b9277.79\n  Total Volume: 35,046,542",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2017-11-29",
+      "end_date": "2018-01-11",
+      "rows": 30,
+      "avg_close": 288.70940755208335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-01-12 00:00:00-05:00 to 2018-02-26 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9273.30\n  High: \u20b9304.04\n  Low: \u20b9248.81\n  Total Volume: 69,512,330",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-01-12",
+      "end_date": "2018-02-26",
+      "rows": 30,
+      "avg_close": 273.3014643351237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-02-27 00:00:00-05:00 to 2018-04-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9234.28\n  High: \u20b9247.98\n  Low: \u20b9216.47\n  Total Volume: 53,970,856",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-02-27",
+      "end_date": "2018-04-10",
+      "rows": 30,
+      "avg_close": 234.2841033935547,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-04-11 00:00:00-04:00 to 2018-05-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9226.96\n  High: \u20b9237.42\n  Low: \u20b9215.32\n  Total Volume: 42,478,438",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-04-11",
+      "end_date": "2018-05-22",
+      "rows": 30,
+      "avg_close": 226.95614573160807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-05-23 00:00:00-04:00 to 2018-07-05 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9247.92\n  High: \u20b9265.42\n  Low: \u20b9236.77\n  Total Volume: 31,054,570",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-05-23",
+      "end_date": "2018-07-05",
+      "rows": 30,
+      "avg_close": 247.91888580322265,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-07-06 00:00:00-04:00 to 2018-08-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9259.22\n  High: \u20b9292.00\n  Low: \u20b9232.30\n  Total Volume: 44,540,848",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-07-06",
+      "end_date": "2018-08-16",
+      "rows": 30,
+      "avg_close": 259.22224985758464,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-08-17 00:00:00-04:00 to 2018-09-28 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9266.90\n  High: \u20b9285.72\n  Low: \u20b9243.60\n  Total Volume: 42,393,773",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-08-17",
+      "end_date": "2018-09-28",
+      "rows": 30,
+      "avg_close": 266.89623006184894,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-10-01 00:00:00-04:00 to 2018-11-09 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9248.94\n  High: \u20b9272.48\n  Low: \u20b9228.93\n  Total Volume: 52,432,692",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-10-01",
+      "end_date": "2018-11-09",
+      "rows": 30,
+      "avg_close": 248.94002634684244,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-11-12 00:00:00-05:00 to 2018-12-26 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9263.81\n  High: \u20b9277.19\n  Low: \u20b9252.27\n  Total Volume: 43,904,758",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-11-12",
+      "end_date": "2018-12-26",
+      "rows": 30,
+      "avg_close": 263.80663604736327,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2018-12-27 00:00:00-05:00 to 2019-02-08 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9270.07\n  High: \u20b9281.52\n  Low: \u20b9259.05\n  Total Volume: 39,477,569",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2018-12-27",
+      "end_date": "2019-02-08",
+      "rows": 30,
+      "avg_close": 270.0704020182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2019-02-11 00:00:00-05:00 to 2019-03-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9258.72\n  High: \u20b9280.00\n  Low: \u20b9242.21\n  Total Volume: 41,968,770",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2019-02-11",
+      "end_date": "2019-03-25",
+      "rows": 30,
+      "avg_close": 258.71935679117837,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2019-03-26 00:00:00-04:00 to 2019-05-07 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9289.04\n  High: \u20b9303.16\n  Low: \u20b9279.86\n  Total Volume: 32,184,553",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2019-03-26",
+      "end_date": "2019-05-07",
+      "rows": 30,
+      "avg_close": 289.03850708007815,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2019-05-08 00:00:00-04:00 to 2019-06-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9310.25\n  High: \u20b9332.55\n  Low: \u20b9275.06\n  Total Volume: 48,820,691",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2019-05-08",
+      "end_date": "2019-06-19",
+      "rows": 30,
+      "avg_close": 310.2534678141276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2019-06-20 00:00:00-04:00 to 2019-08-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9325.91\n  High: \u20b9343.39\n  Low: \u20b9292.69\n  Total Volume: 24,365,826",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2019-06-20",
+      "end_date": "2019-08-01",
+      "rows": 30,
+      "avg_close": 325.9059285481771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2019-08-02 00:00:00-04:00 to 2019-09-13 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9262.28\n  High: \u20b9284.61\n  Low: \u20b9247.61\n  Total Volume: 44,413,355",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2019-08-02",
+      "end_date": "2019-09-13",
+      "rows": 30,
+      "avg_close": 262.2826161702474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2019-09-16 00:00:00-04:00 to 2019-10-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9248.96\n  High: \u20b9289.37\n  Low: \u20b9229.76\n  Total Volume: 64,049,505",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2019-09-16",
+      "end_date": "2019-10-25",
+      "rows": 30,
+      "avg_close": 248.95541178385417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2019-10-28 00:00:00-04:00 to 2019-12-09 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9296.05\n  High: \u20b9317.05\n  Low: \u20b9258.82\n  Total Volume: 49,693,449",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2019-10-28",
+      "end_date": "2019-12-09",
+      "rows": 30,
+      "avg_close": 296.04506632486977,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2019-12-10 00:00:00-05:00 to 2020-01-23 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9301.62\n  High: \u20b9313.08\n  Low: \u20b9288.54\n  Total Volume: 38,558,020",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2019-12-10",
+      "end_date": "2020-01-23",
+      "rows": 30,
+      "avg_close": 301.62139282226565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2020-01-24 00:00:00-05:00 to 2020-03-06 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9288.67\n  High: \u20b9302.88\n  Low: \u20b9249.55\n  Total Volume: 53,115,107",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2020-01-24",
+      "end_date": "2020-03-06",
+      "rows": 30,
+      "avg_close": 288.67096557617185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2020-03-09 00:00:00-04:00 to 2020-04-20 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9185.78\n  High: \u20b9249.55\n  Low: \u20b9161.98\n  Total Volume: 102,020,930",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2020-03-09",
+      "end_date": "2020-04-20",
+      "rows": 30,
+      "avg_close": 185.7811487833659,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2020-04-21 00:00:00-04:00 to 2020-06-02 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9157.10\n  High: \u20b9175.69\n  Low: \u20b9139.19\n  Total Volume: 107,031,726",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2020-04-21",
+      "end_date": "2020-06-02",
+      "rows": 30,
+      "avg_close": 157.09982248942057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2020-06-03 00:00:00-04:00 to 2020-07-15 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9169.93\n  High: \u20b9183.71\n  Low: \u20b9159.49\n  Total Volume: 142,463,361",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2020-06-03",
+      "end_date": "2020-07-15",
+      "rows": 30,
+      "avg_close": 169.9256815592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2020-07-16 00:00:00-04:00 to 2020-08-26 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9179.39\n  High: \u20b9193.63\n  Low: \u20b9171.81\n  Total Volume: 101,318,027",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2020-07-16",
+      "end_date": "2020-08-26",
+      "rows": 30,
+      "avg_close": 179.39129028320312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2020-08-27 00:00:00-04:00 to 2020-10-08 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9181.68\n  High: \u20b9207.47\n  Low: \u20b9162.81\n  Total Volume: 75,574,825",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2020-08-27",
+      "end_date": "2020-10-08",
+      "rows": 30,
+      "avg_close": 181.6827153523763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2020-10-09 00:00:00-04:00 to 2020-11-19 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9193.99\n  High: \u20b9232.57\n  Low: \u20b9174.21\n  Total Volume: 97,747,187",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2020-10-09",
+      "end_date": "2020-11-19",
+      "rows": 30,
+      "avg_close": 193.985698445638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2020-11-20 00:00:00-05:00 to 2021-01-05 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9242.63\n  High: \u20b9259.98\n  Low: \u20b9220.25\n  Total Volume: 75,466,126",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2020-11-20",
+      "end_date": "2021-01-05",
+      "rows": 30,
+      "avg_close": 242.63014017740886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-01-06 00:00:00-05:00 to 2021-02-18 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9303.19\n  High: \u20b9382.93\n  Low: \u20b9254.30\n  Total Volume: 100,701,919",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-01-06",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 303.1915588378906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-02-19 00:00:00-05:00 to 2021-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9351.53\n  High: \u20b9376.06\n  Low: \u20b9327.71\n  Total Volume: 75,577,239",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-01",
+      "rows": 30,
+      "avg_close": 351.5299580891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-04-05 00:00:00-04:00 to 2021-05-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9322.79\n  High: \u20b9339.42\n  Low: \u20b9303.39\n  Total Volume: 80,269,185",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-04-05",
+      "end_date": "2021-05-14",
+      "rows": 30,
+      "avg_close": 322.7871348063151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-05-17 00:00:00-04:00 to 2021-06-28 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9388.34\n  High: \u20b9409.42\n  Low: \u20b9352.80\n  Total Volume: 80,352,069",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-05-17",
+      "end_date": "2021-06-28",
+      "rows": 30,
+      "avg_close": 388.3426747639974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-06-29 00:00:00-04:00 to 2021-08-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9400.22\n  High: \u20b9425.62\n  Low: \u20b9390.42\n  Total Volume: 40,317,935",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-06-29",
+      "end_date": "2021-08-10",
+      "rows": 30,
+      "avg_close": 400.2205393473307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-08-11 00:00:00-04:00 to 2021-09-22 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9398.96\n  High: \u20b9431.77\n  Low: \u20b9378.97\n  Total Volume: 31,286,619",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-08-11",
+      "end_date": "2021-09-22",
+      "rows": 30,
+      "avg_close": 398.9555999755859,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-09-23 00:00:00-04:00 to 2021-11-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9448.89\n  High: \u20b9491.37\n  Low: \u20b9410.49\n  Total Volume: 41,050,878",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-09-23",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 448.89198811848956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-11-04 00:00:00-04:00 to 2021-12-16 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9460.01\n  High: \u20b9493.98\n  Low: \u20b9428.93\n  Total Volume: 25,100,278",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-16",
+      "rows": 30,
+      "avg_close": 460.01259053548176,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2021-12-17 00:00:00-05:00 to 2022-01-31 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9455.88\n  High: \u20b9501.33\n  Low: \u20b9415.19\n  Total Volume: 26,118,923",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2021-12-17",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 455.8825174967448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2022-02-01 00:00:00-05:00 to 2022-03-15 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9464.00\n  High: \u20b9503.29\n  Low: \u20b9409.93\n  Total Volume: 41,959,757",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 463.9967569986979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2022-03-16 00:00:00-04:00 to 2022-04-27 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9469.08\n  High: \u20b9481.92\n  Low: \u20b9453.52\n  Total Volume: 17,770,342",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-27",
+      "rows": 30,
+      "avg_close": 469.07513224283855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2022-04-28 00:00:00-04:00 to 2022-06-09 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9440.31\n  High: \u20b9472.19\n  Low: \u20b9414.45\n  Total Volume: 19,428,978",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2022-04-28",
+      "end_date": "2022-06-09",
+      "rows": 30,
+      "avg_close": 440.31090393066404,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2022-06-10 00:00:00-04:00 to 2022-07-25 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9447.55\n  High: \u20b9489.53\n  Low: \u20b9417.08\n  Total Volume: 22,937,239",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2022-06-10",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 447.5511494954427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2022-07-26 00:00:00-04:00 to 2022-09-06 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9498.47\n  High: \u20b9512.46\n  Low: \u20b9483.48\n  Total Volume: 15,629,184",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-06",
+      "rows": 30,
+      "avg_close": 498.47283426920575,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2022-09-07 00:00:00-04:00 to 2022-10-18 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9515.15\n  High: \u20b9542.96\n  Low: \u20b9491.47\n  Total Volume: 17,337,470",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2022-09-07",
+      "end_date": "2022-10-18",
+      "rows": 30,
+      "avg_close": 515.1466979980469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2022-10-19 00:00:00-04:00 to 2022-11-30 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9558.85\n  High: \u20b9582.17\n  Low: \u20b9523.20\n  Total Volume: 15,059,360",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2022-10-19",
+      "end_date": "2022-11-30",
+      "rows": 30,
+      "avg_close": 558.8521708170573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2022-12-01 00:00:00-05:00 to 2023-01-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9572.75\n  High: \u20b9591.62\n  Low: \u20b9542.82\n  Total Volume: 14,178,298",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2022-12-01",
+      "end_date": "2023-01-13",
+      "rows": 30,
+      "avg_close": 572.7486287434896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-01-17 00:00:00-05:00 to 2023-02-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9520.15\n  High: \u20b9567.89\n  Low: \u20b9488.35\n  Total Volume: 21,135,656",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-01-17",
+      "end_date": "2023-02-28",
+      "rows": 30,
+      "avg_close": 520.1513763427735,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-03-01 00:00:00-05:00 to 2023-04-12 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9501.19\n  High: \u20b9534.17\n  Low: \u20b9478.18\n  Total Volume: 13,979,625",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-03-01",
+      "end_date": "2023-04-12",
+      "rows": 30,
+      "avg_close": 501.1918975830078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-04-13 00:00:00-04:00 to 2023-05-24 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9536.40\n  High: \u20b9554.69\n  Low: \u20b9504.24\n  Total Volume: 15,261,558",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-04-13",
+      "end_date": "2023-05-24",
+      "rows": 30,
+      "avg_close": 536.4012318929036,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-05-25 00:00:00-04:00 to 2023-07-10 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9556.51\n  High: \u20b9572.46\n  Low: \u20b9534.81\n  Total Volume: 11,877,788",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-05-25",
+      "end_date": "2023-07-10",
+      "rows": 30,
+      "avg_close": 556.5056986490886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-07-11 00:00:00-04:00 to 2023-08-21 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9568.90\n  High: \u20b9597.87\n  Low: \u20b9540.50\n  Total Volume: 21,142,474",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-07-11",
+      "end_date": "2023-08-21",
+      "rows": 30,
+      "avg_close": 568.9012532552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-08-22 00:00:00-04:00 to 2023-10-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9565.00\n  High: \u20b9582.29\n  Low: \u20b9541.17\n  Total Volume: 19,816,027",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-08-22",
+      "end_date": "2023-10-03",
+      "rows": 30,
+      "avg_close": 564.9980834960937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-10-04 00:00:00-04:00 to 2023-11-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9553.81\n  High: \u20b9572.80\n  Low: \u20b9527.53\n  Total Volume: 17,962,894",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-10-04",
+      "end_date": "2023-11-14",
+      "rows": 30,
+      "avg_close": 553.8140096028645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-11-15 00:00:00-05:00 to 2023-12-28 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9582.36\n  High: \u20b9632.09\n  Low: \u20b9539.05\n  Total Volume: 24,891,561",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-11-15",
+      "end_date": "2023-12-28",
+      "rows": 30,
+      "avg_close": 582.3639221191406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2023-12-29 00:00:00-05:00 to 2024-02-12 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9617.77\n  High: \u20b9698.28\n  Low: \u20b9583.36\n  Total Volume: 32,359,455",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2023-12-29",
+      "end_date": "2024-02-12",
+      "rows": 30,
+      "avg_close": 617.7721232096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2024-02-13 00:00:00-05:00 to 2024-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9726.74\n  High: \u20b9759.89\n  Low: \u20b9687.53\n  Total Volume: 27,250,623",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2024-02-13",
+      "end_date": "2024-04-01",
+      "rows": 30,
+      "avg_close": 726.7380777994791,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2024-04-02 00:00:00-04:00 to 2024-05-16 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9761.72\n  High: \u20b9801.73\n  Low: \u20b9718.09\n  Total Volume: 21,358,604",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2024-04-02",
+      "end_date": "2024-05-16",
+      "rows": 30,
+      "avg_close": 761.7156209309895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2024-05-17 00:00:00-04:00 to 2024-07-03 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9815.80\n  High: \u20b9887.97\n  Low: \u20b9759.94\n  Total Volume: 45,479,443",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2024-05-17",
+      "end_date": "2024-07-03",
+      "rows": 30,
+      "avg_close": 815.8016906738281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2024-07-05 00:00:00-04:00 to 2024-08-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9830.36\n  High: \u20b9875.81\n  Low: \u20b9781.60\n  Total Volume: 26,989,015",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2024-07-05",
+      "end_date": "2024-08-19",
+      "rows": 30,
+      "avg_close": 830.3557881673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2024-08-20 00:00:00-04:00 to 2024-10-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9784.67\n  High: \u20b9808.51\n  Low: \u20b9753.18\n  Total Volume: 19,908,486",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2024-08-20",
+      "end_date": "2024-10-01",
+      "rows": 30,
+      "avg_close": 784.668223063151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2024-10-03 00:00:00-04:00 to 2024-11-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9795.91\n  High: \u20b9842.34\n  Low: \u20b9754.65\n  Total Volume: 20,121,852",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2024-10-03",
+      "end_date": "2024-11-13",
+      "rows": 30,
+      "avg_close": 795.9059000651042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2024-11-14 00:00:00-05:00 to 2024-12-31 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9816.20\n  High: \u20b9850.52\n  Low: \u20b9765.48\n  Total Volume: 15,718,328",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2024-11-14",
+      "end_date": "2024-12-31",
+      "rows": 30,
+      "avg_close": 816.203310139974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-01-02 00:00:00-05:00 to 2025-02-14 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9740.80\n  High: \u20b9785.28\n  Low: \u20b9707.79\n  Total Volume: 19,517,567",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-14",
+      "rows": 30,
+      "avg_close": 740.8024251302083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-02-18 00:00:00-05:00 to 2025-04-01 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9720.91\n  High: \u20b9766.02\n  Low: \u20b9674.70\n  Total Volume: 11,652,625",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-02-18",
+      "end_date": "2025-04-01",
+      "rows": 30,
+      "avg_close": 720.9053059895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-04-02 00:00:00-04:00 to 2025-05-19 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9773.36\n  High: \u20b9806.26\n  Low: \u20b9727.44\n  Total Volume: 18,603,159",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-04-02",
+      "end_date": "2025-05-19",
+      "rows": 30,
+      "avg_close": 773.3607299804687,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-05-20 00:00:00-04:00 to 2025-07-02 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9802.05\n  High: \u20b9820.35\n  Low: \u20b9785.35\n  Total Volume: 15,684,881",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-05-20",
+      "end_date": "2025-07-02",
+      "rows": 30,
+      "avg_close": 802.05,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-07-03 00:00:00-04:00 to 2025-08-14 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9811.31\n  High: \u20b9831.55\n  Low: \u20b9793.95\n  Total Volume: 13,238,217",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-07-03",
+      "end_date": "2025-08-14",
+      "rows": 30,
+      "avg_close": 811.309999593099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-08-18 00:00:00-04:00 to 2025-09-29 00:00:00-04:00\n\nSummary Statistics:\n  Average Close: \u20b9829.64\n  High: \u20b9870.50\n  Low: \u20b9802.05\n  Total Volume: 12,738,083",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-08-18",
+      "end_date": "2025-09-29",
+      "rows": 30,
+      "avg_close": 829.6449951171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-09-30 00:00:00-04:00 to 2025-11-13 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9910.02\n  High: \u20b9960.75\n  Low: \u20b9858.05\n  Total Volume: 24,567,637",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-09-30",
+      "end_date": "2025-11-13",
+      "rows": 30,
+      "avg_close": 910.0216613769531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-11-14 00:00:00-05:00 to 2025-12-29 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b9969.62\n  High: \u20b9984.05\n  Low: \u20b9948.05\n  Total Volume: 16,478,525",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-11-14",
+      "end_date": "2025-12-29",
+      "rows": 30,
+      "avg_close": 969.621669514974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for STATE_BANK_BSE\nPeriod: 2025-12-30 00:00:00-05:00 to 2026-01-29 00:00:00-05:00\n\nSummary Statistics:\n  Average Close: \u20b91022.17\n  High: \u20b91064.50\n  Low: \u20b9973.30\n  Total Volume: 13,965,082",
+    "metadata": {
+      "source": "BSE",
+      "ticker": "STATE_BANK_BSE",
+      "start_date": "2025-12-30",
+      "end_date": "2026-01-29",
+      "rows": 19,
+      "avg_close": 1022.1657939710116,
+      "data_type": "market_data"
+    }
+  }
+]

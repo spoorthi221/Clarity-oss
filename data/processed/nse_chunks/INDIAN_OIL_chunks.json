@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.58\n  High: \u20b939.30\n  Low: \u20b931.77\n  Total Volume: 231,352,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 35.57786674499512,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934.09\n  High: \u20b935.38\n  Low: \u20b932.08\n  Total Volume: 232,904,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 34.08535245259603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.94\n  High: \u20b938.66\n  Low: \u20b935.52\n  Total Volume: 170,291,916",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 36.94109967549642,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.72\n  High: \u20b939.04\n  Low: \u20b935.10\n  Total Volume: 280,701,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 36.722189839680986,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945.45\n  High: \u20b951.52\n  Low: \u20b939.01\n  Total Volume: 566,613,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 45.45110168457031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.54\n  High: \u20b953.16\n  Low: \u20b947.60\n  Total Volume: 444,828,306",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 50.54490038553874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.58\n  High: \u20b958.76\n  Low: \u20b951.49\n  Total Volume: 419,675,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 56.578316879272464,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.73\n  High: \u20b956.24\n  Low: \u20b951.31\n  Total Volume: 327,150,309",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 53.72666727701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.87\n  High: \u20b971.19\n  Low: \u20b956.77\n  Total Volume: 486,660,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 63.872253799438475,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.38\n  High: \u20b972.74\n  Low: \u20b968.63\n  Total Volume: 359,441,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 70.3830187479655,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.67\n  High: \u20b983.40\n  Low: \u20b969.43\n  Total Volume: 435,083,457",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 77.67264658610026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.06\n  High: \u20b984.02\n  Low: \u20b976.12\n  Total Volume: 571,072,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 80.05850575764974,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.61\n  High: \u20b976.81\n  Low: \u20b969.17\n  Total Volume: 357,210,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 71.60624389648437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980.21\n  High: \u20b985.75\n  Low: \u20b972.82\n  Total Volume: 548,510,409",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 80.21125564575195,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.52\n  High: \u20b982.31\n  Low: \u20b974.61\n  Total Volume: 408,776,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 77.5249526977539,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.82\n  High: \u20b978.60\n  Low: \u20b972.97\n  Total Volume: 322,013,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 74.82044270833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974.40\n  High: \u20b977.91\n  Low: \u20b971.29\n  Total Volume: 319,659,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 74.3977155049642,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975.37\n  High: \u20b979.27\n  Low: \u20b971.86\n  Total Volume: 558,533,268",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 75.37443542480469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.38\n  High: \u20b980.70\n  Low: \u20b962.51\n  Total Volume: 644,586,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 68.3848892211914,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.85\n  High: \u20b969.21\n  Low: \u20b960.74\n  Total Volume: 485,183,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 65.84825592041015,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.62\n  High: \u20b969.29\n  Low: \u20b960.82\n  Total Volume: 433,844,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 64.62148882548014,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.11\n  High: \u20b966.76\n  Low: \u20b961.48\n  Total Volume: 282,175,511",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 64.1138287862142,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.13\n  High: \u20b963.48\n  Low: \u20b947.31\n  Total Volume: 556,382,848",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 58.133400472005206,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.57\n  High: \u20b959.41\n  Low: \u20b952.00\n  Total Volume: 592,224,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 55.574584579467775,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.06\n  High: \u20b959.25\n  Low: \u20b952.00\n  Total Volume: 751,489,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 56.0598871866862,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.78\n  High: \u20b960.72\n  Low: \u20b952.34\n  Total Volume: 545,010,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 56.77814165751139,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.82\n  High: \u20b969.01\n  Low: \u20b962.17\n  Total Volume: 784,853,867",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 65.82303009033203,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.57\n  High: \u20b971.93\n  Low: \u20b960.44\n  Total Volume: 563,030,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 65.56967035929362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.74\n  High: \u20b970.08\n  Low: \u20b961.06\n  Total Volume: 437,094,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 65.73991966247559,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b956.60\n  High: \u20b962.71\n  Low: \u20b950.34\n  Total Volume: 772,724,893",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 56.597734959920246,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.34\n  High: \u20b964.84\n  Low: \u20b950.10\n  Total Volume: 734,026,298",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 58.33579597473145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.68\n  High: \u20b962.88\n  Low: \u20b955.08\n  Total Volume: 430,264,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 58.675496927897136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.89\n  High: \u20b954.97\n  Low: \u20b952.07\n  Total Volume: 290,594,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 53.886938858032224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949.67\n  High: \u20b954.22\n  Low: \u20b946.17\n  Total Volume: 1,124,278,850",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 49.67238108317057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939.27\n  High: \u20b946.30\n  Low: \u20b934.43\n  Total Volume: 842,480,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 39.267109934488936,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.27\n  High: \u20b939.25\n  Low: \u20b932.08\n  Total Volume: 628,777,734",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 35.26758066813151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939.06\n  High: \u20b941.74\n  Low: \u20b937.30\n  Total Volume: 1,018,536,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 39.06266110738118,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939.62\n  High: \u20b942.28\n  Low: \u20b937.77\n  Total Volume: 1,208,773,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 39.61634381612142,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936.63\n  High: \u20b939.83\n  Low: \u20b932.28\n  Total Volume: 876,129,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 36.634975560506184,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935.03\n  High: \u20b938.24\n  Low: \u20b933.27\n  Total Volume: 815,486,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 35.02921994527181,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.14\n  High: \u20b943.20\n  Low: \u20b937.93\n  Total Volume: 1,090,215,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 40.143127059936525,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943.62\n  High: \u20b947.20\n  Low: \u20b940.75\n  Total Volume: 1,369,476,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 43.61761233011882,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947.70\n  High: \u20b950.05\n  Low: \u20b945.29\n  Total Volume: 1,332,837,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 47.69508018493652,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945.65\n  High: \u20b951.66\n  Low: \u20b943.34\n  Total Volume: 805,720,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 45.648353322347006,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.39\n  High: \u20b958.14\n  Low: \u20b950.34\n  Total Volume: 1,149,813,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 55.388331731160484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b953.18\n  High: \u20b955.50\n  Low: \u20b951.39\n  Total Volume: 438,007,302",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 53.18429756164551,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955.29\n  High: \u20b959.82\n  Low: \u20b951.68\n  Total Volume: 530,342,173",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 55.293325424194336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.02\n  High: \u20b968.91\n  Low: \u20b958.85\n  Total Volume: 562,436,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 65.02243080139161,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.13\n  High: \u20b970.98\n  Low: \u20b959.16\n  Total Volume: 478,739,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 65.13450075785319,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.54\n  High: \u20b965.79\n  Low: \u20b957.01\n  Total Volume: 396,900,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 61.54148241678874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963.95\n  High: \u20b967.05\n  Low: \u20b959.63\n  Total Volume: 588,531,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 63.945141855875654,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.67\n  High: \u20b973.21\n  Low: \u20b963.53\n  Total Volume: 733,976,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 67.67129656473796,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.72\n  High: \u20b968.65\n  Low: \u20b961.58\n  Total Volume: 555,820,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 64.71881535847982,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958.58\n  High: \u20b960.62\n  Low: \u20b955.86\n  Total Volume: 465,785,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 58.58391990661621,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.65\n  High: \u20b961.68\n  Low: \u20b957.73\n  Total Volume: 530,223,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 59.646873982747394,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957.26\n  High: \u20b961.09\n  Low: \u20b955.29\n  Total Volume: 431,414,917",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 57.26277554829915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b959.72\n  High: \u20b964.79\n  Low: \u20b957.10\n  Total Volume: 378,946,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 59.72113889058431,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.65\n  High: \u20b970.26\n  Low: \u20b961.39\n  Total Volume: 436,868,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 65.64560089111328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967.12\n  High: \u20b970.18\n  Low: \u20b963.95\n  Total Volume: 262,525,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 67.12426058451335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965.83\n  High: \u20b967.78\n  Low: \u20b964.67\n  Total Volume: 260,606,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 65.83060760498047,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.21\n  High: \u20b976.11\n  Low: \u20b965.76\n  Total Volume: 354,772,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 71.20565032958984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.18\n  High: \u20b983.42\n  Low: \u20b975.05\n  Total Volume: 451,682,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 78.17849044799804,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.27\n  High: \u20b983.97\n  Low: \u20b979.19\n  Total Volume: 357,173,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 81.27133687337239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.05\n  High: \u20b982.57\n  Low: \u20b975.85\n  Total Volume: 424,681,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 79.05034993489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.56\n  High: \u20b994.90\n  Low: \u20b974.76\n  Total Volume: 823,726,602",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 84.56407801310222,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.07\n  High: \u20b9121.47\n  Low: \u20b998.64\n  Total Volume: 872,216,613",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 112.07020874023438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.89\n  High: \u20b9175.39\n  Low: \u20b9119.01\n  Total Volume: 1,415,398,656",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 147.89341481526694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154.16\n  High: \u20b9161.81\n  Low: \u20b9141.53\n  Total Volume: 878,207,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 154.15921071370443,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.06\n  High: \u20b9161.13\n  Low: \u20b9142.76\n  Total Volume: 791,374,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 152.06251017252603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.90\n  High: \u20b9159.81\n  Low: \u20b9140.84\n  Total Volume: 778,026,748",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 151.90084991455078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9162.61\n  High: \u20b9173.75\n  Low: \u20b9155.51\n  Total Volume: 811,724,884",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 162.61017710367838,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9164.85\n  High: \u20b9172.22\n  Low: \u20b9156.74\n  Total Volume: 584,431,661",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 164.84671122233073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.49\n  High: \u20b9159.92\n  Low: \u20b9127.40\n  Total Volume: 519,550,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 143.49383570353191,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9131.49\n  High: \u20b9136.99\n  Low: \u20b9124.14\n  Total Volume: 441,006,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 131.48810958862305,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9121.54\n  High: \u20b9131.19\n  Low: \u20b9114.41\n  Total Volume: 435,293,813",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 121.54422302246094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.87\n  High: \u20b9126.95\n  Low: \u20b9107.78\n  Total Volume: 418,162,877",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 116.86970138549805,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.00\n  High: \u20b9141.09\n  Low: \u20b9121.28\n  Total Volume: 495,805,245",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 129.99704818725587,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.20\n  High: \u20b9138.93\n  Low: \u20b9131.68\n  Total Volume: 405,480,531",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 135.19961395263672,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.08\n  High: \u20b9146.09\n  Low: \u20b9133.94\n  Total Volume: 309,269,774",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 141.07901814778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9137.55\n  High: \u20b9144.08\n  Low: \u20b9132.56\n  Total Volume: 247,081,657",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 137.5543421427409,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9150.13\n  High: \u20b9164.22\n  Low: \u20b9140.73\n  Total Volume: 438,474,286",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 150.13190612792968,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.67\n  High: \u20b9167.97\n  Low: \u20b9156.94\n  Total Volume: 374,101,775",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 161.66697845458984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_OIL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9161.24\n  High: \u20b9166.79\n  Low: \u20b9156.03\n  Total Volume: 306,761,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_OIL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 161.2389663170124,
+      "data_type": "market_data"
+    }
+  }
+]

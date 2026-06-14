@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.62\n  High: \u20b9108.05\n  Low: \u20b990.50\n  Total Volume: 24,504,099",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 98.62284520467122,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.70\n  High: \u20b990.10\n  Low: \u20b981.79\n  Total Volume: 22,686,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 86.70285034179688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.88\n  High: \u20b9101.84\n  Low: \u20b987.60\n  Total Volume: 19,649,972",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 92.88272196451823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.80\n  High: \u20b9117.72\n  Low: \u20b999.21\n  Total Volume: 23,158,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 108.799986521403,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.74\n  High: \u20b9120.27\n  Low: \u20b9111.87\n  Total Volume: 34,177,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 115.74354451497396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114.41\n  High: \u20b9119.54\n  Low: \u20b9111.08\n  Total Volume: 30,908,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 114.4102912902832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.91\n  High: \u20b9116.98\n  Low: \u20b986.83\n  Total Volume: 41,192,304",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 107.90740229288737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.01\n  High: \u20b992.34\n  Low: \u20b979.87\n  Total Volume: 23,909,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 86.01414693196615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b991.53\n  High: \u20b9101.33\n  Low: \u20b983.75\n  Total Volume: 37,062,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 91.52676366170247,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.69\n  High: \u20b9111.08\n  Low: \u20b9101.91\n  Total Volume: 32,362,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 106.69380264282226,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.50\n  High: \u20b9115.31\n  Low: \u20b9108.43\n  Total Volume: 13,975,001",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 112.4958615620931,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.50\n  High: \u20b9127.16\n  Low: \u20b9110.37\n  Total Volume: 17,572,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 118.5021458943685,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.90\n  High: \u20b9117.95\n  Low: \u20b9108.47\n  Total Volume: 7,520,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 111.90375569661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9106.19\n  High: \u20b9114.56\n  Low: \u20b998.04\n  Total Volume: 15,541,772",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 106.18964411417643,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.55\n  High: \u20b9108.11\n  Low: \u20b998.52\n  Total Volume: 27,938,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 103.5544039408366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.97\n  High: \u20b9116.75\n  Low: \u20b9104.14\n  Total Volume: 28,895,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 109.96556269327799,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9123.83\n  High: \u20b9148.07\n  Low: \u20b9110.99\n  Total Volume: 55,794,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 123.82913665771484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.88\n  High: \u20b9141.12\n  Low: \u20b9121.48\n  Total Volume: 42,710,433",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 127.87674916585287,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.93\n  High: \u20b9144.10\n  Low: \u20b9118.59\n  Total Volume: 58,404,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 128.9331194559733,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.64\n  High: \u20b9139.75\n  Low: \u20b9125.82\n  Total Volume: 27,632,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 132.64383290608723,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.29\n  High: \u20b9133.42\n  Low: \u20b9118.87\n  Total Volume: 26,118,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 124.29401295979818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.06\n  High: \u20b9130.05\n  Low: \u20b9117.36\n  Total Volume: 42,324,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 122.05852966308593,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.84\n  High: \u20b9129.72\n  Low: \u20b9112.48\n  Total Volume: 28,875,823",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 119.83646825154622,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9126.07\n  High: \u20b9136.69\n  Low: \u20b9118.30\n  Total Volume: 24,414,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 126.0730817159017,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9137.33\n  High: \u20b9143.18\n  Low: \u20b9131.67\n  Total Volume: 27,617,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 137.3334172566732,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9131.11\n  High: \u20b9137.30\n  Low: \u20b9126.36\n  Total Volume: 32,202,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 131.1125981648763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.15\n  High: \u20b9149.34\n  Low: \u20b9131.00\n  Total Volume: 66,226,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 142.14867045084637,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.23\n  High: \u20b9148.91\n  Low: \u20b9134.51\n  Total Volume: 28,368,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 142.23395233154298,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.94\n  High: \u20b9151.17\n  Low: \u20b9137.34\n  Total Volume: 26,772,257",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 142.938644917806,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.52\n  High: \u20b9140.66\n  Low: \u20b9119.94\n  Total Volume: 30,883,637",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 132.52476323445637,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.18\n  High: \u20b9152.55\n  Low: \u20b9123.64\n  Total Volume: 46,504,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 138.18171030680338,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.86\n  High: \u20b9148.22\n  Low: \u20b9139.33\n  Total Volume: 32,109,869",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 143.8640167236328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9137.61\n  High: \u20b9142.14\n  Low: \u20b9131.20\n  Total Volume: 32,060,084",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 137.61126658121745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.97\n  High: \u20b9138.33\n  Low: \u20b9124.45\n  Total Volume: 32,228,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 132.97478154500325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.31\n  High: \u20b9134.01\n  Low: \u20b965.93\n  Total Volume: 105,335,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 93.31274490356445,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968.64\n  High: \u20b978.20\n  Low: \u20b959.23\n  Total Volume: 82,687,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 68.63925107320149,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.61\n  High: \u20b988.09\n  Low: \u20b971.88\n  Total Volume: 102,836,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 79.60613072713217,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.36\n  High: \u20b998.08\n  Low: \u20b973.05\n  Total Volume: 134,004,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 79.35998764038087,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.70\n  High: \u20b9103.96\n  Low: \u20b986.98\n  Total Volume: 118,435,893",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 95.700621287028,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.07\n  High: \u20b9108.79\n  Low: \u20b988.22\n  Total Volume: 98,508,272",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 95.0691146850586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9117.28\n  High: \u20b9126.97\n  Low: \u20b9105.92\n  Total Volume: 99,087,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 117.27715759277343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.24\n  High: \u20b9121.80\n  Low: \u20b9114.15\n  Total Volume: 64,067,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 118.240367380778,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9116.31\n  High: \u20b9126.25\n  Low: \u20b998.51\n  Total Volume: 79,049,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 116.30756861368815,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.71\n  High: \u20b9112.71\n  Low: \u20b990.61\n  Total Volume: 94,910,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 103.70610733032227,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.48\n  High: \u20b9139.87\n  Low: \u20b9107.98\n  Total Volume: 169,031,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 127.47703450520834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9140.98\n  High: \u20b9146.68\n  Low: \u20b9135.55\n  Total Volume: 119,017,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 140.98275655110677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139.85\n  High: \u20b9157.77\n  Low: \u20b9132.10\n  Total Volume: 156,014,157",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 139.8455546061198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.39\n  High: \u20b9221.54\n  Low: \u20b9166.12\n  Total Volume: 457,962,214",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 192.3872034708659,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.43\n  High: \u20b9214.66\n  Low: \u20b9170.77\n  Total Volume: 270,249,448",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 198.42788492838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.43\n  High: \u20b9213.38\n  Low: \u20b9174.83\n  Total Volume: 156,133,698",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 191.42579091389973,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9203.04\n  High: \u20b9220.30\n  Low: \u20b9187.69\n  Total Volume: 162,855,984",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 203.04464670817057,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9233.95\n  High: \u20b9253.85\n  Low: \u20b9203.87\n  Total Volume: 313,142,307",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 233.9523910522461,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.35\n  High: \u20b9259.00\n  Low: \u20b9213.92\n  Total Volume: 200,491,588",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 228.34749552408854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.86\n  High: \u20b9258.53\n  Low: \u20b9211.49\n  Total Volume: 129,240,506",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 232.85769907633463,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9275.77\n  High: \u20b9307.31\n  Low: \u20b9256.34\n  Total Volume: 171,929,639",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 275.7716532389323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9322.60\n  High: \u20b9341.31\n  Low: \u20b9307.11\n  Total Volume: 188,379,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 322.59864095052086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9321.55\n  High: \u20b9340.82\n  Low: \u20b9307.65\n  Total Volume: 294,276,545",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 321.54933776855466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9314.76\n  High: \u20b9330.65\n  Low: \u20b9296.94\n  Total Volume: 109,698,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 314.7627471923828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9307.14\n  High: \u20b9323.91\n  Low: \u20b9284.01\n  Total Volume: 133,872,993",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 307.1449778238932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9317.84\n  High: \u20b9329.56\n  Low: \u20b9302.35\n  Total Volume: 81,480,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 317.8445576985677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.68\n  High: \u20b9392.32\n  Low: \u20b9332.24\n  Total Volume: 189,345,813",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 359.6795247395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9386.67\n  High: \u20b9400.86\n  Low: \u20b9377.55\n  Total Volume: 116,006,583",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 386.6672607421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.50\n  High: \u20b9399.57\n  Low: \u20b9377.15\n  Total Volume: 88,810,091",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 388.5004811604818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9414.00\n  High: \u20b9428.94\n  Low: \u20b9390.92\n  Total Volume: 102,426,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 413.99525960286456,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.06\n  High: \u20b9418.31\n  Low: \u20b9372.33\n  Total Volume: 87,645,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 402.05970052083336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9435.88\n  High: \u20b9460.06\n  Low: \u20b9417.56\n  Total Volume: 79,078,811",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 435.87822875976565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9500.56\n  High: \u20b9575.42\n  Low: \u20b9455.69\n  Total Volume: 106,767,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 500.56121114095055,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9577.55\n  High: \u20b9614.29\n  Low: \u20b9541.47\n  Total Volume: 116,723,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 577.5525227864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9573.39\n  High: \u20b9604.40\n  Low: \u20b9540.33\n  Total Volume: 110,066,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 573.3906494140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.06\n  High: \u20b9657.82\n  Low: \u20b9527.16\n  Total Volume: 149,076,463",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 599.0552897135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9615.16\n  High: \u20b9647.84\n  Low: \u20b9576.21\n  Total Volume: 116,602,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 615.1560892740886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9677.12\n  High: \u20b9712.70\n  Low: \u20b9640.02\n  Total Volume: 95,267,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 677.1172261555989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9690.71\n  High: \u20b9739.18\n  Low: \u20b9651.14\n  Total Volume: 120,017,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 690.7122416178386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9831.56\n  High: \u20b9887.04\n  Low: \u20b9751.79\n  Total Volume: 119,332,392",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 831.5630615234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9796.12\n  High: \u20b9876.92\n  Low: \u20b9745.81\n  Total Volume: 105,854,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 796.1189575195312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9754.20\n  High: \u20b9839.63\n  Low: \u20b9708.12\n  Total Volume: 111,496,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 754.1972290039063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9790.61\n  High: \u20b9839.58\n  Low: \u20b9716.64\n  Total Volume: 149,757,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 790.6101481119791,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9764.07\n  High: \u20b9781.30\n  Low: \u20b9732.99\n  Total Volume: 97,159,485",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 764.0731852213542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9749.34\n  High: \u20b9771.70\n  Low: \u20b9729.15\n  Total Volume: 93,966,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 749.336669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9773.34\n  High: \u20b9806.80\n  Low: \u20b9735.75\n  Total Volume: 72,365,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 773.3416666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9733.66\n  High: \u20b9752.00\n  Low: \u20b9697.00\n  Total Volume: 81,784,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 733.656669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9724.15\n  High: \u20b9749.05\n  Low: \u20b9691.30\n  Total Volume: 91,586,737",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 724.1499979654948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDIAN_HOTELS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9700.63\n  High: \u20b9748.65\n  Low: \u20b9645.50\n  Total Volume: 87,780,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDIAN_HOTELS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 700.6293061355065,
+      "data_type": "market_data"
+    }
+  }
+]

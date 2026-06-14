@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98248.93\n  High: \u20b98734.65\n  Low: \u20b97513.25\n  Total Volume: 9,689,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 8248.930045572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98071.41\n  High: \u20b98459.90\n  Low: \u20b97652.10\n  Total Volume: 10,792,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 8071.408317057291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98426.76\n  High: \u20b98694.90\n  Low: \u20b98276.75\n  Total Volume: 8,785,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 8426.763346354166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98436.81\n  High: \u20b98633.20\n  Low: \u20b98105.55\n  Total Volume: 7,892,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 8436.813362630208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99144.68\n  High: \u20b99503.05\n  Low: \u20b98705.10\n  Total Volume: 10,823,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 9144.684993489584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99590.33\n  High: \u20b99886.05\n  Low: \u20b99355.15\n  Total Volume: 11,202,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 9590.330013020834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99983.50\n  High: \u20b910201.65\n  Low: \u20b99631.10\n  Total Volume: 10,922,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 9983.498404947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99925.73\n  High: \u20b910168.00\n  Low: \u20b99657.80\n  Total Volume: 11,912,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 9925.730013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910506.68\n  High: \u20b910783.05\n  Low: \u20b99994.80\n  Total Volume: 11,531,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 10506.684993489584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911195.33\n  High: \u20b911573.85\n  Low: \u20b910648.75\n  Total Volume: 14,121,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 11195.3283203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911960.75\n  High: \u20b912406.85\n  Low: \u20b911298.20\n  Total Volume: 12,651,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 11960.750065104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911829.28\n  High: \u20b912118.45\n  Low: \u20b911546.35\n  Total Volume: 11,570,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 11829.278385416666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912248.37\n  High: \u20b912922.65\n  Low: \u20b911600.40\n  Total Volume: 12,726,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 12248.365006510418,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913070.19\n  High: \u20b913414.60\n  Low: \u20b912659.10\n  Total Volume: 15,595,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 13070.189973958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913581.35\n  High: \u20b914579.15\n  Low: \u20b912721.95\n  Total Volume: 16,181,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 13581.35498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914127.04\n  High: \u20b914585.30\n  Low: \u20b913676.00\n  Total Volume: 15,789,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 14127.036588541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914278.84\n  High: \u20b914596.75\n  Low: \u20b913993.75\n  Total Volume: 16,577,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 14278.83505859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913861.37\n  High: \u20b914465.65\n  Low: \u20b913358.20\n  Total Volume: 15,878,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 13861.373404947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913517.00\n  High: \u20b913934.20\n  Low: \u20b913214.15\n  Total Volume: 16,513,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 13517.003385416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913662.12\n  High: \u20b914071.35\n  Low: \u20b913113.95\n  Total Volume: 20,706,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 13662.124934895834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913776.53\n  High: \u20b914431.30\n  Low: \u20b912999.15\n  Total Volume: 17,082,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 13776.525065104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915304.39\n  High: \u20b916241.65\n  Low: \u20b914457.00\n  Total Volume: 15,347,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 15304.38994140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915030.82\n  High: \u20b915937.40\n  Low: \u20b913278.00\n  Total Volume: 24,365,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 15030.815006510416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914020.94\n  High: \u20b914466.45\n  Low: \u20b913491.35\n  Total Volume: 23,863,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 14020.936588541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914109.88\n  High: \u20b914462.50\n  Low: \u20b913657.45\n  Total Volume: 22,485,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 14109.881608072918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914797.24\n  High: \u20b915394.15\n  Low: \u20b914257.50\n  Total Volume: 28,153,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 14797.239973958332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916037.26\n  High: \u20b916593.90\n  Low: \u20b914857.85\n  Total Volume: 30,098,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 16037.256673177084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916116.06\n  High: \u20b916760.15\n  Low: \u20b915172.10\n  Total Volume: 27,849,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 16116.055078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915957.33\n  High: \u20b916642.05\n  Low: \u20b915379.95\n  Total Volume: 32,685,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 15957.330143229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914601.61\n  High: \u20b915518.00\n  Low: \u20b913819.15\n  Total Volume: 35,008,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 14601.6083984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914980.18\n  High: \u20b915833.35\n  Low: \u20b913972.15\n  Total Volume: 34,350,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 14980.184993489584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916174.42\n  High: \u20b916486.15\n  Low: \u20b915856.65\n  Total Volume: 23,840,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 16174.4201171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915937.61\n  High: \u20b916128.50\n  Low: \u20b915664.95\n  Total Volume: 19,553,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 15937.611653645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915221.12\n  High: \u20b916077.65\n  Low: \u20b914189.70\n  Total Volume: 32,891,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 15221.123372395834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911698.22\n  High: \u20b914069.05\n  Low: \u20b99850.50\n  Total Volume: 56,700,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 11698.218424479166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912600.40\n  High: \u20b913154.70\n  Low: \u20b911978.75\n  Total Volume: 47,798,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 12600.4017578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914244.75\n  High: \u20b914997.85\n  Low: \u20b913345.60\n  Total Volume: 51,866,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 14244.748307291668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915410.60\n  High: \u20b916085.35\n  Low: \u20b914302.95\n  Total Volume: 51,130,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 15410.60166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915522.12\n  High: \u20b916115.05\n  Low: \u20b914548.45\n  Total Volume: 45,206,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 15522.116634114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914959.35\n  High: \u20b915925.30\n  Low: \u20b914460.20\n  Total Volume: 46,055,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-17",
+      "rows": 30,
+      "avg_close": 14959.35166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2020-11-18 00:00:00+05:30 to 2020-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916756.26\n  High: \u20b917383.15\n  Low: \u20b915911.10\n  Total Volume: 65,998,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2020-11-18",
+      "end_date": "2020-12-31",
+      "rows": 30,
+      "avg_close": 16756.263346354168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2021-01-04 00:00:00+05:30 to 2021-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917318.93\n  High: \u20b918770.65\n  Low: \u20b916159.20\n  Total Volume: 64,342,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2021-01-04",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 17318.928678385415,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2021-02-19 00:00:00+05:30 to 2021-04-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918890.49\n  High: \u20b919670.05\n  Low: \u20b918133.35\n  Total Volume: 66,913,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-06",
+      "rows": 30,
+      "avg_close": 18890.494986979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2021-04-07 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918258.56\n  High: \u20b919583.55\n  Low: \u20b917279.45\n  Total Volume: 48,603,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2021-04-07",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 18258.558333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920188.97\n  High: \u20b920902.70\n  Low: \u20b919467.30\n  Total Volume: 48,130,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 20188.970052083332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919417.06\n  High: \u20b919786.05\n  Low: \u20b918934.15\n  Total Volume: 2,005,470,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 19417.056770833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921618.21\n  High: \u20b924006.15\n  Low: \u20b919865.05\n  Total Volume: 45,844,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 21618.210026041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924025.91\n  High: \u20b925148.70\n  Low: \u20b923118.30\n  Total Volume: 52,910,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 24025.908333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923025.96\n  High: \u20b924218.25\n  Low: \u20b922070.45\n  Total Volume: 34,512,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 23025.958268229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924554.99\n  High: \u20b925293.95\n  Low: \u20b923370.60\n  Total Volume: 33,591,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 24554.988216145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924868.62\n  High: \u20b926454.50\n  Low: \u20b922928.10\n  Total Volume: 40,368,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 24868.623307291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927688.79\n  High: \u20b929046.10\n  Low: \u20b925347.65\n  Total Volume: 41,939,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 27688.789973958334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925240.78\n  High: \u20b926433.50\n  Low: \u20b923692.55\n  Total Volume: 35,812,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 25240.776627604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925468.29\n  High: \u20b927052.25\n  Low: \u20b924078.20\n  Total Volume: 34,720,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 25468.2865234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927531.34\n  High: \u20b928172.10\n  Low: \u20b925684.20\n  Total Volume: 31,870,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 27531.336588541668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925975.71\n  High: \u20b927102.35\n  Low: \u20b925066.95\n  Total Volume: 26,114,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 25975.705078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926606.60\n  High: \u20b927354.00\n  Low: \u20b925879.20\n  Total Volume: 23,448,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 26606.604947916665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925265.15\n  High: \u20b926331.10\n  Low: \u20b922478.05\n  Total Volume: 639,488,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-06",
+      "rows": 30,
+      "avg_close": 25265.151627604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2023-02-07 00:00:00+05:30 to 2023-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922347.09\n  High: \u20b922887.75\n  Low: \u20b921682.25\n  Total Volume: 25,409,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2023-02-07",
+      "end_date": "2023-03-21",
+      "rows": 30,
+      "avg_close": 22347.088346354165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2023-03-22 00:00:00+05:30 to 2023-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923230.22\n  High: \u20b924129.65\n  Low: \u20b922373.05\n  Total Volume: 18,638,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2023-03-22",
+      "end_date": "2023-05-09",
+      "rows": 30,
+      "avg_close": 23230.216796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2023-05-10 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924148.30\n  High: \u20b924733.15\n  Low: \u20b923692.15\n  Total Volume: 23,287,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2023-05-10",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 24148.296614583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925483.31\n  High: \u20b926853.65\n  Low: \u20b924226.65\n  Total Volume: 28,388,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-02",
+      "rows": 30,
+      "avg_close": 25483.311588541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2023-08-03 00:00:00+05:30 to 2023-09-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926508.19\n  High: \u20b927716.60\n  Low: \u20b925722.95\n  Total Volume: 1,143,471,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2023-08-03",
+      "end_date": "2023-09-14",
+      "rows": 30,
+      "avg_close": 26508.185026041665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2023-09-15 00:00:00+05:30 to 2023-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926975.56\n  High: \u20b927536.20\n  Low: \u20b926045.00\n  Total Volume: 24,755,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2023-09-15",
+      "end_date": "2023-10-31",
+      "rows": 30,
+      "avg_close": 26975.561783854166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2023-11-01 00:00:00+05:30 to 2023-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929217.50\n  High: \u20b932188.80\n  Low: \u20b926679.20\n  Total Volume: 41,485,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2023-11-01",
+      "end_date": "2023-12-14",
+      "rows": 30,
+      "avg_close": 29217.496744791668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2023-12-15 00:00:00+05:30 to 2024-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934248.81\n  High: \u20b937024.75\n  Low: \u20b932151.60\n  Total Volume: 43,874,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2023-12-15",
+      "end_date": "2024-01-31",
+      "rows": 30,
+      "avg_close": 34248.8083984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2024-02-01 00:00:00+05:30 to 2024-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939149.99\n  High: \u20b940646.10\n  Low: \u20b936910.60\n  Total Volume: 52,735,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2024-02-01",
+      "end_date": "2024-03-15",
+      "rows": 30,
+      "avg_close": 39149.98671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2024-03-18 00:00:00+05:30 to 2024-05-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939388.15\n  High: \u20b940801.10\n  Low: \u20b937232.10\n  Total Volume: 38,010,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2024-03-18",
+      "end_date": "2024-05-03",
+      "rows": 30,
+      "avg_close": 39388.148828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2024-05-06 00:00:00+05:30 to 2024-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940251.59\n  High: \u20b942981.90\n  Low: \u20b937624.10\n  Total Volume: 42,077,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2024-05-06",
+      "end_date": "2024-06-18",
+      "rows": 30,
+      "avg_close": 40251.591796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2024-06-19 00:00:00+05:30 to 2024-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942153.59\n  High: \u20b944086.80\n  Low: \u20b940255.20\n  Total Volume: 38,281,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2024-06-19",
+      "end_date": "2024-07-31",
+      "rows": 30,
+      "avg_close": 42153.590104166666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2024-08-01 00:00:00+05:30 to 2024-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943114.27\n  High: \u20b944954.45\n  Low: \u20b941626.25\n  Total Volume: 36,989,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2024-08-01",
+      "end_date": "2024-09-12",
+      "rows": 30,
+      "avg_close": 43114.26809895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2024-09-13 00:00:00+05:30 to 2024-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942014.14\n  High: \u20b944545.00\n  Low: \u20b939063.75\n  Total Volume: 33,578,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2024-09-13",
+      "end_date": "2024-10-25",
+      "rows": 30,
+      "avg_close": 42014.13828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2024-10-28 00:00:00+05:30 to 2024-12-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937887.72\n  High: \u20b939635.65\n  Low: \u20b935789.30\n  Total Volume: 35,819,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2024-10-28",
+      "end_date": "2024-12-10",
+      "rows": 30,
+      "avg_close": 37887.71796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2024-12-11 00:00:00+05:30 to 2025-01-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935087.38\n  High: \u20b937308.85\n  Low: \u20b932623.10\n  Total Volume: 62,278,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2024-12-11",
+      "end_date": "2025-01-23",
+      "rows": 30,
+      "avg_close": 35087.378190104166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2025-01-24 00:00:00+05:30 to 2025-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931738.12\n  High: \u20b933895.60\n  Low: \u20b930007.05\n  Total Volume: 93,521,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2025-01-24",
+      "end_date": "2025-03-07",
+      "rows": 30,
+      "avg_close": 31738.118619791665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2025-03-10 00:00:00+05:30 to 2025-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b932985.55\n  High: \u20b934755.05\n  Low: \u20b931302.20\n  Total Volume: 106,426,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2025-03-10",
+      "end_date": "2025-04-25",
+      "rows": 30,
+      "avg_close": 32985.55169270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2025-04-28 00:00:00+05:30 to 2025-06-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935153.06\n  High: \u20b936352.80\n  Low: \u20b933337.55\n  Total Volume: 140,510,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2025-04-28",
+      "end_date": "2025-06-09",
+      "rows": 30,
+      "avg_close": 35153.062239583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2025-06-10 00:00:00+05:30 to 2025-07-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936176.59\n  High: \u20b936624.70\n  Low: \u20b935273.85\n  Total Volume: 162,516,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2025-06-10",
+      "end_date": "2025-07-21",
+      "rows": 30,
+      "avg_close": 36176.590234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2025-07-22 00:00:00+05:30 to 2025-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934802.65\n  High: \u20b936302.95\n  Low: \u20b933638.65\n  Total Volume: 80,044,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2025-07-22",
+      "end_date": "2025-09-03",
+      "rows": 30,
+      "avg_close": 34802.648697916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2025-09-04 00:00:00+05:30 to 2025-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935149.45\n  High: \u20b935992.65\n  Low: \u20b934249.65\n  Total Volume: 88,281,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2025-09-04",
+      "end_date": "2025-10-16",
+      "rows": 30,
+      "avg_close": 35149.45299479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2025-10-17 00:00:00+05:30 to 2025-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935928.53\n  High: \u20b936445.15\n  Low: \u20b935350.35\n  Total Volume: 117,166,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2025-10-17",
+      "end_date": "2025-12-01",
+      "rows": 30,
+      "avg_close": 35928.52825520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2025-12-02 00:00:00+05:30 to 2026-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934995.03\n  High: \u20b936275.65\n  Low: \u20b934409.30\n  Total Volume: 88,086,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2025-12-02",
+      "end_date": "2026-01-14",
+      "rows": 30,
+      "avg_close": 34995.0265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_ENERGY\nPeriod: 2026-01-16 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934049.03\n  High: \u20b935335.20\n  Low: \u20b933098.30\n  Total Volume: 38,636,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_ENERGY",
+      "start_date": "2026-01-16",
+      "end_date": "2026-01-30",
+      "rows": 10,
+      "avg_close": 34049.03046875,
+      "data_type": "market_data"
+    }
+  }
+]

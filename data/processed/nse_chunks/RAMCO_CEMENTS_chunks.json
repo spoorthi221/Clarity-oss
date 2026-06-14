@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9365.99\n  High: \u20b9383.45\n  Low: \u20b9347.06\n  Total Volume: 6,501,837",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 365.98761189778645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.73\n  High: \u20b9408.39\n  Low: \u20b9343.50\n  Total Volume: 6,205,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 369.7326192220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9445.29\n  High: \u20b9485.79\n  Low: \u20b9392.88\n  Total Volume: 8,958,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 445.288368733724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9507.62\n  High: \u20b9552.03\n  Low: \u20b9466.83\n  Total Volume: 8,299,094",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 507.61597493489586,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9545.24\n  High: \u20b9575.01\n  Low: \u20b9518.76\n  Total Volume: 6,048,929",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 545.2436869303385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9555.60\n  High: \u20b9599.31\n  Low: \u20b9520.17\n  Total Volume: 3,709,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 555.5998311360677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.47\n  High: \u20b9640.72\n  Low: \u20b9569.63\n  Total Volume: 5,231,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 601.4742899576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.92\n  High: \u20b9591.79\n  Low: \u20b9491.12\n  Total Volume: 6,026,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 534.9198669433594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.83\n  High: \u20b9693.57\n  Low: \u20b9502.32\n  Total Volume: 7,988,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 599.8288177490234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9639.37\n  High: \u20b9668.02\n  Low: \u20b9607.55\n  Total Volume: 6,730,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 639.3687052408854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9655.99\n  High: \u20b9683.83\n  Low: \u20b9622.48\n  Total Volume: 6,493,722",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 655.9883117675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9680.01\n  High: \u20b9702.30\n  Low: \u20b9653.13\n  Total Volume: 6,421,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 680.0125671386719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9670.39\n  High: \u20b9690.86\n  Low: \u20b9641.16\n  Total Volume: 6,867,851",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 670.3858622233073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9679.77\n  High: \u20b9732.98\n  Low: \u20b9643.79\n  Total Volume: 8,116,981",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 679.771815999349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9686.90\n  High: \u20b9730.11\n  Low: \u20b9661.04\n  Total Volume: 6,859,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 686.8996439615886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9686.90\n  High: \u20b9714.62\n  Low: \u20b9669.08\n  Total Volume: 7,903,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 686.9045166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.43\n  High: \u20b9788.61\n  Low: \u20b9682.47\n  Total Volume: 10,988,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 757.4279215494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9718.62\n  High: \u20b9763.96\n  Low: \u20b9692.55\n  Total Volume: 7,811,764",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 718.6177185058593,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9763.26\n  High: \u20b9838.73\n  Low: \u20b9705.07\n  Total Volume: 11,378,002",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 763.255224609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9783.02\n  High: \u20b9820.85\n  Low: \u20b9726.94\n  Total Volume: 8,513,273",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 783.0183146158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9679.21\n  High: \u20b9729.62\n  Low: \u20b9613.11\n  Total Volume: 10,230,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 679.2067687988281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9666.59\n  High: \u20b9706.71\n  Low: \u20b9614.62\n  Total Volume: 10,268,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 666.5910380045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9616.38\n  High: \u20b9650.89\n  Low: \u20b9564.84\n  Total Volume: 7,818,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 616.3751363118489,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9590.34\n  High: \u20b9621.05\n  Low: \u20b9549.19\n  Total Volume: 8,469,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 590.3394063313802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9613.04\n  High: \u20b9646.30\n  Low: \u20b9569.64\n  Total Volume: 7,552,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 613.0354654947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.48\n  High: \u20b9661.12\n  Low: \u20b9557.65\n  Total Volume: 12,063,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 599.4761942545573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9716.24\n  High: \u20b9768.11\n  Low: \u20b9672.96\n  Total Volume: 11,865,388",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 716.2375610351562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9759.75\n  High: \u20b9819.67\n  Low: \u20b9714.59\n  Total Volume: 9,326,813",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 759.7495361328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9771.27\n  High: \u20b9790.61\n  Low: \u20b9742.96\n  Total Volume: 7,477,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 771.2720642089844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9726.21\n  High: \u20b9760.62\n  Low: \u20b9692.57\n  Total Volume: 9,064,151",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 726.2068440755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9715.84\n  High: \u20b9762.17\n  Low: \u20b9687.80\n  Total Volume: 10,060,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 715.838553873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9768.93\n  High: \u20b9790.46\n  Low: \u20b9730.68\n  Total Volume: 10,670,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 768.928877766927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9761.17\n  High: \u20b9813.45\n  Low: \u20b9736.48\n  Total Volume: 12,177,651",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 761.1731180826823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9794.04\n  High: \u20b9853.09\n  Low: \u20b9765.16\n  Total Volume: 15,223,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 794.0447082519531,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9597.97\n  High: \u20b9776.66\n  Low: \u20b9457.42\n  Total Volume: 21,519,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 597.9738759358723,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9540.74\n  High: \u20b9608.05\n  Low: \u20b9498.77\n  Total Volume: 26,761,919",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 540.7436838785808,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9622.27\n  High: \u20b9651.72\n  Low: \u20b9594.79\n  Total Volume: 22,052,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 622.2669596354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9675.21\n  High: \u20b9708.50\n  Low: \u20b9638.07\n  Total Volume: 33,250,426",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 675.2148783365885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9711.44\n  High: \u20b9757.25\n  Low: \u20b9680.06\n  Total Volume: 26,148,794",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 711.4401529947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9783.33\n  High: \u20b9842.62\n  Low: \u20b9737.68\n  Total Volume: 25,165,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 783.3337137858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9835.86\n  High: \u20b9879.49\n  Low: \u20b9766.12\n  Total Volume: 17,953,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 835.864306640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9820.14\n  High: \u20b9918.23\n  Low: \u20b9763.95\n  Total Volume: 30,344,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 820.1438985188802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9967.40\n  High: \u20b91011.54\n  Low: \u20b9928.29\n  Total Volume: 16,982,027",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 967.3976888020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9981.64\n  High: \u20b91066.61\n  Low: \u20b9924.05\n  Total Volume: 17,998,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 981.6417643229166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9976.06\n  High: \u20b91022.94\n  Low: \u20b9921.53\n  Total Volume: 19,424,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 976.0625834147136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91064.07\n  High: \u20b91113.53\n  Low: \u20b9996.69\n  Total Volume: 16,093,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1064.0686828613282,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9995.24\n  High: \u20b91044.50\n  Low: \u20b9936.31\n  Total Volume: 11,005,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 995.2361694335938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9991.00\n  High: \u20b91067.69\n  Low: \u20b9932.31\n  Total Volume: 16,506,527",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 991.003592936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9990.12\n  High: \u20b91083.76\n  Low: \u20b9924.10\n  Total Volume: 8,820,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 990.1168334960937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9965.36\n  High: \u20b91035.26\n  Low: \u20b9836.43\n  Total Volume: 11,432,763",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 965.3624003092448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9801.47\n  High: \u20b9885.58\n  Low: \u20b9691.56\n  Total Volume: 11,558,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 801.4727661132813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9770.90\n  High: \u20b9806.07\n  Low: \u20b9719.84\n  Total Volume: 16,304,299",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 770.9001525878906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9672.83\n  High: \u20b9778.33\n  Low: \u20b9589.89\n  Total Volume: 16,057,289",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 672.8284525553386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9629.35\n  High: \u20b9688.04\n  Low: \u20b9576.44\n  Total Volume: 11,910,628",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 629.3536315917969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9742.24\n  High: \u20b9778.72\n  Low: \u20b9689.63\n  Total Volume: 17,333,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 742.2393290201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9736.14\n  High: \u20b9792.97\n  Low: \u20b9692.19\n  Total Volume: 15,500,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 736.1369812011719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9679.21\n  High: \u20b9733.84\n  Low: \u20b9637.13\n  Total Volume: 20,964,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 679.2065734863281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9705.59\n  High: \u20b9727.39\n  Low: \u20b9680.08\n  Total Volume: 12,099,415",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 705.5858988444011,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9702.10\n  High: \u20b9735.13\n  Low: \u20b9647.16\n  Total Volume: 12,436,336",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 702.0958984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9733.85\n  High: \u20b9757.57\n  Low: \u20b9706.44\n  Total Volume: 11,258,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 733.8483866373698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9792.85\n  High: \u20b9912.76\n  Low: \u20b9720.24\n  Total Volume: 18,713,782",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 792.8456502278646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9924.19\n  High: \u20b9942.60\n  Low: \u20b9905.26\n  Total Volume: 13,291,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 924.1911682128906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9868.70\n  High: \u20b9916.19\n  Low: \u20b9836.41\n  Total Volume: 13,866,981",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 868.6956095377604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9903.68\n  High: \u20b9978.62\n  Low: \u20b9854.53\n  Total Volume: 17,560,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 903.6800455729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9985.14\n  High: \u20b91017.23\n  Low: \u20b9957.17\n  Total Volume: 12,910,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 985.1370808919271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91008.15\n  High: \u20b91043.65\n  Low: \u20b9966.83\n  Total Volume: 14,898,737",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1008.1529622395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9939.25\n  High: \u20b91013.25\n  Low: \u20b9855.17\n  Total Volume: 14,876,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 939.2529093424479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9823.07\n  High: \u20b9867.81\n  Low: \u20b9786.41\n  Total Volume: 24,527,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 823.0688700358073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9781.55\n  High: \u20b9844.42\n  Low: \u20b9744.96\n  Total Volume: 17,691,977",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 781.5517028808594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9818.77\n  High: \u20b9872.49\n  Low: \u20b9727.35\n  Total Volume: 50,082,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 818.7731913248698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9801.38\n  High: \u20b9830.87\n  Low: \u20b9774.02\n  Total Volume: 28,049,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 801.3835632324219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9841.98\n  High: \u20b9876.39\n  Low: \u20b9818.39\n  Total Volume: 20,669,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 841.9771891276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9865.88\n  High: \u20b9908.43\n  Low: \u20b9825.43\n  Total Volume: 20,778,773",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 865.8842631022136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9993.22\n  High: \u20b91045.85\n  Low: \u20b9901.99\n  Total Volume: 21,835,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 993.2162231445312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9905.57\n  High: \u20b9984.10\n  Low: \u20b9867.40\n  Total Volume: 13,839,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 905.5674580891927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9850.18\n  High: \u20b9881.23\n  Low: \u20b9800.17\n  Total Volume: 16,006,502",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 850.1796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9951.38\n  High: \u20b91001.02\n  Low: \u20b9895.21\n  Total Volume: 23,206,152",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 951.3784138997396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91011.92\n  High: \u20b91069.30\n  Low: \u20b9950.96\n  Total Volume: 20,999,533",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1011.9206176757813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91136.29\n  High: \u20b91199.33\n  Low: \u20b91053.18\n  Total Volume: 12,741,769",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1136.290840657552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91063.37\n  High: \u20b91114.60\n  Low: \u20b91030.90\n  Total Volume: 7,152,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1063.3700154622395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91023.11\n  High: \u20b91059.10\n  Low: \u20b9979.50\n  Total Volume: 9,802,707",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1023.1116678873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91017.90\n  High: \u20b91064.00\n  Low: \u20b9980.30\n  Total Volume: 8,113,551",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1017.9033386230469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for RAMCO_CEMENTS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91068.95\n  High: \u20b91102.00\n  Low: \u20b91048.00\n  Total Volume: 8,636,536",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "RAMCO_CEMENTS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 27,
+      "avg_close": 1068.948156286169,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9690.30\n  High: \u20b9721.33\n  Low: \u20b9653.23\n  Total Volume: 42,054,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 690.303965250651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9721.35\n  High: \u20b9748.29\n  Low: \u20b9691.21\n  Total Volume: 42,243,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 721.3463439941406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9736.91\n  High: \u20b9769.09\n  Low: \u20b9702.23\n  Total Volume: 37,415,921",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 736.9079243977865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9736.06\n  High: \u20b9763.52\n  Low: \u20b9691.08\n  Total Volume: 49,648,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 736.05556640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9788.15\n  High: \u20b9809.74\n  Low: \u20b9765.62\n  Total Volume: 35,356,111",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 788.1515034993489,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9788.83\n  High: \u20b9818.39\n  Low: \u20b9767.69\n  Total Volume: 31,741,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 788.8295104980468,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9733.23\n  High: \u20b9763.00\n  Low: \u20b9695.37\n  Total Volume: 49,324,328",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 733.2309407552083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9712.31\n  High: \u20b9735.57\n  Low: \u20b9682.62\n  Total Volume: 30,331,403",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 712.3135721842448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9729.65\n  High: \u20b9753.87\n  Low: \u20b9699.71\n  Total Volume: 30,268,559",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 729.6483113606771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.41\n  High: \u20b9792.51\n  Low: \u20b9729.63\n  Total Volume: 33,273,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 757.4082295735677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9802.19\n  High: \u20b9829.76\n  Low: \u20b9779.54\n  Total Volume: 37,906,348",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 802.1863016764323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9916.21\n  High: \u20b9965.93\n  Low: \u20b9848.89\n  Total Volume: 46,912,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 916.2079711914063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9986.26\n  High: \u20b91027.33\n  Low: \u20b9944.76\n  Total Volume: 42,014,715",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 986.2642272949219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91050.08\n  High: \u20b91094.71\n  Low: \u20b91008.82\n  Total Volume: 27,191,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 1050.0827189127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91083.98\n  High: \u20b91122.02\n  Low: \u20b91027.29\n  Total Volume: 37,785,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 1083.9828694661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91119.24\n  High: \u20b91168.51\n  Low: \u20b91087.08\n  Total Volume: 30,896,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1119.2380493164062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91193.56\n  High: \u20b91217.27\n  Low: \u20b91158.30\n  Total Volume: 31,668,803",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1193.5628865559895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91177.86\n  High: \u20b91233.34\n  Low: \u20b91139.01\n  Total Volume: 36,077,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1177.8640747070312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91210.15\n  High: \u20b91292.84\n  Low: \u20b91144.29\n  Total Volume: 29,386,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1210.1483764648438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91356.77\n  High: \u20b91419.36\n  Low: \u20b91279.10\n  Total Volume: 38,705,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1356.7691650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91458.90\n  High: \u20b91554.14\n  Low: \u20b91405.40\n  Total Volume: 44,790,093",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1458.9018473307292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91539.30\n  High: \u20b91590.57\n  Low: \u20b91466.90\n  Total Volume: 35,625,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1539.2965942382812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91416.02\n  High: \u20b91477.55\n  Low: \u20b91342.22\n  Total Volume: 56,403,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1416.02001953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91487.22\n  High: \u20b91629.37\n  Low: \u20b91377.36\n  Total Volume: 40,706,581",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1487.215401204427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91612.62\n  High: \u20b91660.56\n  Low: \u20b91574.30\n  Total Volume: 44,539,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1612.6220703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91579.67\n  High: \u20b91641.37\n  Low: \u20b91546.41\n  Total Volume: 45,383,537",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1579.6677083333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91516.97\n  High: \u20b91559.75\n  Low: \u20b91480.76\n  Total Volume: 47,862,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1516.9717244466146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91551.40\n  High: \u20b91641.95\n  Low: \u20b91489.51\n  Total Volume: 39,997,312",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1551.4033447265624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91601.84\n  High: \u20b91653.38\n  Low: \u20b91540.10\n  Total Volume: 27,688,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1601.8374837239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91602.06\n  High: \u20b91686.95\n  Low: \u20b91510.88\n  Total Volume: 47,027,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1602.0593994140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91732.73\n  High: \u20b91861.75\n  Low: \u20b91622.98\n  Total Volume: 52,638,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1732.7278849283855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91900.90\n  High: \u20b91969.42\n  Low: \u20b91831.21\n  Total Volume: 41,868,142",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1900.8962768554688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91780.24\n  High: \u20b91850.64\n  Low: \u20b91730.86\n  Total Volume: 39,235,899",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1780.2438028971353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91931.58\n  High: \u20b92071.26\n  Low: \u20b91815.22\n  Total Volume: 46,169,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1931.5813151041666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91941.68\n  High: \u20b92223.71\n  Low: \u20b91661.15\n  Total Volume: 109,796,129",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1941.6779296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91934.14\n  High: \u20b92247.83\n  Low: \u20b91780.97\n  Total Volume: 380,706,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1934.1401000976562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91928.43\n  High: \u20b91988.87\n  Low: \u20b91859.09\n  Total Volume: 103,185,005",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1928.4303629557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92031.69\n  High: \u20b92123.98\n  Low: \u20b91986.27\n  Total Volume: 71,427,695",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 2031.6892456054688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91937.98\n  High: \u20b92011.99\n  Low: \u20b91851.87\n  Total Volume: 66,008,903",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1937.982246907552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91957.83\n  High: \u20b92015.87\n  Low: \u20b91890.43\n  Total Volume: 68,280,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 1957.8320760091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92066.89\n  High: \u20b92209.12\n  Low: \u20b91949.79\n  Total Volume: 72,685,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2066.889766438802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92154.03\n  High: \u20b92253.54\n  Low: \u20b92038.08\n  Total Volume: 71,772,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2154.033211263021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92035.45\n  High: \u20b92164.02\n  Low: \u20b91960.65\n  Total Volume: 70,400,731",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2035.450105794271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92208.00\n  High: \u20b92276.94\n  Low: \u20b92122.22\n  Total Volume: 61,259,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 2208.0017578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92195.96\n  High: \u20b92328.94\n  Low: \u20b92135.05\n  Total Volume: 43,217,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2195.9571858723957,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92236.67\n  High: \u20b92314.77\n  Low: \u20b92160.78\n  Total Volume: 33,956,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2236.6676432291665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92455.69\n  High: \u20b92605.06\n  Low: \u20b92206.16\n  Total Volume: 51,863,363",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 2455.687849934896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92403.28\n  High: \u20b92579.17\n  Low: \u20b92227.04\n  Total Volume: 54,832,565",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 2403.2776774088543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92198.60\n  High: \u20b92266.41\n  Low: \u20b92078.49\n  Total Volume: 43,931,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 2198.6026529947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92178.55\n  High: \u20b92251.74\n  Low: \u20b92107.89\n  Total Volume: 47,768,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 2178.5485595703126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92043.71\n  High: \u20b92169.49\n  Low: \u20b91811.67\n  Total Volume: 59,440,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 2043.7060831705728,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91959.53\n  High: \u20b92089.30\n  Low: \u20b91820.10\n  Total Volume: 67,683,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1959.5290649414062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92091.47\n  High: \u20b92217.86\n  Low: \u20b91972.61\n  Total Volume: 55,249,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 2091.4685791015627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92239.11\n  High: \u20b92482.64\n  Low: \u20b91984.20\n  Total Volume: 61,096,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2239.1117553710938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92456.26\n  High: \u20b92524.05\n  Low: \u20b92394.73\n  Total Volume: 40,847,790",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 2456.2572509765623,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92458.27\n  High: \u20b92540.46\n  Low: \u20b92376.92\n  Total Volume: 45,934,528",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 2458.266048177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92401.78\n  High: \u20b92540.71\n  Low: \u20b92325.99\n  Total Volume: 43,389,819",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 2401.777547200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92491.38\n  High: \u20b92576.58\n  Low: \u20b92400.39\n  Total Volume: 37,407,167",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 2491.378670247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92427.67\n  High: \u20b92542.46\n  Low: \u20b92328.98\n  Total Volume: 47,856,881",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 2427.6737060546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92365.47\n  High: \u20b92444.54\n  Low: \u20b92277.34\n  Total Volume: 41,047,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2365.470597330729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92435.81\n  High: \u20b92553.53\n  Low: \u20b92320.50\n  Total Volume: 45,072,203",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2435.810343424479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92552.63\n  High: \u20b92630.88\n  Low: \u20b92495.13\n  Total Volume: 39,002,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 2552.6318359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92459.34\n  High: \u20b92579.49\n  Low: \u20b92387.26\n  Total Volume: 43,742,301",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 2459.3447428385416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92385.76\n  High: \u20b92439.36\n  Low: \u20b92347.71\n  Total Volume: 47,815,395",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 2385.758610026042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92401.64\n  High: \u20b92451.82\n  Low: \u20b92359.07\n  Total Volume: 40,062,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 2401.643375651042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92466.97\n  High: \u20b92560.63\n  Low: \u20b92405.69\n  Total Volume: 50,605,098",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2466.965828450521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92358.99\n  High: \u20b92477.44\n  Low: \u20b92259.68\n  Total Volume: 51,918,597",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2358.9906982421876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92236.01\n  High: \u20b92328.07\n  Low: \u20b92152.84\n  Total Volume: 59,931,669",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2236.0110107421874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92199.52\n  High: \u20b92292.02\n  Low: \u20b92108.96\n  Total Volume: 68,849,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2199.5168294270834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92399.99\n  High: \u20b92513.95\n  Low: \u20b92238.72\n  Total Volume: 80,943,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 2399.992399088542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92636.68\n  High: \u20b92710.64\n  Low: \u20b92532.10\n  Total Volume: 58,290,687",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 2636.675016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92797.13\n  High: \u20b92939.45\n  Low: \u20b92683.03\n  Total Volume: 55,967,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2797.1348470052085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92541.87\n  High: \u20b92750.05\n  Low: \u20b92345.90\n  Total Volume: 48,060,341",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 2541.871232096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92359.67\n  High: \u20b92450.91\n  Low: \u20b92280.01\n  Total Volume: 49,561,477",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 2359.6725179036457,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92345.52\n  High: \u20b92460.63\n  Low: \u20b92273.29\n  Total Volume: 52,875,894",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2345.5236653645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92195.59\n  High: \u20b92290.22\n  Low: \u20b92118.25\n  Total Volume: 49,438,562",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 2195.5897542317707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92289.30\n  High: \u20b92379.87\n  Low: \u20b92193.36\n  Total Volume: 68,383,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2289.299869791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92305.06\n  High: \u20b92351.79\n  Low: \u20b92245.45\n  Total Volume: 50,334,157",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2305.0646240234373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92426.23\n  High: \u20b92533.78\n  Low: \u20b92276.70\n  Total Volume: 49,153,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 2426.2274251302083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92582.66\n  High: \u20b92671.60\n  Low: \u20b92461.25\n  Total Volume: 47,508,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 2582.657747395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92499.62\n  High: \u20b92583.39\n  Low: \u20b92417.00\n  Total Volume: 45,310,998",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2499.6171630859376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92387.33\n  High: \u20b92477.80\n  Low: \u20b92260.60\n  Total Volume: 52,376,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 2387.3266845703124,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_UNILEVER\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92355.40\n  High: \u20b92424.70\n  Low: \u20b92280.00\n  Total Volume: 35,594,171",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_UNILEVER",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 2355.4034381734914,
+      "data_type": "market_data"
+    }
+  }
+]

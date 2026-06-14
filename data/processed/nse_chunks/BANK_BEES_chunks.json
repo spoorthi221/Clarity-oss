@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9153.82\n  High: \u20b9166.81\n  Low: \u20b9141.35\n  Total Volume: 4,472,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 153.81736551920574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.64\n  High: \u20b9162.64\n  Low: \u20b9136.99\n  Total Volume: 3,633,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 151.64299926757812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9164.94\n  High: \u20b9170.73\n  Low: \u20b9156.34\n  Total Volume: 7,565,010",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 164.9446009318034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9175.91\n  High: \u20b9180.60\n  Low: \u20b9164.62\n  Total Volume: 4,615,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 175.90703328450522,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.92\n  High: \u20b9192.60\n  Low: \u20b9181.51\n  Total Volume: 2,460,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 188.9194330851237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9199.24\n  High: \u20b9206.87\n  Low: \u20b9191.50\n  Total Volume: 9,971,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 199.23743286132813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9197.05\n  High: \u20b9206.02\n  Low: \u20b9192.11\n  Total Volume: 2,061,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 197.04669952392578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.44\n  High: \u20b9196.40\n  Low: \u20b9178.48\n  Total Volume: 4,166,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 186.44120025634766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9191.41\n  High: \u20b9205.70\n  Low: \u20b9180.23\n  Total Volume: 1,971,360",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 191.41043294270833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9208.89\n  High: \u20b9214.53\n  Low: \u20b9203.44\n  Total Volume: 7,251,350",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 208.88726603190105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9220.49\n  High: \u20b9230.01\n  Low: \u20b9212.74\n  Total Volume: 5,592,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 220.49213511149088,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9234.42\n  High: \u20b9240.77\n  Low: \u20b9227.32\n  Total Volume: 3,377,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 234.42146708170574,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.94\n  High: \u20b9255.42\n  Low: \u20b9234.73\n  Total Volume: 8,032,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 242.94383392333984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9247.84\n  High: \u20b9253.04\n  Low: \u20b9242.96\n  Total Volume: 1,672,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 247.84263407389324,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9248.24\n  High: \u20b9254.54\n  Low: \u20b9242.79\n  Total Volume: 3,556,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 248.24176584879558,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9258.22\n  High: \u20b9262.76\n  Low: \u20b9252.88\n  Total Volume: 2,843,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 258.22353210449216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9262.29\n  High: \u20b9277.71\n  Low: \u20b9253.55\n  Total Volume: 1,664,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 262.28896484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9259.58\n  High: \u20b9278.69\n  Low: \u20b9245.27\n  Total Volume: 6,121,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 259.58286641438804,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.54\n  High: \u20b9257.06\n  Low: \u20b9240.51\n  Total Volume: 4,198,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 250.53543497721355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9264.47\n  High: \u20b9272.93\n  Low: \u20b9252.76\n  Total Volume: 3,231,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 264.47366587320965,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9270.62\n  High: \u20b9275.30\n  Low: \u20b9266.26\n  Total Volume: 5,767,680",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 270.61626790364585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9283.27\n  High: \u20b9288.71\n  Low: \u20b9273.99\n  Total Volume: 9,588,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 283.26812947591145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9263.04\n  High: \u20b9279.94\n  Low: \u20b9249.27\n  Total Volume: 8,522,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 263.0402338663737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9263.12\n  High: \u20b9275.08\n  Low: \u20b9249.13\n  Total Volume: 18,947,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 263.1196685791016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9275.42\n  High: \u20b9282.80\n  Low: \u20b9266.08\n  Total Volume: 21,830,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 275.41746826171874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9275.63\n  High: \u20b9280.63\n  Low: \u20b9271.08\n  Total Volume: 8,887,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 275.63263346354165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9298.82\n  High: \u20b9311.36\n  Low: \u20b9275.07\n  Total Volume: 9,621,810",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 298.82123514811195,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.83\n  High: \u20b9322.54\n  Low: \u20b9291.60\n  Total Volume: 9,900,690",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 305.834999593099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9315.09\n  High: \u20b9322.21\n  Low: \u20b9307.70\n  Total Volume: 6,258,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 315.0940012613932,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9290.23\n  High: \u20b9313.08\n  Low: \u20b9275.91\n  Total Volume: 8,648,860",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 290.227734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9288.47\n  High: \u20b9313.67\n  Low: \u20b9273.42\n  Total Volume: 9,435,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 288.47486775716146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9311.44\n  High: \u20b9327.83\n  Low: \u20b9296.43\n  Total Volume: 4,292,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 311.4409647623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9305.93\n  High: \u20b9331.93\n  Low: \u20b932.95\n  Total Volume: 7,305,203",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 305.926766204834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.70\n  High: \u20b9327.83\n  Low: \u20b9306.93\n  Total Volume: 7,916,487",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 316.7033325195313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.31\n  High: \u20b9309.92\n  Low: \u20b9174.05\n  Total Volume: 15,887,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 232.30733439127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9194.21\n  High: \u20b9215.33\n  Low: \u20b9173.76\n  Total Volume: 27,584,354",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 194.2086664835612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9213.64\n  High: \u20b9231.09\n  Low: \u20b9193.68\n  Total Volume: 59,288,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 213.63700103759766,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9221.19\n  High: \u20b9231.99\n  Low: \u20b9212.62\n  Total Volume: 30,718,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 221.18966674804688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9226.25\n  High: \u20b9247.24\n  Low: \u20b9206.80\n  Total Volume: 26,815,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 226.24500122070313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.45\n  High: \u20b9290.71\n  Low: \u20b9224.68\n  Total Volume: 37,253,294",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 250.4546651204427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9301.26\n  High: \u20b9314.11\n  Low: \u20b9287.13\n  Total Volume: 27,619,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 301.2639994303385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9327.48\n  High: \u20b9362.02\n  Low: \u20b9304.13\n  Total Volume: 29,946,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 327.48133239746096,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9355.81\n  High: \u20b9376.70\n  Low: \u20b9333.04\n  Total Volume: 33,102,444",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 355.8096689860026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9327.28\n  High: \u20b9341.52\n  Low: \u20b9309.68\n  Total Volume: 41,044,303",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 327.2806681315104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9348.76\n  High: \u20b9357.92\n  Low: \u20b9322.99\n  Total Volume: 25,481,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 348.76466674804686,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9354.10\n  High: \u20b9362.16\n  Low: \u20b9347.13\n  Total Volume: 16,093,341",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 354.09633280436196,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9365.80\n  High: \u20b9379.57\n  Low: \u20b9352.95\n  Total Volume: 17,892,837",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 365.7986673990885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9390.91\n  High: \u20b9414.63\n  Low: \u20b9372.75\n  Total Volume: 15,919,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 390.9136678059896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9376.35\n  High: \u20b9397.69\n  Low: \u20b9358.67\n  Total Volume: 19,810,151",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 376.34800008138023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9371.52\n  High: \u20b9389.69\n  Low: \u20b9348.15\n  Total Volume: 22,632,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 371.521001180013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.62\n  High: \u20b9395.92\n  Low: \u20b9332.42\n  Total Volume: 42,041,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 369.6180013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.68\n  High: \u20b9387.79\n  Low: \u20b9356.90\n  Total Volume: 27,734,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 368.68333435058594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.84\n  High: \u20b9364.11\n  Low: \u20b9335.01\n  Total Volume: 23,861,884",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 349.8363311767578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9346.48\n  High: \u20b9370.90\n  Low: \u20b9329.41\n  Total Volume: 22,892,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 346.47633056640626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9390.63\n  High: \u20b9406.47\n  Low: \u20b9367.78\n  Total Volume: 26,649,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 390.6253326416016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9402.16\n  High: \u20b9419.29\n  Low: \u20b9382.02\n  Total Volume: 23,864,701",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 402.1596649169922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9426.51\n  High: \u20b9437.90\n  Low: \u20b9414.18\n  Total Volume: 16,928,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 426.51099955240886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9434.12\n  High: \u20b9444.84\n  Low: \u20b9421.38\n  Total Volume: 23,820,385",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 434.12433369954425,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9417.19\n  High: \u20b9433.57\n  Low: \u20b9404.68\n  Total Volume: 22,071,029",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 417.192333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9409.93\n  High: \u20b9427.05\n  Low: \u20b9395.81\n  Total Volume: 24,804,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 409.92633158365885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9440.04\n  High: \u20b9450.81\n  Low: \u20b9425.64\n  Total Volume: 19,794,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 440.0400014241537,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9450.85\n  High: \u20b9462.23\n  Low: \u20b9442.22\n  Total Volume: 11,536,890",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 450.85133463541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9457.58\n  High: \u20b9469.15\n  Low: \u20b9446.49\n  Total Volume: 18,478,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 457.5833333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9456.49\n  High: \u20b9470.74\n  Low: \u20b9448.34\n  Total Volume: 16,850,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 456.49366556803386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9444.61\n  High: \u20b9455.23\n  Low: \u20b9432.23\n  Total Volume: 14,032,906",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 444.60666809082034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.90\n  High: \u20b9493.58\n  Low: \u20b9447.02\n  Total Volume: 25,204,127",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 480.8980000813802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9470.56\n  High: \u20b9490.49\n  Low: \u20b9457.51\n  Total Volume: 34,146,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 470.56333516438804,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9480.46\n  High: \u20b9496.56\n  Low: \u20b9469.07\n  Total Volume: 27,258,032",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 480.4633361816406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9492.35\n  High: \u20b9503.71\n  Low: \u20b9480.08\n  Total Volume: 23,030,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 492.35133463541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9521.93\n  High: \u20b9543.38\n  Low: \u20b9497.65\n  Total Volume: 37,147,853",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 521.9303334554037,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.94\n  High: \u20b9538.48\n  Low: \u20b9510.64\n  Total Volume: 25,275,122",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 524.9429962158204,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9535.26\n  High: \u20b9557.45\n  Low: \u20b9520.53\n  Total Volume: 26,578,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 535.2593302408854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9528.08\n  High: \u20b9537.87\n  Low: \u20b9515.05\n  Total Volume: 25,993,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 528.0820068359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9534.95\n  High: \u20b9550.11\n  Low: \u20b9516.41\n  Total Volume: 22,307,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 534.9526631673177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9506.84\n  High: \u20b9528.34\n  Low: \u20b9493.83\n  Total Volume: 32,734,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 506.8350006103516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9504.88\n  High: \u20b9529.72\n  Low: \u20b9491.52\n  Total Volume: 22,173,141",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 504.87632751464844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9549.15\n  High: \u20b9570.48\n  Low: \u20b9513.46\n  Total Volume: 32,440,021",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 549.1503275553385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9572.90\n  High: \u20b9586.50\n  Low: \u20b9563.21\n  Total Volume: 26,476,501",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 572.8993347167968,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9582.99\n  High: \u20b9591.16\n  Low: \u20b9570.88\n  Total Volume: 12,073,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 582.9883361816406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9566.88\n  High: \u20b9576.74\n  Low: \u20b9554.73\n  Total Volume: 13,248,802",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 566.8823303222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9585.67\n  High: \u20b9602.45\n  Low: \u20b9561.67\n  Total Volume: 21,947,893",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-07",
+      "rows": 30,
+      "avg_close": 585.6700012207032,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-11-10 00:00:00+05:30 to 2025-12-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9609.34\n  High: \u20b9616.86\n  Low: \u20b9598.17\n  Total Volume: 17,568,081",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-11-10",
+      "end_date": "2025-12-19",
+      "rows": 30,
+      "avg_close": 609.3425577799479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_BEES\nPeriod: 2025-12-22 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9613.64\n  High: \u20b9619.93\n  Low: \u20b9603.35\n  Total Volume: 16,902,132",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_BEES",
+      "start_date": "2025-12-22",
+      "end_date": "2026-01-30",
+      "rows": 28,
+      "avg_close": 613.6439187186105,
+      "data_type": "market_data"
+    }
+  }
+]

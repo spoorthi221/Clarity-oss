@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135.03\n  High: \u20b9141.01\n  Low: \u20b9123.69\n  Total Volume: 112,621,672",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 135.0276212056478,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136.25\n  High: \u20b9139.92\n  Low: \u20b9126.71\n  Total Volume: 161,552,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 136.24621098836263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.73\n  High: \u20b9136.58\n  Low: \u20b9128.84\n  Total Volume: 134,215,236",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 132.7319539388021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.68\n  High: \u20b9149.10\n  Low: \u20b9131.00\n  Total Volume: 111,199,935",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 141.68331553141277,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.57\n  High: \u20b9158.67\n  Low: \u20b9145.60\n  Total Volume: 81,038,499",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 152.5698735555013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9156.14\n  High: \u20b9163.30\n  Low: \u20b9152.01\n  Total Volume: 110,092,799",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 156.1374303181966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9150.38\n  High: \u20b9156.44\n  Low: \u20b9146.14\n  Total Volume: 98,729,531",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 150.37957102457682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.39\n  High: \u20b9147.26\n  Low: \u20b9133.81\n  Total Volume: 86,641,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 141.39221649169923,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.03\n  High: \u20b9153.13\n  Low: \u20b9135.67\n  Total Volume: 110,319,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 145.02550099690754,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9149.67\n  High: \u20b9154.92\n  Low: \u20b9144.37\n  Total Volume: 149,423,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 149.66690826416016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.83\n  High: \u20b9148.66\n  Low: \u20b9136.83\n  Total Volume: 137,615,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 141.8313481648763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.93\n  High: \u20b9139.03\n  Low: \u20b9126.55\n  Total Volume: 75,397,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 132.93481063842773,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9125.50\n  High: \u20b9130.94\n  Low: \u20b9121.91\n  Total Volume: 91,118,117",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 125.50148595174154,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.82\n  High: \u20b9129.67\n  Low: \u20b9117.74\n  Total Volume: 159,581,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 122.82295633951823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.07\n  High: \u20b9146.41\n  Low: \u20b9126.67\n  Total Volume: 168,375,067",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 138.07059427897136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9137.20\n  High: \u20b9145.34\n  Low: \u20b9131.16\n  Total Volume: 105,816,812",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 137.1996622721354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139.72\n  High: \u20b9154.22\n  Low: \u20b9131.04\n  Total Volume: 164,004,172",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 139.71764221191407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.65\n  High: \u20b9156.74\n  Low: \u20b9144.91\n  Total Volume: 142,092,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 151.65372467041016,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.89\n  High: \u20b9154.38\n  Low: \u20b9142.41\n  Total Volume: 87,856,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 147.89453531901043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147.23\n  High: \u20b9156.60\n  Low: \u20b9139.29\n  Total Volume: 107,747,689",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 147.231640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.67\n  High: \u20b9153.25\n  Low: \u20b9136.91\n  Total Volume: 95,834,833",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 142.67315979003905,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.88\n  High: \u20b9155.78\n  Low: \u20b9138.02\n  Total Volume: 116,705,155",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 146.88450622558594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.85\n  High: \u20b9151.48\n  Low: \u20b9139.03\n  Total Volume: 107,627,040",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 145.8501708984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139.55\n  High: \u20b9151.93\n  Low: \u20b9129.46\n  Total Volume: 206,570,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 139.55341084798178,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9129.28\n  High: \u20b9133.61\n  Low: \u20b9125.15\n  Total Volume: 196,438,414",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 129.28493169148763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120.63\n  High: \u20b9126.33\n  Low: \u20b9116.34\n  Total Volume: 199,610,556",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 120.62914021809895,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9131.98\n  High: \u20b9140.44\n  Low: \u20b9126.65\n  Total Volume: 366,877,474",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 131.97672068277996,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9137.87\n  High: \u20b9145.63\n  Low: \u20b9129.58\n  Total Volume: 210,462,661",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 137.8671147664388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9140.11\n  High: \u20b9150.23\n  Low: \u20b9128.16\n  Total Volume: 159,062,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 140.10911458333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.52\n  High: \u20b9128.38\n  Low: \u20b9100.95\n  Total Volume: 317,647,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 113.51863861083984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.90\n  High: \u20b9113.48\n  Low: \u20b9101.06\n  Total Volume: 292,795,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 107.89689534505209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114.57\n  High: \u20b9120.01\n  Low: \u20b9109.74\n  Total Volume: 189,296,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 114.56521275838216,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.91\n  High: \u20b9118.30\n  Low: \u20b9104.46\n  Total Volume: 183,425,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 111.9092310587565,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9104.38\n  High: \u20b9118.86\n  Low: \u20b993.69\n  Total Volume: 396,058,853",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 104.37574462890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986.41\n  High: \u20b999.47\n  Low: \u20b975.00\n  Total Volume: 502,801,401",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 86.41153971354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981.84\n  High: \u20b990.52\n  Low: \u20b974.06\n  Total Volume: 259,593,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 81.84244740804037,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.09\n  High: \u20b990.40\n  Low: \u20b978.77\n  Total Volume: 388,515,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 84.08787129720052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.69\n  High: \u20b984.28\n  Low: \u20b976.76\n  Total Volume: 295,021,645",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 79.68931198120117,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b977.91\n  High: \u20b986.38\n  Low: \u20b970.41\n  Total Volume: 366,080,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 77.90939865112304,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b970.78\n  High: \u20b976.61\n  Low: \u20b967.27\n  Total Volume: 438,286,838",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 70.78366877237956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.25\n  High: \u20b994.04\n  Low: \u20b977.34\n  Total Volume: 553,578,107",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 85.24845174153646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.79\n  High: \u20b994.78\n  Low: \u20b981.37\n  Total Volume: 465,721,344",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 88.78505147298178,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.26\n  High: \u20b9100.89\n  Low: \u20b985.47\n  Total Volume: 656,542,928",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 93.26210657755534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.17\n  High: \u20b9104.09\n  Low: \u20b983.23\n  Total Volume: 413,742,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 88.16701176961263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.65\n  High: \u20b9108.74\n  Low: \u20b996.63\n  Total Volume: 567,823,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 100.64833475748698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b997.37\n  High: \u20b9100.21\n  Low: \u20b995.03\n  Total Volume: 247,563,677",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 97.37479909261067,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b998.49\n  High: \u20b9111.20\n  Low: \u20b989.55\n  Total Volume: 344,481,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 98.48978881835937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9123.16\n  High: \u20b9135.63\n  Low: \u20b9111.06\n  Total Volume: 740,865,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 123.15848185221354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.36\n  High: \u20b9117.64\n  Low: \u20b9103.15\n  Total Volume: 387,828,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 109.36358184814453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9112.58\n  High: \u20b9119.84\n  Low: \u20b9102.16\n  Total Volume: 312,801,741",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 112.57639872233072,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9125.22\n  High: \u20b9141.56\n  Low: \u20b9112.26\n  Total Volume: 587,639,374",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 125.22263971964519,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.32\n  High: \u20b9154.85\n  Low: \u20b9132.13\n  Total Volume: 590,605,669",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 141.3176274617513,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139.16\n  High: \u20b9148.75\n  Low: \u20b9125.02\n  Total Volume: 449,818,222",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 139.15842310587564,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9140.75\n  High: \u20b9150.36\n  Low: \u20b9132.13\n  Total Volume: 281,748,574",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 140.752566019694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9166.60\n  High: \u20b9181.23\n  Low: \u20b9151.41\n  Total Volume: 326,499,231",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 166.603049214681,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9173.57\n  High: \u20b9183.40\n  Low: \u20b9159.95\n  Total Volume: 273,224,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 173.5707234700521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.42\n  High: \u20b9194.10\n  Low: \u20b9182.07\n  Total Volume: 333,506,233",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 186.4154261271159,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.44\n  High: \u20b9187.73\n  Low: \u20b9172.14\n  Total Volume: 162,304,969",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 179.4437688191732,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9178.92\n  High: \u20b9185.87\n  Low: \u20b9175.03\n  Total Volume: 224,103,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 178.9241455078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.57\n  High: \u20b9192.16\n  Low: \u20b9172.47\n  Total Volume: 186,656,408",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 182.56645965576172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9195.94\n  High: \u20b9203.67\n  Low: \u20b9189.97\n  Total Volume: 167,534,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 195.94415842692058,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9190.03\n  High: \u20b9194.15\n  Low: \u20b9185.62\n  Total Volume: 291,104,889",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 190.0339121500651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9192.05\n  High: \u20b9198.91\n  Low: \u20b9187.94\n  Total Volume: 270,993,133",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 192.05267842610678,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.79\n  High: \u20b9255.36\n  Low: \u20b9192.62\n  Total Volume: 449,107,569",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 231.79138641357423,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9272.53\n  High: \u20b9295.23\n  Low: \u20b9257.04\n  Total Volume: 348,002,895",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 272.5298268636068,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9318.52\n  High: \u20b9345.80\n  Low: \u20b9301.15\n  Total Volume: 414,775,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 318.52454833984376,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.30\n  High: \u20b9422.73\n  Low: \u20b9330.52\n  Total Volume: 526,287,315",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 370.3036712646484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9391.43\n  High: \u20b9411.21\n  Low: \u20b9369.92\n  Total Volume: 319,062,154",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 391.4341664632162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9410.39\n  High: \u20b9446.93\n  Low: \u20b9387.78\n  Total Volume: 424,201,997",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 410.3867482503255,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9428.23\n  High: \u20b9456.42\n  Low: \u20b9393.66\n  Total Volume: 348,519,905",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 428.23170064290366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9456.48\n  High: \u20b9481.41\n  Low: \u20b9433.84\n  Total Volume: 347,841,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 456.4836008707682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9454.41\n  High: \u20b9484.83\n  Low: \u20b9430.04\n  Total Volume: 287,390,988",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 454.4060536702474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9416.84\n  High: \u20b9448.35\n  Low: \u20b9379.60\n  Total Volume: 233,306,647",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 416.8391855875651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9377.40\n  High: \u20b9393.78\n  Low: \u20b9352.54\n  Total Volume: 225,637,321",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 377.4032796223958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9355.10\n  High: \u20b9374.78\n  Low: \u20b9338.55\n  Total Volume: 230,554,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 355.0963836669922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9356.29\n  High: \u20b9384.35\n  Low: \u20b9335.31\n  Total Volume: 193,470,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 356.2850341796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.95\n  High: \u20b9383.07\n  Low: \u20b9354.62\n  Total Volume: 197,024,393",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 370.9457183837891,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9375.69\n  High: \u20b9386.33\n  Low: \u20b9363.76\n  Total Volume: 197,080,721",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 375.6853505452474,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9363.88\n  High: \u20b9373.13\n  Low: \u20b9352.63\n  Total Volume: 180,787,617",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 363.8811869303385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9374.78\n  High: \u20b9389.20\n  Low: \u20b9362.62\n  Total Volume: 144,496,247",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 374.7810811360677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9377.53\n  High: \u20b9386.24\n  Low: \u20b9370.90\n  Total Volume: 207,162,551",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 377.5305236816406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9380.49\n  High: \u20b9387.85\n  Low: \u20b9370.05\n  Total Volume: 116,114,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 380.4933339436849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for COAL_INDIA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9419.09\n  High: \u20b9455.75\n  Low: \u20b9385.60\n  Total Volume: 285,081,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "COAL_INDIA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 419.0913780475485,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.43\n  High: \u20b9130.88\n  Low: \u20b9100.07\n  Total Volume: 300,655,983",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 113.42582728068034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9124.25\n  High: \u20b9134.49\n  Low: \u20b9114.51\n  Total Volume: 377,759,196",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 124.25308659871419,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9133.82\n  High: \u20b9142.54\n  Low: \u20b9124.89\n  Total Volume: 277,975,289",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 133.81880009969075,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.13\n  High: \u20b9135.89\n  Low: \u20b9114.24\n  Total Volume: 260,066,872",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 127.1340944925944,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9137.47\n  High: \u20b9144.56\n  Low: \u20b9128.46\n  Total Volume: 270,586,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 137.46847025553384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.99\n  High: \u20b9153.85\n  Low: \u20b9131.63\n  Total Volume: 239,503,724",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 143.99181671142577,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138.70\n  High: \u20b9149.49\n  Low: \u20b9125.46\n  Total Volume: 231,285,844",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 138.69773864746094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9142.59\n  High: \u20b9155.74\n  Low: \u20b9129.69\n  Total Volume: 301,525,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 142.5894526163737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141.12\n  High: \u20b9164.63\n  Low: \u20b9130.26\n  Total Volume: 252,794,773",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 141.1166727701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.54\n  High: \u20b9165.51\n  Low: \u20b9139.94\n  Total Volume: 283,054,392",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 146.538373819987,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9156.95\n  High: \u20b9172.29\n  Low: \u20b9148.44\n  Total Volume: 341,753,707",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 156.9475580851237,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9157.30\n  High: \u20b9170.35\n  Low: \u20b9147.29\n  Total Volume: 269,913,407",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 157.29668375651042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9143.91\n  High: \u20b9147.69\n  Low: \u20b9137.28\n  Total Volume: 246,450,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 143.9051478068034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.06\n  High: \u20b9141.89\n  Low: \u20b9121.28\n  Total Volume: 369,203,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 128.0601587931315,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9130.16\n  High: \u20b9166.80\n  Low: \u20b9119.59\n  Total Volume: 449,945,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 130.15972061157225,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.72\n  High: \u20b9163.52\n  Low: \u20b9143.88\n  Total Volume: 420,072,954",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 152.72154591878254,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9145.97\n  High: \u20b9158.11\n  Low: \u20b9139.14\n  Total Volume: 327,069,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 145.96629486083984,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9132.09\n  High: \u20b9149.51\n  Low: \u20b9116.62\n  Total Volume: 507,452,256",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 132.0878911336263,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127.30\n  High: \u20b9135.90\n  Low: \u20b9118.08\n  Total Volume: 477,585,672",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 127.29627888997396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9122.37\n  High: \u20b9132.05\n  Low: \u20b9112.32\n  Total Volume: 424,507,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 122.3746337890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9107.41\n  High: \u20b9121.23\n  Low: \u20b999.87\n  Total Volume: 412,726,869",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 107.40581614176432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128.98\n  High: \u20b9137.19\n  Low: \u20b9106.60\n  Total Volume: 553,299,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 128.9821329752604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.42\n  High: \u20b9131.25\n  Low: \u20b982.67\n  Total Volume: 949,912,972",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 101.4218355814616,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.97\n  High: \u20b9102.26\n  Low: \u20b987.28\n  Total Volume: 613,428,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 95.96976216634114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.07\n  High: \u20b9109.79\n  Low: \u20b993.31\n  Total Volume: 439,800,363",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 103.07370986938477,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.48\n  High: \u20b9105.67\n  Low: \u20b987.90\n  Total Volume: 368,646,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 95.4821787516276,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.25\n  High: \u20b9118.08\n  Low: \u20b995.83\n  Total Volume: 634,034,981",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 109.25124638875326,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.22\n  High: \u20b9124.95\n  Low: \u20b993.79\n  Total Volume: 722,734,541",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 108.21697998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.37\n  High: \u20b9117.55\n  Low: \u20b9102.66\n  Total Volume: 702,190,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 108.36620788574218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b992.32\n  High: \u20b9112.85\n  Low: \u20b980.36\n  Total Volume: 771,854,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 92.31731847127278,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b983.17\n  High: \u20b989.63\n  Low: \u20b977.35\n  Total Volume: 869,619,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 83.17438583374023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985.59\n  High: \u20b994.33\n  Low: \u20b978.90\n  Total Volume: 883,261,239",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 85.59014053344727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988.41\n  High: \u20b992.60\n  Low: \u20b984.48\n  Total Volume: 716,159,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 88.41073811848959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.93\n  High: \u20b986.88\n  Low: \u20b970.83\n  Total Volume: 582,870,033",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 79.92678375244141,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954.85\n  High: \u20b971.10\n  Low: \u20b942.69\n  Total Volume: 810,209,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 54.85020739237468,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.73\n  High: \u20b945.39\n  Low: \u20b932.36\n  Total Volume: 922,618,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 38.72891807556152,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.21\n  High: \u20b946.81\n  Low: \u20b934.53\n  Total Volume: 1,640,049,961",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 42.211447652180986,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b942.40\n  High: \u20b945.74\n  Low: \u20b940.74\n  Total Volume: 893,066,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 42.39909375508626,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940.31\n  High: \u20b945.74\n  Low: \u20b935.33\n  Total Volume: 850,627,549",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 40.308393987019855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938.56\n  High: \u20b942.73\n  Low: \u20b935.73\n  Total Volume: 916,420,484",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 38.5604798634847,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950.94\n  High: \u20b959.53\n  Low: \u20b941.36\n  Total Volume: 1,562,385,707",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 50.937717564900716,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964.12\n  High: \u20b973.14\n  Low: \u20b954.48\n  Total Volume: 1,833,040,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 64.1216854095459,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b971.82\n  High: \u20b984.80\n  Low: \u20b962.10\n  Total Volume: 2,094,383,825",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 71.815163675944,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961.74\n  High: \u20b968.62\n  Low: \u20b955.81\n  Total Volume: 1,574,322,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 61.73843472798665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972.00\n  High: \u20b975.44\n  Low: \u20b965.60\n  Total Volume: 1,990,161,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 72.00428670247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973.55\n  High: \u20b977.84\n  Low: \u20b969.19\n  Total Volume: 1,134,167,368",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 73.54534657796223,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969.57\n  High: \u20b976.15\n  Low: \u20b964.89\n  Total Volume: 868,340,639",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 69.57227884928385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979.08\n  High: \u20b990.96\n  Low: \u20b969.02\n  Total Volume: 1,790,390,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 79.07720336914062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982.97\n  High: \u20b994.28\n  Low: \u20b975.27\n  Total Volume: 1,029,151,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 82.9660540262858,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978.94\n  High: \u20b995.34\n  Low: \u20b969.99\n  Total Volume: 1,043,900,352",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 78.9442263285319,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b994.11\n  High: \u20b9104.56\n  Low: \u20b982.27\n  Total Volume: 1,758,764,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 94.10512415568034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9100.55\n  High: \u20b9106.65\n  Low: \u20b994.10\n  Total Volume: 919,503,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 100.54861882527669,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989.73\n  High: \u20b999.95\n  Low: \u20b983.24\n  Total Volume: 722,104,576",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 89.72573776245117,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993.82\n  High: \u20b9106.02\n  Low: \u20b983.24\n  Total Volume: 765,779,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 93.82421264648437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9113.25\n  High: \u20b9126.34\n  Low: \u20b9106.16\n  Total Volume: 837,591,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 113.25168685913086,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9123.48\n  High: \u20b9131.09\n  Low: \u20b9115.48\n  Total Volume: 709,776,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 123.48267618815105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.73\n  High: \u20b9159.26\n  Low: \u20b9131.91\n  Total Volume: 900,827,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 146.7345169067383,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9167.32\n  High: \u20b9176.25\n  Low: \u20b9154.38\n  Total Volume: 854,160,556",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 167.31521453857422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9151.51\n  High: \u20b9164.88\n  Low: \u20b9140.68\n  Total Volume: 1,065,733,673",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 151.51364491780598,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9152.50\n  High: \u20b9162.46\n  Low: \u20b9144.97\n  Total Volume: 716,425,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 152.4983912150065,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9166.86\n  High: \u20b9171.77\n  Low: \u20b9161.14\n  Total Volume: 574,622,251",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 166.85708770751953,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9179.01\n  High: \u20b9196.55\n  Low: \u20b9167.48\n  Total Volume: 513,840,191",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 179.006516011556,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9182.96\n  High: \u20b9190.16\n  Low: \u20b9175.63\n  Total Volume: 569,868,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 182.96429901123048,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9194.05\n  High: \u20b9204.87\n  Low: \u20b9176.00\n  Total Volume: 597,429,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 194.04572652180988,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9186.12\n  High: \u20b9195.37\n  Low: \u20b9177.88\n  Total Volume: 500,579,767",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 186.12415313720703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.85\n  High: \u20b9223.59\n  Low: \u20b9184.84\n  Total Volume: 585,194,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 206.84972229003907,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9232.97\n  High: \u20b9259.28\n  Low: \u20b9209.15\n  Total Volume: 765,442,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 232.96710357666015,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.24\n  High: \u20b9265.72\n  Low: \u20b9234.26\n  Total Volume: 431,260,293",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 250.24441528320312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.14\n  High: \u20b9264.73\n  Low: \u20b9239.53\n  Total Volume: 574,133,172",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 249.14411061604818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9259.25\n  High: \u20b9279.26\n  Low: \u20b9233.46\n  Total Volume: 687,901,014",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 259.2498041788737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9241.16\n  High: \u20b9249.94\n  Low: \u20b9231.47\n  Total Volume: 532,878,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 241.1638158162435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9235.86\n  High: \u20b9245.44\n  Low: \u20b9225.04\n  Total Volume: 406,004,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 235.8570353190104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.71\n  High: \u20b9254.00\n  Low: \u20b9225.87\n  Total Volume: 389,323,179",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 239.70992024739584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9241.30\n  High: \u20b9255.78\n  Low: \u20b9220.89\n  Total Volume: 348,278,029",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 241.29624837239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9216.24\n  High: \u20b9233.59\n  Low: \u20b9201.06\n  Total Volume: 358,211,187",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 216.24298960367838,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9202.01\n  High: \u20b9223.28\n  Low: \u20b9189.38\n  Total Volume: 291,081,443",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 202.0050053914388,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9229.56\n  High: \u20b9244.78\n  Low: \u20b9210.03\n  Total Volume: 385,192,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 229.55779012044272,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9238.13\n  High: \u20b9248.02\n  Low: \u20b9228.55\n  Total Volume: 311,372,375",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 238.12557932535807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9242.16\n  High: \u20b9249.08\n  Low: \u20b9235.13\n  Total Volume: 238,874,898",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 242.15833333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9240.32\n  High: \u20b9252.08\n  Low: \u20b9232.83\n  Total Volume: 222,907,561",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 240.3240005493164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9267.14\n  High: \u20b9291.20\n  Low: \u20b9248.45\n  Total Volume: 329,581,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 267.1416702270508,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9287.65\n  High: \u20b9296.90\n  Low: \u20b9281.90\n  Total Volume: 255,881,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 287.64833475748696,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for BANK_OF_BARODA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9300.26\n  High: \u20b9308.25\n  Low: \u20b9287.60\n  Total Volume: 248,551,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "BANK_OF_BARODA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 300.2551711509968,
+      "data_type": "market_data"
+    }
+  }
+]

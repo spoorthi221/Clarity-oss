@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9245.90\n  High: \u20b9267.88\n  Low: \u20b9225.64\n  Total Volume: 47,962,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 245.89951833089194,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9257.59\n  High: \u20b9288.63\n  Low: \u20b9228.72\n  Total Volume: 46,497,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 257.5859135945638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9323.47\n  High: \u20b9362.13\n  Low: \u20b9276.73\n  Total Volume: 87,756,821",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 323.4717641194662,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.82\n  High: \u20b9369.53\n  Low: \u20b9329.09\n  Total Volume: 80,771,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 349.8181955973307,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.43\n  High: \u20b9382.79\n  Low: \u20b9332.81\n  Total Volume: 89,619,405",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 353.4273162841797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9400.32\n  High: \u20b9424.19\n  Low: \u20b9381.48\n  Total Volume: 68,727,607",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 400.3207509358724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9417.42\n  High: \u20b9439.51\n  Low: \u20b9394.22\n  Total Volume: 69,790,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 417.4231302897135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9390.26\n  High: \u20b9426.53\n  Low: \u20b9365.74\n  Total Volume: 58,026,719",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 390.25975545247394,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.44\n  High: \u20b9451.60\n  Low: \u20b9384.59\n  Total Volume: 69,809,121",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 425.4432851155599,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9434.51\n  High: \u20b9449.87\n  Low: \u20b9416.79\n  Total Volume: 60,251,668",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 434.5122965494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9465.57\n  High: \u20b9506.40\n  Low: \u20b9435.28\n  Total Volume: 82,953,044",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 465.57151590983074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9511.82\n  High: \u20b9534.24\n  Low: \u20b9478.56\n  Total Volume: 58,404,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 511.81817830403645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9527.28\n  High: \u20b9548.94\n  Low: \u20b9507.47\n  Total Volume: 49,024,662",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 527.2824300130209,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9511.69\n  High: \u20b9544.62\n  Low: \u20b9489.05\n  Total Volume: 44,428,749",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 511.69420267740884,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9492.18\n  High: \u20b9513.09\n  Low: \u20b9470.42\n  Total Volume: 69,820,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 492.17735697428384,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9454.12\n  High: \u20b9480.15\n  Low: \u20b9421.12\n  Total Volume: 71,531,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 454.1218668619792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9469.86\n  High: \u20b9506.06\n  Low: \u20b9435.94\n  Total Volume: 74,805,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 469.86081848144534,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9442.10\n  High: \u20b9484.11\n  Low: \u20b9414.70\n  Total Volume: 86,673,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 442.0984293619792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9454.01\n  High: \u20b9472.08\n  Low: \u20b9430.91\n  Total Volume: 55,901,475",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 454.00725911458335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9437.12\n  High: \u20b9463.14\n  Low: \u20b9418.91\n  Total Volume: 54,599,041",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 437.120209757487,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.25\n  High: \u20b9437.69\n  Low: \u20b9338.91\n  Total Volume: 98,217,584",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 388.24977722167966,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9397.77\n  High: \u20b9447.76\n  Low: \u20b9337.43\n  Total Volume: 161,740,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 397.7690399169922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9413.54\n  High: \u20b9457.76\n  Low: \u20b9370.71\n  Total Volume: 108,831,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 413.5389739990234,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9446.35\n  High: \u20b9484.17\n  Low: \u20b9372.45\n  Total Volume: 100,348,573",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 446.35309448242185,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9471.49\n  High: \u20b9490.88\n  Low: \u20b9457.08\n  Total Volume: 75,673,613",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 471.489751180013,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9496.72\n  High: \u20b9545.27\n  Low: \u20b9464.35\n  Total Volume: 83,640,634",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 496.724766031901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9568.99\n  High: \u20b9588.27\n  Low: \u20b9540.40\n  Total Volume: 76,801,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 568.987705485026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9607.74\n  High: \u20b9636.51\n  Low: \u20b9580.35\n  Total Volume: 82,110,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 607.7390055338542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9609.93\n  High: \u20b9655.76\n  Low: \u20b9544.79\n  Total Volume: 171,225,344",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 609.9277811686198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9536.55\n  High: \u20b9619.52\n  Low: \u20b9472.42\n  Total Volume: 141,272,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 536.5471384684245,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9541.73\n  High: \u20b9567.12\n  Low: \u20b9519.61\n  Total Volume: 84,101,094",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 541.7336649576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9536.99\n  High: \u20b9569.61\n  Low: \u20b9497.96\n  Total Volume: 92,998,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 536.9947458902994,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9541.97\n  High: \u20b9567.68\n  Low: \u20b9523.74\n  Total Volume: 63,378,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 541.968428548177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9528.42\n  High: \u20b9558.72\n  Low: \u20b9482.00\n  Total Volume: 119,443,167",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 528.4230814615886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9366.60\n  High: \u20b9528.67\n  Low: \u20b9239.07\n  Total Volume: 136,458,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 366.6020802815755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9345.87\n  High: \u20b9394.43\n  Low: \u20b9315.37\n  Total Volume: 259,190,697",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 345.873247273763,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9406.25\n  High: \u20b9434.86\n  Low: \u20b9380.30\n  Total Volume: 184,731,407",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 406.2490000406901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9436.78\n  High: \u20b9474.40\n  Low: \u20b9407.02\n  Total Volume: 172,626,818",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 436.7761647542318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9483.13\n  High: \u20b9510.41\n  Low: \u20b9462.63\n  Total Volume: 142,766,978",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 483.1301503499349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9436.73\n  High: \u20b9485.33\n  Low: \u20b9381.26\n  Total Volume: 211,672,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 436.7298563639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9420.85\n  High: \u20b9467.95\n  Low: \u20b9395.65\n  Total Volume: 362,163,740",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 420.8530344645182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9501.08\n  High: \u20b9558.71\n  Low: \u20b9443.01\n  Total Volume: 328,354,209",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 501.0810251871745,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9558.69\n  High: \u20b9601.65\n  Low: \u20b9508.98\n  Total Volume: 249,733,673",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 558.6939046223958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9593.35\n  High: \u20b9657.03\n  Low: \u20b9556.10\n  Total Volume: 217,132,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 593.3512288411458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9771.40\n  High: \u20b9810.83\n  Low: \u20b9706.10\n  Total Volume: 262,690,121",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 771.3987202962239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9774.51\n  High: \u20b9804.91\n  Low: \u20b9746.96\n  Total Volume: 92,124,706",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 774.509842936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.35\n  High: \u20b9748.74\n  Low: \u20b9678.10\n  Total Volume: 73,581,022",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 720.3499267578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9697.17\n  High: \u20b9721.83\n  Low: \u20b9668.20\n  Total Volume: 86,936,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 697.1650838216145,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9704.39\n  High: \u20b9753.50\n  Low: \u20b9655.13\n  Total Volume: 74,087,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 704.3904235839843,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9749.11\n  High: \u20b9808.23\n  Low: \u20b9680.70\n  Total Volume: 75,756,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 749.1087687174479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.39\n  High: \u20b9755.32\n  Low: \u20b9607.66\n  Total Volume: 101,314,207",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 699.3930826822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9766.74\n  High: \u20b9796.84\n  Low: \u20b9723.13\n  Total Volume: 80,200,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 766.7420817057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9750.91\n  High: \u20b9797.90\n  Low: \u20b9698.09\n  Total Volume: 74,448,353",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 750.9090901692708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9645.44\n  High: \u20b9705.35\n  Low: \u20b9589.74\n  Total Volume: 72,212,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 645.440830485026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9733.18\n  High: \u20b9769.86\n  Low: \u20b9698.04\n  Total Volume: 71,472,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 733.1753275553385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9679.04\n  High: \u20b9736.60\n  Low: \u20b9639.65\n  Total Volume: 66,203,129",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 679.0429117838542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9736.05\n  High: \u20b9781.84\n  Low: \u20b9676.32\n  Total Volume: 68,548,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 736.0529418945313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9718.78\n  High: \u20b9760.51\n  Low: \u20b9692.63\n  Total Volume: 45,499,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 718.7809509277344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9717.16\n  High: \u20b9750.24\n  Low: \u20b9676.08\n  Total Volume: 73,696,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 717.1643025716146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9698.63\n  High: \u20b9723.16\n  Low: \u20b9678.22\n  Total Volume: 38,575,074",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 698.6262736002604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.42\n  High: \u20b9732.85\n  Low: \u20b9650.56\n  Total Volume: 79,942,011",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 681.4192179361979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9657.27\n  High: \u20b9675.88\n  Low: \u20b9614.53\n  Total Volume: 63,939,987",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 657.2666951497396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.28\n  High: \u20b9626.99\n  Low: \u20b9572.21\n  Total Volume: 76,377,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 599.2773213704427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9606.13\n  High: \u20b9627.81\n  Low: \u20b9584.78\n  Total Volume: 92,554,299",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 606.1283813476563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9564.96\n  High: \u20b9624.15\n  Low: \u20b9526.31\n  Total Volume: 62,980,789",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 564.955497233073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9578.82\n  High: \u20b9604.26\n  Low: \u20b9552.13\n  Total Volume: 85,910,462",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 578.8210306803386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9510.93\n  High: \u20b9561.63\n  Low: \u20b9453.01\n  Total Volume: 117,909,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 510.9277079264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9468.09\n  High: \u20b9489.02\n  Low: \u20b9447.03\n  Total Volume: 144,774,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 468.0879852294922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9495.19\n  High: \u20b9528.34\n  Low: \u20b9461.42\n  Total Volume: 140,180,582",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 495.19419962565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9545.12\n  High: \u20b9567.27\n  Low: \u20b9490.60\n  Total Volume: 104,406,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 545.1249643961588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9547.22\n  High: \u20b9573.90\n  Low: \u20b9522.60\n  Total Volume: 82,047,162",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 547.2245849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.07\n  High: \u20b9615.57\n  Low: \u20b9568.50\n  Total Volume: 71,699,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 596.0652669270834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9545.83\n  High: \u20b9579.10\n  Low: \u20b9510.35\n  Total Volume: 66,058,870",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 545.8305694580079,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9530.40\n  High: \u20b9562.80\n  Low: \u20b9495.12\n  Total Volume: 73,859,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 530.4047129313151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9563.57\n  High: \u20b9639.60\n  Low: \u20b9504.83\n  Total Volume: 85,826,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 563.5693135579427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9628.30\n  High: \u20b9652.88\n  Low: \u20b9596.00\n  Total Volume: 64,095,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 628.3035746256511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9651.50\n  High: \u20b9681.76\n  Low: \u20b9608.68\n  Total Volume: 84,236,163",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 651.4979939778646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9631.48\n  High: \u20b9644.80\n  Low: \u20b9622.21\n  Total Volume: 50,972,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 631.4811625162761,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9689.13\n  High: \u20b9729.85\n  Low: \u20b9639.05\n  Total Volume: 92,371,262",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 689.131190999349,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9702.46\n  High: \u20b9727.95\n  Low: \u20b9682.80\n  Total Volume: 70,552,223",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 702.4566691080729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9684.43\n  High: \u20b9733.35\n  Low: \u20b9648.00\n  Total Volume: 63,519,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 684.4299947102865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9752.05\n  High: \u20b9773.20\n  Low: \u20b9736.90\n  Total Volume: 72,618,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 752.0500020345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UPL\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9765.86\n  High: \u20b9805.35\n  Low: \u20b9691.70\n  Total Volume: 91,695,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UPL",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 765.8589303152902,
+      "data_type": "market_data"
+    }
+  }
+]

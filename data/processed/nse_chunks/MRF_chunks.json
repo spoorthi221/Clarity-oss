@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935313.47\n  High: \u20b939960.05\n  Low: \u20b931315.62\n  Total Volume: 186,606",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 35313.471875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933924.12\n  High: \u20b937699.38\n  Low: \u20b931478.89\n  Total Volume: 167,765",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 33924.12194010417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934169.05\n  High: \u20b936269.93\n  Low: \u20b932298.41\n  Total Volume: 216,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 34169.05162760417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931903.69\n  High: \u20b933247.62\n  Low: \u20b930678.33\n  Total Volume: 162,513",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 31903.688997395835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934375.09\n  High: \u20b936615.32\n  Low: \u20b932561.68\n  Total Volume: 245,964",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 34375.091471354164,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938975.38\n  High: \u20b945963.45\n  Low: \u20b935029.15\n  Total Volume: 440,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 38975.383072916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b950338.04\n  High: \u20b953199.57\n  Low: \u20b945806.70\n  Total Volume: 771,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 50338.03606770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b949126.19\n  High: \u20b952354.40\n  Low: \u20b946074.71\n  Total Volume: 386,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 49126.185286458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b951019.49\n  High: \u20b954690.59\n  Low: \u20b947865.09\n  Total Volume: 410,306",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 51019.48932291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b952055.26\n  High: \u20b958748.58\n  Low: \u20b949133.47\n  Total Volume: 494,011",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 52055.26158854167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962602.95\n  High: \u20b967972.93\n  Low: \u20b957572.03\n  Total Volume: 587,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 62602.952864583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967043.48\n  High: \u20b972396.85\n  Low: \u20b961722.77\n  Total Volume: 508,622",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 67043.48307291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b968839.56\n  High: \u20b970795.06\n  Low: \u20b967454.96\n  Total Volume: 300,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 68839.56067708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963763.71\n  High: \u20b968321.67\n  Low: \u20b961806.01\n  Total Volume: 369,393",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 63763.714453125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b962947.59\n  High: \u20b965978.85\n  Low: \u20b961006.61\n  Total Volume: 303,880",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 62947.59088541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966944.56\n  High: \u20b969376.70\n  Low: \u20b964215.23\n  Total Volume: 272,937",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 66944.55950520834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969952.67\n  High: \u20b973177.57\n  Low: \u20b965165.23\n  Total Volume: 268,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 69952.66627604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969781.53\n  High: \u20b972518.31\n  Low: \u20b966107.80\n  Total Volume: 261,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 69781.534375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973786.27\n  High: \u20b978822.45\n  Low: \u20b968413.03\n  Total Volume: 210,025",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 73786.2671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974646.12\n  High: \u20b979456.41\n  Low: \u20b972232.25\n  Total Volume: 225,083",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 74646.11875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b974338.24\n  High: \u20b976687.70\n  Low: \u20b972065.19\n  Total Volume: 144,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 74338.2390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975123.24\n  High: \u20b979898.29\n  Low: \u20b972218.86\n  Total Volume: 228,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 75123.23880208333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965055.13\n  High: \u20b970451.98\n  Low: \u20b960337.07\n  Total Volume: 253,522",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 65055.13333333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b964836.70\n  High: \u20b968023.01\n  Low: \u20b960673.56\n  Total Volume: 174,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 64836.703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b965934.11\n  High: \u20b968551.73\n  Low: \u20b963644.86\n  Total Volume: 165,269",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 65934.10703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958741.46\n  High: \u20b965386.64\n  Low: \u20b953624.36\n  Total Volume: 240,523",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 58741.4625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957218.02\n  High: \u20b959717.98\n  Low: \u20b955382.92\n  Total Volume: 199,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 57218.02356770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b954198.71\n  High: \u20b957168.77\n  Low: \u20b951841.38\n  Total Volume: 219,189",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 54198.71184895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955082.35\n  High: \u20b956743.80\n  Low: \u20b953889.29\n  Total Volume: 160,167",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 55082.34518229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b955056.14\n  High: \u20b958275.05\n  Low: \u20b952812.36\n  Total Volume: 160,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 55056.140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960432.36\n  High: \u20b965509.75\n  Low: \u20b957106.71\n  Total Volume: 194,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 60432.36080729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963197.24\n  High: \u20b965008.38\n  Low: \u20b961915.76\n  Total Volume: 153,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 63197.23619791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963708.46\n  High: \u20b966813.04\n  Low: \u20b960912.67\n  Total Volume: 173,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 63708.459375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b969277.05\n  High: \u20b972509.26\n  Low: \u20b965603.41\n  Total Volume: 253,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 69277.05442708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b960020.67\n  High: \u20b967455.70\n  Low: \u20b951448.33\n  Total Volume: 458,009",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 60020.66940104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b957987.26\n  High: \u20b961019.29\n  Low: \u20b955790.09\n  Total Volume: 295,974",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 57987.258203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963470.73\n  High: \u20b966657.34\n  Low: \u20b958519.45\n  Total Volume: 347,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 63470.72903645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b961834.02\n  High: \u20b964962.09\n  Low: \u20b958909.69\n  Total Volume: 481,505",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 61834.01705729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b958198.30\n  High: \u20b960065.27\n  Low: \u20b955147.81\n  Total Volume: 490,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 58198.295572916664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b963429.29\n  High: \u20b971217.90\n  Low: \u20b957521.79\n  Total Volume: 871,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 63429.2875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b976640.39\n  High: \u20b979439.23\n  Low: \u20b971316.88\n  Total Volume: 1,289,014",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 76640.38697916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b985471.15\n  High: \u20b996156.47\n  Low: \u20b975111.95\n  Total Volume: 1,497,372",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 85471.15208333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b986697.44\n  High: \u20b990508.68\n  Low: \u20b981064.85\n  Total Volume: 1,220,223",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 86697.43828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b979353.63\n  High: \u20b982970.10\n  Low: \u20b976618.57\n  Total Volume: 685,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 79353.6265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b981233.85\n  High: \u20b984205.75\n  Low: \u20b975496.54\n  Total Volume: 511,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 81233.85182291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980132.52\n  High: \u20b982417.98\n  Low: \u20b978634.80\n  Total Volume: 270,675",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 80132.51692708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b978605.48\n  High: \u20b981851.54\n  Low: \u20b975657.94\n  Total Volume: 392,949",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 78605.48177083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b980367.07\n  High: \u20b985535.64\n  Low: \u20b976795.59\n  Total Volume: 470,826",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 80367.07291666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b975220.93\n  High: \u20b979412.21\n  Low: \u20b972079.73\n  Total Volume: 296,840",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 75220.93307291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972514.57\n  High: \u20b976315.77\n  Low: \u20b969489.38\n  Total Volume: 257,901",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 72514.57213541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b966901.86\n  High: \u20b971044.02\n  Low: \u20b963526.95\n  Total Volume: 426,548",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 66901.86458333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b967455.68\n  High: \u20b972252.85\n  Low: \u20b964596.40\n  Total Volume: 300,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 67455.67747395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b972174.07\n  High: \u20b977141.09\n  Low: \u20b967179.32\n  Total Volume: 316,456",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 72174.06536458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b973120.70\n  High: \u20b980304.81\n  Low: \u20b966215.18\n  Total Volume: 250,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 73120.6953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984936.98\n  High: \u20b988472.41\n  Low: \u20b979625.47\n  Total Volume: 357,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 84936.98098958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b982989.71\n  High: \u20b992426.48\n  Low: \u20b978779.59\n  Total Volume: 488,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 82989.70677083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989557.16\n  High: \u20b994448.48\n  Low: \u20b985746.38\n  Total Volume: 450,244",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 89557.1625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b989448.42\n  High: \u20b993719.04\n  Low: \u20b985664.32\n  Total Volume: 277,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 89448.42109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b988963.99\n  High: \u20b992414.61\n  Low: \u20b984743.66\n  Total Volume: 249,503",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 88963.98776041667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984047.95\n  High: \u20b986414.02\n  Low: \u20b981627.25\n  Total Volume: 143,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 84047.94947916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b993833.52\n  High: \u20b998151.40\n  Low: \u20b986096.81\n  Total Volume: 338,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 93833.51927083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999262.07\n  High: \u20b9101751.80\n  Low: \u20b995916.38\n  Total Volume: 219,176",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 99262.075,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9105072.16\n  High: \u20b9110956.91\n  Low: \u20b9101509.68\n  Total Volume: 181,289",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 105072.15703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108305.84\n  High: \u20b9110662.56\n  Low: \u20b9106444.72\n  Total Volume: 157,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 108305.84166666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108977.32\n  High: \u20b9111138.14\n  Low: \u20b9106858.35\n  Total Volume: 184,955",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 108977.3234375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9120560.85\n  High: \u20b9132299.92\n  Low: \u20b9111072.38\n  Total Volume: 211,928",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 120560.85182291667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9141217.25\n  High: \u20b9149713.41\n  Low: \u20b9131429.75\n  Total Volume: 426,387",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 141217.253125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9138884.10\n  High: \u20b9150272.23\n  Low: \u20b9130908.52\n  Total Volume: 354,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 138884.09921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128966.91\n  High: \u20b9133459.84\n  Low: \u20b9124140.46\n  Total Volume: 262,432",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 128966.90911458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9126599.19\n  High: \u20b9130955.97\n  Low: \u20b9121537.00\n  Total Volume: 268,421",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 126599.18567708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9135453.29\n  High: \u20b9142022.42\n  Low: \u20b9127738.66\n  Total Volume: 347,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 135453.28541666668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9136311.61\n  High: \u20b9140749.34\n  Low: \u20b9133196.23\n  Total Volume: 197,725",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 136311.60520833332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9125193.62\n  High: \u20b9132372.09\n  Low: \u20b9119164.17\n  Total Volume: 204,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 125193.621875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9128498.37\n  High: \u20b9133026.31\n  Low: \u20b9122757.79\n  Total Volume: 184,152",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 128498.36796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9114934.44\n  High: \u20b9129009.16\n  Low: \u20b9108545.95\n  Total Volume: 214,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 114934.44114583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108414.26\n  High: \u20b9114145.04\n  Low: \u20b9102501.21\n  Total Volume: 180,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 108414.26145833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9127154.77\n  High: \u20b9140922.52\n  Low: \u20b9110215.40\n  Total Volume: 260,999",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 127154.76692708333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9139160.57\n  High: \u20b9146399.06\n  Low: \u20b9134222.84\n  Total Volume: 270,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 139160.5671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9147101.37\n  High: \u20b9152235.05\n  Low: \u20b9142140.62\n  Total Volume: 219,566",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 147101.36875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146410.61\n  High: \u20b9153881.97\n  Low: \u20b9138472.27\n  Total Volume: 251,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 146410.61145833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9155626.43\n  High: \u20b9162291.80\n  Low: \u20b9145817.12\n  Total Volume: 202,239",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 155626.43020833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9154281.64\n  High: \u20b9158761.88\n  Low: \u20b9151675.00\n  Total Volume: 131,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 154281.63697916668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for MRF\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146542.41\n  High: \u20b9153900.00\n  Low: \u20b9130915.00\n  Total Volume: 148,681",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "MRF",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 27,
+      "avg_close": 146542.40740740742,
+      "data_type": "market_data"
+    }
+  }
+]

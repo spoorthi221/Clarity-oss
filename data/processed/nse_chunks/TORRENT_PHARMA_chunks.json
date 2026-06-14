@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9595.66\n  High: \u20b9628.38\n  Low: \u20b9546.17\n  Total Volume: 12,370,864",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 595.6644938151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9583.90\n  High: \u20b9634.56\n  Low: \u20b9557.64\n  Total Volume: 13,072,042",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 583.898008219401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9634.01\n  High: \u20b9659.66\n  Low: \u20b9617.80\n  Total Volume: 6,077,736",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 634.0132202148437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9605.29\n  High: \u20b9625.36\n  Low: \u20b9591.56\n  Total Volume: 8,218,614",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 605.2908345540365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9645.16\n  High: \u20b9683.04\n  Low: \u20b9614.31\n  Total Volume: 9,224,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 645.16494140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9719.82\n  High: \u20b9761.15\n  Low: \u20b9665.34\n  Total Volume: 15,030,478",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 719.8202290852864,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9682.16\n  High: \u20b9745.80\n  Low: \u20b9579.41\n  Total Volume: 13,665,622",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 682.1610860188802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.83\n  High: \u20b9630.29\n  Low: \u20b9549.05\n  Total Volume: 8,806,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 592.8332438151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9588.67\n  High: \u20b9615.68\n  Low: \u20b9574.40\n  Total Volume: 8,544,016",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 588.6657938639323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9601.24\n  High: \u20b9652.64\n  Low: \u20b9555.43\n  Total Volume: 12,125,212",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 601.2351684570312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9645.49\n  High: \u20b9700.31\n  Low: \u20b9579.97\n  Total Volume: 8,270,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 645.4943054199218,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9563.17\n  High: \u20b9603.79\n  Low: \u20b9540.53\n  Total Volume: 9,477,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 563.1742370605468,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9570.20\n  High: \u20b9603.71\n  Low: \u20b9527.47\n  Total Volume: 11,709,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 570.1971476236979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9558.35\n  High: \u20b9599.16\n  Low: \u20b9539.56\n  Total Volume: 8,388,442",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 558.3522989908854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9578.62\n  High: \u20b9627.44\n  Low: \u20b9552.23\n  Total Volume: 13,032,798",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 578.6153645833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.80\n  High: \u20b9604.97\n  Low: \u20b9551.41\n  Total Volume: 13,510,672",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 579.802559407552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.82\n  High: \u20b9657.42\n  Low: \u20b9598.84\n  Total Volume: 7,836,026",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 630.8196024576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9620.60\n  High: \u20b9649.12\n  Low: \u20b9597.44\n  Total Volume: 13,671,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 620.6027974446614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.57\n  High: \u20b9645.97\n  Low: \u20b9564.13\n  Total Volume: 12,569,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 596.5670491536458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.23\n  High: \u20b9662.61\n  Low: \u20b9600.27\n  Total Volume: 10,329,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 624.2345967610677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9658.28\n  High: \u20b9680.07\n  Low: \u20b9632.74\n  Total Volume: 16,250,436",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 658.2791829427083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9754.98\n  High: \u20b9833.91\n  Low: \u20b9649.32\n  Total Volume: 23,355,272",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 754.9765096028646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9769.15\n  High: \u20b9838.48\n  Low: \u20b9713.25\n  Total Volume: 16,556,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 769.1522379557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9758.40\n  High: \u20b9810.56\n  Low: \u20b9721.54\n  Total Volume: 13,574,064",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 758.4029866536458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9816.42\n  High: \u20b9889.68\n  Low: \u20b9766.14\n  Total Volume: 13,732,462",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 816.415848795573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9836.29\n  High: \u20b9876.29\n  Low: \u20b9811.57\n  Total Volume: 12,443,768",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 836.2855265299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9849.58\n  High: \u20b9889.86\n  Low: \u20b9815.90\n  Total Volume: 15,284,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 849.5764322916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9764.72\n  High: \u20b9845.28\n  Low: \u20b9695.40\n  Total Volume: 19,588,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 764.7230305989583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9707.39\n  High: \u20b9740.82\n  Low: \u20b9690.15\n  Total Volume: 13,292,998",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 707.3852783203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9757.97\n  High: \u20b9789.24\n  Low: \u20b9677.30\n  Total Volume: 24,633,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 757.9677734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9777.95\n  High: \u20b9802.51\n  Low: \u20b9737.77\n  Total Volume: 16,959,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 777.9457478841146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9818.97\n  High: \u20b9876.09\n  Low: \u20b9770.60\n  Total Volume: 14,730,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 818.9698954264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9860.30\n  High: \u20b9892.26\n  Low: \u20b9839.06\n  Total Volume: 10,365,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 860.2986307779948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9935.02\n  High: \u20b91034.61\n  Low: \u20b9869.95\n  Total Volume: 26,244,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 935.0208618164063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9960.61\n  High: \u20b91196.10\n  Low: \u20b9831.11\n  Total Volume: 35,233,458",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 960.6061279296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91138.27\n  High: \u20b91228.18\n  Low: \u20b91053.74\n  Total Volume: 50,807,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1138.2722615559896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91136.41\n  High: \u20b91214.63\n  Low: \u20b91082.32\n  Total Volume: 51,059,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1136.4119140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91219.72\n  High: \u20b91412.05\n  Low: \u20b91074.56\n  Total Volume: 57,668,868",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1219.721065266927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91298.09\n  High: \u20b91348.97\n  Low: \u20b91242.95\n  Total Volume: 41,056,698",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1298.0901733398437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91253.68\n  High: \u20b91344.35\n  Low: \u20b91140.46\n  Total Volume: 36,956,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 1253.6826212565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91261.18\n  High: \u20b91313.02\n  Low: \u20b91212.26\n  Total Volume: 27,915,616",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1261.1755493164062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91275.79\n  High: \u20b91337.53\n  Low: \u20b91188.48\n  Total Volume: 28,690,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1275.7878824869792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91170.74\n  High: \u20b91231.81\n  Low: \u20b91118.59\n  Total Volume: 17,451,172",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1170.7447794596353,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91214.97\n  High: \u20b91307.67\n  Low: \u20b91162.55\n  Total Volume: 18,694,336",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1214.971769205729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91330.82\n  High: \u20b91408.31\n  Low: \u20b91280.92\n  Total Volume: 19,284,670",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1330.81806640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91424.62\n  High: \u20b91473.50\n  Low: \u20b91371.24\n  Total Volume: 12,096,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1424.6227864583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91457.41\n  High: \u20b91515.38\n  Low: \u20b91378.75\n  Total Volume: 9,422,186",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1457.405859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91440.50\n  High: \u20b91504.72\n  Low: \u20b91322.33\n  Total Volume: 8,796,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1440.497294108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91401.37\n  High: \u20b91490.80\n  Low: \u20b91308.00\n  Total Volume: 18,978,512",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1401.366190592448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91479.00\n  High: \u20b91557.57\n  Low: \u20b91262.63\n  Total Volume: 16,253,614",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1478.9988606770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91292.52\n  High: \u20b91376.65\n  Low: \u20b91223.48\n  Total Volume: 10,137,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1292.5235310872397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91340.40\n  High: \u20b91378.57\n  Low: \u20b91299.44\n  Total Volume: 10,623,288",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1340.399784342448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91305.60\n  High: \u20b91408.47\n  Low: \u20b91201.03\n  Total Volume: 16,367,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1305.6023966471355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91403.92\n  High: \u20b91467.97\n  Low: \u20b91333.50\n  Total Volume: 7,543,731",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1403.9218180338542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91481.89\n  High: \u20b91521.83\n  Low: \u20b91419.28\n  Total Volume: 8,508,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1481.890226236979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91495.87\n  High: \u20b91551.91\n  Low: \u20b91429.96\n  Total Volume: 10,224,660",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1495.8671427408854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91583.56\n  High: \u20b91638.46\n  Low: \u20b91515.64\n  Total Volume: 8,180,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1583.5551350911458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91526.91\n  High: \u20b91575.31\n  Low: \u20b91493.83\n  Total Volume: 6,156,908",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1526.9123779296874,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91485.25\n  High: \u20b91564.28\n  Low: \u20b91424.68\n  Total Volume: 6,636,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1485.2498657226563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91503.10\n  High: \u20b91556.28\n  Low: \u20b91457.27\n  Total Volume: 8,022,253",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1503.101249186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91627.10\n  High: \u20b91791.57\n  Low: \u20b91551.25\n  Total Volume: 14,157,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1627.098164876302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91823.25\n  High: \u20b91914.80\n  Low: \u20b91732.48\n  Total Volume: 9,529,811",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1823.2452962239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91940.75\n  High: \u20b92032.61\n  Low: \u20b91886.28\n  Total Volume: 9,111,843",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1940.7505249023438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91835.45\n  High: \u20b91919.85\n  Low: \u20b91750.29\n  Total Volume: 17,037,232",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1835.45185546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91943.74\n  High: \u20b92077.50\n  Low: \u20b91839.97\n  Total Volume: 9,883,249",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1943.741524251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92145.12\n  High: \u20b92324.54\n  Low: \u20b92007.28\n  Total Volume: 9,253,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 2145.122566731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92499.47\n  High: \u20b92613.70\n  Low: \u20b92306.11\n  Total Volume: 6,971,258",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 2499.465437825521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92586.85\n  High: \u20b92666.23\n  Low: \u20b92472.23\n  Total Volume: 8,865,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 2586.854695638021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92601.64\n  High: \u20b92702.70\n  Low: \u20b92490.36\n  Total Volume: 7,060,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 2601.6412760416665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92782.46\n  High: \u20b92907.84\n  Low: \u20b92626.94\n  Total Volume: 8,277,979",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 2782.455908203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93152.94\n  High: \u20b93331.03\n  Low: \u20b92918.00\n  Total Volume: 10,291,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 3152.937076822917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93391.62\n  High: \u20b93451.61\n  Low: \u20b93310.63\n  Total Volume: 8,859,939",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 3391.617724609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93276.07\n  High: \u20b93523.02\n  Low: \u20b93072.54\n  Total Volume: 13,510,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 3276.072216796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93298.35\n  High: \u20b93435.76\n  Low: \u20b93065.07\n  Total Volume: 10,123,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 3298.347420247396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93227.47\n  High: \u20b93408.43\n  Low: \u20b93097.17\n  Total Volume: 10,248,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 3227.471728515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93078.90\n  High: \u20b93265.25\n  Low: \u20b92924.74\n  Total Volume: 10,503,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 3078.897037760417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93239.02\n  High: \u20b93328.68\n  Low: \u20b93120.87\n  Total Volume: 10,310,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 3239.01611328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93196.65\n  High: \u20b93296.54\n  Low: \u20b93121.87\n  Total Volume: 10,744,322",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 3196.647509765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93493.31\n  High: \u20b93768.10\n  Low: \u20b93314.20\n  Total Volume: 19,215,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 3493.306648763021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93606.29\n  High: \u20b93685.30\n  Low: \u20b93531.60\n  Total Volume: 6,523,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 3606.286669921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93569.49\n  High: \u20b93651.50\n  Low: \u20b93514.70\n  Total Volume: 7,266,079",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 3569.4933349609373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93762.66\n  High: \u20b93831.80\n  Low: \u20b93580.00\n  Total Volume: 7,793,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 3762.663321940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TORRENT_PHARMA\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93927.69\n  High: \u20b94092.20\n  Low: \u20b93793.70\n  Total Volume: 6,292,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TORRENT_PHARMA",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 3927.685721261161,
+      "data_type": "market_data"
+    }
+  }
+]

@@ -1,0 +1,674 @@
+[
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2019-04-16 00:00:00+05:30 to 2019-05-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9604.42\n  High: \u20b9629.56\n  Low: \u20b9572.44\n  Total Volume: 43,568,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2019-04-16",
+      "end_date": "2019-05-31",
+      "rows": 30,
+      "avg_close": 604.4188069661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2019-06-03 00:00:00+05:30 to 2019-07-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9587.34\n  High: \u20b9625.11\n  Low: \u20b9565.66\n  Total Volume: 2,636,813",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2019-06-03",
+      "end_date": "2019-07-15",
+      "rows": 30,
+      "avg_close": 587.3361612955729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2019-07-16 00:00:00+05:30 to 2019-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9557.26\n  High: \u20b9605.41\n  Low: \u20b9517.46\n  Total Volume: 1,748,615",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2019-07-16",
+      "end_date": "2019-08-28",
+      "rows": 30,
+      "avg_close": 557.2571126302083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2019-08-29 00:00:00+05:30 to 2019-10-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9627.10\n  High: \u20b9680.74\n  Low: \u20b9571.84\n  Total Volume: 3,856,519",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2019-08-29",
+      "end_date": "2019-10-15",
+      "rows": 30,
+      "avg_close": 627.100596110026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2019-10-16 00:00:00+05:30 to 2019-11-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9832.21\n  High: \u20b9917.04\n  Low: \u20b9693.98\n  Total Volume: 9,080,818",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2019-10-16",
+      "end_date": "2019-11-28",
+      "rows": 30,
+      "avg_close": 832.2105550130208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2019-11-29 00:00:00+05:30 to 2020-01-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9942.52\n  High: \u20b91001.70\n  Low: \u20b9892.70\n  Total Volume: 8,442,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2019-11-29",
+      "end_date": "2020-01-10",
+      "rows": 30,
+      "avg_close": 942.5222513834635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-01-13 00:00:00+05:30 to 2020-02-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91012.19\n  High: \u20b91099.25\n  Low: \u20b9942.35\n  Total Volume: 12,033,241",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-01-13",
+      "end_date": "2020-02-24",
+      "rows": 30,
+      "avg_close": 1012.1854532877604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-02-25 00:00:00+05:30 to 2020-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9841.00\n  High: \u20b91123.74\n  Low: \u20b9563.79\n  Total Volume: 8,190,659",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-02-25",
+      "end_date": "2020-04-09",
+      "rows": 30,
+      "avg_close": 840.996181233724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-04-13 00:00:00+05:30 to 2020-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9675.09\n  High: \u20b9739.60\n  Low: \u20b9610.14\n  Total Volume: 5,612,006",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-04-13",
+      "end_date": "2020-05-27",
+      "rows": 30,
+      "avg_close": 675.089404296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-05-28 00:00:00+05:30 to 2020-07-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9755.98\n  High: \u20b9825.14\n  Low: \u20b9632.02\n  Total Volume: 13,610,877",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-05-28",
+      "end_date": "2020-07-08",
+      "rows": 30,
+      "avg_close": 755.9807739257812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-07-09 00:00:00+05:30 to 2020-08-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9815.49\n  High: \u20b9882.14\n  Low: \u20b9782.25\n  Total Volume: 9,022,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-07-09",
+      "end_date": "2020-08-19",
+      "rows": 30,
+      "avg_close": 815.493467203776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-08-20 00:00:00+05:30 to 2020-09-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9841.20\n  High: \u20b9894.00\n  Low: \u20b9789.54\n  Total Volume: 5,862,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-08-20",
+      "end_date": "2020-09-30",
+      "rows": 30,
+      "avg_close": 841.1971333821615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-10-01 00:00:00+05:30 to 2020-11-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9846.43\n  High: \u20b9930.87\n  Low: \u20b9780.20\n  Total Volume: 9,230,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-10-01",
+      "end_date": "2020-11-12",
+      "rows": 30,
+      "avg_close": 846.4348022460938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-11-13 00:00:00+05:30 to 2020-12-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9961.34\n  High: \u20b91027.74\n  Low: \u20b9894.30\n  Total Volume: 19,430,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-11-13",
+      "end_date": "2020-12-28",
+      "rows": 30,
+      "avg_close": 961.3378011067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2020-12-29 00:00:00+05:30 to 2021-02-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91171.81\n  High: \u20b91283.69\n  Low: \u20b91004.69\n  Total Volume: 20,796,123",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2020-12-29",
+      "end_date": "2021-02-09",
+      "rows": 30,
+      "avg_close": 1171.8060770670572,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2021-02-10 00:00:00+05:30 to 2021-03-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91309.73\n  High: \u20b91335.78\n  Low: \u20b91265.55\n  Total Volume: 8,340,204",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2021-02-10",
+      "end_date": "2021-03-24",
+      "rows": 30,
+      "avg_close": 1309.7347290039063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2021-03-25 00:00:00+05:30 to 2021-05-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91394.99\n  High: \u20b91518.39\n  Low: \u20b91310.83\n  Total Volume: 10,797,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2021-03-25",
+      "end_date": "2021-05-11",
+      "rows": 30,
+      "avg_close": 1394.9884114583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2021-05-12 00:00:00+05:30 to 2021-06-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91699.60\n  High: \u20b91941.49\n  Low: \u20b91501.47\n  Total Volume: 12,377,664",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2021-05-12",
+      "end_date": "2021-06-23",
+      "rows": 30,
+      "avg_close": 1699.601912434896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2021-06-24 00:00:00+05:30 to 2021-08-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91868.08\n  High: \u20b91958.95\n  Low: \u20b91751.63\n  Total Volume: 8,212,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2021-06-24",
+      "end_date": "2021-08-05",
+      "rows": 30,
+      "avg_close": 1868.0762817382813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2021-08-06 00:00:00+05:30 to 2021-09-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92047.90\n  High: \u20b92449.78\n  Low: \u20b91766.40\n  Total Volume: 20,121,499",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2021-08-06",
+      "end_date": "2021-09-20",
+      "rows": 30,
+      "avg_close": 2047.9020263671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2021-09-21 00:00:00+05:30 to 2021-11-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92334.63\n  High: \u20b92505.90\n  Low: \u20b92171.49\n  Total Volume: 21,833,499",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2021-09-21",
+      "end_date": "2021-11-02",
+      "rows": 30,
+      "avg_close": 2334.634912109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2021-11-03 00:00:00+05:30 to 2021-12-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92353.50\n  High: \u20b92496.76\n  Low: \u20b92164.94\n  Total Volume: 10,791,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2021-11-03",
+      "end_date": "2021-12-16",
+      "rows": 30,
+      "avg_close": 2353.5038167317707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2021-12-17 00:00:00+05:30 to 2022-01-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92423.25\n  High: \u20b92642.38\n  Low: \u20b92230.89\n  Total Volume: 15,251,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2021-12-17",
+      "end_date": "2022-01-28",
+      "rows": 30,
+      "avg_close": 2423.2537516276043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2022-01-31 00:00:00+05:30 to 2022-03-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92317.59\n  High: \u20b92482.68\n  Low: \u20b92152.97\n  Total Volume: 9,035,316",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2022-01-31",
+      "end_date": "2022-03-14",
+      "rows": 30,
+      "avg_close": 2317.587711588542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2022-03-15 00:00:00+05:30 to 2022-04-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92457.29\n  High: \u20b92682.62\n  Low: \u20b92298.30\n  Total Volume: 13,289,452",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2022-03-15",
+      "end_date": "2022-04-28",
+      "rows": 30,
+      "avg_close": 2457.292757161458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2022-04-29 00:00:00+05:30 to 2022-06-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92405.69\n  High: \u20b92544.96\n  Low: \u20b92262.42\n  Total Volume: 9,175,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2022-04-29",
+      "end_date": "2022-06-10",
+      "rows": 30,
+      "avg_close": 2405.68515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2022-06-13 00:00:00+05:30 to 2022-07-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92153.29\n  High: \u20b92224.79\n  Low: \u20b92033.74\n  Total Volume: 12,798,538",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2022-06-13",
+      "end_date": "2022-07-22",
+      "rows": 30,
+      "avg_close": 2153.289794921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2022-07-25 00:00:00+05:30 to 2022-09-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92355.19\n  High: \u20b92476.08\n  Low: \u20b92172.87\n  Total Volume: 9,295,217",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2022-07-25",
+      "end_date": "2022-09-07",
+      "rows": 30,
+      "avg_close": 2355.19150390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2022-09-08 00:00:00+05:30 to 2022-10-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92553.20\n  High: \u20b92705.86\n  Low: \u20b92455.85\n  Total Volume: 9,861,236",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2022-09-08",
+      "end_date": "2022-10-20",
+      "rows": 30,
+      "avg_close": 2553.1961181640627,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2022-10-21 00:00:00+05:30 to 2022-12-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92613.53\n  High: \u20b92766.00\n  Low: \u20b92480.06\n  Total Volume: 11,336,138",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2022-10-21",
+      "end_date": "2022-12-05",
+      "rows": 30,
+      "avg_close": 2613.5297607421876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2022-12-06 00:00:00+05:30 to 2023-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92644.29\n  High: \u20b92952.97\n  Low: \u20b92474.41\n  Total Volume: 13,066,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2022-12-06",
+      "end_date": "2023-01-16",
+      "rows": 30,
+      "avg_close": 2644.293741861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2023-01-17 00:00:00+05:30 to 2023-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92892.05\n  High: \u20b93032.94\n  Low: \u20b92674.66\n  Total Volume: 11,101,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2023-01-17",
+      "end_date": "2023-02-28",
+      "rows": 30,
+      "avg_close": 2892.054191080729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2023-03-01 00:00:00+05:30 to 2023-04-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92909.39\n  High: \u20b93066.95\n  Low: \u20b92735.54\n  Total Volume: 8,255,972",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2023-03-01",
+      "end_date": "2023-04-18",
+      "rows": 30,
+      "avg_close": 2909.3891438802084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2023-04-19 00:00:00+05:30 to 2023-05-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93252.45\n  High: \u20b93427.99\n  Low: \u20b93062.76\n  Total Volume: 10,187,925",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2023-04-19",
+      "end_date": "2023-05-31",
+      "rows": 30,
+      "avg_close": 3252.4549886067707,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2023-06-01 00:00:00+05:30 to 2023-07-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93513.41\n  High: \u20b93776.53\n  Low: \u20b93383.75\n  Total Volume: 11,055,510",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2023-06-01",
+      "end_date": "2023-07-13",
+      "rows": 30,
+      "avg_close": 3513.4097574869793,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2023-07-14 00:00:00+05:30 to 2023-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94609.92\n  High: \u20b95083.07\n  Low: \u20b93835.13\n  Total Volume: 30,975,158",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2023-07-14",
+      "end_date": "2023-08-25",
+      "rows": 30,
+      "avg_close": 4609.917065429688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2023-08-28 00:00:00+05:30 to 2023-10-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95141.95\n  High: \u20b95318.86\n  Low: \u20b94892.37\n  Total Volume: 15,406,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2023-08-28",
+      "end_date": "2023-10-10",
+      "rows": 30,
+      "avg_close": 5141.951871744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2023-10-11 00:00:00+05:30 to 2023-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95116.22\n  High: \u20b95412.51\n  Low: \u20b94822.49\n  Total Volume: 16,068,412",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2023-10-11",
+      "end_date": "2023-11-23",
+      "rows": 30,
+      "avg_close": 5116.218310546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2023-11-24 00:00:00+05:30 to 2024-01-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95386.04\n  High: \u20b95634.34\n  Low: \u20b95110.69\n  Total Volume: 19,951,951",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2023-11-24",
+      "end_date": "2024-01-08",
+      "rows": 30,
+      "avg_close": 5386.044254557291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2024-01-09 00:00:00+05:30 to 2024-02-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94364.75\n  High: \u20b94862.13\n  Low: \u20b93839.19\n  Total Volume: 62,196,175",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2024-01-09",
+      "end_date": "2024-02-21",
+      "rows": 30,
+      "avg_close": 4364.7524007161455,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2024-02-22 00:00:00+05:30 to 2024-04-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94877.83\n  High: \u20b95262.79\n  Low: \u20b94632.88\n  Total Volume: 13,574,246",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2024-02-22",
+      "end_date": "2024-04-08",
+      "rows": 30,
+      "avg_close": 4877.825992838541,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2024-04-09 00:00:00+05:30 to 2024-05-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95808.98\n  High: \u20b96625.80\n  Low: \u20b95195.28\n  Total Volume: 16,601,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2024-04-09",
+      "end_date": "2024-05-24",
+      "rows": 30,
+      "avg_close": 5808.981087239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2024-05-27 00:00:00+05:30 to 2024-07-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96798.17\n  High: \u20b97187.11\n  Low: \u20b96390.85\n  Total Volume: 23,639,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2024-05-27",
+      "end_date": "2024-07-08",
+      "rows": 30,
+      "avg_close": 6798.173160807291,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2024-07-09 00:00:00+05:30 to 2024-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96523.30\n  High: \u20b96820.04\n  Low: \u20b96172.11\n  Total Volume: 15,600,708",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2024-07-09",
+      "end_date": "2024-08-21",
+      "rows": 30,
+      "avg_close": 6523.302587890625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2024-08-22 00:00:00+05:30 to 2024-10-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96735.30\n  High: \u20b97291.40\n  Low: \u20b96439.81\n  Total Volume: 11,943,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2024-08-22",
+      "end_date": "2024-10-03",
+      "rows": 30,
+      "avg_close": 6735.29794921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2024-10-04 00:00:00+05:30 to 2024-11-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96792.12\n  High: \u20b97447.62\n  Low: \u20b96266.83\n  Total Volume: 12,482,902",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2024-10-04",
+      "end_date": "2024-11-14",
+      "rows": 30,
+      "avg_close": 6792.119921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2024-11-18 00:00:00+05:30 to 2024-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97136.90\n  High: \u20b97499.38\n  Low: \u20b96372.69\n  Total Volume: 7,767,087",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2024-11-18",
+      "end_date": "2024-12-31",
+      "rows": 30,
+      "avg_close": 7136.900634765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-01-01 00:00:00+05:30 to 2025-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96318.64\n  High: \u20b97349.52\n  Low: \u20b95612.10\n  Total Volume: 13,566,650",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-01-01",
+      "end_date": "2025-02-10",
+      "rows": 30,
+      "avg_close": 6318.642903645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-02-11 00:00:00+05:30 to 2025-03-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95200.67\n  High: \u20b95808.79\n  Low: \u20b94653.51\n  Total Volume: 33,845,658",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-02-11",
+      "end_date": "2025-03-26",
+      "rows": 30,
+      "avg_close": 5200.670621744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-03-27 00:00:00+05:30 to 2025-05-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95424.95\n  High: \u20b95974.07\n  Low: \u20b94907.14\n  Total Volume: 13,821,703",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-03-27",
+      "end_date": "2025-05-14",
+      "rows": 30,
+      "avg_close": 5424.95390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-05-15 00:00:00+05:30 to 2025-06-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96017.05\n  High: \u20b96441.00\n  Low: \u20b95789.60\n  Total Volume: 9,156,624",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-05-15",
+      "end_date": "2025-06-25",
+      "rows": 30,
+      "avg_close": 6017.046923828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-06-26 00:00:00+05:30 to 2025-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b96799.92\n  High: \u20b97042.00\n  Low: \u20b96468.50\n  Total Volume: 11,273,880",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-06-26",
+      "end_date": "2025-08-06",
+      "rows": 30,
+      "avg_close": 6799.916666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-08-07 00:00:00+05:30 to 2025-09-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97141.67\n  High: \u20b97549.00\n  Low: \u20b96741.00\n  Total Volume: 6,426,871",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-08-07",
+      "end_date": "2025-09-19",
+      "rows": 30,
+      "avg_close": 7141.666666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-09-22 00:00:00+05:30 to 2025-11-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97564.48\n  High: \u20b97845.00\n  Low: \u20b97278.00\n  Total Volume: 8,363,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-09-22",
+      "end_date": "2025-11-04",
+      "rows": 30,
+      "avg_close": 7564.483333333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-11-06 00:00:00+05:30 to 2025-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97440.12\n  High: \u20b97721.00\n  Low: \u20b97025.00\n  Total Volume: 7,107,991",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-11-06",
+      "end_date": "2025-12-17",
+      "rows": 30,
+      "avg_close": 7440.116666666667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for POLYCAB_INDIA\nPeriod: 2025-12-18 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b97393.65\n  High: \u20b97897.00\n  Low: \u20b96722.00\n  Total Volume: 13,425,317",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "POLYCAB_INDIA",
+      "start_date": "2025-12-18",
+      "end_date": "2026-01-30",
+      "rows": 30,
+      "avg_close": 7393.65,
+      "data_type": "market_data"
+    }
+  }
+]

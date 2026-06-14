@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98711.29\n  High: \u20b99492.90\n  Low: \u20b98209.00\n  Total Volume: 8,696,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 8711.291731770832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98599.21\n  High: \u20b99008.85\n  Low: \u20b98154.85\n  Total Volume: 8,890,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 8599.213264973958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b98996.31\n  High: \u20b99176.90\n  Low: \u20b98684.25\n  Total Volume: 9,815,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 8996.306673177083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99211.57\n  High: \u20b99467.50\n  Low: \u20b98830.15\n  Total Volume: 10,492,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 9211.5716796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99967.89\n  High: \u20b910376.15\n  Low: \u20b99564.95\n  Total Volume: 12,016,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 9967.893326822918,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910369.63\n  High: \u20b910715.65\n  Low: \u20b910207.40\n  Total Volume: 8,070,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 10369.63330078125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910331.36\n  High: \u20b910582.25\n  Low: \u20b99722.35\n  Total Volume: 10,198,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 10331.355013020833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99511.72\n  High: \u20b99842.75\n  Low: \u20b99078.10\n  Total Volume: 8,483,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 9511.718359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910145.00\n  High: \u20b910752.85\n  Low: \u20b99450.50\n  Total Volume: 7,393,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 10145.00498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b910719.80\n  High: \u20b910978.05\n  Low: \u20b910513.55\n  Total Volume: 7,752,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 10719.795084635416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911070.03\n  High: \u20b911385.10\n  Low: \u20b910801.75\n  Total Volume: 9,140,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 11070.02509765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911848.05\n  High: \u20b912186.50\n  Low: \u20b911477.05\n  Total Volume: 9,587,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 11848.0482421875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912513.72\n  High: \u20b913026.95\n  Low: \u20b911957.90\n  Total Volume: 8,661,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 12513.72001953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913120.25\n  High: \u20b913677.40\n  Low: \u20b912571.55\n  Total Volume: 7,908,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 13120.251627604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913433.97\n  High: \u20b913830.35\n  Low: \u20b913024.00\n  Total Volume: 7,169,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 13433.973274739583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913730.69\n  High: \u20b914132.60\n  Low: \u20b913409.10\n  Total Volume: 8,343,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 13730.688313802084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914642.90\n  High: \u20b914875.15\n  Low: \u20b913963.95\n  Total Volume: 8,529,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 14642.896744791668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914279.41\n  High: \u20b914905.75\n  Low: \u20b913813.25\n  Total Volume: 11,042,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 14279.410091145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914158.70\n  High: \u20b914639.25\n  Low: \u20b913510.55\n  Total Volume: 10,561,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 14158.7,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914317.89\n  High: \u20b914737.40\n  Low: \u20b914023.95\n  Total Volume: 11,550,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 14317.886653645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914350.22\n  High: \u20b914661.65\n  Low: \u20b914054.75\n  Total Volume: 14,441,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 14350.2150390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914702.79\n  High: \u20b915124.95\n  Low: \u20b914108.85\n  Total Volume: 14,556,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 14702.790006510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913556.84\n  High: \u20b914421.25\n  Low: \u20b912525.40\n  Total Volume: 15,390,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 13556.844986979168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913224.02\n  High: \u20b913877.30\n  Low: \u20b912479.85\n  Total Volume: 16,186,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 13224.02333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913721.10\n  High: \u20b914149.30\n  Low: \u20b913298.25\n  Total Volume: 13,157,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 13721.10498046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913156.37\n  High: \u20b913659.95\n  Low: \u20b912581.20\n  Total Volume: 16,841,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 13156.3716796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913301.77\n  High: \u20b913565.30\n  Low: \u20b912984.10\n  Total Volume: 15,112,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 13301.766536458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912939.31\n  High: \u20b913478.40\n  Low: \u20b912418.85\n  Total Volume: 15,218,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 12939.311588541666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912972.00\n  High: \u20b913311.35\n  Low: \u20b912528.50\n  Total Volume: 11,564,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 12972.001627604166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912191.17\n  High: \u20b912776.65\n  Low: \u20b911878.70\n  Total Volume: 19,190,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 12191.171647135418,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912931.47\n  High: \u20b913703.55\n  Low: \u20b912100.75\n  Total Volume: 44,247,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 12931.474869791668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913934.69\n  High: \u20b914249.95\n  Low: \u20b913681.15\n  Total Volume: 172,128,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2019-10-17",
+      "end_date": "2019-12-02",
+      "rows": 30,
+      "avg_close": 13934.691666666668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2019-12-03 00:00:00+05:30 to 2020-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913711.37\n  High: \u20b913990.20\n  Low: \u20b913481.00\n  Total Volume: 83,853,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2019-12-03",
+      "end_date": "2020-01-14",
+      "rows": 30,
+      "avg_close": 13711.371744791666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2020-01-15 00:00:00+05:30 to 2020-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914051.54\n  High: \u20b914251.35\n  Low: \u20b913673.15\n  Total Volume: 122,406,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2020-01-15",
+      "end_date": "2020-02-26",
+      "rows": 30,
+      "avg_close": 14051.53828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2020-02-27 00:00:00+05:30 to 2020-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911776.03\n  High: \u20b913657.65\n  Low: \u20b99683.40\n  Total Volume: 176,049,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2020-02-27",
+      "end_date": "2020-04-15",
+      "rows": 30,
+      "avg_close": 11776.026627604168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2020-04-16 00:00:00+05:30 to 2020-05-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912063.17\n  High: \u20b912524.90\n  Low: \u20b911730.35\n  Total Volume: 171,736,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2020-04-16",
+      "end_date": "2020-05-29",
+      "rows": 30,
+      "avg_close": 12063.171712239584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2020-06-01 00:00:00+05:30 to 2020-07-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913024.20\n  High: \u20b913466.25\n  Low: \u20b912663.35\n  Total Volume: 291,489,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2020-06-01",
+      "end_date": "2020-07-10",
+      "rows": 30,
+      "avg_close": 13024.196614583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2020-07-13 00:00:00+05:30 to 2020-08-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913752.32\n  High: \u20b914269.85\n  Low: \u20b913404.00\n  Total Volume: 132,140,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2020-07-13",
+      "end_date": "2020-08-21",
+      "rows": 30,
+      "avg_close": 13752.319921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2020-08-24 00:00:00+05:30 to 2020-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914057.11\n  High: \u20b914394.55\n  Low: \u20b913417.25\n  Total Volume: 193,144,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2020-08-24",
+      "end_date": "2020-10-05",
+      "rows": 30,
+      "avg_close": 14057.11171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2020-10-06 00:00:00+05:30 to 2020-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914176.79\n  High: \u20b914570.05\n  Low: \u20b913931.10\n  Total Volume: 75,013,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2020-10-06",
+      "end_date": "2020-11-17",
+      "rows": 30,
+      "avg_close": 14176.788411458334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2020-11-18 00:00:00+05:30 to 2020-12-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915237.77\n  High: \u20b915678.10\n  Low: \u20b914603.70\n  Total Volume: 107,317,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2020-11-18",
+      "end_date": "2020-12-31",
+      "rows": 30,
+      "avg_close": 15237.773372395834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2021-01-04 00:00:00+05:30 to 2021-02-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916131.47\n  High: \u20b916388.50\n  Low: \u20b915492.10\n  Total Volume: 126,480,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2021-01-04",
+      "end_date": "2021-02-18",
+      "rows": 30,
+      "avg_close": 16131.4716796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2021-02-19 00:00:00+05:30 to 2021-04-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916040.56\n  High: \u20b916368.35\n  Low: \u20b915655.70\n  Total Volume: 75,738,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2021-02-19",
+      "end_date": "2021-04-06",
+      "rows": 30,
+      "avg_close": 16040.56171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2021-04-07 00:00:00+05:30 to 2021-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916237.07\n  High: \u20b916814.35\n  Low: \u20b915796.50\n  Total Volume: 49,801,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2021-04-07",
+      "end_date": "2021-05-27",
+      "rows": 30,
+      "avg_close": 16237.0716796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2021-05-28 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917329.79\n  High: \u20b917609.20\n  Low: \u20b916767.55\n  Total Volume: 88,562,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2021-05-28",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 17329.78671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917917.20\n  High: \u20b918264.75\n  Low: \u20b917598.20\n  Total Volume: 10,859,307,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 17917.2033203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919146.03\n  High: \u20b919458.80\n  Low: \u20b918278.15\n  Total Volume: 201,040,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 19146.026692708332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919401.94\n  High: \u20b919969.55\n  Low: \u20b918817.55\n  Total Volume: 82,087,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 19401.935221354168,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918931.47\n  High: \u20b919387.70\n  Low: \u20b918355.90\n  Total Volume: 165,616,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 18931.471809895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919105.51\n  High: \u20b919648.05\n  Low: \u20b918379.00\n  Total Volume: 108,091,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 19105.509895833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917980.79\n  High: \u20b918811.50\n  Low: \u20b917066.10\n  Total Volume: 82,315,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 17980.7916015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918195.31\n  High: \u20b918859.30\n  Low: \u20b917162.70\n  Total Volume: 59,340,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 18195.308203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917646.14\n  High: \u20b918355.30\n  Low: \u20b916897.15\n  Total Volume: 50,037,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 17646.140104166665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918760.32\n  High: \u20b919423.95\n  Low: \u20b917594.65\n  Total Volume: 36,222,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 18760.316731770832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919690.22\n  High: \u20b920234.45\n  Low: \u20b919303.40\n  Total Volume: 56,435,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 19690.2166015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919697.55\n  High: \u20b920213.05\n  Low: \u20b919325.50\n  Total Volume: 37,583,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 19697.554947916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920203.53\n  High: \u20b920543.40\n  Low: \u20b919858.85\n  Total Volume: 37,521,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 20203.528450520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919656.06\n  High: \u20b919969.25\n  Low: \u20b919113.60\n  Total Volume: 890,820,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-06",
+      "rows": 30,
+      "avg_close": 19656.060091145835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2023-02-07 00:00:00+05:30 to 2023-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919231.22\n  High: \u20b919601.35\n  Low: \u20b918829.30\n  Total Volume: 37,102,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2023-02-07",
+      "end_date": "2023-03-21",
+      "rows": 30,
+      "avg_close": 19231.223177083335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2023-03-22 00:00:00+05:30 to 2023-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919411.54\n  High: \u20b920238.95\n  Low: \u20b918725.70\n  Total Volume: 19,225,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2023-03-22",
+      "end_date": "2023-05-09",
+      "rows": 30,
+      "avg_close": 19411.535091145834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2023-05-10 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920917.52\n  High: \u20b921782.65\n  Low: \u20b920345.05\n  Total Volume: 9,753,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2023-05-10",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 20917.516731770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921986.13\n  High: \u20b922491.00\n  Low: \u20b921373.25\n  Total Volume: 10,129,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-02",
+      "rows": 30,
+      "avg_close": 21986.131705729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2023-08-03 00:00:00+05:30 to 2023-09-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922005.23\n  High: \u20b922608.40\n  Low: \u20b921609.35\n  Total Volume: 362,152,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2023-08-03",
+      "end_date": "2023-09-14",
+      "rows": 30,
+      "avg_close": 22005.234895833335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2023-09-15 00:00:00+05:30 to 2023-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922029.11\n  High: \u20b922345.60\n  Low: \u20b921524.05\n  Total Volume: 8,644,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2023-09-15",
+      "end_date": "2023-10-31",
+      "rows": 30,
+      "avg_close": 22029.106770833332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2023-11-01 00:00:00+05:30 to 2023-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922540.77\n  High: \u20b923333.35\n  Low: \u20b921573.45\n  Total Volume: 9,619,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2023-11-01",
+      "end_date": "2023-12-14",
+      "rows": 30,
+      "avg_close": 22540.7716796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2023-12-15 00:00:00+05:30 to 2024-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923888.81\n  High: \u20b924306.35\n  Low: \u20b923127.20\n  Total Volume: 11,677,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2023-12-15",
+      "end_date": "2024-01-31",
+      "rows": 30,
+      "avg_close": 23888.809895833332,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2024-02-01 00:00:00+05:30 to 2024-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b924812.07\n  High: \u20b925249.95\n  Low: \u20b924146.30\n  Total Volume: 13,121,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2024-02-01",
+      "end_date": "2024-03-15",
+      "rows": 30,
+      "avg_close": 24812.068489583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2024-03-18 00:00:00+05:30 to 2024-05-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926219.61\n  High: \u20b927295.80\n  Low: \u20b924775.05\n  Total Volume: 15,898,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2024-03-18",
+      "end_date": "2024-05-03",
+      "rows": 30,
+      "avg_close": 26219.6099609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2024-05-06 00:00:00+05:30 to 2024-06-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928911.12\n  High: \u20b930670.65\n  Low: \u20b927225.90\n  Total Volume: 16,413,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2024-05-06",
+      "end_date": "2024-06-18",
+      "rows": 30,
+      "avg_close": 28911.120052083334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2024-06-19 00:00:00+05:30 to 2024-07-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930698.08\n  High: \u20b931305.80\n  Low: \u20b930114.70\n  Total Volume: 13,702,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2024-06-19",
+      "end_date": "2024-07-31",
+      "rows": 30,
+      "avg_close": 30698.079947916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2024-08-01 00:00:00+05:30 to 2024-09-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930741.45\n  High: \u20b931342.65\n  Low: \u20b930018.70\n  Total Volume: 10,186,900",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2024-08-01",
+      "end_date": "2024-09-12",
+      "rows": 30,
+      "avg_close": 30741.454947916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2024-09-13 00:00:00+05:30 to 2024-10-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b931432.35\n  High: \u20b932761.40\n  Low: \u20b929144.90\n  Total Volume: 11,301,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2024-09-13",
+      "end_date": "2024-10-25",
+      "rows": 30,
+      "avg_close": 31432.353385416667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2024-10-28 00:00:00+05:30 to 2024-12-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928853.07\n  High: \u20b929511.00\n  Low: \u20b927606.00\n  Total Volume: 9,858,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2024-10-28",
+      "end_date": "2024-12-10",
+      "rows": 30,
+      "avg_close": 28853.071744791665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2024-12-11 00:00:00+05:30 to 2025-01-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928080.32\n  High: \u20b929519.30\n  Low: \u20b926977.15\n  Total Volume: 8,107,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2024-12-11",
+      "end_date": "2025-01-23",
+      "rows": 30,
+      "avg_close": 28080.323307291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2025-01-24 00:00:00+05:30 to 2025-03-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926251.88\n  High: \u20b927463.40\n  Low: \u20b924934.40\n  Total Volume: 12,155,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2025-01-24",
+      "end_date": "2025-03-07",
+      "rows": 30,
+      "avg_close": 26251.8767578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2025-03-10 00:00:00+05:30 to 2025-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b926105.96\n  High: \u20b927381.05\n  Low: \u20b925025.70\n  Total Volume: 10,959,000",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2025-03-10",
+      "end_date": "2025-04-25",
+      "rows": 30,
+      "avg_close": 26105.964973958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2025-04-28 00:00:00+05:30 to 2025-06-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927764.81\n  High: \u20b928811.30\n  Low: \u20b926751.10\n  Total Volume: 8,938,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2025-04-28",
+      "end_date": "2025-06-09",
+      "rows": 30,
+      "avg_close": 27764.814973958335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2025-06-10 00:00:00+05:30 to 2025-07-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928732.19\n  High: \u20b929288.60\n  Low: \u20b928023.35\n  Total Volume: 9,205,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2025-06-10",
+      "end_date": "2025-07-21",
+      "rows": 30,
+      "avg_close": 28732.18671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2025-07-22 00:00:00+05:30 to 2025-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928968.38\n  High: \u20b929889.45\n  Low: \u20b928134.05\n  Total Volume: 10,082,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2025-07-22",
+      "end_date": "2025-09-03",
+      "rows": 30,
+      "avg_close": 28968.3798828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2025-09-04 00:00:00+05:30 to 2025-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930083.98\n  High: \u20b930583.15\n  Low: \u20b929663.40\n  Total Volume: 12,588,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2025-09-04",
+      "end_date": "2025-10-16",
+      "rows": 30,
+      "avg_close": 30083.976822916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2025-10-17 00:00:00+05:30 to 2025-12-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930222.67\n  High: \u20b930502.10\n  Low: \u20b929915.10\n  Total Volume: 11,604,500",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2025-10-17",
+      "end_date": "2025-12-01",
+      "rows": 30,
+      "avg_close": 30222.6650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2025-12-02 00:00:00+05:30 to 2026-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930346.77\n  High: \u20b931048.35\n  Low: \u20b929722.15\n  Total Volume: 13,494,400",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2025-12-02",
+      "end_date": "2026-01-14",
+      "rows": 30,
+      "avg_close": 30346.7685546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for NIFTY_MNC\nPeriod: 2026-01-16 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930256.80\n  High: \u20b930556.20\n  Low: \u20b929925.00\n  Total Volume: 6,069,600",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "NIFTY_MNC",
+      "start_date": "2026-01-16",
+      "end_date": "2026-01-30",
+      "rows": 10,
+      "avg_close": 30256.8048828125,
+      "data_type": "market_data"
+    }
+  }
+]

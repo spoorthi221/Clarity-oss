@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911105.99\n  High: \u20b912508.83\n  Low: \u20b99281.97\n  Total Volume: 351,816",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 11105.985514322916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b99894.72\n  High: \u20b911005.87\n  Low: \u20b98955.46\n  Total Volume: 597,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 9894.720475260418,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b911642.31\n  High: \u20b912279.04\n  Low: \u20b910945.10\n  Total Volume: 200,788",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 11642.314322916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912371.96\n  High: \u20b912999.40\n  Low: \u20b911726.99\n  Total Volume: 265,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 12371.95693359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912502.61\n  High: \u20b913555.72\n  Low: \u20b911997.87\n  Total Volume: 311,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 12502.60986328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913388.30\n  High: \u20b913916.15\n  Low: \u20b912785.42\n  Total Volume: 247,075",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 13388.29521484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b914426.10\n  High: \u20b915318.02\n  Low: \u20b912891.12\n  Total Volume: 408,177",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 14426.101009114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912053.23\n  High: \u20b912735.62\n  Low: \u20b911369.79\n  Total Volume: 309,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 12053.226822916668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b912811.62\n  High: \u20b913209.01\n  Low: \u20b911789.48\n  Total Volume: 274,806",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 12811.61591796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913130.88\n  High: \u20b913489.09\n  Low: \u20b912644.32\n  Total Volume: 286,683",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 13130.883072916668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913117.00\n  High: \u20b913606.09\n  Low: \u20b912568.22\n  Total Volume: 292,784",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 13117.00283203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b913824.57\n  High: \u20b915363.59\n  Low: \u20b912895.10\n  Total Volume: 660,193",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 13824.5677734375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915354.18\n  High: \u20b916257.03\n  Low: \u20b914851.76\n  Total Volume: 468,869",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 15354.1771484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b915992.79\n  High: \u20b917282.82\n  Low: \u20b914529.30\n  Total Volume: 365,123",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 15992.7921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917489.22\n  High: \u20b918714.86\n  Low: \u20b916794.05\n  Total Volume: 354,237",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 17489.21875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920330.40\n  High: \u20b922140.01\n  Low: \u20b918222.66\n  Total Volume: 589,004",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 20330.4041015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921688.26\n  High: \u20b923420.64\n  Low: \u20b920189.54\n  Total Volume: 626,371",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 21688.257747395834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919786.52\n  High: \u20b920949.66\n  Low: \u20b917566.62\n  Total Volume: 551,907",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 19786.518294270834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921145.71\n  High: \u20b923270.56\n  Low: \u20b918626.46\n  Total Volume: 511,821",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 21145.7123046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922057.49\n  High: \u20b923196.14\n  Low: \u20b921098.89\n  Total Volume: 507,164",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 22057.487174479167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925191.43\n  High: \u20b927120.39\n  Low: \u20b922340.88\n  Total Volume: 704,077",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 25191.431705729166,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929305.25\n  High: \u20b933154.04\n  Low: \u20b926082.20\n  Total Volume: 1,539,337",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 29305.254752604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b929056.48\n  High: \u20b931247.90\n  Low: \u20b925836.35\n  Total Volume: 1,032,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 29056.483854166665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b925786.77\n  High: \u20b927805.43\n  Low: \u20b923392.64\n  Total Volume: 1,285,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 25786.774934895835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922254.82\n  High: \u20b923372.79\n  Low: \u20b920287.78\n  Total Volume: 1,453,686",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 22254.823111979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921184.49\n  High: \u20b922442.74\n  Low: \u20b919045.51\n  Total Volume: 1,495,752",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 21184.486653645832,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922229.35\n  High: \u20b923772.38\n  Low: \u20b920713.47\n  Total Volume: 1,002,459",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 22229.3529296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b920290.01\n  High: \u20b921960.57\n  Low: \u20b918052.07\n  Total Volume: 1,531,197",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 20290.012174479165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919059.38\n  High: \u20b919515.70\n  Low: \u20b918550.64\n  Total Volume: 705,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 19059.375651041668,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917310.06\n  High: \u20b919251.19\n  Low: \u20b916497.71\n  Total Volume: 755,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 17310.058463541667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919109.39\n  High: \u20b922287.36\n  Low: \u20b916509.19\n  Total Volume: 987,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 19109.389127604165,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921729.68\n  High: \u20b924093.86\n  Low: \u20b920115.05\n  Total Volume: 917,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 21729.6833984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b921144.76\n  High: \u20b922282.80\n  Low: \u20b920311.38\n  Total Volume: 712,751",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 21144.76015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b922808.60\n  High: \u20b924669.98\n  Low: \u20b921050.11\n  Total Volume: 1,211,720",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 22808.604622395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b917882.69\n  High: \u20b920829.01\n  Low: \u20b915510.99\n  Total Volume: 1,120,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 17882.686979166665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b916610.77\n  High: \u20b917587.35\n  Low: \u20b915833.57\n  Total Volume: 1,200,397",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 16610.774967447916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918351.21\n  High: \u20b919512.52\n  Low: \u20b916712.41\n  Total Volume: 1,431,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 18351.213997395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918150.93\n  High: \u20b918719.42\n  Low: \u20b917637.13\n  Total Volume: 870,877",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 18150.926692708334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b918282.87\n  High: \u20b920208.54\n  Low: \u20b917052.57\n  Total Volume: 2,399,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 18282.867903645834,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b919516.65\n  High: \u20b920867.18\n  Low: \u20b918486.11\n  Total Volume: 1,483,116",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 19516.6525390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b923062.79\n  High: \u20b926648.56\n  Low: \u20b920542.44\n  Total Volume: 1,871,069",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 23062.7908203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927318.22\n  High: \u20b930158.13\n  Low: \u20b925665.11\n  Total Volume: 1,434,742",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 27318.224479166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b927369.54\n  High: \u20b929221.69\n  Low: \u20b926116.21\n  Total Volume: 1,407,702",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 27369.539973958334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928184.50\n  High: \u20b929411.97\n  Low: \u20b926764.70\n  Total Volume: 872,958",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 28184.499544270835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b928647.10\n  High: \u20b930220.44\n  Low: \u20b926611.01\n  Total Volume: 1,078,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 28647.0958984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930107.65\n  High: \u20b931683.10\n  Low: \u20b927960.61\n  Total Volume: 705,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 30107.648046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b930255.51\n  High: \u20b931521.05\n  Low: \u20b928768.47\n  Total Volume: 657,423",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 30255.506640625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934177.94\n  High: \u20b937057.10\n  Low: \u20b930145.14\n  Total Volume: 1,019,651",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 34177.9388671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937749.11\n  High: \u20b939167.03\n  Low: \u20b936155.38\n  Total Volume: 814,943",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 37749.111328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939694.15\n  High: \u20b942568.18\n  Low: \u20b936414.89\n  Total Volume: 561,442",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 39694.15325520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939401.90\n  High: \u20b941245.02\n  Low: \u20b937340.26\n  Total Volume: 713,097",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 39401.90377604167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941920.04\n  High: \u20b944542.72\n  Low: \u20b938444.38\n  Total Volume: 540,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 41920.03893229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940920.99\n  High: \u20b943738.09\n  Low: \u20b938839.93\n  Total Volume: 744,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 40920.98528645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940310.71\n  High: \u20b943706.09\n  Low: \u20b937268.48\n  Total Volume: 614,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 40310.711588541664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947181.19\n  High: \u20b948964.52\n  Low: \u20b944259.03\n  Total Volume: 524,098",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 47181.192578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b948845.81\n  High: \u20b951605.08\n  Low: \u20b946344.49\n  Total Volume: 671,992",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 48845.813671875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946339.36\n  High: \u20b951054.84\n  Low: \u20b944103.53\n  Total Volume: 588,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 46339.36341145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941442.45\n  High: \u20b944942.40\n  Low: \u20b938520.95\n  Total Volume: 619,651",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 41442.44765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937674.92\n  High: \u20b939055.65\n  Low: \u20b936367.80\n  Total Volume: 658,965",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 37674.92200520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936020.74\n  High: \u20b937139.36\n  Low: \u20b934897.09\n  Total Volume: 750,242",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 36020.74361979167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939210.85\n  High: \u20b941385.61\n  Low: \u20b936084.62\n  Total Volume: 1,128,378",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 39210.854166666664,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936408.60\n  High: \u20b937847.27\n  Low: \u20b934698.05\n  Total Volume: 702,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 36408.59973958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937436.90\n  High: \u20b939815.48\n  Low: \u20b935119.47\n  Total Volume: 766,103",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 37436.89856770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938492.87\n  High: \u20b940974.64\n  Low: \u20b937353.61\n  Total Volume: 817,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 38492.870833333334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936534.57\n  High: \u20b938147.30\n  Low: \u20b935717.74\n  Total Volume: 616,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 36534.56848958333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b936528.88\n  High: \u20b937911.36\n  Low: \u20b935264.04\n  Total Volume: 879,952",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 36528.884375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b935629.37\n  High: \u20b937013.67\n  Low: \u20b934844.96\n  Total Volume: 763,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 35629.37096354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b933875.93\n  High: \u20b935244.11\n  Low: \u20b932239.00\n  Total Volume: 897,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 33875.933203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934312.68\n  High: \u20b936261.62\n  Low: \u20b933328.38\n  Total Volume: 967,425",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 34312.681380208334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b937572.86\n  High: \u20b939369.25\n  Low: \u20b934988.99\n  Total Volume: 781,178",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 37572.85559895833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b939961.01\n  High: \u20b941652.38\n  Low: \u20b938323.85\n  Total Volume: 645,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 39961.00546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941221.36\n  High: \u20b942529.88\n  Low: \u20b939525.12\n  Total Volume: 687,876",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 41221.359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b943609.49\n  High: \u20b947061.11\n  Low: \u20b940606.33\n  Total Volume: 873,793",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 43609.48515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946158.12\n  High: \u20b948535.49\n  Low: \u20b943814.52\n  Total Volume: 1,185,076",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 46158.12395833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b945346.27\n  High: \u20b948118.27\n  Low: \u20b941514.90\n  Total Volume: 1,066,512",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 45346.268359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b940792.03\n  High: \u20b943418.69\n  Low: \u20b939333.07\n  Total Volume: 671,245",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 40792.026953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944239.84\n  High: \u20b946543.22\n  Low: \u20b940859.55\n  Total Volume: 691,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 44239.83580729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b946222.51\n  High: \u20b948379.73\n  Low: \u20b944579.89\n  Total Volume: 748,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 46222.511067708336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b947304.35\n  High: \u20b949114.86\n  Low: \u20b945429.27\n  Total Volume: 674,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 47304.34947916667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b944544.01\n  High: \u20b946700.82\n  Low: \u20b943266.79\n  Total Volume: 665,257",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 44544.00872395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b941224.97\n  High: \u20b942738.47\n  Low: \u20b939633.39\n  Total Volume: 617,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 41224.973828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b938167.31\n  High: \u20b940590.34\n  Low: \u20b935695.00\n  Total Volume: 955,495",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 38167.31171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for PAGE_INDUSTRIES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b934773.70\n  High: \u20b936735.00\n  Low: \u20b932520.00\n  Total Volume: 679,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "PAGE_INDUSTRIES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 27,
+      "avg_close": 34773.7037037037,
+      "data_type": "market_data"
+    }
+  }
+]

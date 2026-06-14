@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9119.88\n  High: \u20b9141.85\n  Low: \u20b994.16\n  Total Volume: 127,938,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 119.87876663208007,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9109.82\n  High: \u20b9126.55\n  Low: \u20b994.36\n  Total Volume: 129,965,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 109.81655502319336,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9118.96\n  High: \u20b9130.17\n  Low: \u20b9112.25\n  Total Volume: 154,680,590",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 118.96477686564127,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9103.66\n  High: \u20b9112.65\n  Low: \u20b997.43\n  Total Volume: 271,116,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 103.65749562581381,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9115.87\n  High: \u20b9124.67\n  Low: \u20b9110.91\n  Total Volume: 168,585,090",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 115.87368214925131,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9108.94\n  High: \u20b9121.48\n  Low: \u20b992.39\n  Total Volume: 246,599,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 108.93575490315756,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b999.09\n  High: \u20b9112.30\n  Low: \u20b987.43\n  Total Volume: 232,407,640",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 99.08665084838867,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.21\n  High: \u20b990.58\n  Low: \u20b976.88\n  Total Volume: 134,344,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 84.21273956298828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b984.78\n  High: \u20b998.62\n  Low: \u20b979.61\n  Total Volume: 222,534,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 84.78072001139323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9101.61\n  High: \u20b9109.33\n  Low: \u20b995.13\n  Total Volume: 184,488,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 101.60887756347657,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9102.69\n  High: \u20b9109.40\n  Low: \u20b996.73\n  Total Volume: 112,003,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 102.68968989054362,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b995.11\n  High: \u20b9102.86\n  Low: \u20b989.01\n  Total Volume: 206,974,060",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 95.10572026570638,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9111.32\n  High: \u20b9129.73\n  Low: \u20b989.41\n  Total Volume: 345,446,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 111.32020696004231,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9133.51\n  High: \u20b9142.40\n  Low: \u20b9122.84\n  Total Volume: 325,385,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 133.50950139363607,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9146.30\n  High: \u20b9161.10\n  Low: \u20b9132.98\n  Total Volume: 352,625,650",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 146.30238087972006,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9167.28\n  High: \u20b9176.86\n  Low: \u20b9156.85\n  Total Volume: 189,133,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 167.28258056640624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9183.92\n  High: \u20b9223.91\n  Low: \u20b9166.14\n  Total Volume: 314,191,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 183.9192103068034,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9198.57\n  High: \u20b9216.77\n  Low: \u20b9191.41\n  Total Volume: 262,129,950",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 198.57210184733074,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9229.76\n  High: \u20b9246.63\n  Low: \u20b9202.04\n  Total Volume: 312,647,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 229.75537516276043,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.61\n  High: \u20b9267.78\n  Low: \u20b9235.42\n  Total Volume: 346,246,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 249.60672353108723,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.14\n  High: \u20b9280.86\n  Low: \u20b9261.92\n  Total Volume: 192,202,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 273.1375305175781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9291.15\n  High: \u20b9306.83\n  Low: \u20b9273.77\n  Total Volume: 226,260,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 291.1503122965495,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9250.39\n  High: \u20b9284.17\n  Low: \u20b9221.21\n  Total Volume: 214,303,115",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 250.39311777750652,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9228.76\n  High: \u20b9262.49\n  Low: \u20b9205.02\n  Total Volume: 308,320,630",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 228.75738220214845,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9246.21\n  High: \u20b9265.95\n  Low: \u20b9235.46\n  Total Volume: 310,359,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 246.2072728474935,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.71\n  High: \u20b9274.43\n  Low: \u20b9229.36\n  Total Volume: 451,925,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 249.71173553466798,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9272.76\n  High: \u20b9288.20\n  Low: \u20b9250.40\n  Total Volume: 257,339,085",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 272.7625264485677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.73\n  High: \u20b9264.48\n  Low: \u20b9236.20\n  Total Volume: 206,646,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 255.72629038492838,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9249.52\n  High: \u20b9266.69\n  Low: \u20b9237.08\n  Total Volume: 145,841,410",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 249.52471720377605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.95\n  High: \u20b9246.82\n  Low: \u20b9217.26\n  Total Volume: 188,005,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 231.94741923014323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.87\n  High: \u20b9286.85\n  Low: \u20b9231.29\n  Total Volume: 153,716,685",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 255.86925150553387,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9309.20\n  High: \u20b9322.21\n  Low: \u20b9265.01\n  Total Volume: 159,629,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 309.2009796142578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9320.52\n  High: \u20b9341.60\n  Low: \u20b9308.17\n  Total Volume: 117,052,815",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 320.5243621826172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.54\n  High: \u20b9385.80\n  Low: \u20b9339.45\n  Total Volume: 150,002,785",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 360.5407389322917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9294.77\n  High: \u20b9365.58\n  Low: \u20b9243.09\n  Total Volume: 244,788,930",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 294.76527201334636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9309.86\n  High: \u20b9337.41\n  Low: \u20b9281.45\n  Total Volume: 230,185,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 309.86497701009114,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9338.04\n  High: \u20b9353.03\n  Low: \u20b9328.01\n  Total Volume: 185,564,320",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 338.0426483154297,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.50\n  High: \u20b9389.61\n  Low: \u20b9320.88\n  Total Volume: 146,650,835",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 353.50000915527346,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9447.86\n  High: \u20b9479.57\n  Low: \u20b9391.66\n  Total Volume: 186,496,575",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 447.8555847167969,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9448.90\n  High: \u20b9491.44\n  Low: \u20b9426.79\n  Total Volume: 118,754,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 448.8954243977865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9515.07\n  High: \u20b9555.40\n  Low: \u20b9480.39\n  Total Volume: 174,474,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 515.0706888834635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9547.92\n  High: \u20b9579.44\n  Low: \u20b9512.86\n  Total Volume: 156,471,520",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 547.9235127766927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9586.93\n  High: \u20b9634.35\n  Low: \u20b9552.29\n  Total Volume: 120,854,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 586.9312235514323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9563.45\n  High: \u20b9585.23\n  Low: \u20b9540.43\n  Total Volume: 84,332,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 563.4521504720052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9617.11\n  High: \u20b9651.86\n  Low: \u20b9555.45\n  Total Volume: 107,106,380",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 617.1083923339844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9660.92\n  High: \u20b9749.30\n  Low: \u20b9606.78\n  Total Volume: 99,823,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 660.9160176595052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9784.09\n  High: \u20b9825.87\n  Low: \u20b9728.32\n  Total Volume: 99,612,195",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 784.0879292805989,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9793.91\n  High: \u20b9897.56\n  Low: \u20b9728.06\n  Total Volume: 111,410,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 793.9125956217448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9751.71\n  High: \u20b9795.68\n  Low: \u20b9704.72\n  Total Volume: 61,299,335",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 751.7138000488281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9715.24\n  High: \u20b9779.71\n  Low: \u20b9643.18\n  Total Volume: 97,292,460",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 715.2449117024739,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9586.42\n  High: \u20b9682.32\n  Low: \u20b9498.59\n  Total Volume: 203,650,340",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 586.4170491536458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9538.34\n  High: \u20b9589.77\n  Low: \u20b9506.25\n  Total Volume: 167,614,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 538.3392506917318,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9503.71\n  High: \u20b9562.10\n  Low: \u20b9460.56\n  Total Volume: 103,760,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 503.71082763671876,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9542.09\n  High: \u20b9580.38\n  Low: \u20b9486.44\n  Total Volume: 97,432,603",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 542.0944254557292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9581.36\n  High: \u20b9616.25\n  Low: \u20b9546.79\n  Total Volume: 130,708,261",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 581.3589762369792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9610.09\n  High: \u20b9635.18\n  Low: \u20b9586.98\n  Total Volume: 97,837,491",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 610.0855000813802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9566.14\n  High: \u20b9616.10\n  Low: \u20b9533.27\n  Total Volume: 76,792,123",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 566.1369771321614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9509.99\n  High: \u20b9535.31\n  Low: \u20b9485.48\n  Total Volume: 60,497,167",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 509.9856811523438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9460.91\n  High: \u20b9507.29\n  Low: \u20b9427.30\n  Total Volume: 63,485,208",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 460.9129302978516,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9435.50\n  High: \u20b9457.70\n  Low: \u20b9419.45\n  Total Volume: 67,160,677",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 435.4987731933594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9463.90\n  High: \u20b9488.41\n  Low: \u20b9435.44\n  Total Volume: 80,827,120",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 463.89903157552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9486.89\n  High: \u20b9499.04\n  Low: \u20b9468.91\n  Total Volume: 54,517,770",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 486.88892720540366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9483.43\n  High: \u20b9515.19\n  Low: \u20b9465.18\n  Total Volume: 71,009,837",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 483.43292032877605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9527.65\n  High: \u20b9549.45\n  Low: \u20b9483.41\n  Total Volume: 97,876,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 527.6542744954427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9516.93\n  High: \u20b9542.78\n  Low: \u20b9492.67\n  Total Volume: 63,446,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 516.9251820882162,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9557.69\n  High: \u20b9579.24\n  Low: \u20b9522.61\n  Total Volume: 66,286,732",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 557.6946858723958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9501.65\n  High: \u20b9530.93\n  Low: \u20b9470.16\n  Total Volume: 96,515,254",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 501.6501129150391,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9455.10\n  High: \u20b9491.62\n  Low: \u20b9429.36\n  Total Volume: 88,843,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 455.09599609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9458.13\n  High: \u20b9489.28\n  Low: \u20b9433.99\n  Total Volume: 106,859,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 458.1294260660807,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9538.50\n  High: \u20b9573.11\n  Low: \u20b9492.12\n  Total Volume: 120,197,779",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 538.5028900146484,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.33\n  High: \u20b9656.46\n  Low: \u20b9559.18\n  Total Volume: 91,893,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 599.3285563151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9665.71\n  High: \u20b9707.62\n  Low: \u20b9628.06\n  Total Volume: 57,669,646",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 665.7110493977865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9605.18\n  High: \u20b9635.74\n  Low: \u20b9566.11\n  Total Volume: 68,058,328",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 605.1799112955729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.61\n  High: \u20b9737.91\n  Low: \u20b9609.14\n  Total Volume: 54,031,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 673.6089436848958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9705.08\n  High: \u20b9765.27\n  Low: \u20b9637.54\n  Total Volume: 60,651,718",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 705.0824076334635,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9645.51\n  High: \u20b9712.16\n  Low: \u20b9595.31\n  Total Volume: 73,128,255",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 645.5062662760416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9692.36\n  High: \u20b9719.40\n  Low: \u20b9659.70\n  Total Volume: 51,584,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 692.3645670572917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9679.86\n  High: \u20b9711.76\n  Low: \u20b9654.41\n  Total Volume: 49,965,279",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 679.8597147623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9673.36\n  High: \u20b9708.81\n  Low: \u20b9630.05\n  Total Volume: 30,086,281",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 673.3619608561198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9636.94\n  High: \u20b9663.80\n  Low: \u20b9619.15\n  Total Volume: 47,232,807",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 636.9433329264323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9603.74\n  High: \u20b9630.40\n  Low: \u20b9583.25\n  Total Volume: 43,149,909",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 603.7400065104167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9588.60\n  High: \u20b9615.30\n  Low: \u20b9554.05\n  Total Volume: 63,793,168",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 588.5966674804688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for JUBILANT_FOODWORKS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9532.60\n  High: \u20b9568.50\n  Low: \u20b9488.30\n  Total Volume: 57,445,219",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "JUBILANT_FOODWORKS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 532.5999962942941,
+      "data_type": "market_data"
+    }
+  }
+]

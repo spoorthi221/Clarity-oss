@@ -1,0 +1,782 @@
+[
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2018-04-02 00:00:00+05:30 to 2018-05-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9459.94\n  High: \u20b9474.40\n  Low: \u20b9440.22\n  Total Volume: 2,875,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2018-04-02",
+      "end_date": "2018-05-14",
+      "rows": 30,
+      "avg_close": 459.9430867513021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2018-05-15 00:00:00+05:30 to 2018-06-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.69\n  High: \u20b9446.37\n  Low: \u20b9371.92\n  Total Volume: 2,266,570",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2018-05-15",
+      "end_date": "2018-06-25",
+      "rows": 30,
+      "avg_close": 411.6864288330078,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2018-06-26 00:00:00+05:30 to 2018-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9350.12\n  High: \u20b9404.51\n  Low: \u20b9319.17\n  Total Volume: 1,935,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2018-06-26",
+      "end_date": "2018-08-06",
+      "rows": 30,
+      "avg_close": 350.12066141764325,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2018-08-07 00:00:00+05:30 to 2018-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9381.85\n  High: \u20b9407.05\n  Low: \u20b9357.17\n  Total Volume: 1,321,094",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2018-08-07",
+      "end_date": "2018-09-21",
+      "rows": 30,
+      "avg_close": 381.85398457845054,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2018-09-24 00:00:00+05:30 to 2018-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9322.90\n  High: \u20b9359.91\n  Low: \u20b9306.31\n  Total Volume: 673,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2018-09-24",
+      "end_date": "2018-11-06",
+      "rows": 30,
+      "avg_close": 322.8963907877604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2018-11-07 00:00:00+05:30 to 2018-12-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.34\n  High: \u20b9379.73\n  Low: \u20b9309.39\n  Total Volume: 2,432,110",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2018-11-07",
+      "end_date": "2018-12-20",
+      "rows": 30,
+      "avg_close": 330.3424479166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2018-12-21 00:00:00+05:30 to 2019-02-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9318.15\n  High: \u20b9336.30\n  Low: \u20b9291.22\n  Total Volume: 1,433,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2018-12-21",
+      "end_date": "2019-02-01",
+      "rows": 30,
+      "avg_close": 318.1465342203776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2019-02-04 00:00:00+05:30 to 2019-03-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.31\n  High: \u20b9293.04\n  Low: \u20b9253.50\n  Total Volume: 1,905,594",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2019-02-04",
+      "end_date": "2019-03-19",
+      "rows": 30,
+      "avg_close": 273.30982818603513,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2019-03-20 00:00:00+05:30 to 2019-05-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9293.88\n  High: \u20b9305.87\n  Low: \u20b9270.75\n  Total Volume: 1,286,332",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2019-03-20",
+      "end_date": "2019-05-08",
+      "rows": 30,
+      "avg_close": 293.8775889078776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2019-05-09 00:00:00+05:30 to 2019-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9288.94\n  High: \u20b9313.87\n  Low: \u20b9267.04\n  Total Volume: 1,874,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2019-05-09",
+      "end_date": "2019-06-20",
+      "rows": 30,
+      "avg_close": 288.93848978678386,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2019-06-21 00:00:00+05:30 to 2019-08-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9290.95\n  High: \u20b9305.51\n  Low: \u20b9276.50\n  Total Volume: 1,548,228",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2019-06-21",
+      "end_date": "2019-08-01",
+      "rows": 30,
+      "avg_close": 290.9453979492188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2019-08-02 00:00:00+05:30 to 2019-09-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.48\n  High: \u20b9309.77\n  Low: \u20b9267.36\n  Total Volume: 702,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2019-08-02",
+      "end_date": "2019-09-18",
+      "rows": 30,
+      "avg_close": 281.48411966959634,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2019-09-19 00:00:00+05:30 to 2019-11-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9309.98\n  High: \u20b9333.53\n  Low: \u20b9293.19\n  Total Volume: 1,543,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2019-09-19",
+      "end_date": "2019-11-04",
+      "rows": 30,
+      "avg_close": 309.9768056233724,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2019-11-05 00:00:00+05:30 to 2019-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.17\n  High: \u20b9342.62\n  Low: \u20b9317.26\n  Total Volume: 1,231,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2019-11-05",
+      "end_date": "2019-12-17",
+      "rows": 30,
+      "avg_close": 329.17221883138023,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2019-12-18 00:00:00+05:30 to 2020-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9329.99\n  High: \u20b9371.06\n  Low: \u20b9303.75\n  Total Volume: 2,580,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2019-12-18",
+      "end_date": "2020-01-29",
+      "rows": 30,
+      "avg_close": 329.99293111165366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2020-01-30 00:00:00+05:30 to 2020-03-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9302.04\n  High: \u20b9345.64\n  Low: \u20b9226.58\n  Total Volume: 3,205,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2020-01-30",
+      "end_date": "2020-03-13",
+      "rows": 30,
+      "avg_close": 302.0361022949219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2020-03-16 00:00:00+05:30 to 2020-04-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9238.82\n  High: \u20b9254.62\n  Low: \u20b9215.98\n  Total Volume: 2,788,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2020-03-16",
+      "end_date": "2020-04-30",
+      "rows": 30,
+      "avg_close": 238.8237055460612,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2020-05-04 00:00:00+05:30 to 2020-06-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9252.14\n  High: \u20b9298.58\n  Low: \u20b9222.36\n  Total Volume: 7,075,238",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2020-05-04",
+      "end_date": "2020-06-15",
+      "rows": 30,
+      "avg_close": 252.1357442220052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2020-06-16 00:00:00+05:30 to 2020-07-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9377.92\n  High: \u20b9441.67\n  Low: \u20b9314.85\n  Total Volume: 43,577,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2020-06-16",
+      "end_date": "2020-07-27",
+      "rows": 30,
+      "avg_close": 377.9185791015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2020-07-28 00:00:00+05:30 to 2020-09-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9469.31\n  High: \u20b9582.97\n  Low: \u20b9393.18\n  Total Volume: 108,696,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2020-07-28",
+      "end_date": "2020-09-07",
+      "rows": 30,
+      "avg_close": 469.3063161214193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2020-09-08 00:00:00+05:30 to 2020-10-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.79\n  High: \u20b9391.94\n  Low: \u20b9323.37\n  Total Volume: 39,243,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2020-09-08",
+      "end_date": "2020-10-20",
+      "rows": 30,
+      "avg_close": 359.7915415445963,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2020-10-21 00:00:00+05:30 to 2020-12-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9334.43\n  High: \u20b9373.96\n  Low: \u20b9297.84\n  Total Volume: 29,595,386",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2020-10-21",
+      "end_date": "2020-12-02",
+      "rows": 30,
+      "avg_close": 334.42768046061195,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2020-12-03 00:00:00+05:30 to 2021-01-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9397.00\n  High: \u20b9462.71\n  Low: \u20b9363.96\n  Total Volume: 44,206,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2020-12-03",
+      "end_date": "2021-01-14",
+      "rows": 30,
+      "avg_close": 397.00194295247394,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2021-01-15 00:00:00+05:30 to 2021-02-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9457.12\n  High: \u20b9502.69\n  Low: \u20b9416.75\n  Total Volume: 42,325,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2021-01-15",
+      "end_date": "2021-02-26",
+      "rows": 30,
+      "avg_close": 457.12379557291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2021-03-01 00:00:00+05:30 to 2021-04-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9477.64\n  High: \u20b9510.10\n  Low: \u20b9445.03\n  Total Volume: 20,495,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2021-03-01",
+      "end_date": "2021-04-15",
+      "rows": 30,
+      "avg_close": 477.6384511311849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2021-04-16 00:00:00+05:30 to 2021-05-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9457.27\n  High: \u20b9481.47\n  Low: \u20b9437.03\n  Total Volume: 10,660,346",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2021-04-16",
+      "end_date": "2021-05-31",
+      "rows": 30,
+      "avg_close": 457.27236328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2021-06-01 00:00:00+05:30 to 2021-07-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9488.47\n  High: \u20b9533.18\n  Low: \u20b9465.32\n  Total Volume: 24,038,986",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2021-06-01",
+      "end_date": "2021-07-12",
+      "rows": 30,
+      "avg_close": 488.46698506673175,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2021-07-13 00:00:00+05:30 to 2021-08-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9512.36\n  High: \u20b9580.22\n  Low: \u20b9495.86\n  Total Volume: 32,179,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2021-07-13",
+      "end_date": "2021-08-25",
+      "rows": 30,
+      "avg_close": 512.3575948079427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2021-08-26 00:00:00+05:30 to 2021-10-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9636.37\n  High: \u20b9665.61\n  Low: \u20b9599.44\n  Total Volume: 80,908,024",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2021-08-26",
+      "end_date": "2021-10-07",
+      "rows": 30,
+      "avg_close": 636.3675455729167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2021-10-08 00:00:00+05:30 to 2021-11-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9637.83\n  High: \u20b9688.13\n  Low: \u20b9588.80\n  Total Volume: 58,998,112",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2021-10-08",
+      "end_date": "2021-11-23",
+      "rows": 30,
+      "avg_close": 637.8254923502604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2021-11-24 00:00:00+05:30 to 2022-01-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.52\n  High: \u20b9646.22\n  Low: \u20b9568.59\n  Total Volume: 29,218,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2021-11-24",
+      "end_date": "2022-01-04",
+      "rows": 30,
+      "avg_close": 596.5230244954427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-01-05 00:00:00+05:30 to 2022-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9644.72\n  High: \u20b9678.04\n  Low: \u20b9586.29\n  Total Volume: 44,772,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-01-05",
+      "end_date": "2022-02-16",
+      "rows": 30,
+      "avg_close": 644.7150634765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-02-17 00:00:00+05:30 to 2022-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9660.90\n  High: \u20b9729.82\n  Low: \u20b9611.05\n  Total Volume: 46,835,468",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-02-17",
+      "end_date": "2022-04-01",
+      "rows": 30,
+      "avg_close": 660.8999287923177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-04-04 00:00:00+05:30 to 2022-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9773.67\n  High: \u20b9832.11\n  Low: \u20b9722.92\n  Total Volume: 59,965,394",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-04-04",
+      "end_date": "2022-05-18",
+      "rows": 30,
+      "avg_close": 773.6666097005208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-05-19 00:00:00+05:30 to 2022-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9872.25\n  High: \u20b9909.08\n  Low: \u20b9807.12\n  Total Volume: 65,486,644",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-05-19",
+      "end_date": "2022-06-29",
+      "rows": 30,
+      "avg_close": 872.250791422526,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-06-30 00:00:00+05:30 to 2022-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9902.53\n  High: \u20b91084.19\n  Low: \u20b9825.48\n  Total Volume: 62,633,932",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-06-30",
+      "end_date": "2022-08-11",
+      "rows": 30,
+      "avg_close": 902.5254130045573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-08-12 00:00:00+05:30 to 2022-09-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91143.25\n  High: \u20b91256.98\n  Low: \u20b91066.22\n  Total Volume: 76,215,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-08-12",
+      "end_date": "2022-09-26",
+      "rows": 30,
+      "avg_close": 1143.246232096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-09-27 00:00:00+05:30 to 2022-11-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91169.91\n  High: \u20b91246.69\n  Low: \u20b91097.50\n  Total Volume: 53,752,154",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-09-27",
+      "end_date": "2022-11-10",
+      "rows": 30,
+      "avg_close": 1169.9065511067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-11-11 00:00:00+05:30 to 2022-12-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91294.96\n  High: \u20b91348.45\n  Low: \u20b91192.11\n  Total Volume: 60,873,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-11-11",
+      "end_date": "2022-12-22",
+      "rows": 30,
+      "avg_close": 1294.9591512044271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2022-12-23 00:00:00+05:30 to 2023-02-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91202.29\n  High: \u20b91236.80\n  Low: \u20b91133.63\n  Total Volume: 43,328,328",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2022-12-23",
+      "end_date": "2023-02-03",
+      "rows": 30,
+      "avg_close": 1202.2947591145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2023-02-06 00:00:00+05:30 to 2023-03-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91270.70\n  High: \u20b91387.18\n  Low: \u20b91164.10\n  Total Volume: 86,582,836",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2023-02-06",
+      "end_date": "2023-03-20",
+      "rows": 30,
+      "avg_close": 1270.701973470052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2023-03-21 00:00:00+05:30 to 2023-05-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91359.73\n  High: \u20b91466.68\n  Low: \u20b91218.13\n  Total Volume: 76,429,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2023-03-21",
+      "end_date": "2023-05-08",
+      "rows": 30,
+      "avg_close": 1359.7264282226563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2023-05-09 00:00:00+05:30 to 2023-06-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91592.04\n  High: \u20b91899.84\n  Low: \u20b91422.08\n  Total Volume: 120,075,036",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2023-05-09",
+      "end_date": "2023-06-19",
+      "rows": 30,
+      "avg_close": 1592.035750325521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2023-06-20 00:00:00+05:30 to 2023-08-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91859.15\n  High: \u20b91933.07\n  Low: \u20b91776.46\n  Total Volume: 82,092,184",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2023-06-20",
+      "end_date": "2023-08-01",
+      "rows": 30,
+      "avg_close": 1859.1525024414063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2023-08-02 00:00:00+05:30 to 2023-09-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91904.31\n  High: \u20b92010.85\n  Low: \u20b91824.91\n  Total Volume: 55,291,700",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2023-08-02",
+      "end_date": "2023-09-13",
+      "rows": 30,
+      "avg_close": 1904.3123046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2023-09-14 00:00:00+05:30 to 2023-10-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91890.95\n  High: \u20b91955.52\n  Low: \u20b91772.88\n  Total Volume: 39,011,899",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2023-09-14",
+      "end_date": "2023-10-30",
+      "rows": 30,
+      "avg_close": 1890.9546834309897,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2023-10-31 00:00:00+05:30 to 2023-12-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92209.10\n  High: \u20b92734.73\n  Low: \u20b91785.47\n  Total Volume: 67,203,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2023-10-31",
+      "end_date": "2023-12-13",
+      "rows": 30,
+      "avg_close": 2209.095080566406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2023-12-14 00:00:00+05:30 to 2024-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92826.65\n  High: \u20b92968.65\n  Low: \u20b92611.45\n  Total Volume: 48,853,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2023-12-14",
+      "end_date": "2024-01-29",
+      "rows": 30,
+      "avg_close": 2826.6513834635416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2024-01-30 00:00:00+05:30 to 2024-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93009.84\n  High: \u20b93326.81\n  Low: \u20b92787.92\n  Total Volume: 52,927,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2024-01-30",
+      "end_date": "2024-03-12",
+      "rows": 30,
+      "avg_close": 3009.8440836588543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2024-03-13 00:00:00+05:30 to 2024-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93452.25\n  High: \u20b93964.50\n  Low: \u20b92941.03\n  Total Volume: 64,653,094",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2024-03-13",
+      "end_date": "2024-04-29",
+      "rows": 30,
+      "avg_close": 3452.2515787760417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2024-04-30 00:00:00+05:30 to 2024-06-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94445.49\n  High: \u20b95203.82\n  Low: \u20b93665.81\n  Total Volume: 133,877,805",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2024-04-30",
+      "end_date": "2024-06-12",
+      "rows": 30,
+      "avg_close": 4445.488118489583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2024-06-13 00:00:00+05:30 to 2024-07-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b95202.52\n  High: \u20b95547.51\n  Low: \u20b94736.69\n  Total Volume: 114,267,516",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2024-06-13",
+      "end_date": "2024-07-26",
+      "rows": 30,
+      "avg_close": 5202.51923828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2024-07-29 00:00:00+05:30 to 2024-09-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94689.44\n  High: \u20b94963.39\n  Low: \u20b94454.52\n  Total Volume: 58,691,952",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2024-07-29",
+      "end_date": "2024-09-09",
+      "rows": 30,
+      "avg_close": 4689.435091145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2024-09-10 00:00:00+05:30 to 2024-10-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94403.86\n  High: \u20b94636.08\n  Low: \u20b94122.05\n  Total Volume: 48,431,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2024-09-10",
+      "end_date": "2024-10-22",
+      "rows": 30,
+      "avg_close": 4403.860416666666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2024-10-23 00:00:00+05:30 to 2024-12-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94246.27\n  High: \u20b94520.76\n  Low: \u20b93941.52\n  Total Volume: 45,179,802",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2024-10-23",
+      "end_date": "2024-12-05",
+      "rows": 30,
+      "avg_close": 4246.266813151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2024-12-06 00:00:00+05:30 to 2025-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94217.37\n  High: \u20b94627.13\n  Low: \u20b93748.38\n  Total Volume: 39,315,296",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2024-12-06",
+      "end_date": "2025-01-17",
+      "rows": 30,
+      "avg_close": 4217.370849609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2025-01-20 00:00:00+05:30 to 2025-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93607.21\n  High: \u20b94143.42\n  Low: \u20b93077.83\n  Total Volume: 61,750,183",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2025-01-20",
+      "end_date": "2025-02-28",
+      "rows": 30,
+      "avg_close": 3607.205069986979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2025-03-03 00:00:00+05:30 to 2025-04-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93829.15\n  High: \u20b94304.70\n  Low: \u20b93176.35\n  Total Volume: 71,651,206",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2025-03-03",
+      "end_date": "2025-04-17",
+      "rows": 30,
+      "avg_close": 3829.152482096354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2025-04-21 00:00:00+05:30 to 2025-06-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94671.64\n  High: \u20b95110.49\n  Low: \u20b94182.31\n  Total Volume: 89,261,377",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2025-04-21",
+      "end_date": "2025-06-02",
+      "rows": 30,
+      "avg_close": 4671.641438802083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2025-06-03 00:00:00+05:30 to 2025-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94945.02\n  High: \u20b95094.94\n  Low: \u20b94776.61\n  Total Volume: 46,551,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2025-06-03",
+      "end_date": "2025-07-14",
+      "rows": 30,
+      "avg_close": 4945.020654296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2025-07-15 00:00:00+05:30 to 2025-08-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94553.10\n  High: \u20b94880.36\n  Low: \u20b94383.60\n  Total Volume: 35,698,165",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2025-07-15",
+      "end_date": "2025-08-26",
+      "rows": 30,
+      "avg_close": 4553.097932942708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2025-08-28 00:00:00+05:30 to 2025-10-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94675.12\n  High: \u20b94916.20\n  Low: \u20b94332.60\n  Total Volume: 33,590,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2025-08-28",
+      "end_date": "2025-10-09",
+      "rows": 30,
+      "avg_close": 4675.123372395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2025-10-10 00:00:00+05:30 to 2025-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94744.85\n  High: \u20b94878.50\n  Low: \u20b94445.10\n  Total Volume: 31,508,467",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2025-10-10",
+      "end_date": "2025-11-24",
+      "rows": 30,
+      "avg_close": 4744.850016276042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2025-11-25 00:00:00+05:30 to 2026-01-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94395.14\n  High: \u20b94542.40\n  Low: \u20b94228.40\n  Total Volume: 25,216,268",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2025-11-25",
+      "end_date": "2026-01-06",
+      "rows": 30,
+      "avg_close": 4395.143310546875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for HINDUSTAN_AERONAUTICS\nPeriod: 2026-01-07 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94456.47\n  High: \u20b94624.00\n  Low: \u20b94259.40\n  Total Volume: 16,390,981",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "HINDUSTAN_AERONAUTICS",
+      "start_date": "2026-01-07",
+      "end_date": "2026-01-30",
+      "rows": 17,
+      "avg_close": 4456.470588235294,
+      "data_type": "market_data"
+    }
+  }
+]

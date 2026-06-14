@@ -1,0 +1,854 @@
+[
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2017-07-11 00:00:00+05:30 to 2017-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9285.35\n  High: \u20b9343.20\n  Low: \u20b9262.93\n  Total Volume: 277,966,326",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2017-07-11",
+      "end_date": "2017-08-22",
+      "rows": 30,
+      "avg_close": 285.3464324951172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2017-08-23 00:00:00+05:30 to 2017-10-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9275.97\n  High: \u20b9290.86\n  Low: \u20b9260.82\n  Total Volume: 28,253,820",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2017-08-23",
+      "end_date": "2017-10-05",
+      "rows": 30,
+      "avg_close": 275.9655039469401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2017-10-06 00:00:00+05:30 to 2017-11-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9299.71\n  High: \u20b9332.92\n  Low: \u20b9283.17\n  Total Volume: 28,423,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2017-10-06",
+      "end_date": "2017-11-17",
+      "rows": 30,
+      "avg_close": 299.7103739420573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2017-11-20 00:00:00+05:30 to 2018-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9337.41\n  High: \u20b9359.64\n  Low: \u20b9323.51\n  Total Volume: 18,285,506",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2017-11-20",
+      "end_date": "2018-01-01",
+      "rows": 30,
+      "avg_close": 337.409521484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-01-02 00:00:00+05:30 to 2018-02-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9333.32\n  High: \u20b9357.72\n  Low: \u20b9294.71\n  Total Volume: 12,293,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-01-02",
+      "end_date": "2018-02-14",
+      "rows": 30,
+      "avg_close": 333.321137491862,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-02-15 00:00:00+05:30 to 2018-04-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9291.95\n  High: \u20b9318.97\n  Low: \u20b9284.48\n  Total Volume: 7,799,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-02-15",
+      "end_date": "2018-04-02",
+      "rows": 30,
+      "avg_close": 291.9482493082682,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-04-03 00:00:00+05:30 to 2018-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9337.15\n  High: \u20b9366.12\n  Low: \u20b9312.44\n  Total Volume: 14,013,202",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-04-03",
+      "end_date": "2018-05-15",
+      "rows": 30,
+      "avg_close": 337.14882100423176,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-05-16 00:00:00+05:30 to 2018-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9347.25\n  High: \u20b9357.92\n  Low: \u20b9337.81\n  Total Volume: 9,724,450",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-05-16",
+      "end_date": "2018-06-26",
+      "rows": 30,
+      "avg_close": 347.2472778320313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-06-27 00:00:00+05:30 to 2018-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9322.43\n  High: \u20b9337.76\n  Low: \u20b9312.59\n  Total Volume: 46,859,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-06-27",
+      "end_date": "2018-08-07",
+      "rows": 30,
+      "avg_close": 322.4262959798177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-08-08 00:00:00+05:30 to 2018-09-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9343.95\n  High: \u20b9366.13\n  Low: \u20b9306.57\n  Total Volume: 35,334,936",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-08-08",
+      "end_date": "2018-09-24",
+      "rows": 30,
+      "avg_close": 343.94886881510416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-09-25 00:00:00+05:30 to 2018-11-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.57\n  High: \u20b9313.85\n  Low: \u20b9259.66\n  Total Volume: 29,626,526",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-09-25",
+      "end_date": "2018-11-07",
+      "rows": 30,
+      "avg_close": 281.56947326660156,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-11-09 00:00:00+05:30 to 2018-12-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9297.92\n  High: \u20b9319.22\n  Low: \u20b9266.77\n  Total Volume: 31,182,856",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-11-09",
+      "end_date": "2018-12-21",
+      "rows": 30,
+      "avg_close": 297.91762084960936,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2018-12-24 00:00:00+05:30 to 2019-02-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9304.50\n  High: \u20b9328.09\n  Low: \u20b9285.10\n  Total Volume: 21,749,088",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2018-12-24",
+      "end_date": "2019-02-04",
+      "rows": 30,
+      "avg_close": 304.5022735595703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2019-02-05 00:00:00+05:30 to 2019-03-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9289.28\n  High: \u20b9303.59\n  Low: \u20b9280.48\n  Total Volume: 15,367,300",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2019-02-05",
+      "end_date": "2019-03-20",
+      "rows": 30,
+      "avg_close": 289.2830423990885,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2019-03-22 00:00:00+05:30 to 2019-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9300.27\n  High: \u20b9320.36\n  Low: \u20b9274.14\n  Total Volume: 22,638,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2019-03-22",
+      "end_date": "2019-05-09",
+      "rows": 30,
+      "avg_close": 300.2665608723958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2019-05-10 00:00:00+05:30 to 2019-06-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9340.95\n  High: \u20b9352.91\n  Low: \u20b9318.42\n  Total Volume: 14,569,758",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2019-05-10",
+      "end_date": "2019-06-21",
+      "rows": 30,
+      "avg_close": 340.95057678222656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2019-06-24 00:00:00+05:30 to 2019-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9334.38\n  High: \u20b9349.98\n  Low: \u20b9314.88\n  Total Volume: 13,153,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2019-06-24",
+      "end_date": "2019-08-02",
+      "rows": 30,
+      "avg_close": 334.3815511067708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2019-08-05 00:00:00+05:30 to 2019-09-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9333.75\n  High: \u20b9348.26\n  Low: \u20b9315.75\n  Total Volume: 9,927,608",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2019-08-05",
+      "end_date": "2019-09-19",
+      "rows": 30,
+      "avg_close": 333.74842732747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2019-09-20 00:00:00+05:30 to 2019-11-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.78\n  High: \u20b9345.40\n  Low: \u20b9317.76\n  Total Volume: 34,602,106",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2019-09-20",
+      "end_date": "2019-11-05",
+      "rows": 30,
+      "avg_close": 330.77662658691406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2019-11-06 00:00:00+05:30 to 2019-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9394.77\n  High: \u20b9415.94\n  Low: \u20b9331.62\n  Total Volume: 32,933,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2019-11-06",
+      "end_date": "2019-12-18",
+      "rows": 30,
+      "avg_close": 394.7699310302734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2019-12-19 00:00:00+05:30 to 2020-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9431.93\n  High: \u20b9532.69\n  Low: \u20b9390.30\n  Total Volume: 50,581,886",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2019-12-19",
+      "end_date": "2020-01-30",
+      "rows": 30,
+      "avg_close": 431.9291046142578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2020-01-31 00:00:00+05:30 to 2020-03-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9553.74\n  High: \u20b9586.89\n  Low: \u20b9457.74\n  Total Volume: 49,639,034",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2020-01-31",
+      "end_date": "2020-03-16",
+      "rows": 30,
+      "avg_close": 553.7448984781901,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2020-03-17 00:00:00+05:30 to 2020-05-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9268.10\n  High: \u20b9419.43\n  Low: \u20b9231.57\n  Total Volume: 56,726,824",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2020-03-17",
+      "end_date": "2020-05-04",
+      "rows": 30,
+      "avg_close": 268.095925394694,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2020-05-05 00:00:00+05:30 to 2020-06-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9215.68\n  High: \u20b9250.30\n  Low: \u20b9189.13\n  Total Volume: 57,478,328",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2020-05-05",
+      "end_date": "2020-06-16",
+      "rows": 30,
+      "avg_close": 215.67723642985027,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2020-06-17 00:00:00+05:30 to 2020-07-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9307.12\n  High: \u20b9393.68\n  Low: \u20b9233.08\n  Total Volume: 51,017,284",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2020-06-17",
+      "end_date": "2020-07-28",
+      "rows": 30,
+      "avg_close": 307.11578776041665,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2020-07-29 00:00:00+05:30 to 2020-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.57\n  High: \u20b9371.34\n  Low: \u20b9320.40\n  Total Volume: 34,158,568",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2020-07-29",
+      "end_date": "2020-09-08",
+      "rows": 30,
+      "avg_close": 353.5726308186849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2020-09-09 00:00:00+05:30 to 2020-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.45\n  High: \u20b9392.26\n  Low: \u20b9315.62\n  Total Volume: 30,294,762",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2020-09-09",
+      "end_date": "2020-10-21",
+      "rows": 30,
+      "avg_close": 349.4515655517578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2020-10-22 00:00:00+05:30 to 2020-12-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9412.37\n  High: \u20b9445.70\n  Low: \u20b9377.04\n  Total Volume: 40,402,730",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2020-10-22",
+      "end_date": "2020-12-03",
+      "rows": 30,
+      "avg_close": 412.3694132486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2020-12-04 00:00:00+05:30 to 2021-01-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9443.34\n  High: \u20b9469.23\n  Low: \u20b9418.13\n  Total Volume: 52,027,112",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2020-12-04",
+      "end_date": "2021-01-15",
+      "rows": 30,
+      "avg_close": 443.33953755696615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2021-01-18 00:00:00+05:30 to 2021-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9507.09\n  High: \u20b9590.20\n  Low: \u20b9424.20\n  Total Volume: 51,014,602",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2021-01-18",
+      "end_date": "2021-03-01",
+      "rows": 30,
+      "avg_close": 507.0898854573568,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2021-03-02 00:00:00+05:30 to 2021-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9597.94\n  High: \u20b9646.22\n  Low: \u20b9525.10\n  Total Volume: 91,224,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2021-03-02",
+      "end_date": "2021-04-16",
+      "rows": 30,
+      "avg_close": 597.9422220865886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2021-04-19 00:00:00+05:30 to 2021-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9494.87\n  High: \u20b9571.54\n  Low: \u20b9455.47\n  Total Volume: 125,768,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2021-04-19",
+      "end_date": "2021-06-01",
+      "rows": 30,
+      "avg_close": 494.8718292236328,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2021-06-02 00:00:00+05:30 to 2021-07-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9524.96\n  High: \u20b9594.38\n  Low: \u20b9493.81\n  Total Volume: 88,674,780",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2021-06-02",
+      "end_date": "2021-07-13",
+      "rows": 30,
+      "avg_close": 524.964658610026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2021-07-14 00:00:00+05:30 to 2021-08-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9624.57\n  High: \u20b9676.49\n  Low: \u20b9574.38\n  Total Volume: 80,775,524",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2021-07-14",
+      "end_date": "2021-08-26",
+      "rows": 30,
+      "avg_close": 624.5707071940104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2021-08-27 00:00:00+05:30 to 2021-10-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9577.47\n  High: \u20b9644.23\n  Low: \u20b9533.21\n  Total Volume: 140,293,402",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2021-08-27",
+      "end_date": "2021-10-08",
+      "rows": 30,
+      "avg_close": 577.4662638346355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2021-10-11 00:00:00+05:30 to 2021-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9604.77\n  High: \u20b9630.72\n  Low: \u20b9575.75\n  Total Volume: 51,470,390",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2021-10-11",
+      "end_date": "2021-11-24",
+      "rows": 30,
+      "avg_close": 604.7705485026041,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2021-11-25 00:00:00+05:30 to 2022-01-05 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9546.11\n  High: \u20b9592.51\n  Low: \u20b9490.60\n  Total Volume: 84,443,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2021-11-25",
+      "end_date": "2022-01-05",
+      "rows": 30,
+      "avg_close": 546.1105723063151,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-01-06 00:00:00+05:30 to 2022-02-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9642.51\n  High: \u20b9694.92\n  Low: \u20b9580.62\n  Total Volume: 85,211,710",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-01-06",
+      "end_date": "2022-02-17",
+      "rows": 30,
+      "avg_close": 642.5060099283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-02-18 00:00:00+05:30 to 2022-04-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.96\n  High: \u20b9651.09\n  Low: \u20b9529.80\n  Total Volume: 72,697,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-02-18",
+      "end_date": "2022-04-04",
+      "rows": 30,
+      "avg_close": 596.9554809570312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-04-05 00:00:00+05:30 to 2022-05-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9670.92\n  High: \u20b9713.95\n  Low: \u20b9616.44\n  Total Volume: 90,208,610",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-04-05",
+      "end_date": "2022-05-19",
+      "rows": 30,
+      "avg_close": 670.9155944824219,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-05-20 00:00:00+05:30 to 2022-06-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9623.99\n  High: \u20b9666.64\n  Low: \u20b9585.02\n  Total Volume: 84,484,056",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-05-20",
+      "end_date": "2022-06-30",
+      "rows": 30,
+      "avg_close": 623.9877787272136,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-07-01 00:00:00+05:30 to 2022-08-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9589.62\n  High: \u20b9647.37\n  Low: \u20b9547.41\n  Total Volume: 61,426,744",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-07-01",
+      "end_date": "2022-08-12",
+      "rows": 30,
+      "avg_close": 589.6232666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-08-16 00:00:00+05:30 to 2022-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9645.46\n  High: \u20b9678.04\n  Low: \u20b9594.69\n  Total Volume: 52,135,002",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-08-16",
+      "end_date": "2022-09-27",
+      "rows": 30,
+      "avg_close": 645.4611653645833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-09-28 00:00:00+05:30 to 2022-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9599.28\n  High: \u20b9639.90\n  Low: \u20b9571.73\n  Total Volume: 61,855,260",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-09-28",
+      "end_date": "2022-11-11",
+      "rows": 30,
+      "avg_close": 599.2805603027343,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-11-14 00:00:00+05:30 to 2022-12-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9645.70\n  High: \u20b9679.34\n  Low: \u20b9608.38\n  Total Volume: 42,664,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-11-14",
+      "end_date": "2022-12-23",
+      "rows": 30,
+      "avg_close": 645.701835123698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2022-12-26 00:00:00+05:30 to 2023-02-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.04\n  High: \u20b9662.66\n  Low: \u20b9601.46\n  Total Volume: 35,514,689",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2022-12-26",
+      "end_date": "2023-02-06",
+      "rows": 30,
+      "avg_close": 630.0416341145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2023-02-07 00:00:00+05:30 to 2023-03-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9609.70\n  High: \u20b9647.27\n  Low: \u20b9574.72\n  Total Volume: 36,128,283",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2023-02-07",
+      "end_date": "2023-03-21",
+      "rows": 30,
+      "avg_close": 609.70244140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2023-03-22 00:00:00+05:30 to 2023-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9627.26\n  High: \u20b9697.22\n  Low: \u20b9556.10\n  Total Volume: 94,613,990",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2023-03-22",
+      "end_date": "2023-05-09",
+      "rows": 30,
+      "avg_close": 627.2581420898438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2023-05-10 00:00:00+05:30 to 2023-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9753.11\n  High: \u20b9787.14\n  Low: \u20b9689.90\n  Total Volume: 54,760,490",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2023-05-10",
+      "end_date": "2023-06-20",
+      "rows": 30,
+      "avg_close": 753.114111328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2023-06-21 00:00:00+05:30 to 2023-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9750.75\n  High: \u20b9786.60\n  Low: \u20b9719.62\n  Total Volume: 49,367,807",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2023-06-21",
+      "end_date": "2023-08-02",
+      "rows": 30,
+      "avg_close": 750.7465515136719,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2023-08-03 00:00:00+05:30 to 2023-09-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.71\n  High: \u20b9743.71\n  Low: \u20b9696.44\n  Total Volume: 51,226,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2023-08-03",
+      "end_date": "2023-09-14",
+      "rows": 30,
+      "avg_close": 720.7117818196615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2023-09-15 00:00:00+05:30 to 2023-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9712.21\n  High: \u20b9753.33\n  Low: \u20b9664.08\n  Total Volume: 53,068,052",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2023-09-15",
+      "end_date": "2023-10-31",
+      "rows": 30,
+      "avg_close": 712.2123799641927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2023-11-01 00:00:00+05:30 to 2023-12-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9719.37\n  High: \u20b9758.81\n  Low: \u20b9664.88\n  Total Volume: 57,809,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2023-11-01",
+      "end_date": "2023-12-14",
+      "rows": 30,
+      "avg_close": 719.3705668131511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2023-12-15 00:00:00+05:30 to 2024-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9753.75\n  High: \u20b9799.45\n  Low: \u20b9623.49\n  Total Volume: 99,556,832",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2023-12-15",
+      "end_date": "2024-01-30",
+      "rows": 30,
+      "avg_close": 753.7470621744792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2024-01-31 00:00:00+05:30 to 2024-03-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9591.67\n  High: \u20b9634.81\n  Low: \u20b9565.21\n  Total Volume: 101,304,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2024-01-31",
+      "end_date": "2024-03-13",
+      "rows": 30,
+      "avg_close": 591.6735493977865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2024-03-14 00:00:00+05:30 to 2024-04-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9600.00\n  High: \u20b9636.96\n  Low: \u20b9558.33\n  Total Volume: 127,607,417",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2024-03-14",
+      "end_date": "2024-04-30",
+      "rows": 30,
+      "avg_close": 599.9967793782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2024-05-02 00:00:00+05:30 to 2024-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9638.28\n  High: \u20b9669.71\n  Low: \u20b9601.61\n  Total Volume: 120,842,218",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2024-05-02",
+      "end_date": "2024-06-13",
+      "rows": 30,
+      "avg_close": 638.2772888183594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2024-06-14 00:00:00+05:30 to 2024-07-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9655.33\n  High: \u20b9690.51\n  Low: \u20b9628.18\n  Total Volume: 115,208,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2024-06-14",
+      "end_date": "2024-07-29",
+      "rows": 30,
+      "avg_close": 655.3279378255208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2024-07-30 00:00:00+05:30 to 2024-09-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9645.89\n  High: \u20b9717.32\n  Low: \u20b9602.31\n  Total Volume: 96,040,336",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2024-07-30",
+      "end_date": "2024-09-10",
+      "rows": 30,
+      "avg_close": 645.8917907714844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2024-09-11 00:00:00+05:30 to 2024-10-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9711.83\n  High: \u20b9751.57\n  Low: \u20b9637.71\n  Total Volume: 58,138,885",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2024-09-11",
+      "end_date": "2024-10-23",
+      "rows": 30,
+      "avg_close": 711.8321390787761,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2024-10-24 00:00:00+05:30 to 2024-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9596.48\n  High: \u20b9644.85\n  Low: \u20b9560.11\n  Total Volume: 81,226,235",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2024-10-24",
+      "end_date": "2024-12-06",
+      "rows": 30,
+      "avg_close": 596.4827168782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2024-12-09 00:00:00+05:30 to 2025-01-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9570.91\n  High: \u20b9605.25\n  Low: \u20b9536.94\n  Total Volume: 69,924,533",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2024-12-09",
+      "end_date": "2025-01-20",
+      "rows": 30,
+      "avg_close": 570.9142537434896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2025-01-21 00:00:00+05:30 to 2025-03-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9568.30\n  High: \u20b9608.15\n  Low: \u20b9501.78\n  Total Volume: 109,815,973",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2025-01-21",
+      "end_date": "2025-03-03",
+      "rows": 30,
+      "avg_close": 568.2958160400391,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2025-03-04 00:00:00+05:30 to 2025-04-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9544.78\n  High: \u20b9622.83\n  Low: \u20b9491.19\n  Total Volume: 92,692,652",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2025-03-04",
+      "end_date": "2025-04-21",
+      "rows": 30,
+      "avg_close": 544.7814737955729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2025-04-22 00:00:00+05:30 to 2025-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9688.11\n  High: \u20b9727.40\n  Low: \u20b9613.04\n  Total Volume: 118,008,160",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2025-04-22",
+      "end_date": "2025-06-03",
+      "rows": 30,
+      "avg_close": 688.1080586751302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2025-06-04 00:00:00+05:30 to 2025-07-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9794.29\n  High: \u20b9837.32\n  Low: \u20b9719.16\n  Total Volume: 83,801,800",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2025-06-04",
+      "end_date": "2025-07-15",
+      "rows": 30,
+      "avg_close": 794.2927449544271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2025-07-16 00:00:00+05:30 to 2025-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9747.92\n  High: \u20b9797.75\n  Low: \u20b9724.80\n  Total Volume: 81,306,677",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2025-07-16",
+      "end_date": "2025-08-28",
+      "rows": 30,
+      "avg_close": 747.9200012207032,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2025-08-29 00:00:00+05:30 to 2025-10-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9725.52\n  High: \u20b9767.70\n  Low: \u20b9694.30\n  Total Volume: 78,521,632",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2025-08-29",
+      "end_date": "2025-10-10",
+      "rows": 30,
+      "avg_close": 725.5166727701823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2025-10-13 00:00:00+05:30 to 2025-11-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9874.52\n  High: \u20b9944.05\n  Low: \u20b9767.10\n  Total Volume: 87,994,754",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2025-10-13",
+      "end_date": "2025-11-25",
+      "rows": 30,
+      "avg_close": 874.5233317057292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2025-11-26 00:00:00+05:30 to 2026-01-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9977.28\n  High: \u20b91014.95\n  Low: \u20b9947.15\n  Total Volume: 62,796,105",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2025-11-26",
+      "end_date": "2026-01-07",
+      "rows": 30,
+      "avg_close": 977.281669108073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for AU_SMALL_FINANCE_BANK\nPeriod: 2026-01-08 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9989.78\n  High: \u20b91025.40\n  Low: \u20b9962.35\n  Total Volume: 40,016,761",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "AU_SMALL_FINANCE_BANK",
+      "start_date": "2026-01-08",
+      "end_date": "2026-01-29",
+      "rows": 15,
+      "avg_close": 989.7799967447917,
+      "data_type": "market_data"
+    }
+  }
+]

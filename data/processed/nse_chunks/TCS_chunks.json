@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9917.71\n  High: \u20b9957.94\n  Low: \u20b9869.35\n  Total Volume: 65,372,182",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 917.7055135091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9931.37\n  High: \u20b9996.84\n  Low: \u20b9860.98\n  Total Volume: 59,883,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 931.3698160807292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9988.01\n  High: \u20b91016.58\n  Low: \u20b9956.01\n  Total Volume: 65,004,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 988.0111938476563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91024.99\n  High: \u20b91066.07\n  Low: \u20b9976.04\n  Total Volume: 53,539,278",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 1024.9880777994792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91022.63\n  High: \u20b91085.76\n  Low: \u20b9969.74\n  Total Volume: 78,109,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 1022.6302001953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9994.89\n  High: \u20b91097.20\n  Low: \u20b9930.38\n  Total Volume: 69,640,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 994.8886515299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9944.65\n  High: \u20b9976.74\n  Low: \u20b9844.12\n  Total Volume: 69,971,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 944.6486572265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9893.10\n  High: \u20b9939.79\n  Low: \u20b9852.21\n  Total Volume: 69,105,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 893.1046813964844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9925.18\n  High: \u20b9955.94\n  Low: \u20b9873.42\n  Total Volume: 82,965,002",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 925.1820617675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9992.89\n  High: \u20b91034.41\n  Low: \u20b9914.93\n  Total Volume: 82,417,094",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 992.8860066731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9951.48\n  High: \u20b9984.90\n  Low: \u20b9915.82\n  Total Volume: 71,615,376",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 951.4793395996094,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91009.14\n  High: \u20b91086.18\n  Low: \u20b9939.71\n  Total Volume: 72,738,514",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 1009.1395141601563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9989.40\n  High: \u20b91050.56\n  Low: \u20b9950.01\n  Total Volume: 65,654,546",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 989.398105875651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91016.67\n  High: \u20b91033.11\n  Low: \u20b91002.23\n  Total Volume: 44,105,716",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 1016.6736735026042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91030.52\n  High: \u20b91074.92\n  Low: \u20b9992.58\n  Total Volume: 54,728,356",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 1030.5221923828126,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91094.50\n  High: \u20b91130.21\n  Low: \u20b91065.71\n  Total Volume: 50,095,976",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1094.4968872070312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91121.81\n  High: \u20b91303.56\n  Low: \u20b91042.81\n  Total Volume: 76,330,934",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1121.8112345377604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91246.46\n  High: \u20b91313.52\n  Low: \u20b91195.65\n  Total Volume: 72,182,922",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1246.4631429036458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91236.86\n  High: \u20b91424.96\n  Low: \u20b91156.72\n  Total Volume: 227,216,796",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1236.8586466471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91435.99\n  High: \u20b91479.76\n  Low: \u20b91404.72\n  Total Volume: 95,818,638",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1435.989591471354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91548.91\n  High: \u20b91661.28\n  Low: \u20b91446.73\n  Total Volume: 133,737,381",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1548.907853190104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91662.29\n  High: \u20b91727.86\n  Low: \u20b91609.87\n  Total Volume: 60,618,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1662.289404296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91721.54\n  High: \u20b91871.53\n  Low: \u20b91587.47\n  Total Volume: 91,416,995",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1721.5400838216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91580.08\n  High: \u20b91672.01\n  Low: \u20b91495.94\n  Total Volume: 77,453,356",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1580.0804158528647,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91602.83\n  High: \u20b91676.96\n  Low: \u20b91507.71\n  Total Volume: 86,461,745",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1602.8258870442708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91651.76\n  High: \u20b91735.63\n  Low: \u20b91562.89\n  Total Volume: 87,858,470",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1651.7611450195313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91689.06\n  High: \u20b91776.38\n  Low: \u20b91639.80\n  Total Volume: 96,612,310",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1689.0572021484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91784.38\n  High: \u20b91883.50\n  Low: \u20b91706.55\n  Total Volume: 85,167,102",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1784.3797241210937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91858.36\n  High: \u20b91913.52\n  Low: \u20b91766.18\n  Total Volume: 76,574,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1858.3608072916666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91836.97\n  High: \u20b91916.60\n  Low: \u20b91739.49\n  Total Volume: 68,330,672",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1836.9741495768228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91771.41\n  High: \u20b91902.54\n  Low: \u20b91672.89\n  Total Volume: 95,685,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1771.4090372721355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91832.99\n  High: \u20b91953.97\n  Low: \u20b91748.47\n  Total Volume: 96,677,980",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1832.9931803385416,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91851.32\n  High: \u20b91941.57\n  Low: \u20b91732.89\n  Total Volume: 114,169,392",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1851.3219116210937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91870.45\n  High: \u20b91927.41\n  Low: \u20b91793.94\n  Total Volume: 73,827,338",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1870.4511596679688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91594.56\n  High: \u20b91833.64\n  Low: \u20b91422.27\n  Total Volume: 155,659,107",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 1594.5640991210937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91648.22\n  High: \u20b91756.03\n  Low: \u20b91491.54\n  Total Volume: 116,339,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 1648.2193155924479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91819.82\n  High: \u20b91978.73\n  Low: \u20b91714.31\n  Total Volume: 108,735,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 1819.82333984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91959.55\n  High: \u20b92017.99\n  Low: \u20b91884.88\n  Total Volume: 123,471,714",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 1959.5512288411458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92070.11\n  High: \u20b92204.69\n  Low: \u20b91955.78\n  Total Volume: 139,979,669",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 2070.113000488281,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92371.35\n  High: \u20b92472.52\n  Low: \u20b92285.30\n  Total Volume: 159,686,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 2371.354671223958,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92429.79\n  High: \u20b92571.24\n  Low: \u20b92304.64\n  Total Volume: 87,609,140",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 2429.786417643229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92774.68\n  High: \u20b92908.69\n  Low: \u20b92511.80\n  Total Volume: 112,474,589",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 2774.675472005208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92686.82\n  High: \u20b92818.32\n  Low: \u20b92544.31\n  Total Volume: 104,272,502",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 2686.82109375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92771.22\n  High: \u20b92920.51\n  Low: \u20b92668.57\n  Total Volume: 88,961,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 2771.2154622395833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92810.44\n  High: \u20b92980.16\n  Low: \u20b92682.50\n  Total Volume: 65,638,152",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 2810.435237630208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92874.94\n  High: \u20b92986.52\n  Low: \u20b92804.16\n  Total Volume: 65,788,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 2874.9375244140624,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93260.34\n  High: \u20b93500.98\n  Low: \u20b92941.60\n  Total Volume: 78,337,063",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 3260.3401448567706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93249.69\n  High: \u20b93484.25\n  Low: \u20b93013.82\n  Total Volume: 92,634,365",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 3249.6940348307294,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93140.88\n  High: \u20b93231.26\n  Low: \u20b93054.22\n  Total Volume: 63,845,274",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 3140.881005859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93361.73\n  High: \u20b93565.00\n  Low: \u20b93154.98\n  Total Volume: 83,833,339",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 3361.7257161458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93261.70\n  High: \u20b93426.47\n  Low: \u20b93022.58\n  Total Volume: 92,147,689",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 3261.702921549479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93252.54\n  High: \u20b93389.69\n  Low: \u20b93085.00\n  Total Volume: 68,674,678",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 3252.5433349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93011.13\n  High: \u20b93147.64\n  Low: \u20b92833.61\n  Total Volume: 68,605,563",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 3011.1319173177085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92853.06\n  High: \u20b92968.24\n  Low: \u20b92685.88\n  Total Volume: 84,489,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 2853.0577880859373,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92934.42\n  High: \u20b93069.67\n  Low: \u20b92794.68\n  Total Volume: 55,230,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 2934.422615559896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92764.88\n  High: \u20b92908.63\n  Low: \u20b92674.63\n  Total Volume: 70,130,096",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 2764.880322265625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92968.55\n  High: \u20b93125.41\n  Low: \u20b92839.23\n  Total Volume: 50,782,992",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 2968.5502360026044,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92966.55\n  High: \u20b93107.01\n  Low: \u20b92879.38\n  Total Volume: 49,631,471",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 2966.5533365885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93164.87\n  High: \u20b93272.23\n  Low: \u20b93046.73\n  Total Volume: 48,437,822",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 3164.873958333333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92951.84\n  High: \u20b93118.05\n  Low: \u20b92841.41\n  Total Volume: 66,770,418",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 2951.8400390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92984.81\n  High: \u20b93061.49\n  Low: \u20b92855.39\n  Total Volume: 53,173,065",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 2984.811759440104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93018.34\n  High: \u20b93256.36\n  Low: \u20b92941.58\n  Total Volume: 60,543,268",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 3018.3407470703123,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93180.03\n  High: \u20b93239.87\n  Low: \u20b93116.89\n  Total Volume: 54,669,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 3180.030729166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93276.72\n  High: \u20b93379.73\n  Low: \u20b93118.20\n  Total Volume: 61,303,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 3276.7242024739585,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93194.06\n  High: \u20b93317.03\n  Low: \u20b93101.91\n  Total Volume: 52,318,496",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 3194.0619384765623,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93434.58\n  High: \u20b93595.84\n  Low: \u20b93231.83\n  Total Volume: 63,942,329",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 3434.582267252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93709.49\n  High: \u20b93891.45\n  Low: \u20b93458.05\n  Total Volume: 66,578,041",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 3709.491650390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93777.84\n  High: \u20b93956.86\n  Low: \u20b93602.04\n  Total Volume: 86,935,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 3777.8407389322915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93650.07\n  High: \u20b93752.56\n  Low: \u20b93583.05\n  Total Volume: 64,357,334",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 3650.0679280598956,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93644.01\n  High: \u20b93798.30\n  Low: \u20b93467.68\n  Total Volume: 80,353,072",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 3644.005232747396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94053.72\n  High: \u20b94309.46\n  Low: \u20b93692.69\n  Total Volume: 87,850,404",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 4053.723885091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94177.40\n  High: \u20b94311.59\n  Low: \u20b94007.66\n  Total Volume: 67,075,956",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 4177.397306315104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93897.76\n  High: \u20b94045.62\n  Low: \u20b93762.50\n  Total Volume: 64,743,508",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 3897.7607259114584,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b94066.36\n  High: \u20b94246.32\n  Low: \u20b93834.06\n  Total Volume: 64,618,623",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 4066.3607503255207,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93947.81\n  High: \u20b94072.81\n  Low: \u20b93823.38\n  Total Volume: 64,824,480",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 3947.806331380208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93528.01\n  High: \u20b93818.20\n  Low: \u20b93366.89\n  Total Volume: 81,173,017",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 3528.0051432291666,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93301.93\n  High: \u20b93499.46\n  Low: \u20b93123.55\n  Total Volume: 88,905,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 3301.9329508463543,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93361.52\n  High: \u20b93442.34\n  Low: \u20b93287.45\n  Total Volume: 71,321,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 3361.5245279947917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93151.15\n  High: \u20b93376.10\n  Low: \u20b92938.42\n  Total Volume: 83,468,055",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 3151.152978515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93022.95\n  High: \u20b93108.39\n  Low: \u20b92946.45\n  Total Volume: 81,541,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 3022.953116861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92940.17\n  High: \u20b93029.82\n  Low: \u20b92826.29\n  Total Volume: 95,164,493",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 2940.1698404947915,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93098.15\n  High: \u20b93222.22\n  Low: \u20b92938.38\n  Total Volume: 81,008,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 3098.149031575521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for TCS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b93179.38\n  High: \u20b93265.54\n  Low: \u20b93102.30\n  Total Volume: 77,934,507",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "TCS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 3179.3769699622844,
+      "data_type": "market_data"
+    }
+  }
+]

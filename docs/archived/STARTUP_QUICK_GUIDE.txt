@@ -1,0 +1,131 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                   CLARITY - STARTUP SCRIPTS READY ✅                       ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+📍 LOCATION: /Users/spoorthiv/Desktop/clarity/
+
+🎯 WHAT YOU NOW HAVE:
+
+   ✅ start.sh ..................... One-command startup (macOS/Linux)
+   ✅ start.bat .................... One-command startup (Windows)
+   ✅ START_SCRIPTS.md ............. Full documentation
+   ✅ STARTUP_INFO.sh .............. Quick reference
+
+═══════════════════════════════════════════════════════════════════════════
+
+🚀 FASTEST WAY TO START (Pick One):
+
+   OPTION 1 - macOS/Linux:
+   $ cd /Users/spoorthiv/Desktop/clarity
+   $ ./start.sh
+
+   OPTION 2 - Windows:
+   > cd clarity
+   > start.bat
+
+   OPTION 3 - Manual (Any OS):
+   Terminal 1:  cd backend && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt && uvicorn main:app --reload
+   Terminal 2:  cd frontend && npm install && npm run dev
+
+═══════════════════════════════════════════════════════════════════════════
+
+✨ WHAT THE SCRIPT DOES AUTOMATICALLY:
+
+   ✅ Validates project structure
+   ✅ Creates .env from .env.example (if missing)
+   ✅ Sets up Python virtual environment
+   ✅ Installs backend dependencies (FastAPI, etc.)
+   ✅ Installs frontend dependencies (React, Next.js, etc.)
+   ✅ Starts FastAPI backend on port 8000
+   ✅ Starts Next.js frontend on port 3000
+   ✅ Shows you the URLs to visit
+   ✅ Reports any errors clearly
+
+═══════════════════════════════════════════════════════════════════════════
+
+📖 AFTER RUNNING THE SCRIPT:
+
+   Open these in your browser:
+
+   1. Frontend (Main UI):
+      → http://localhost:3000
+
+   2. Backend (API):
+      → http://localhost:8000
+
+   3. API Documentation:
+      → http://localhost:8000/docs
+
+═══════════════════════════════════════════════════════════════════════════
+
+🛑 TO STOP:
+
+   macOS/Linux:
+   → Press Ctrl+C in the terminal
+
+   Windows:
+   → Close the backend and frontend windows
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 KEY FEATURES:
+
+   • ONE COMMAND to start both services
+   • Auto-installs dependencies if needed
+   • Validates everything before starting
+   • Shows clear status messages
+   • Reports errors if anything fails
+   • Backend auto-reloads on code changes
+   • Frontend hot-reloads on code changes
+   • No more multiple terminals needed
+
+═══════════════════════════════════════════════════════════════════════════
+
+📋 SCRIPT FILES:
+
+   start.sh ........................ Main startup script (macOS/Linux)
+   start.bat ....................... Startup script (Windows)
+   START_SCRIPTS.md ................ Detailed documentation
+   STARTUP_INFO.sh ................. Quick reference
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎓 STEP-BY-STEP USAGE:
+
+   1. Open terminal/command prompt
+   2. Navigate to clarity folder:
+      cd /Users/spoorthiv/Desktop/clarity
+   3. Run the startup script:
+      ./start.sh        (macOS/Linux)
+      start.bat         (Windows)
+   4. Wait for "Both services are now running!" message
+   5. Open http://localhost:3000 in browser
+   6. Done! Start using Clarity 🎉
+
+═══════════════════════════════════════════════════════════════════════════
+
+🚀 READY? RUN THIS NOW:
+
+   macOS/Linux:
+   $ cd /Users/spoorthiv/Desktop/clarity && ./start.sh
+
+   Windows:
+   > cd clarity && start.bat
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 TIPS:
+
+   • First run takes longer (installing dependencies)
+   • Subsequent runs are much faster
+   • If you edit code, changes reload automatically
+   • Check /tmp/clarity-*.log if something fails
+   • See START_SCRIPTS.md for troubleshooting
+
+═══════════════════════════════════════════════════════════════════════════
+
+Clarity – Less noise. More understanding.
+
+Ready to start? 🚀 Run: ./start.sh
+
+═══════════════════════════════════════════════════════════════════════════

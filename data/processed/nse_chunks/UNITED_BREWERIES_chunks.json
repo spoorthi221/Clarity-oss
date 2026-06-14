@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9804.80\n  High: \u20b9921.52\n  Low: \u20b9749.46\n  Total Volume: 6,819,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 804.7976745605469,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9785.23\n  High: \u20b9819.00\n  Low: \u20b9763.52\n  Total Volume: 7,201,654",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 785.2311686197917,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9754.64\n  High: \u20b9803.92\n  Low: \u20b9713.71\n  Total Volume: 10,493,243",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 754.6431966145833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9711.64\n  High: \u20b9739.17\n  Low: \u20b9688.74\n  Total Volume: 19,797,290",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 711.6402567545573,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9767.86\n  High: \u20b9810.85\n  Low: \u20b9728.17\n  Total Volume: 7,089,797",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 767.8567097981771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9805.97\n  High: \u20b9887.66\n  Low: \u20b9766.57\n  Total Volume: 11,591,735",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 805.9673360188802,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9881.23\n  High: \u20b9934.67\n  Low: \u20b9843.61\n  Total Volume: 13,475,313",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 881.2252665201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9811.43\n  High: \u20b9853.95\n  Low: \u20b9735.55\n  Total Volume: 6,767,873",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 811.4334899902344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9782.97\n  High: \u20b9815.54\n  Low: \u20b9742.55\n  Total Volume: 5,060,612",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 782.973221842448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9759.69\n  High: \u20b9783.73\n  Low: \u20b9746.29\n  Total Volume: 6,343,551",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 759.686610921224,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9743.57\n  High: \u20b9774.21\n  Low: \u20b9710.74\n  Total Volume: 6,483,389",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 743.5746032714844,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9775.68\n  High: \u20b9826.18\n  Low: \u20b9749.88\n  Total Volume: 9,411,479",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 775.6788370768229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9782.39\n  High: \u20b9809.81\n  Low: \u20b9758.43\n  Total Volume: 5,565,635",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 782.3872009277344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9778.63\n  High: \u20b9808.45\n  Low: \u20b9756.78\n  Total Volume: 6,698,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 778.632275390625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9835.87\n  High: \u20b91013.43\n  Low: \u20b9776.18\n  Total Volume: 13,518,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 835.866377766927,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91057.38\n  High: \u20b91116.53\n  Low: \u20b9985.02\n  Total Volume: 14,599,011",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1057.3818786621093,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91064.46\n  High: \u20b91145.96\n  Low: \u20b9990.71\n  Total Volume: 12,436,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1064.461649576823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91048.27\n  High: \u20b91160.99\n  Low: \u20b9982.83\n  Total Volume: 11,699,267",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1048.2723449707032,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9992.77\n  High: \u20b91096.84\n  Low: \u20b9916.15\n  Total Volume: 11,489,961",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 992.773935953776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91122.02\n  High: \u20b91192.99\n  Low: \u20b91066.78\n  Total Volume: 16,664,529",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1122.0238403320313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91171.46\n  High: \u20b91255.15\n  Low: \u20b91079.43\n  Total Volume: 17,555,858",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1171.460624186198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91212.12\n  High: \u20b91405.43\n  Low: \u20b91041.68\n  Total Volume: 26,449,291",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1212.1218994140625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91241.34\n  High: \u20b91381.57\n  Low: \u20b91102.32\n  Total Volume: 25,117,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1241.3374837239583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91213.17\n  High: \u20b91285.86\n  Low: \u20b91085.96\n  Total Volume: 17,433,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1213.1716227213542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91301.02\n  High: \u20b91382.54\n  Low: \u20b91175.92\n  Total Volume: 19,727,543",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1301.0240397135417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91361.25\n  High: \u20b91447.38\n  Low: \u20b91299.16\n  Total Volume: 16,320,007",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1361.245703125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91356.07\n  High: \u20b91405.24\n  Low: \u20b91285.18\n  Total Volume: 17,711,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1356.066316731771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91350.52\n  High: \u20b91412.99\n  Low: \u20b91299.06\n  Total Volume: 15,253,511",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1350.5216715494792,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91316.58\n  High: \u20b91350.79\n  Low: \u20b91275.82\n  Total Volume: 9,163,431",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1316.5848185221355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91335.88\n  High: \u20b91384.74\n  Low: \u20b91255.06\n  Total Volume: 10,974,801",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1335.8846354166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91271.56\n  High: \u20b91348.51\n  Low: \u20b91198.46\n  Total Volume: 13,077,271",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1271.5565266927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91235.34\n  High: \u20b91318.15\n  Low: \u20b91188.55\n  Total Volume: 20,092,918",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1235.3426106770833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91217.71\n  High: \u20b91268.14\n  Low: \u20b91172.15\n  Total Volume: 13,966,429",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1217.7106160481771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91251.53\n  High: \u20b91310.69\n  Low: \u20b91209.92\n  Total Volume: 10,866,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1251.5285563151042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9996.30\n  High: \u20b91219.68\n  Low: \u20b9783.19\n  Total Volume: 18,059,557",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 996.3021728515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9892.14\n  High: \u20b9946.42\n  Low: \u20b9853.17\n  Total Volume: 26,552,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 892.14326171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9991.70\n  High: \u20b91044.40\n  Low: \u20b9913.14\n  Total Volume: 23,874,209",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 991.7022521972656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9957.62\n  High: \u20b91006.59\n  Low: \u20b9917.63\n  Total Volume: 19,107,438",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 957.6223002115886,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91007.35\n  High: \u20b91130.36\n  Low: \u20b9900.67\n  Total Volume: 24,943,896",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 1007.3485921223959,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9943.07\n  High: \u20b91031.24\n  Low: \u20b9887.85\n  Total Volume: 22,431,101",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 943.0705240885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91076.33\n  High: \u20b91138.73\n  Low: \u20b91004.09\n  Total Volume: 21,419,940",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 1076.3330159505208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91228.38\n  High: \u20b91273.27\n  Low: \u20b91134.91\n  Total Volume: 20,628,248",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 1228.3835164388022,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91196.37\n  High: \u20b91249.20\n  Low: \u20b91136.33\n  Total Volume: 12,985,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1196.3667765299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91143.21\n  High: \u20b91215.39\n  Low: \u20b91060.79\n  Total Volume: 14,623,454",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 1143.2088826497395,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91296.03\n  High: \u20b91425.12\n  Low: \u20b91183.69\n  Total Volume: 32,214,667",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 1296.0307250976562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91401.03\n  High: \u20b91425.08\n  Low: \u20b91351.93\n  Total Volume: 17,403,947",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 1401.0281209309896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91470.06\n  High: \u20b91567.98\n  Low: \u20b91357.05\n  Total Volume: 20,969,763",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 1470.0616536458333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91607.44\n  High: \u20b91686.85\n  Low: \u20b91522.56\n  Total Volume: 18,227,226",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1607.437137858073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91570.28\n  High: \u20b91740.88\n  Low: \u20b91467.85\n  Total Volume: 9,031,391",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 1570.2788167317708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91549.52\n  High: \u20b91628.42\n  Low: \u20b91475.24\n  Total Volume: 9,684,696",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 1549.52021484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91482.71\n  High: \u20b91635.42\n  Low: \u20b91273.71\n  Total Volume: 10,730,642",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 1482.7141967773437,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91471.15\n  High: \u20b91557.07\n  Low: \u20b91377.60\n  Total Volume: 12,182,431",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 1471.149763997396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91456.02\n  High: \u20b91520.46\n  Low: \u20b91397.38\n  Total Volume: 7,238,589",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 1456.0208536783855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91522.09\n  High: \u20b91650.10\n  Low: \u20b91403.98\n  Total Volume: 8,992,050",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 1522.0927815755208,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91616.44\n  High: \u20b91679.90\n  Low: \u20b91554.53\n  Total Volume: 8,360,342",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1616.4390747070313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91648.65\n  High: \u20b91712.21\n  Low: \u20b91611.38\n  Total Volume: 6,143,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1648.6549194335937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91648.68\n  High: \u20b91722.51\n  Low: \u20b91591.87\n  Total Volume: 7,104,986",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1648.681201171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91679.52\n  High: \u20b91757.14\n  Low: \u20b91584.38\n  Total Volume: 5,904,331",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1679.5225708007813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91499.89\n  High: \u20b91589.75\n  Low: \u20b91410.15\n  Total Volume: 6,414,650",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1499.889530436198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91406.17\n  High: \u20b91443.16\n  Low: \u20b91349.27\n  Total Volume: 6,607,100",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1406.170068359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91411.36\n  High: \u20b91457.59\n  Low: \u20b91364.34\n  Total Volume: 8,355,672",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1411.357059733073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91470.40\n  High: \u20b91520.79\n  Low: \u20b91420.05\n  Total Volume: 10,246,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1470.399540201823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91516.44\n  High: \u20b91567.78\n  Low: \u20b91458.67\n  Total Volume: 8,061,078",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1516.4405232747397,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91564.59\n  High: \u20b91663.17\n  Low: \u20b91501.36\n  Total Volume: 6,794,215",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1564.589725748698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91573.54\n  High: \u20b91612.68\n  Low: \u20b91540.26\n  Total Volume: 9,064,892",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1573.5405314127604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91718.26\n  High: \u20b91873.38\n  Low: \u20b91596.15\n  Total Volume: 8,589,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1718.2613321940105,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91773.28\n  High: \u20b91857.84\n  Low: \u20b91702.81\n  Total Volume: 6,288,482",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1773.2761596679688,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91713.55\n  High: \u20b91818.29\n  Low: \u20b91644.51\n  Total Volume: 7,321,712",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1713.547509765625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91909.18\n  High: \u20b92033.06\n  Low: \u20b91815.57\n  Total Volume: 12,946,106",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1909.1781616210938,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92004.80\n  High: \u20b92124.73\n  Low: \u20b91822.35\n  Total Volume: 8,545,459",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 2004.8040323893229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91992.78\n  High: \u20b92098.44\n  Low: \u20b91881.81\n  Total Volume: 10,658,804",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1992.784647623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92072.37\n  High: \u20b92169.72\n  Low: \u20b91994.53\n  Total Volume: 9,361,609",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 2072.3704223632812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91964.13\n  High: \u20b92106.30\n  Low: \u20b91846.89\n  Total Volume: 6,333,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1964.134611002604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91963.03\n  High: \u20b92081.68\n  Low: \u20b91818.58\n  Total Volume: 5,353,092",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1963.0336059570313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92047.82\n  High: \u20b92224.34\n  Low: \u20b91919.81\n  Total Volume: 8,946,693",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 2047.8168823242188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91949.44\n  High: \u20b92046.76\n  Low: \u20b91868.67\n  Total Volume: 10,022,200",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1949.4419555664062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92086.80\n  High: \u20b92227.43\n  Low: \u20b91935.63\n  Total Volume: 4,798,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 2086.797774251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b92005.64\n  High: \u20b92076.40\n  Low: \u20b91918.82\n  Total Volume: 3,986,266",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 2005.6424479166667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91966.76\n  High: \u20b92025.37\n  Low: \u20b91924.90\n  Total Volume: 4,760,261",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1966.7611083984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91848.56\n  High: \u20b91926.30\n  Low: \u20b91774.90\n  Total Volume: 5,816,699",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1848.5566691080728,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91793.81\n  High: \u20b91840.30\n  Low: \u20b91745.80\n  Total Volume: 4,507,875",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1793.8133422851563,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91707.98\n  High: \u20b91810.30\n  Low: \u20b91588.20\n  Total Volume: 4,960,311",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1707.97666015625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for UNITED_BREWERIES\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91542.27\n  High: \u20b91623.90\n  Low: \u20b91423.60\n  Total Volume: 2,407,862",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "UNITED_BREWERIES",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 1542.2749938964844,
+      "data_type": "market_data"
+    }
+  }
+]

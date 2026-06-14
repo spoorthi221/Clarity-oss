@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9848.01\n  High: \u20b9895.57\n  Low: \u20b9767.05\n  Total Volume: 51,372,968",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 848.0094319661458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9846.31\n  High: \u20b9915.00\n  Low: \u20b9763.84\n  Total Volume: 48,902,795",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 846.31201171875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9960.19\n  High: \u20b91025.50\n  Low: \u20b9886.06\n  Total Volume: 44,653,889",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 960.1889851888021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91040.12\n  High: \u20b91062.85\n  Low: \u20b9986.92\n  Total Volume: 29,075,469",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 1040.1170918782552,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91087.80\n  High: \u20b91139.99\n  Low: \u20b91048.69\n  Total Volume: 40,198,778",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 1087.803116861979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91129.77\n  High: \u20b91165.06\n  Low: \u20b91095.36\n  Total Volume: 32,023,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 1129.7671305338542,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91151.58\n  High: \u20b91170.71\n  Low: \u20b91119.57\n  Total Volume: 32,356,151",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 1151.5816772460937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91023.26\n  High: \u20b91056.71\n  Low: \u20b9991.72\n  Total Volume: 39,878,604",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 1023.2586405436198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91140.66\n  High: \u20b91257.45\n  Low: \u20b91009.71\n  Total Volume: 43,850,004",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 1140.6585245768229,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91269.92\n  High: \u20b91320.12\n  Low: \u20b91233.66\n  Total Volume: 35,317,264",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 1269.9152465820312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91354.12\n  High: \u20b91396.46\n  Low: \u20b91319.46\n  Total Volume: 36,587,629",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 1354.12021484375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91393.45\n  High: \u20b91449.83\n  Low: \u20b91319.17\n  Total Volume: 22,252,382",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 1393.4524373372396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91475.83\n  High: \u20b91587.70\n  Low: \u20b91404.35\n  Total Volume: 29,541,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 1475.826883951823,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91589.80\n  High: \u20b91707.37\n  Low: \u20b91540.42\n  Total Volume: 29,604,089",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 1589.7956217447916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91612.38\n  High: \u20b91668.39\n  Low: \u20b91517.83\n  Total Volume: 42,041,945",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 1612.3842407226562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91574.97\n  High: \u20b91599.66\n  Low: \u20b91522.55\n  Total Volume: 36,707,994",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 1574.9674519856771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91595.83\n  High: \u20b91652.90\n  Low: \u20b91547.81\n  Total Volume: 38,248,319",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 1595.8308146158854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91611.72\n  High: \u20b91711.37\n  Low: \u20b91519.60\n  Total Volume: 38,003,134",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 1611.718611653646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91720.21\n  High: \u20b91789.49\n  Low: \u20b91636.26\n  Total Volume: 32,501,243",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 1720.210331217448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91809.75\n  High: \u20b91863.88\n  Low: \u20b91766.85\n  Total Volume: 32,786,124",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 1809.7482381184896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91859.43\n  High: \u20b91897.71\n  Low: \u20b91800.26\n  Total Volume: 31,828,018",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 1859.4302042643228,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91887.63\n  High: \u20b91943.39\n  Low: \u20b91801.80\n  Total Volume: 30,394,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 1887.6336954752603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91651.37\n  High: \u20b91805.98\n  Low: \u20b91514.62\n  Total Volume: 80,732,651",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 1651.3676717122396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91458.72\n  High: \u20b91595.17\n  Low: \u20b91310.58\n  Total Volume: 86,484,149",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 1458.7189086914063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91511.03\n  High: \u20b91574.99\n  Low: \u20b91425.62\n  Total Volume: 58,911,946",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 1511.026590983073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91436.96\n  High: \u20b91481.05\n  Low: \u20b91386.86\n  Total Volume: 50,550,020",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 1436.9623209635417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91624.25\n  High: \u20b91749.40\n  Low: \u20b91454.48\n  Total Volume: 80,088,347",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 1624.2476114908854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91495.49\n  High: \u20b91694.83\n  Low: \u20b91304.72\n  Total Volume: 120,257,616",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 1495.4884806315104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91422.46\n  High: \u20b91573.51\n  Low: \u20b91326.96\n  Total Volume: 152,649,595",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 1422.4584676106772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91346.47\n  High: \u20b91442.14\n  Low: \u20b91265.56\n  Total Volume: 148,645,439",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 1346.4664184570313,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91303.54\n  High: \u20b91494.91\n  Low: \u20b91181.25\n  Total Volume: 190,974,028",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 1303.5395670572916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91342.72\n  High: \u20b91515.29\n  Low: \u20b91228.42\n  Total Volume: 140,495,726",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 1342.722998046875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91444.93\n  High: \u20b91521.95\n  Low: \u20b91363.19\n  Total Volume: 88,087,472",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 1444.9315266927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91229.48\n  High: \u20b91430.84\n  Low: \u20b91101.58\n  Total Volume: 228,997,233",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 1229.484529622396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9626.49\n  High: \u20b91096.07\n  Low: \u20b9290.97\n  Total Volume: 760,811,170",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 626.4924774169922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9400.54\n  High: \u20b9458.18\n  Low: \u20b9326.75\n  Total Volume: 797,921,931",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 400.5354288736979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9464.88\n  High: \u20b9537.46\n  Low: \u20b9380.15\n  Total Volume: 1,090,158,776",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 464.8754526774089,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9499.04\n  High: \u20b9531.62\n  Low: \u20b9475.71\n  Total Volume: 476,978,899",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 499.0388519287109,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9565.02\n  High: \u20b9642.82\n  Low: \u20b9473.44\n  Total Volume: 680,719,677",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 565.0237854003906,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9630.07\n  High: \u20b9806.56\n  Low: \u20b9565.61\n  Total Volume: 684,761,129",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 630.0720052083333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9846.07\n  High: \u20b9903.71\n  Low: \u20b9744.03\n  Total Volume: 452,637,883",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 846.0678283691407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9906.35\n  High: \u20b91012.59\n  Low: \u20b9775.07\n  Total Volume: 379,043,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 906.3535013834636,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91000.29\n  High: \u20b91071.69\n  Low: \u20b9924.95\n  Total Volume: 263,846,827",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 1000.2875325520833,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9878.67\n  High: \u20b9959.23\n  Low: \u20b9803.47\n  Total Volume: 214,627,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 878.6716145833333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9966.28\n  High: \u20b9998.97\n  Low: \u20b9860.30\n  Total Volume: 156,825,411",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 966.2786580403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9980.91\n  High: \u20b91019.69\n  Low: \u20b9942.33\n  Total Volume: 100,555,911",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 980.9074727376302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9993.23\n  High: \u20b91103.95\n  Low: \u20b9950.52\n  Total Volume: 130,970,130",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 993.2264811197916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91132.74\n  High: \u20b91192.80\n  Low: \u20b91071.44\n  Total Volume: 125,928,201",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 1132.737528483073,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9946.78\n  High: \u20b91153.98\n  Low: \u20b9856.92\n  Total Volume: 178,042,261",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 946.7752461751302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9863.55\n  High: \u20b9913.74\n  Low: \u20b9821.11\n  Total Volume: 144,884,073",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 863.5464599609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9900.67\n  High: \u20b9953.39\n  Low: \u20b9809.76\n  Total Volume: 149,109,645",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 900.671630859375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9929.91\n  High: \u20b9960.03\n  Low: \u20b9886.42\n  Total Volume: 85,974,440",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 929.913389078776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9886.84\n  High: \u20b9988.03\n  Low: \u20b9839.89\n  Total Volume: 84,608,108",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 886.8360270182292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9812.61\n  High: \u20b9933.64\n  Low: \u20b9754.68\n  Total Volume: 119,177,245",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 812.6066935221354,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91042.27\n  High: \u20b91087.27\n  Low: \u20b9933.20\n  Total Volume: 96,747,205",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 1042.2680379231772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91162.10\n  High: \u20b91236.65\n  Low: \u20b91112.17\n  Total Volume: 164,848,985",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 1162.1048380533855,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91132.04\n  High: \u20b91171.84\n  Low: \u20b91102.87\n  Total Volume: 76,920,384",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 1132.0387776692708,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91187.91\n  High: \u20b91225.94\n  Low: \u20b91122.93\n  Total Volume: 83,050,112",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 1187.908797200521,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91105.36\n  High: \u20b91196.45\n  Low: \u20b91019.23\n  Total Volume: 105,610,136",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 1105.3592468261718,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91051.66\n  High: \u20b91148.75\n  Low: \u20b9980.54\n  Total Volume: 129,821,953",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 1051.6577575683593,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91169.69\n  High: \u20b91265.17\n  Low: \u20b91050.00\n  Total Volume: 106,025,889",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 1169.6930989583334,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91319.35\n  High: \u20b91384.18\n  Low: \u20b91258.73\n  Total Volume: 99,806,465",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 1319.3495239257813,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91388.03\n  High: \u20b91419.94\n  Low: \u20b91349.52\n  Total Volume: 81,397,125",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 1388.0336629231772,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91411.72\n  High: \u20b91442.24\n  Low: \u20b91363.02\n  Total Volume: 80,137,596",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 1411.724015299479,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91448.77\n  High: \u20b91493.02\n  Low: \u20b91397.19\n  Total Volume: 103,083,982",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 1448.7743489583333,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91535.68\n  High: \u20b91630.45\n  Low: \u20b91445.01\n  Total Volume: 120,885,787",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1535.6762532552084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91520.83\n  High: \u20b91670.31\n  Low: \u20b91425.87\n  Total Volume: 117,523,089",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1520.8310587565104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91498.13\n  High: \u20b91551.13\n  Low: \u20b91418.35\n  Total Volume: 108,199,345",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1498.1314005533854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91446.74\n  High: \u20b91538.57\n  Low: \u20b91386.06\n  Total Volume: 104,252,234",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1446.7353149414062,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91465.27\n  High: \u20b91512.90\n  Low: \u20b91376.22\n  Total Volume: 137,502,449",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1465.269217936198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91396.34\n  High: \u20b91456.90\n  Low: \u20b91338.10\n  Total Volume: 123,495,422",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1396.3383382161458,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91434.58\n  High: \u20b91484.75\n  Low: \u20b91382.85\n  Total Volume: 92,876,808",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1434.5766560872396,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91183.17\n  High: \u20b91370.45\n  Low: \u20b91004.60\n  Total Volume: 178,655,941",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1183.1716796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9979.70\n  High: \u20b91009.60\n  Low: \u20b9929.45\n  Total Volume: 140,205,481",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 979.6950012207031,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9987.78\n  High: \u20b91079.10\n  Low: \u20b9926.45\n  Total Volume: 134,327,452",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 987.7750020345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9874.34\n  High: \u20b91048.25\n  Low: \u20b9637.05\n  Total Volume: 511,408,194",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 874.3433349609375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9772.03\n  High: \u20b9856.45\n  Low: \u20b9649.85\n  Total Volume: 354,135,937",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 772.0333353678385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9815.90\n  High: \u20b9850.50\n  Low: \u20b9769.95\n  Total Volume: 257,003,674",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 815.9000020345052,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9841.98\n  High: \u20b9881.00\n  Low: \u20b9783.70\n  Total Volume: 157,476,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 841.9766662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9758.06\n  High: \u20b9788.65\n  Low: \u20b9734.30\n  Total Volume: 73,114,131",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 758.0616658528646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9758.69\n  High: \u20b9807.45\n  Low: \u20b9712.75\n  Total Volume: 157,037,362",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 758.6933369954427,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9843.43\n  High: \u20b9870.10\n  Low: \u20b9797.25\n  Total Volume: 113,591,370",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 843.4266662597656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for INDUSIND_BANK\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9891.98\n  High: \u20b9953.85\n  Low: \u20b9839.60\n  Total Volume: 126,423,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "INDUSIND_BANK",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-29",
+      "rows": 28,
+      "avg_close": 891.9750039236886,
+      "data_type": "market_data"
+    }
+  }
+]

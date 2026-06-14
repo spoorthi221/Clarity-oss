@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9207.34\n  High: \u20b9242.24\n  Low: \u20b9168.68\n  Total Volume: 133,141,879",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 207.34381713867188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9212.66\n  High: \u20b9235.72\n  Low: \u20b9186.35\n  Total Volume: 97,168,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 212.6600372314453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9206.67\n  High: \u20b9230.82\n  Low: \u20b9174.34\n  Total Volume: 193,517,463",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 206.6655741373698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9188.88\n  High: \u20b9198.51\n  Low: \u20b9163.26\n  Total Volume: 160,220,399",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 188.8760187784831,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9213.23\n  High: \u20b9245.95\n  Low: \u20b9194.42\n  Total Volume: 147,650,361",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 213.2303888956706,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9255.40\n  High: \u20b9262.80\n  Low: \u20b9245.24\n  Total Volume: 155,279,763",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 255.4028762817383,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9265.77\n  High: \u20b9297.68\n  Low: \u20b9238.63\n  Total Volume: 171,923,839",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 265.7742950439453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9258.40\n  High: \u20b9273.22\n  Low: \u20b9243.34\n  Total Volume: 104,824,653",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 258.4005803426107,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9276.04\n  High: \u20b9294.25\n  Low: \u20b9251.85\n  Total Volume: 99,750,509",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 276.0362706502279,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9292.34\n  High: \u20b9310.00\n  Low: \u20b9279.64\n  Total Volume: 105,255,539",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 292.33965962727865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.94\n  High: \u20b9340.83\n  Low: \u20b9303.86\n  Total Volume: 140,102,435",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 316.9446299235026,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9336.38\n  High: \u20b9357.49\n  Low: \u20b9311.95\n  Total Volume: 135,568,493",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 336.3837158203125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.89\n  High: \u20b9392.66\n  Low: \u20b9345.50\n  Total Volume: 91,065,709",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 360.8869232177734,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9373.94\n  High: \u20b9396.05\n  Low: \u20b9358.67\n  Total Volume: 88,632,515",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 373.94142354329426,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9383.07\n  High: \u20b9412.52\n  Low: \u20b9355.23\n  Total Volume: 103,230,849",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 383.07078755696614,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.85\n  High: \u20b9417.77\n  Low: \u20b9368.31\n  Total Volume: 121,935,035",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 389.84501953125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9395.60\n  High: \u20b9428.46\n  Low: \u20b9376.19\n  Total Volume: 128,007,166",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 395.5960164388021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.53\n  High: \u20b9416.91\n  Low: \u20b9359.91\n  Total Volume: 98,021,771",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 388.5337778727214,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9358.83\n  High: \u20b9374.52\n  Low: \u20b9338.09\n  Total Volume: 99,281,190",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 358.8255330403646,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9375.31\n  High: \u20b9394.66\n  Low: \u20b9354.47\n  Total Volume: 94,328,564",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 375.3147257486979,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9351.92\n  High: \u20b9371.32\n  Low: \u20b9343.68\n  Total Volume: 77,385,455",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 351.9224060058594,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.00\n  High: \u20b9383.60\n  Low: \u20b9353.32\n  Total Volume: 82,329,619",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 369.0036692301432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9330.70\n  High: \u20b9369.25\n  Low: \u20b9289.61\n  Total Volume: 104,641,047",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 330.6979644775391,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9326.55\n  High: \u20b9360.47\n  Low: \u20b9291.81\n  Total Volume: 124,920,118",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 326.55088399251304,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.45\n  High: \u20b9373.57\n  Low: \u20b9341.38\n  Total Volume: 89,076,135",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 360.4536204020182,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9335.43\n  High: \u20b9383.17\n  Low: \u20b9310.43\n  Total Volume: 180,492,033",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 335.4287933349609,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9353.16\n  High: \u20b9379.67\n  Low: \u20b9319.74\n  Total Volume: 92,613,167",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 353.1590504964193,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9373.80\n  High: \u20b9407.59\n  Low: \u20b9345.60\n  Total Volume: 142,035,224",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 373.8000762939453,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9397.48\n  High: \u20b9409.17\n  Low: \u20b9381.73\n  Total Volume: 94,871,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 397.4750518798828,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.36\n  High: \u20b9400.20\n  Low: \u20b9331.28\n  Total Volume: 79,933,673",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 359.3623514811198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9373.73\n  High: \u20b9402.43\n  Low: \u20b9346.89\n  Total Volume: 89,277,489",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 373.72951354980466,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.71\n  High: \u20b9404.88\n  Low: \u20b9349.53\n  Total Volume: 123,681,957",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 370.71477864583335,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9359.10\n  High: \u20b9376.41\n  Low: \u20b9347.51\n  Total Volume: 129,697,369",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 359.10388997395836,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9360.00\n  High: \u20b9375.35\n  Low: \u20b9344.10\n  Total Volume: 62,893,781",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 359.9951985677083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9273.81\n  High: \u20b9344.10\n  Low: \u20b9201.72\n  Total Volume: 199,235,648",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 273.8106740315755,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9281.37\n  High: \u20b9322.08\n  Low: \u20b9255.40\n  Total Volume: 143,724,198",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 281.36729329427084,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9333.87\n  High: \u20b9349.85\n  Low: \u20b9314.32\n  Total Volume: 115,031,896",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 333.8749979654948,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9317.00\n  High: \u20b9346.98\n  Low: \u20b9300.00\n  Total Volume: 111,636,550",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 317.0023152669271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9336.69\n  High: \u20b9355.28\n  Low: \u20b9304.56\n  Total Volume: 144,022,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 336.69007771809896,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9347.82\n  High: \u20b9360.72\n  Low: \u20b9332.66\n  Total Volume: 181,094,731",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 347.8177449544271,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9425.46\n  High: \u20b9469.39\n  Low: \u20b9355.38\n  Total Volume: 271,682,586",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 425.4557271321615,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9514.86\n  High: \u20b9565.01\n  Low: \u20b9469.58\n  Total Volume: 237,736,832",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 514.8571807861329,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9672.73\n  High: \u20b9730.42\n  Low: \u20b9574.52\n  Total Volume: 482,575,185",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 672.7281799316406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9729.23\n  High: \u20b9811.08\n  Low: \u20b9681.83\n  Total Volume: 736,164,866",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 729.2336242675781,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9750.80\n  High: \u20b9852.87\n  Low: \u20b9627.96\n  Total Volume: 757,168,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 750.7988891601562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9681.18\n  High: \u20b9712.12\n  Low: \u20b9644.82\n  Total Volume: 326,620,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 681.1801289876302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9712.03\n  High: \u20b9752.35\n  Low: \u20b9653.28\n  Total Volume: 207,020,273",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 712.0338724772135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9728.79\n  High: \u20b9794.53\n  Low: \u20b9672.63\n  Total Volume: 153,239,285",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 728.7868977864583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9720.90\n  High: \u20b9752.44\n  Low: \u20b9668.48\n  Total Volume: 138,818,888",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 720.8950642903645,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9718.71\n  High: \u20b9762.56\n  Low: \u20b9685.92\n  Total Volume: 138,640,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 718.7119425455729,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.70\n  High: \u20b9728.45\n  Low: \u20b9640.13\n  Total Volume: 139,539,659",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 699.7008544921875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9791.86\n  High: \u20b9889.05\n  Low: \u20b9707.53\n  Total Volume: 250,085,587",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 791.8612548828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9730.85\n  High: \u20b9837.29\n  Low: \u20b9679.62\n  Total Volume: 169,041,195",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 730.8527180989583,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9690.27\n  High: \u20b9742.40\n  Low: \u20b9648.24\n  Total Volume: 98,892,592",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 690.2724344889323,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9806.64\n  High: \u20b9871.15\n  Low: \u20b9737.33\n  Total Volume: 192,322,713",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 806.6419006347656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9846.14\n  High: \u20b9955.01\n  Low: \u20b9767.84\n  Total Volume: 250,129,011",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 846.1365376790365,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9854.16\n  High: \u20b9892.65\n  Low: \u20b9787.78\n  Total Volume: 206,500,021",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 854.1585021972656,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9823.38\n  High: \u20b9886.40\n  Low: \u20b9772.42\n  Total Volume: 126,054,830",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 823.3830240885417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9594.79\n  High: \u20b9774.14\n  Low: \u20b9455.18\n  Total Volume: 762,598,424",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 594.7915740966797,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9648.52\n  High: \u20b9700.86\n  Low: \u20b9584.08\n  Total Volume: 335,824,349",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 648.5239603678385,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9684.44\n  High: \u20b9727.24\n  Low: \u20b9649.39\n  Total Volume: 206,970,772",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 684.4390279134115,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9723.89\n  High: \u20b9744.62\n  Low: \u20b9703.08\n  Total Volume: 158,235,970",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 723.8926798502604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9771.46\n  High: \u20b9850.35\n  Low: \u20b9716.71\n  Total Volume: 196,497,188",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 771.4598795572916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9817.10\n  High: \u20b9874.43\n  Low: \u20b9782.87\n  Total Volume: 189,480,750",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 817.1018269856771,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9789.08\n  High: \u20b9811.26\n  Low: \u20b9762.11\n  Total Volume: 89,899,263",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 789.0822713216146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91016.50\n  High: \u20b91186.21\n  Low: \u20b9817.99\n  Total Volume: 329,259,694",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 1016.4954142252604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91216.82\n  High: \u20b91299.03\n  Low: \u20b91110.41\n  Total Volume: 146,162,666",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 1216.8171264648438,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91306.05\n  High: \u20b91391.38\n  Low: \u20b91198.55\n  Total Volume: 112,338,174",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 1306.0516153971355,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91318.54\n  High: \u20b91430.23\n  Low: \u20b91233.23\n  Total Volume: 129,031,180",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 1318.5420206705728,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91429.82\n  High: \u20b91569.55\n  Low: \u20b91237.59\n  Total Volume: 246,689,928",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 1429.8209228515625,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91501.28\n  High: \u20b91582.45\n  Low: \u20b91454.87\n  Total Volume: 89,443,117",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 1501.279366048177,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91448.65\n  High: \u20b91487.26\n  Low: \u20b91401.38\n  Total Volume: 58,480,437",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 1448.6487182617188,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91358.55\n  High: \u20b91413.42\n  Low: \u20b91258.43\n  Total Volume: 58,645,015",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 1358.5520629882812,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91212.34\n  High: \u20b91283.41\n  Low: \u20b91109.25\n  Total Volume: 225,580,663",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 1212.343400065104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91121.56\n  High: \u20b91220.06\n  Low: \u20b91061.49\n  Total Volume: 108,409,705",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 1121.5617309570312,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91116.36\n  High: \u20b91194.99\n  Low: \u20b91047.95\n  Total Volume: 71,266,277",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 1116.3553914388021,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91238.92\n  High: \u20b91399.39\n  Low: \u20b91105.27\n  Total Volume: 102,909,019",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 1238.9174438476562,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91407.43\n  High: \u20b91466.66\n  Low: \u20b91338.00\n  Total Volume: 76,761,620",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 1407.4278971354167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91417.15\n  High: \u20b91456.70\n  Low: \u20b91345.40\n  Total Volume: 38,375,150",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 1417.1533243815104,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91357.39\n  High: \u20b91444.20\n  Low: \u20b91300.30\n  Total Volume: 70,724,558",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 1357.3900024414063,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91430.93\n  High: \u20b91479.50\n  Low: \u20b91383.20\n  Total Volume: 66,575,213",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 1430.9266642252603,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91496.78\n  High: \u20b91530.50\n  Low: \u20b91444.90\n  Total Volume: 55,165,589",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 1496.7799967447916,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for ADANI_PORTS\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b91440.62\n  High: \u20b91508.70\n  Low: \u20b91308.40\n  Total Volume: 53,691,237",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "ADANI_PORTS",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 1440.6172422211746,
+      "data_type": "market_data"
+    }
+  }
+]

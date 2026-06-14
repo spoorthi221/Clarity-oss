@@ -1,0 +1,998 @@
+[
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-01-05 00:00:00+05:30 to 2016-02-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9392.39\n  High: \u20b9428.27\n  Low: \u20b9344.76\n  Total Volume: 60,131,942",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-01-05",
+      "end_date": "2016-02-16",
+      "rows": 30,
+      "avg_close": 392.3875783284505,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-02-17 00:00:00+05:30 to 2016-04-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9379.33\n  High: \u20b9418.14\n  Low: \u20b9331.83\n  Total Volume: 71,947,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-02-17",
+      "end_date": "2016-04-01",
+      "rows": 30,
+      "avg_close": 379.3284840901693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-04-04 00:00:00+05:30 to 2016-05-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9393.78\n  High: \u20b9412.67\n  Low: \u20b9381.05\n  Total Volume: 65,619,161",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-04-04",
+      "end_date": "2016-05-18",
+      "rows": 30,
+      "avg_close": 393.77955220540366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-05-19 00:00:00+05:30 to 2016-06-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.72\n  High: \u20b9421.96\n  Low: \u20b9368.33\n  Total Volume: 53,176,906",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-05-19",
+      "end_date": "2016-06-29",
+      "rows": 30,
+      "avg_close": 398.72422790527344,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-06-30 00:00:00+05:30 to 2016-08-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9434.97\n  High: \u20b9447.88\n  Low: \u20b9419.71\n  Total Volume: 75,720,817",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-06-30",
+      "end_date": "2016-08-11",
+      "rows": 30,
+      "avg_close": 434.9675272623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-08-12 00:00:00+05:30 to 2016-09-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9486.76\n  High: \u20b9508.33\n  Low: \u20b9469.39\n  Total Volume: 51,414,479",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-08-12",
+      "end_date": "2016-09-27",
+      "rows": 30,
+      "avg_close": 486.7641530354818,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-09-28 00:00:00+05:30 to 2016-11-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9496.14\n  High: \u20b9527.53\n  Low: \u20b9445.82\n  Total Volume: 79,616,210",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-09-28",
+      "end_date": "2016-11-11",
+      "rows": 30,
+      "avg_close": 496.13820597330727,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-11-15 00:00:00+05:30 to 2016-12-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9463.88\n  High: \u20b9489.31\n  Low: \u20b9411.08\n  Total Volume: 66,400,282",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-11-15",
+      "end_date": "2016-12-26",
+      "rows": 30,
+      "avg_close": 463.8845448811849,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2016-12-27 00:00:00+05:30 to 2017-02-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9462.26\n  High: \u20b9489.10\n  Low: \u20b9442.95\n  Total Volume: 90,549,923",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2016-12-27",
+      "end_date": "2017-02-07",
+      "rows": 30,
+      "avg_close": 462.2607798258463,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2017-02-08 00:00:00+05:30 to 2017-03-23 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9485.75\n  High: \u20b9513.65\n  Low: \u20b9467.89\n  Total Volume: 54,286,492",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2017-02-08",
+      "end_date": "2017-03-23",
+      "rows": 30,
+      "avg_close": 485.75164388020835,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2017-03-24 00:00:00+05:30 to 2017-05-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9556.65\n  High: \u20b9617.71\n  Low: \u20b9515.57\n  Total Volume: 45,242,553",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2017-03-24",
+      "end_date": "2017-05-09",
+      "rows": 30,
+      "avg_close": 556.6468933105468,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2017-05-10 00:00:00+05:30 to 2017-06-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9618.88\n  High: \u20b9669.38\n  Low: \u20b9574.53\n  Total Volume: 44,866,578",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2017-05-10",
+      "end_date": "2017-06-20",
+      "rows": 30,
+      "avg_close": 618.877842203776,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2017-06-21 00:00:00+05:30 to 2017-08-02 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9633.24\n  High: \u20b9662.14\n  Low: \u20b9591.62\n  Total Volume: 49,118,474",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2017-06-21",
+      "end_date": "2017-08-02",
+      "rows": 30,
+      "avg_close": 633.2359741210937,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2017-08-03 00:00:00+05:30 to 2017-09-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9574.08\n  High: \u20b9589.13\n  Low: \u20b9550.01\n  Total Volume: 49,139,579",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2017-08-03",
+      "end_date": "2017-09-15",
+      "rows": 30,
+      "avg_close": 574.0792032877604,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2017-09-18 00:00:00+05:30 to 2017-10-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9554.20\n  High: \u20b9579.41\n  Low: \u20b9517.67\n  Total Volume: 56,241,878",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2017-09-18",
+      "end_date": "2017-10-31",
+      "rows": 30,
+      "avg_close": 554.1997049967448,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2017-11-01 00:00:00+05:30 to 2017-12-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9507.25\n  High: \u20b9526.14\n  Low: \u20b9476.77\n  Total Volume: 52,770,292",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2017-11-01",
+      "end_date": "2017-12-12",
+      "rows": 30,
+      "avg_close": 507.2458953857422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2017-12-13 00:00:00+05:30 to 2018-01-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9488.85\n  High: \u20b9504.87\n  Low: \u20b9470.68\n  Total Volume: 46,430,975",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2017-12-13",
+      "end_date": "2018-01-24",
+      "rows": 30,
+      "avg_close": 488.853173828125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2018-01-25 00:00:00+05:30 to 2018-03-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9445.17\n  High: \u20b9480.62\n  Low: \u20b9417.89\n  Total Volume: 57,767,572",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2018-01-25",
+      "end_date": "2018-03-12",
+      "rows": 30,
+      "avg_close": 445.16919860839846,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2018-03-13 00:00:00+05:30 to 2018-04-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9468.49\n  High: \u20b9487.11\n  Low: \u20b9442.06\n  Total Volume: 53,307,897",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2018-03-13",
+      "end_date": "2018-04-25",
+      "rows": 30,
+      "avg_close": 468.49046834309894,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2018-04-26 00:00:00+05:30 to 2018-06-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9430.98\n  High: \u20b9472.80\n  Low: \u20b9407.25\n  Total Volume: 48,110,598",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2018-04-26",
+      "end_date": "2018-06-07",
+      "rows": 30,
+      "avg_close": 430.98016459147135,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2018-06-08 00:00:00+05:30 to 2018-07-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9424.59\n  High: \u20b9448.37\n  Low: \u20b9400.34\n  Total Volume: 51,426,046",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2018-06-08",
+      "end_date": "2018-07-19",
+      "rows": 30,
+      "avg_close": 424.59178568522134,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2018-07-20 00:00:00+05:30 to 2018-09-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9470.08\n  High: \u20b9503.13\n  Low: \u20b9447.94\n  Total Volume: 64,766,924",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2018-07-20",
+      "end_date": "2018-09-03",
+      "rows": 30,
+      "avg_close": 470.0804443359375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2018-09-04 00:00:00+05:30 to 2018-10-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9389.75\n  High: \u20b9440.50\n  Low: \u20b9348.99\n  Total Volume: 88,025,240",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2018-09-04",
+      "end_date": "2018-10-19",
+      "rows": 30,
+      "avg_close": 389.7468983968099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2018-10-22 00:00:00+05:30 to 2018-12-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9383.86\n  High: \u20b9411.79\n  Low: \u20b9354.94\n  Total Volume: 64,812,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2018-10-22",
+      "end_date": "2018-12-04",
+      "rows": 30,
+      "avg_close": 383.8633229573568,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2018-12-05 00:00:00+05:30 to 2019-01-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9411.29\n  High: \u20b9428.07\n  Low: \u20b9367.50\n  Total Volume: 44,667,486",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2018-12-05",
+      "end_date": "2019-01-16",
+      "rows": 30,
+      "avg_close": 411.28546142578125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2019-01-17 00:00:00+05:30 to 2019-02-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.94\n  High: \u20b9429.52\n  Low: \u20b9379.45\n  Total Volume: 63,797,366",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2019-01-17",
+      "end_date": "2019-02-28",
+      "rows": 30,
+      "avg_close": 401.937104288737,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2019-03-01 00:00:00+05:30 to 2019-04-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9456.20\n  High: \u20b9481.42\n  Low: \u20b9415.42\n  Total Volume: 58,360,364",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2019-03-01",
+      "end_date": "2019-04-16",
+      "rows": 30,
+      "avg_close": 456.2022216796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2019-04-18 00:00:00+05:30 to 2019-06-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9446.05\n  High: \u20b9489.39\n  Low: \u20b9414.90\n  Total Volume: 47,904,542",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2019-04-18",
+      "end_date": "2019-06-03",
+      "rows": 30,
+      "avg_close": 446.045654296875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2019-06-04 00:00:00+05:30 to 2019-07-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9482.36\n  High: \u20b9500.42\n  Low: \u20b9463.83\n  Total Volume: 49,705,280",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2019-06-04",
+      "end_date": "2019-07-16",
+      "rows": 30,
+      "avg_close": 482.3624582926432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2019-07-17 00:00:00+05:30 to 2019-08-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9428.75\n  High: \u20b9481.51\n  Low: \u20b9368.10\n  Total Volume: 96,993,992",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2019-07-17",
+      "end_date": "2019-08-29",
+      "rows": 30,
+      "avg_close": 428.7491831461588,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2019-08-30 00:00:00+05:30 to 2019-10-16 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9348.48\n  High: \u20b9382.06\n  Low: \u20b9321.78\n  Total Volume: 89,265,540",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2019-08-30",
+      "end_date": "2019-10-16",
+      "rows": 30,
+      "avg_close": 348.4830271402995,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2019-10-17 00:00:00+05:30 to 2019-11-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9369.34\n  High: \u20b9415.85\n  Low: \u20b9329.07\n  Total Volume: 91,057,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2019-10-17",
+      "end_date": "2019-11-29",
+      "rows": 30,
+      "avg_close": 369.3406483968099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2019-12-02 00:00:00+05:30 to 2020-01-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9388.79\n  High: \u20b9416.38\n  Low: \u20b9369.75\n  Total Volume: 83,163,847",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2019-12-02",
+      "end_date": "2020-01-13",
+      "rows": 30,
+      "avg_close": 388.7919606526693,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-01-14 00:00:00+05:30 to 2020-02-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9379.88\n  High: \u20b9425.36\n  Low: \u20b9309.69\n  Total Volume: 196,335,518",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-01-14",
+      "end_date": "2020-02-25",
+      "rows": 30,
+      "avg_close": 379.87689208984375,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-02-26 00:00:00+05:30 to 2020-04-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9231.39\n  High: \u20b9309.55\n  Low: \u20b9170.98\n  Total Volume: 148,054,128",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-02-26",
+      "end_date": "2020-04-13",
+      "rows": 30,
+      "avg_close": 231.38842061360677,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-04-15 00:00:00+05:30 to 2020-05-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9230.52\n  High: \u20b9255.27\n  Low: \u20b9195.74\n  Total Volume: 188,824,420",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-04-15",
+      "end_date": "2020-05-28",
+      "rows": 30,
+      "avg_close": 230.51559143066407,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-05-29 00:00:00+05:30 to 2020-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9239.73\n  High: \u20b9259.76\n  Low: \u20b9212.99\n  Total Volume: 237,687,531",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-05-29",
+      "end_date": "2020-07-09",
+      "rows": 30,
+      "avg_close": 239.72702382405598,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-07-10 00:00:00+05:30 to 2020-08-20 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9237.41\n  High: \u20b9247.22\n  Low: \u20b9228.51\n  Total Volume: 120,796,430",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-07-10",
+      "end_date": "2020-08-20",
+      "rows": 30,
+      "avg_close": 237.40638987223306,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-08-21 00:00:00+05:30 to 2020-10-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9262.42\n  High: \u20b9279.52\n  Low: \u20b9238.36\n  Total Volume: 159,966,773",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-08-21",
+      "end_date": "2020-10-01",
+      "rows": 30,
+      "avg_close": 262.41523895263674,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-10-05 00:00:00+05:30 to 2020-11-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9271.50\n  High: \u20b9295.49\n  Low: \u20b9250.91\n  Total Volume: 182,292,676",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-10-05",
+      "end_date": "2020-11-13",
+      "rows": 30,
+      "avg_close": 271.50354766845703,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-11-14 00:00:00+05:30 to 2020-12-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.54\n  High: \u20b9346.97\n  Low: \u20b9287.23\n  Total Volume: 256,328,143",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-11-14",
+      "end_date": "2020-12-29",
+      "rows": 30,
+      "avg_close": 316.54015096028644,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2020-12-30 00:00:00+05:30 to 2021-02-10 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9382.15\n  High: \u20b9412.78\n  Low: \u20b9328.85\n  Total Volume: 232,253,254",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2020-12-30",
+      "end_date": "2021-02-10",
+      "rows": 30,
+      "avg_close": 382.1540181477865,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2021-02-11 00:00:00+05:30 to 2021-03-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9398.67\n  High: \u20b9437.06\n  Low: \u20b9372.57\n  Total Volume: 151,111,944",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2021-02-11",
+      "end_date": "2021-03-25",
+      "rows": 30,
+      "avg_close": 398.6651133219401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2021-03-26 00:00:00+05:30 to 2021-05-12 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9373.45\n  High: \u20b9395.07\n  Low: \u20b9345.97\n  Total Volume: 91,758,963",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2021-03-26",
+      "end_date": "2021-05-12",
+      "rows": 30,
+      "avg_close": 373.4466796875,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2021-05-14 00:00:00+05:30 to 2021-06-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9436.39\n  High: \u20b9483.92\n  Low: \u20b9392.56\n  Total Volume: 159,505,585",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2021-05-14",
+      "end_date": "2021-06-24",
+      "rows": 30,
+      "avg_close": 436.3862772623698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2021-06-25 00:00:00+05:30 to 2021-08-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9410.02\n  High: \u20b9431.94\n  Low: \u20b9369.97\n  Total Volume: 94,038,476",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2021-06-25",
+      "end_date": "2021-08-06",
+      "rows": 30,
+      "avg_close": 410.01630249023435,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2021-08-09 00:00:00+05:30 to 2021-09-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.27\n  High: \u20b9389.15\n  Low: \u20b9335.42\n  Total Volume: 103,826,588",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2021-08-09",
+      "end_date": "2021-09-21",
+      "rows": 30,
+      "avg_close": 367.2727406819661,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2021-09-22 00:00:00+05:30 to 2021-11-03 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9401.69\n  High: \u20b9424.13\n  Low: \u20b9373.74\n  Total Volume: 112,258,849",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2021-09-22",
+      "end_date": "2021-11-03",
+      "rows": 30,
+      "avg_close": 401.6919474283854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2021-11-04 00:00:00+05:30 to 2021-12-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9370.82\n  High: \u20b9408.86\n  Low: \u20b9339.64\n  Total Volume: 55,608,753",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2021-11-04",
+      "end_date": "2021-12-17",
+      "rows": 30,
+      "avg_close": 370.81573181152345,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2021-12-20 00:00:00+05:30 to 2022-01-31 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9342.71\n  High: \u20b9362.84\n  Low: \u20b9315.00\n  Total Volume: 115,135,960",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2021-12-20",
+      "end_date": "2022-01-31",
+      "rows": 30,
+      "avg_close": 342.70777791341146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2022-02-01 00:00:00+05:30 to 2022-03-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9342.05\n  High: \u20b9375.97\n  Low: \u20b9307.50\n  Total Volume: 124,792,861",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2022-02-01",
+      "end_date": "2022-03-15",
+      "rows": 30,
+      "avg_close": 342.05414123535155,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2022-03-16 00:00:00+05:30 to 2022-04-29 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9349.30\n  High: \u20b9366.66\n  Low: \u20b9333.36\n  Total Volume: 98,304,221",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2022-03-16",
+      "end_date": "2022-04-29",
+      "rows": 30,
+      "avg_close": 349.2953867594401,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2022-05-02 00:00:00+05:30 to 2022-06-13 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9335.95\n  High: \u20b9362.70\n  Low: \u20b9299.63\n  Total Volume: 105,131,398",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2022-05-02",
+      "end_date": "2022-06-13",
+      "rows": 30,
+      "avg_close": 335.95093892415366,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2022-06-14 00:00:00+05:30 to 2022-07-25 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9316.13\n  High: \u20b9350.73\n  Low: \u20b9276.16\n  Total Volume: 67,141,466",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2022-06-14",
+      "end_date": "2022-07-25",
+      "rows": 30,
+      "avg_close": 316.13067220052085,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2022-07-26 00:00:00+05:30 to 2022-09-08 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.03\n  High: \u20b9403.17\n  Low: \u20b9344.35\n  Total Volume: 71,114,029",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2022-07-26",
+      "end_date": "2022-09-08",
+      "rows": 30,
+      "avg_close": 368.0288543701172,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2022-09-09 00:00:00+05:30 to 2022-10-21 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9393.73\n  High: \u20b9410.21\n  Low: \u20b9374.71\n  Total Volume: 62,551,825",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2022-09-09",
+      "end_date": "2022-10-21",
+      "rows": 30,
+      "avg_close": 393.7319864908854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2022-10-24 00:00:00+05:30 to 2022-12-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9368.34\n  High: \u20b9401.03\n  Low: \u20b9348.43\n  Total Volume: 106,301,973",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2022-10-24",
+      "end_date": "2022-12-06",
+      "rows": 30,
+      "avg_close": 368.33803202311196,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2022-12-07 00:00:00+05:30 to 2023-01-17 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9387.95\n  High: \u20b9403.36\n  Low: \u20b9374.09\n  Total Volume: 57,767,493",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2022-12-07",
+      "end_date": "2023-01-17",
+      "rows": 30,
+      "avg_close": 387.9476593017578,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2023-01-18 00:00:00+05:30 to 2023-03-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9358.17\n  High: \u20b9381.26\n  Low: \u20b9333.08\n  Total Volume: 58,085,030",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2023-01-18",
+      "end_date": "2023-03-01",
+      "rows": 30,
+      "avg_close": 358.1729024251302,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2023-03-02 00:00:00+05:30 to 2023-04-19 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9321.91\n  High: \u20b9342.11\n  Low: \u20b9302.82\n  Total Volume: 37,781,419",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2023-03-02",
+      "end_date": "2023-04-19",
+      "rows": 30,
+      "avg_close": 321.90912373860675,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2023-04-20 00:00:00+05:30 to 2023-06-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9346.65\n  High: \u20b9375.09\n  Low: \u20b9314.74\n  Total Volume: 64,421,330",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2023-04-20",
+      "end_date": "2023-06-01",
+      "rows": 30,
+      "avg_close": 346.6456614176432,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2023-06-02 00:00:00+05:30 to 2023-07-14 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9367.09\n  High: \u20b9385.54\n  Low: \u20b9345.91\n  Total Volume: 73,921,857",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2023-06-02",
+      "end_date": "2023-07-14",
+      "rows": 30,
+      "avg_close": 367.0899668375651,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2023-07-17 00:00:00+05:30 to 2023-08-28 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9393.30\n  High: \u20b9418.99\n  Low: \u20b9364.73\n  Total Volume: 117,936,314",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2023-07-17",
+      "end_date": "2023-08-28",
+      "rows": 30,
+      "avg_close": 393.3049652099609,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2023-08-29 00:00:00+05:30 to 2023-10-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9441.47\n  High: \u20b9462.85\n  Low: \u20b9408.31\n  Total Volume: 95,918,671",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2023-08-29",
+      "end_date": "2023-10-11",
+      "rows": 30,
+      "avg_close": 441.47093302408854,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2023-10-12 00:00:00+05:30 to 2023-11-24 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9444.83\n  High: \u20b9461.40\n  Low: \u20b9424.60\n  Total Volume: 54,295,913",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2023-10-12",
+      "end_date": "2023-11-24",
+      "rows": 30,
+      "avg_close": 444.8278289794922,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2023-11-28 00:00:00+05:30 to 2024-01-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9511.01\n  High: \u20b9557.40\n  Low: \u20b9443.85\n  Total Volume: 82,830,920",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2023-11-28",
+      "end_date": "2024-01-09",
+      "rows": 30,
+      "avg_close": 511.0072499593099,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2024-01-10 00:00:00+05:30 to 2024-02-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9594.74\n  High: \u20b9630.52\n  Low: \u20b9543.78\n  Total Volume: 81,080,413",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2024-01-10",
+      "end_date": "2024-02-22",
+      "rows": 30,
+      "avg_close": 594.7420796712239,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2024-02-23 00:00:00+05:30 to 2024-04-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9604.59\n  High: \u20b9639.20\n  Low: \u20b9552.80\n  Total Volume: 61,905,665",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2024-02-23",
+      "end_date": "2024-04-09",
+      "rows": 30,
+      "avg_close": 604.5880961100261,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2024-04-10 00:00:00+05:30 to 2024-05-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9628.88\n  High: \u20b9653.45\n  Low: \u20b9601.33\n  Total Volume: 88,365,159",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2024-04-10",
+      "end_date": "2024-05-27",
+      "rows": 30,
+      "avg_close": 628.8766642252605,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2024-05-28 00:00:00+05:30 to 2024-07-09 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9699.75\n  High: \u20b9791.64\n  Low: \u20b9559.54\n  Total Volume: 104,908,544",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2024-05-28",
+      "end_date": "2024-07-09",
+      "rows": 30,
+      "avg_close": 699.7512369791667,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2024-07-10 00:00:00+05:30 to 2024-08-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9705.28\n  High: \u20b9782.57\n  Low: \u20b9617.87\n  Total Volume: 100,379,119",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2024-07-10",
+      "end_date": "2024-08-22",
+      "rows": 30,
+      "avg_close": 705.2754801432292,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2024-08-23 00:00:00+05:30 to 2024-10-04 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9665.53\n  High: \u20b9710.78\n  Low: \u20b9623.86\n  Total Volume: 95,860,593",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2024-08-23",
+      "end_date": "2024-10-04",
+      "rows": 30,
+      "avg_close": 665.5330891927083,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2024-10-07 00:00:00+05:30 to 2024-11-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9607.84\n  High: \u20b9627.65\n  Low: \u20b9577.38\n  Total Volume: 53,547,082",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2024-10-07",
+      "end_date": "2024-11-18",
+      "rows": 30,
+      "avg_close": 607.8391031901042,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2024-11-19 00:00:00+05:30 to 2025-01-01 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9605.20\n  High: \u20b9630.15\n  Low: \u20b9572.17\n  Total Volume: 36,528,814",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2024-11-19",
+      "end_date": "2025-01-01",
+      "rows": 30,
+      "avg_close": 605.2021952311198,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-01-02 00:00:00+05:30 to 2025-02-11 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9562.03\n  High: \u20b9598.90\n  Low: \u20b9524.37\n  Total Volume: 46,640,049",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-01-02",
+      "end_date": "2025-02-11",
+      "rows": 30,
+      "avg_close": 562.0291605631511,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-02-12 00:00:00+05:30 to 2025-03-27 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9526.82\n  High: \u20b9568.29\n  Low: \u20b9488.30\n  Total Volume: 40,339,086",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-02-12",
+      "end_date": "2025-03-27",
+      "rows": 30,
+      "avg_close": 526.8175750732422,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-03-28 00:00:00+05:30 to 2025-05-15 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9579.23\n  High: \u20b9614.13\n  Low: \u20b9534.34\n  Total Volume: 52,598,846",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-03-28",
+      "end_date": "2025-05-15",
+      "rows": 30,
+      "avg_close": 579.232861328125,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-05-16 00:00:00+05:30 to 2025-06-26 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9592.71\n  High: \u20b9611.38\n  Low: \u20b9571.68\n  Total Volume: 70,654,252",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-05-16",
+      "end_date": "2025-06-26",
+      "rows": 30,
+      "avg_close": 592.7105143229167,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-06-27 00:00:00+05:30 to 2025-08-07 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9595.32\n  High: \u20b9627.20\n  Low: \u20b9560.38\n  Total Volume: 53,227,663",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-06-27",
+      "end_date": "2025-08-07",
+      "rows": 30,
+      "avg_close": 595.3195760091146,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-08-08 00:00:00+05:30 to 2025-09-22 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9564.85\n  High: \u20b9593.20\n  Low: \u20b9547.35\n  Total Volume: 43,031,635",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-08-08",
+      "end_date": "2025-09-22",
+      "rows": 30,
+      "avg_close": 564.8543131510417,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-09-23 00:00:00+05:30 to 2025-11-06 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9573.29\n  High: \u20b9593.45\n  Low: \u20b9560.50\n  Total Volume: 38,151,653",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-09-23",
+      "end_date": "2025-11-06",
+      "rows": 30,
+      "avg_close": 573.2866678873698,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-11-07 00:00:00+05:30 to 2025-12-18 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9549.39\n  High: \u20b9572.80\n  Low: \u20b9522.80\n  Total Volume: 32,396,728",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-11-07",
+      "end_date": "2025-12-18",
+      "rows": 30,
+      "avg_close": 549.3883361816406,
+      "data_type": "market_data"
+    }
+  },
+  {
+    "text": "Market Data for LIC_HOUSING_FINANCE\nPeriod: 2025-12-19 00:00:00+05:30 to 2026-01-30 00:00:00+05:30\n\nSummary Statistics:\n  Average Close: \u20b9529.56\n  High: \u20b9545.55\n  Low: \u20b9506.45\n  Total Volume: 39,665,352",
+    "metadata": {
+      "source": "NSE",
+      "ticker": "LIC_HOUSING_FINANCE",
+      "start_date": "2025-12-19",
+      "end_date": "2026-01-30",
+      "rows": 29,
+      "avg_close": 529.5551747289197,
+      "data_type": "market_data"
+    }
+  }
+]
