@@ -13,7 +13,7 @@ Clarity is an Indian personal finance and market intelligence platform with thre
 2. **Indian Market Intelligence** — NSE/BSE data, fundamentals, insider trades, news, RAG over historical market data (2020–2024)
 3. **Workbench** — Research-to-report workflows, spreadsheet/DCF analysis, financial modeling that finance analysts normally do manually
 
-These layers are connected through a **multi-sub-agent system** where a Supervisor routes queries to the right specialist.
+These layers are tied together by a **unified agent**: a single Claude agent that has every tool and picks the right one per query. A lightweight, no-LLM router + classifier sits in front of it, and post-response guardrails sit behind it. (Earlier versions hard-routed each query to a narrow specialist agent; that path still exists for backward-compat but is no longer the default.)
 
 ---
 
@@ -74,19 +74,32 @@ Each workflow has steps: `gather_data → analyze → draft_report → review_ex
 
 ### Agent Layer
 
-`supervisor.py` routes queries to sub-agents based on `QueryType`:
+A query flows through four stages. The first two are deterministic (no LLM — cheap and instant); the third does the reasoning; the fourth checks the output.
 
-| QueryType | Sub-Agent | Tools |
-|---|---|---|
-| MARKET | MarketAgent | MoneycontrolTool, MarketDataTool, ChartScreenshotTool |
-| NEWS | NewsAgent | NewsSearchTool, WebSearchTool |
-| RESEARCH | ResearchAgent | ResearchReportTool, RAGTool, HistoricalDataTool |
-| TRADING | TradingAgent | SetupDetectorTool, RiskCalculatorTool, ProbabilityEngineTool |
-| VAULT | VaultAgent | DocumentRetrievalTool, VaultInsightsQueryTool |
-| WORKBENCH | WorkbenchAgent | WorkflowExecutionTool |
-| COMBO | Market + News | (runs in parallel) |
+**1. Router** (`agent/router.py`) — regex only. Picks the path `"vault"` (10 tools, personal-finance CFO) vs `"market"` (12 tools, market intelligence). If both vault and market signals appear, market wins (it can also answer basic doc questions).
 
-The `IndianMarketSpecialist` (`agents/indian_market_specialist.py`) is a specialist agent for deep NSE/BSE queries — uses Pinecone namespaces `nse_data` + `news_data`, max 7 chunks, requires source citations.
+**2. Classifier** (`agent/query_classifier.py`) — phrase/keyword scoring → a `QueryType`, used for prefetch and special handling (not for picking a specialist anymore). Uses multi-word phrases (score higher), negative keywords (prevent misclassification), and priority ordering:
+
+| QueryType | Purpose |
+|---|---|
+| `MORNING_BRIEF` | Pre-market / overnight summary (prefetches the brief) |
+| `DATA_QUERY` / `HISTORICAL_QUERY` | Live market data / "last time…" lookups |
+| `NEWS_QUERY` | "Why did X happen" |
+| `SETUP_QUERY` / `CALCULATION_QUERY` | Trade setups, risk/probability |
+| `PORTFOLIO_QUERY` / `VAULT_QUERY` / `CLARITY_AI_QUERY` | Personal portfolio + document/CFO actions |
+| `EDUCATION_QUERY` | Concept explanations (answered without tools) |
+| `COMBO` | Multi-intent — runs `market` + `news` in parallel |
+| `CASUAL` | Greetings / no tools needed |
+
+**3. Unified agent** (`agent/sub_agents/unified_agent.py`) — `supervisor.py` routes every query here. One Claude Sonnet agent (temp 0.3) with **all** tools (`CLARITY_TOOLS` + vault manager + reminders). It runs a ReAct loop (`langgraph.create_react_agent`): think → call tool → read result → repeat → answer. Claude decides which tools to call — no hard routing. System prompt = the v8 market + vault addons (`agent/clarity_v8_prompt.py`).
+
+Every agent's prompt is auto-prepended (`sub_agents/base.py`) with `INDIA_CONTEXT_PREAMBLE` (₹, lakhs/crores, Indian tax/FY, SEBI/RBI, NSE symbols) and `TOOL_USE_GUIDANCE` (don't call tools for general concept questions). These fragments are byte-identical across calls so the LLM prefix cache stays warm. They were added/tuned from a 155-test stress run (2026-04-29) that exposed US-tax-date defaulting and wasteful tool calls.
+
+**4. Guardrails** — applied after the response:
+- `agent/response_validator.py` — intentionally thin: checks **only** that index prices (NIFTY/BANKNIFTY/SENSEX) trace back to a tool output. All other narrative/analysis is trusted so the model can answer freely.
+- `agent/judge_llm.py` — a second LLM that scores tool usage and flags hallucinations / inaccurate numbers, returning issues + severity + fixes.
+
+> **Legacy:** the old per-`QueryType` specialist agents (`MarketAgent`, `NewsAgent`, etc.) and `IndianMarketSpecialist` (`agents/indian_market_specialist.py`, Pinecone `nse_data` + `news_data`, max 7 chunks, source citations required) still exist in `SUB_AGENT_REGISTRY` for backward-compat, but the unified agent is the active path.
 
 ---
 
